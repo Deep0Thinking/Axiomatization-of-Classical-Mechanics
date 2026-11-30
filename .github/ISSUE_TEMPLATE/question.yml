@@ -1,0 +1,16 @@
+name: Question
+description: Ask about assumptions, notation, physical interpretation or using AOCM.
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Explain what you would like clarified.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: A paper passage, Lean declaration, example or link that helps locate the question, if available.

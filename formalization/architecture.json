@@ -1,0 +1,407 @@
+{
+  "groups": {
+    "Kinematics": [
+      "Kinematics"
+    ],
+    "Evolution": [
+      "Evolution",
+      "Kinematics"
+    ],
+    "Dynamics": [
+      "Dynamics",
+      "Kinematics",
+      "Evolution"
+    ],
+    "Coordinates": [
+      "Coordinates",
+      "Dynamics",
+      "Kinematics"
+    ],
+    "Geometry": [
+      "Geometry",
+      "Coordinates",
+      "Dynamics",
+      "Kinematics"
+    ],
+    "Force": [
+      "Force",
+      "Geometry",
+      "Coordinates",
+      "Dynamics",
+      "Kinematics"
+    ],
+    "Energy": [
+      "Energy",
+      "Force",
+      "Geometry",
+      "Dynamics",
+      "Kinematics",
+      "Evolution"
+    ],
+    "Reference": [
+      "Reference",
+      "Force",
+      "Geometry",
+      "Dynamics",
+      "Kinematics"
+    ],
+    "Lagrangian": [
+      "Lagrangian",
+      "Coordinates",
+      "Geometry",
+      "Energy",
+      "Reference",
+      "Force",
+      "Dynamics",
+      "Kinematics"
+    ],
+    "Hamiltonian": [
+      "Hamiltonian",
+      "Coordinates",
+      "Geometry",
+      "Lagrangian",
+      "Kinematics",
+      "Evolution"
+    ],
+    "Constraints": [
+      "Constraints",
+      "Lagrangian",
+      "Energy",
+      "Geometry",
+      "Force",
+      "Kinematics"
+    ],
+    "Models": [
+      "Models",
+      "Coordinates",
+      "Kinematics",
+      "Force",
+      "Geometry",
+      "Dynamics",
+      "Reference",
+      "Energy",
+      "Constraints",
+      "Lagrangian",
+      "Particles",
+      "Hamiltonian",
+      "Evolution"
+    ],
+    "Particles": [
+      "Particles",
+      "Models",
+      "Energy",
+      "Reference",
+      "Force",
+      "Kinematics"
+    ],
+    "Examples": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Hamiltonian",
+      "Lagrangian",
+      "Reference",
+      "Energy",
+      "Force",
+      "Geometry",
+      "Coordinates",
+      "Dynamics",
+      "Kinematics",
+      "Evolution"
+    ]
+  },
+  "isolatedModules": {
+    "AOCM.Dynamics.MaximalMotion": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Hamiltonian",
+      "Force",
+      "Energy",
+      "Reference",
+      "Geometry"
+    ],
+    "AOCM.Energy.FirstIntegral": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Hamiltonian",
+      "Force",
+      "Reference",
+      "Geometry"
+    ],
+    "AOCM.Lagrangian.Basic": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Hamiltonian",
+      "Force",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Hamiltonian.Basic": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Force",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Force.AccelerationComparison": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Hamiltonian",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Reference.AccelerationComparison": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Hamiltonian",
+      "Energy",
+      "Force"
+    ],
+    "AOCM.Hamiltonian.Cotangent": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Force",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Hamiltonian.Canonical": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Force",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Hamiltonian.Field": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Force",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Hamiltonian.Motion": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Force",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Evolution.Basic": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.LocalMotion": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Hamiltonian.EvolutionModel": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Force",
+      "Energy",
+      "Reference"
+    ],
+    "AOCM.Dynamics.EvolutionResults": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Hamiltonian",
+      "Force",
+      "Energy",
+      "Reference",
+      "Geometry"
+    ],
+    "AOCM.Evolution.MaximalMotion": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.UniformLocalEvolution": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.Continuation": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.FirstIntegral": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.Identification": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Dynamics.EvolutionProperties": [
+      "Examples",
+      "Models",
+      "Particles",
+      "Constraints",
+      "Lagrangian",
+      "Hamiltonian",
+      "Force",
+      "Energy",
+      "Reference",
+      "Geometry"
+    ],
+    "AOCM.Evolution.Dissipation": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.MotionSpecification": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.Lipschitz": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ],
+    "AOCM.Evolution.RealizationTransport": [
+      "Dynamics",
+      "Coordinates",
+      "Geometry",
+      "Force",
+      "Energy",
+      "Reference",
+      "Lagrangian",
+      "Hamiltonian",
+      "Constraints",
+      "Models",
+      "Particles",
+      "Examples"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package": "https://github.com/leanprover/verso",
+  "revision": "8cb04559a9b9feb8efab43e135f662514561f668",
+  "source": "src/verso-manual/VersoManual/LicenseInfo/Licenses.lean",
+  "sourceSHA256": "ea92d8b5ffbc762ed8d8443da31f2a3710df5cb96133c95575a1d62b5d33d84d",
+  "noticeCount": 6,
+  "modifications": "Project export selects the Modern preset, disables graph animations, configures a local graph worker, and repairs language/root-anchor metadata. Upstream CSS and browser components otherwise retain their native rendering."
+}

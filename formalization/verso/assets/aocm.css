@@ -1,0 +1,16 @@
+/* Native Blueprint appearance; only manuscript integration and layout fixes. */
+.aocm-project-nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1rem; }
+/* Keep semantic headings at the native block-heading size and preserve names. */
+h3.aocm-block-heading { margin: 0; font-size: inherit; }
+.aocm-block-title { font-weight: normal; }
+.aocm-links { margin-top: .8rem; font-size: .85em; font-style: normal; overflow-wrap: anywhere; }
+.aocm-links p { margin: 0; font-size: inherit; }
+/* Long mathematics and declaration names must not widen the page. */
+.math.display, code.bp_math.display { display: block; max-width: 100%; overflow-x: auto; }
+/* Native code clipping can hide fallback glyphs such as ⤇ in inline mathematics. */
+code.bp_math.inline { overflow: visible; }
+.bp_heading, .bp_content, .bp_code_block { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 450px) {
+  body #search-wrapper { width: 80px; min-width: 0; }
+  body header .header-title h1 { font-size: 16px; }
+}

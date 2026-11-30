@@ -1,0 +1,115 @@
+---
+title: Coverage
+description: Topics, manuscript locations, and Lean formalization.
+permalink: /coverage.html
+---
+<form id="coverage-controls" class="coverage-controls" role="search" aria-label="Filter coverage">
+  <div class="coverage-search-row">
+    <label class="coverage-search" for="coverage-search"><span class="visually-hidden">Search coverage</span>
+      <input id="coverage-search" name="q" type="search" placeholder="Search topics, references, or Lean declarations" autocomplete="off">
+    </label>
+    <label class="coverage-order" for="coverage-sort"><span class="visually-hidden">Sort results</span><select id="coverage-sort" name="sort">
+      <option value="relevance">Relevance ↓</option><option value="importance">Importance ↓</option><option value="name">Name: A–Z</option><option value="name-desc">Name: Z–A</option>
+    </select></label>
+  </div>
+  <details class="coverage-facet" data-facet="category">
+    <summary>Topic area <span data-selected-count hidden></span></summary>
+    <fieldset class="coverage-options"><legend class="visually-hidden">Topic area</legend>
+      {% for category in site.data.coverage.categories %}<label><input type="checkbox" name="category" value="{{ category.id }}" data-label="{{ category.title | escape }}"><span>{{ category.title | escape }}</span><span data-option-count></span></label>{% endfor %}
+    </fieldset>
+  </details>
+  <details class="coverage-facet" data-facet="importance">
+    <summary>Importance <span data-selected-count hidden></span></summary>
+    <fieldset class="coverage-options"><legend class="visually-hidden">Importance</legend>
+      <label><input type="checkbox" name="importance" value="3" data-label="3 · Highest"><span>3 · Highest</span><span data-option-count></span></label>
+      <label><input type="checkbox" name="importance" value="2" data-label="2"><span>2</span><span data-option-count></span></label>
+      <label><input type="checkbox" name="importance" value="1" data-label="1"><span>1</span><span data-option-count></span></label>
+    </fieldset>
+  </details>
+  <details class="coverage-facet" data-facet="paper">
+    <summary>Type <span data-selected-count hidden></span></summary>
+    <fieldset class="coverage-options"><legend class="visually-hidden">Type</legend>
+      <label><input type="checkbox" name="paper" value="Reference" data-label="Reference"><span>Reference</span><span data-option-count></span></label>
+      <label><input type="checkbox" name="paper" value="body" data-label="Formal body"><span>Formal body</span><span data-option-count></span></label>
+      {% for type in site.data.coverage.blockTypes %}<label><input type="checkbox" name="paper" value="{{ type }}" data-label="{{ type }}"><span>{{ type }}</span><span data-option-count></span></label>{% endfor %}
+      <label><input type="checkbox" name="paper" value="missing" data-label="Not covered"><span>Not covered</span><span data-option-count></span></label>
+    </fieldset>
+  </details>
+  <details class="coverage-facet" data-facet="lean">
+    <summary>Lean <span data-selected-count hidden></span></summary>
+    <fieldset class="coverage-options"><legend class="visually-hidden">Lean</legend>
+      <label><input type="checkbox" name="lean" value="checked" data-label="Paper blocks checked"><span>Paper blocks checked</span><span data-option-count></span></label>
+      <label><input type="checkbox" name="lean" value="library" data-label="Library declarations checked"><span>Library declarations checked</span><span data-option-count></span></label>
+      <label><input type="checkbox" name="lean" value="partial" data-label="Some blocks checked"><span>Some blocks checked</span><span data-option-count></span></label>
+      <label><input type="checkbox" name="lean" value="pending" data-label="Not formalized"><span>Not formalized</span><span data-option-count></span></label>
+      <label><input type="checkbox" name="lean" value="none" data-label="No Lean mapping"><span>No Lean mapping</span><span data-option-count></span></label>
+    </fieldset>
+  </details>
+</form>
+<div id="coverage-active" class="coverage-active" aria-label="Active filters" hidden></div>
+<div class="coverage-toolbar">
+  <p id="coverage-count" role="status" aria-live="polite">{{ site.data.coverage.items.size }} topics</p>
+  <button type="reset" form="coverage-controls" class="coverage-reset">Reset</button>
+</div>
+<noscript><p>All topics are listed below. Enable JavaScript to filter topics and browse references.</p></noscript>
+<p id="coverage-empty" hidden>No matching results. Try fewer filters.</p>
+<table class="coverage-table">
+  <caption class="visually-hidden">Classical mechanics coverage, ordered by importance</caption>
+  <thead><tr><th scope="col">Entry</th><th scope="col">Importance</th><th scope="col">Paper</th><th scope="col">Lean</th></tr></thead>
+  <tbody>
+    {% for item in site.data.coverage.items %}
+    <tr id="{{ item.id }}" data-kind="topic" data-topic="{{ item.searchText | downcase | escape }}" data-title="{{ item.title | escape }}" data-status="{{ item.paperStatus }}" data-types="{{ item.blockTypes | join: '|' }}" data-category="{{ item.category }}" data-categories="{{ item.category }}" data-category-title="{{ item.categoryTitle | escape }}" data-importance="{{ item.importance }}" data-lean="{{ item.leanStatus }}">
+      <td data-column="Topic">
+        <details class="coverage-topic">
+          <summary data-search-field="title">{{ item.title | escape }}</summary>
+          <div class="coverage-detail">
+            {% if item.aliases.size > 0 %}<p class="coverage-aliases">Aliases: {% for alias in item.aliases %}<span data-search-field="alias">{{ alias | escape }}</span>{% unless forloop.last %}; {% endunless %}{% endfor %}</p>{% endif %}
+            <p data-search-field="scope">{{ item.qualification | escape }}</p>
+            {% for location in item.locations %}
+            <p><a data-search-field="reference" href="{{ location.url | relative_url }}">{{ location.title | escape }}</a>{% if location.blueprint %} · <a href="{{ location.blueprint | relative_url }}">Blueprint</a>{% endif %}</p>
+            {% if location.declarations.size > 0 %}
+            <ul class="coverage-declarations">{% for declaration in location.declarations %}<li><a href="{{ declaration.url | relative_url }}"><code data-search-field="declaration">{{ declaration.name | escape }}</code></a></li>{% endfor %}</ul>
+            {% endif %}
+            {% endfor %}
+            {% if item.libraryDeclarations.size > 0 %}
+            <p>Checked library declarations</p>
+            <ul class="coverage-declarations">{% for declaration in item.libraryDeclarations %}<li><a href="{{ declaration.url | relative_url }}"><code data-search-field="declaration">{{ declaration.name | escape }}</code></a></li>{% endfor %}</ul>
+            {% endif %}
+            <a class="coverage-permalink" href="#{{ item.id }}">Link to topic</a>
+          </div>
+        </details>
+        <span class="coverage-area" data-search-field="area">{{ item.categoryTitle | escape }}</span>
+        <span class="coverage-match" hidden></span>
+      </td>
+      <td data-column="Importance" class="coverage-priority">{{ item.importance }}</td>
+      <td data-column="Paper" class="coverage-locations">{% for location in item.locations %}<a class="{% if location.blockType == 'Context' %}coverage-context{% else %}coverage-body{% endif %}" href="{{ location.url | relative_url }}">{{ location.label | escape }}</a>{% else %}<span class="coverage-missing">Not covered</span>{% endfor %}</td>
+      <td data-column="Lean">{% case item.leanStatus %}{% when 'checked' %}<span class="coverage-checked">{{ item.checkedBlocks }} {% if item.checkedBlocks == 1 %}block{% else %}blocks{% endif %} checked</span>{% when 'library' %}<span class="coverage-checked">Library declarations checked</span>{% when 'partial' %}<span class="coverage-context">{{ item.checkedBlocks }} blocks checked · partial</span>{% when 'pending' %}<span class="coverage-missing">Not formalized</span>{% else %}<span class="coverage-unmapped">No Lean mapping</span>{% endcase %}</td>
+    </tr>
+    {% endfor %}
+    {% for item in site.data.coverage.references %}
+    <tr id="{{ item.id }}" data-kind="reference" data-topic="{{ item.title | escape }}" data-title="{{ item.title | escape }}" data-status="reference" data-types="Reference" data-category="" data-categories="{{ item.categories | join: '|' }}" data-category-title="{{ item.categoryTitle | escape }}" data-importance="" data-lean="" hidden>
+      <td data-column="Reference">
+        <details class="coverage-topic">
+          <summary><span class="coverage-reference-number">[{{ item.number }}]</span> <span data-search-field="title">{{ item.title | escape }}</span></summary>
+          <div class="coverage-detail">
+            <p class="coverage-citation" data-search-field="reference">{{ item.citation | escape }}</p>
+            <p><strong>Contribution.</strong> <span data-search-field="scope">{{ item.contribution | escape }}</span></p>
+            <p><strong>Use in AOCM.</strong> <span data-search-field="scope">{{ item.use | escape }}</span></p>
+            <p><strong>Cited passages.</strong> <span data-search-field="scope">{{ item.passage | escape }}</span></p>
+            <p class="coverage-reference-pages">Cited on pages {% for page in item.citedPages %}<a href="{{ '/output/pdf/aocm.pdf' | relative_url }}#page={{ page }}">{{ page }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
+            <p class="coverage-reference-sources">{% for link in item.links %}<a href="{{ link.url | escape }}" target="_blank" rel="noopener">{{ link.label | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+            <a class="coverage-permalink" href="?paper=Reference#{{ item.id }}">Link to reference</a>
+          </div>
+        </details>
+        <span class="coverage-reference-authors" data-search-field="author">{{ item.authors | escape }} · {{ item.year | escape }}</span>
+        <span class="coverage-area" data-search-field="area">{{ item.categoryTitle | escape }}</span>
+        <span class="coverage-match" hidden></span>
+      </td>
+      <td data-column="Importance" class="coverage-unmapped"><span aria-label="Not applicable to a reference">—</span></td>
+      <td data-column="Paper" class="coverage-locations"><a href="{{ item.bibliography.url | relative_url }}">Reference [{{ item.number }}]</a></td>
+      <td data-column="Lean" class="coverage-unmapped"><span aria-label="Not applicable to a reference">—</span></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<script type="module" src="{{ '/assets/coverage.js' | relative_url }}?v={{ site.data.assets.coverageScript }}"></script>

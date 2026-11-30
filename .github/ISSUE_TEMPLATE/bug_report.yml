@@ -1,0 +1,35 @@
+name: Correction or bug
+description: Report a suspected error in mathematics, interpretation, Lean, documentation or tooling.
+labels: [bug]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      description: Select the relevant areas, if known.
+      multiple: true
+      options:
+        - Mathematical statements or proofs
+        - Physical assumptions or interpretation
+        - Lean formalization
+        - Documentation or website
+        - Builds or tooling
+  - type: input
+    id: location
+    attributes:
+      label: Affected location
+      description: Paper block or page, Lean declaration, file or URL. Include a commit or version if known.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and expected result
+      description: Explain what seems incorrect and what you expected. A proof or proposed fix is not required.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: An argument, reference, counterexample or minimal example, if available. For software failures, include the command, exact error and relevant versions.

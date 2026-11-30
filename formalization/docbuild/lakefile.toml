@@ -1,0 +1,17 @@
+name = "aocm-docs"
+reservoir = false
+version = "0.1.0"
+
+[[require]]
+name = "aocm"
+path = ".."
+
+[[require]]
+name = "doc-gen4"
+git = "https://github.com/leanprover/doc-gen4"
+rev = "5f906957bf710c7e7be21f2bd8340ae019cfd36a"
+
+[[lean_exe]]
+name = "aocm-export"
+root = "Export"
+supportInterpreter = true

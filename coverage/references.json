@@ -1,0 +1,2452 @@
+{
+  "categoryIds": [
+    "foundations",
+    "correspondence",
+    "geometry",
+    "newton",
+    "frames",
+    "determinism",
+    "inference",
+    "energy",
+    "particles",
+    "constraints",
+    "lagrangian",
+    "hamiltonian",
+    "celestial",
+    "oscillations",
+    "rigid",
+    "nonlinear",
+    "statics",
+    "continuum",
+    "statistical",
+    "boundaries",
+    "computation",
+    "history"
+  ],
+  "items": [
+    {
+      "key": "abrahammarsden1978",
+      "id": "ref-abrahammarsden1978",
+      "number": 1,
+      "title": "Foundations of Mechanics",
+      "citation": "Ralph Abraham and Jerrold E. Marsden. Foundations of Mechanics. Benjamin/Cummings, Reading, MA, 2nd edition, 1978.",
+      "authors": "Ralph Abraham; Jerrold E. Marsden",
+      "year": "1978",
+      "contribution": "Organizes Hamiltonian dynamics, momentum maps, Lagrangian mechanics and reduction within a geometric framework.",
+      "use": "Places AOCM’s geometric constructions alongside a standard unified treatment of Lagrangian and Hamiltonian mechanics.",
+      "passage": "Chapters 3–4 of the second edition.",
+      "categories": [
+        "history",
+        "geometry",
+        "lagrangian",
+        "hamiltonian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://authors.library.caltech.edu/records/2y9mc-bgv54"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [1]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "alonsomunoz2018",
+      "id": "ref-alonsomunoz2018",
+      "number": 2,
+      "title": "Newton's Second Law in Field Theory",
+      "citation": "Ricardo J. Alonso-Blanco and Jesús Muñoz-Díaz. Newton's second law in field theory. arXiv:1811.05195v1, 2018.",
+      "authors": "Ricardo J. Alonso-Blanco; Jesús Muñoz-Díaz",
+      "year": "2018",
+      "contribution": "Begins with a classical correspondence between force forms and second-order fields, before extending Newtonian equations to a field-theoretic setting.",
+      "use": "Credits an existing correspondence between second-order dynamics and force forms, directly relevant to AOCM’s force–evolution correspondence.",
+      "passage": "Section 2, Theorem 2.1 of the 2018 preprint.",
+      "categories": [
+        "correspondence",
+        "newton",
+        "geometry"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/pdf/1811.05195v1"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://arxiv.org/abs/1811.05195v1"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [2]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        7,
+        27
+      ]
+    },
+    {
+      "key": "arnold1989mathematical",
+      "id": "ref-arnold1989mathematical",
+      "number": 3,
+      "title": "Mathematical Methods of Classical Mechanics",
+      "citation": "V. I. Arnold. Mathematical Methods of Classical Mechanics. Springer, New York, second edition, 1989.",
+      "authors": "V. I. Arnold",
+      "year": "1989",
+      "contribution": "Develops Lagrangian and Hamiltonian mechanics using configuration manifolds, tangent and cotangent bundles, variational principles, and symplectic geometry.",
+      "use": "Credits configuration manifolds, virtual work for ideal holonomic constraints, and the modern passage to Euler–Lagrange equations and stationary action. These constructions motivate the state and constraint geometry used in AOCM.",
+      "passage": "Sections 18–19, especially Section 19B–D, pp. 84–85; Section 21B–D, pp. 92–95.",
+      "categories": [
+        "geometry",
+        "lagrangian",
+        "hamiltonian",
+        "constraints"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.math.toronto.edu/khesin/biblio/arnold_Math_Methods89.pdf"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-1-4757-2063-1"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [3]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        4,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "key": "barrett2019",
+      "id": "ref-barrett2019",
+      "number": 4,
+      "title": "Equivalent and Inequivalent Formulations of Classical Mechanics",
+      "citation": "Thomas William Barrett. Equivalent and inequivalent formulations of classical mechanics. The British Journal for the Philosophy of Science, 70(4):1167–1199, 2019.",
+      "authors": "Thomas William Barrett",
+      "year": "2019",
+      "contribution": "Compares equivalence and inequivalence of classical-mechanical formulations through their model classes and structure-preserving maps.",
+      "use": "Clarifies that AOCM’s specified motion correspondences are distinct from an unrestricted claim that whole formulations are equivalent.",
+      "passage": "Section 4, Theorems 1–3 and Propositions 1–3, in the author version.",
+      "categories": [
+        "foundations",
+        "correspondence",
+        "history"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://philsci-archive.pitt.edu/13092/1/eaifocm.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [4]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "bernoulli1715",
+      "id": "ref-bernoulli1715",
+      "number": 5,
+      "title": "Letter to Pierre Varignon, 26 February 1715",
+      "citation": "Johann Bernoulli. Letter to Pierre Varignon, 26 February 1715. Manuscript copy, Universitätsbibliothek Basel, L Ia 750, ff. 353–360, 1715.",
+      "authors": "Johann Bernoulli",
+      "year": "1715",
+      "contribution": "Formulates the principle of virtual velocities through cancellation of signed force contributions at equilibrium.",
+      "use": "Supplies the historical virtual-work principle connecting statics with d’Alembert’s reduction of dynamics and Lagrange’s treatment of constraints.",
+      "passage": "Manuscript copy, ff. 354v–355r; date and signature on f. 360v.",
+      "categories": [
+        "history",
+        "statics",
+        "constraints"
+      ],
+      "links": [
+        {
+          "label": "Manuscript",
+          "url": "https://www.e-manuscripta.ch/bau/doi/10.7891/e-manuscripta-77671"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [5]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "bondi1957",
+      "id": "ref-bondi1957",
+      "number": 6,
+      "title": "Negative Mass in General Relativity",
+      "citation": "Hermann Bondi. Negative mass in general relativity. Reviews of Modern Physics, 29(3):423–428, 1957.",
+      "authors": "Hermann Bondi",
+      "year": "1957",
+      "contribution": "Distinguishes inertial, passive gravitational, and active gravitational mass while examining gravitational interaction and negative-mass possibilities.",
+      "use": "Supports the formal-body prescribed-field remark distinguishing passive gravitational response from the separate source law needed for active gravitational mass.",
+      "passage": "Formal body, remark after the prescribed gravitational-field model: p. 423.",
+      "categories": [
+        "celestial",
+        "inference",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://lweb.cfa.harvard.edu/~loeb/Bondi.pdf"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1103/RevModPhys.29.423"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [6]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        88
+      ]
+    },
+    {
+      "key": "bucataruconstantinescu2010",
+      "id": "ref-bucataruconstantinescu2010",
+      "number": 7,
+      "title": "Helmholtz conditions and symmetries for the time dependent case of the inverse problem of the calculus of variations",
+      "citation": "Ioan Bucataru and Oana Constantinescu. Helmholtz conditions and symmetries for the time dependent case of the inverse problem of the calculus of variations. Journal of Geometry and Physics, 60(11):1710–1725, 2010. Section and theorem locators refer to the author preprint, version 2, 22 April 2010.",
+      "authors": "Ioan Bucataru; Oana Constantinescu",
+      "year": "2010",
+      "contribution": "Characterizes when time-dependent second-order equations admit a local regular Lagrangian by geometric Helmholtz conditions.",
+      "use": "Distinguishes existence of a variational representation from comparison of supplied models. Its Helmholtz conditions support the historical inverse-problem discussion and the Newtonian realization remark.",
+      "passage": "Historical context: Sections 2.1 and 4–5. Formal body: Sections 4.1 and 5.2.",
+      "categories": [
+        "correspondence",
+        "lagrangian",
+        "geometry"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/0908.1631v2"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://arxiv.org/pdf/0908.1631v2"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [7]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        7,
+        15,
+        27
+      ]
+    },
+    {
+      "key": "bunge1987sprays",
+      "id": "ref-bunge1987sprays",
+      "number": 8,
+      "title": "On a synthetic proof of the Ambrose–Palais–Singer theorem for infinitesimally linear spaces",
+      "citation": "Marta Bunge. On a synthetic proof of the Ambrose–Palais–Singer theorem for infinitesimally linear spaces. Cahiers de Topologie et Géométrie Différentielle Catégoriques, 28(2):127–142, 1987.",
+      "authors": "Marta Bunge",
+      "year": "1987",
+      "contribution": "Discusses the connection–spray correspondence in synthetic differential geometry and recalls its classical torsion-free counterpart.",
+      "use": "Places the connection-identification argument beside the classical correspondence between torsion-free affine connections and geodesic sprays.",
+      "passage": "Introduction, printed p. 127, recalling the Ambrose–Palais–Singer theorem.",
+      "categories": [
+        "geometry",
+        "inference"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.numdam.org/item/CTGDC_1987__28_2_127_0/"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [8]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        33
+      ]
+    },
+    {
+      "key": "cannas2006symplectic",
+      "id": "ref-cannas2006symplectic",
+      "number": 9,
+      "title": "Lectures on Symplectic Geometry",
+      "citation": "Ana Cannas da Silva. Lectures on Symplectic Geometry, volume 1764 of Lecture Notes in Mathematics. Springer, 2001. Author's version revised January 2006.",
+      "authors": "Ana Cannas da Silva",
+      "year": "2001",
+      "contribution": "Develops symplectic forms, canonical cotangent geometry, Hamiltonian vector fields, and symplectic volume.",
+      "use": "Supplies the canonical cotangent forms and sign convention, symplectic linear algebra, symplectic volume, and the pullback differentiation used in the preservation proof.",
+      "passage": "§§1.2–1.3, 2.1–2.3, Homework 2 (symplectic volume), §6.1 (local time-dependent flows and Cartan formula), §§18.1–18.2 (Hamiltonian fields and equations).",
+      "categories": [
+        "hamiltonian",
+        "geometry"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.math.ist.utl.pt/~acannas/Books/symplectic.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [9]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        63,
+        73
+      ]
+    },
+    {
+      "key": "cartan1922",
+      "id": "ref-cartan1922",
+      "number": 10,
+      "title": "Leçons sur les invariants intégraux",
+      "citation": "Élie Cartan. Leçons sur les invariants intégraux. A. Hermann, Paris, 1922.",
+      "authors": "Élie Cartan",
+      "year": "1922",
+      "contribution": "Develops integral invariants using differential forms and relates Hamiltonian motion to the time-dependent Poincaré–Cartan expression.",
+      "use": "Explains the geometric antecedent of preserving forms under evolution, rather than only conserving numerical quantities along one motion.",
+      "passage": "Introduction; Chapter I.",
+      "categories": [
+        "history",
+        "geometry",
+        "hamiltonian",
+        "lagrangian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://archive.org/details/leonssurlesinv00cartuoft"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [10]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "demouraullrich2021",
+      "id": "ref-demouraullrich2021",
+      "number": 11,
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "citation": "Leonardo de Moura and Sebastian Ullrich. The Lean 4 theorem prover and programming language. In Automated Deduction—CADE 28, volume 12699 of Lecture Notes in Computer Science, pages 625–635. Springer, 2021.",
+      "authors": "Leonardo de Moura; Sebastian Ullrich",
+      "year": "2021",
+      "contribution": "Presents Lean 4’s theorem-proving and programming architecture.",
+      "use": "Credits Lean 4 as the proof assistant used for the formal development.",
+      "passage": "Sections 1–2 and 5.",
+      "categories": [
+        "computation"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://lean-lang.org/papers/lean4.pdf"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-3-030-79876-5_37"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [11]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "dirac1950",
+      "id": "ref-dirac1950",
+      "number": 12,
+      "title": "Generalized Hamiltonian Dynamics",
+      "citation": "P. A. M. Dirac. Generalized Hamiltonian dynamics. Canadian Journal of Mathematics, 2:129–148, 1950.",
+      "authors": "P. A. M. Dirac",
+      "year": "1950",
+      "contribution": "Develops Hamiltonian dynamics for systems whose momentum–velocity relation is not locally invertible.",
+      "use": "Identifies a classical route beyond the regular Lagrangian realization theorem currently established in AOCM.",
+      "passage": "Sections 1–2.",
+      "categories": [
+        "history",
+        "lagrangian",
+        "hamiltonian",
+        "constraints"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://doi.org/10.4153/CJM-1950-012-1"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [12]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "earman2007",
+      "id": "ref-earman2007",
+      "number": 13,
+      "title": "Aspects of Determinism in Modern Physics",
+      "citation": "John Earman. Aspects of determinism in modern physics. In Jeremy Butterfield and John Earman, editors, Philosophy of Physics, volume 2 of Handbook of the Philosophy of Science, pages 1369–1434. North-Holland, Amsterdam, 2007.",
+      "authors": "John Earman",
+      "year": "2007",
+      "contribution": "Examines different formulations of determinism and failures caused by nonuniqueness, incomplete evolution, and other physical or mathematical restrictions.",
+      "use": "Distinguishes the specified initial-value problem from broader determinism in physics; the formal-body remark separates local uniqueness from completeness, continuous dependence, prediction, stability, and time reversal.",
+      "passage": "Sections 2.1 and 3.1.",
+      "categories": [
+        "determinism",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sites.pitt.edu/~jearman/Earman2007a.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [13]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        20
+      ]
+    },
+    {
+      "key": "euler1744",
+      "id": "ref-euler1744",
+      "number": 14,
+      "title": "Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes, sive solutio problematis isoperimetrici latissimo sensu accepti",
+      "citation": "Leonhard Euler. Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes, sive solutio problematis isoperimetrici latissimo sensu accepti. Marc-Michel Bousquet, Lausanne and Geneva, 1744.",
+      "authors": "Leonhard Euler",
+      "year": "1744",
+      "contribution": "Develops differential conditions for variational extrema and applies variational methods to mechanical trajectories.",
+      "use": "Places the calculus of variations among the antecedents of AOCM’s Lagrangian principle and correspondence questions.",
+      "passage": "Chapter II; Additamentum II.",
+      "categories": [
+        "history",
+        "lagrangian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/65/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://archive.org/details/methodusinvenie00eule"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [14]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "feynman1963force",
+      "id": "ref-feynman1963force",
+      "number": 15,
+      "title": "The Feynman Lectures on Physics",
+      "citation": "Richard P. Feynman, Robert B. Leighton, and Matthew Sands. The Feynman Lectures on Physics, volume I. Addison-Wesley, 1963. Online New Millennium Edition.",
+      "authors": "Richard P. Feynman; Robert B. Leighton; Matthew Sands",
+      "year": "1963",
+      "contribution": "Explains the interaction information required beyond Newton’s equation, and derives elementary work, energy, momentum, and angular-momentum relations.",
+      "use": "Explains why predictive use of Newton’s equation requires independent information about the interaction. The formal body also uses its accounts of work, momentum, center-of-mass motion, torque, springs and driven oscillations.",
+      "passage": "Formal body: Sections 10–2, 12–1, 13–1, 18–1, 18–4, 21–2 and 23–2.",
+      "categories": [
+        "newton",
+        "energy",
+        "particles",
+        "oscillations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.feynmanlectures.caltech.edu/I_12.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.feynmanlectures.caltech.edu/I_10.html"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://www.feynmanlectures.caltech.edu/I_13.html"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [15]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        25,
+        29,
+        36,
+        38,
+        40,
+        41,
+        42,
+        46,
+        48
+      ]
+    },
+    {
+      "key": "feynman1964lectures",
+      "id": "ref-feynman1964lectures",
+      "number": 16,
+      "title": "The Feynman Lectures on Physics",
+      "citation": "Richard P. Feynman, Robert B. Leighton, and Matthew Sands. The Feynman Lectures on Physics, volume II. Addison-Wesley, 1964. Online New Millennium Edition.",
+      "authors": "Richard P. Feynman; Robert B. Leighton; Matthew Sands",
+      "year": "1964",
+      "contribution": "Explains electromagnetic field momentum and radiation-reaction difficulties, including higher time derivatives in self-force models.",
+      "use": "Supports the formal-body boundary remarks that fields can carry momentum and electromagnetic self-force can involve higher derivatives.",
+      "passage": "Formal body: Section 28–4; §27–6.",
+      "categories": [
+        "boundaries",
+        "continuum",
+        "particles"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.feynmanlectures.caltech.edu/II_28.html"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://www.feynmanlectures.caltech.edu/II_27.html"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [16]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        25,
+        40
+      ]
+    },
+    {
+      "key": "fleuriotpaulson1998",
+      "id": "ref-fleuriotpaulson1998",
+      "number": 17,
+      "title": "A Combination of Nonstandard Analysis and Geometry Theorem Proving, with Application to Newton's Principia",
+      "citation": "Jacques D. Fleuriot and Lawrence C. Paulson. A combination of nonstandard analysis and geometry theorem proving, with application to Newton's Principia. In Claude Kirchner and Hélène Kirchner, editors, Automated Deduction—CADE-15, volume 1421 of Lecture Notes in Computer Science, pages 3–16. Springer, 1998.",
+      "authors": "Jacques D. Fleuriot; Lawrence C. Paulson",
+      "year": "1998",
+      "bibliography": {
+        "label": "Reference [17]",
+        "url": "output/pdf/aocm.pdf#page=110"
+      },
+      "citedPages": [
+        8
+      ],
+      "contribution": "Mechanizes geometric and infinitesimal arguments from Newton’s Principia in Isabelle using geometric reasoning and nonstandard analysis.",
+      "use": "Acknowledges an early checked reconstruction of classical-mechanical arguments before later Newtonian and variational formalizations.",
+      "passage": "Sections 3–5 of the conference paper.",
+      "categories": [
+        "history",
+        "computation",
+        "newton"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.cl.cam.ac.uk/~lp15/papers/Isabelle/fleuriot-princip-CADE.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://link.springer.com/chapter/10.1007/BFb0054241"
+        }
+      ]
+    },
+    {
+      "key": "gauss1829",
+      "id": "ref-gauss1829",
+      "number": 18,
+      "title": "Über ein neues allgemeines Grundgesetz der Mechanik",
+      "citation": "Carl Friedrich Gauss. Über ein neues allgemeines Grundgesetz der Mechanik. Journal für die reine und angewandte Mathematik, 4:232–235, 1829. English translation by D. H. Delphenich, in Selected Papers on Gauss's Principle of Least Constraint, pp. 89–91.",
+      "authors": "Carl Friedrich Gauss",
+      "year": "1829",
+      "contribution": "Introduces the principle of least constraint; in modern terms, an instantaneous mass-weighted comparison of accelerations for fixed positions and velocities.",
+      "use": "Explains d’Alembert’s reduction to equilibrium and the least-constraint characterization of acceleration. Its historical role motivates keeping the hypotheses of reaction elimination and reformulation explicit.",
+      "passage": "Historical context: English translation, pp. 89–91.",
+      "categories": [
+        "constraints",
+        "history"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/selecta_on_least_constraint.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [18]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "gotaynester1979",
+      "id": "ref-gotaynester1979",
+      "number": 19,
+      "title": "Presymplectic Lagrangian Systems. I: The Constraint Algorithm and the Equivalence Theorem",
+      "citation": "Mark J. Gotay and James M. Nester. Presymplectic Lagrangian systems. I: The constraint algorithm and the equivalence theorem. Annales de l'Institut Henri Poincaré, Section A: Physique Théorique, 30(2):129–142, 1979.",
+      "authors": "Mark J. Gotay; James M. Nester",
+      "year": "1979",
+      "contribution": "Treats degenerate Lagrangians using a presymplectic constraint algorithm and proves Lagrangian–Hamiltonian equivalence under specified hypotheses.",
+      "use": "States what extra machinery a singular-system extension of AOCM would require, beyond admitting singular Lagrangians as data.",
+      "passage": "Sections II–IV.",
+      "categories": [
+        "history",
+        "lagrangian",
+        "hamiltonian",
+        "constraints",
+        "correspondence"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.numdam.org/item/AIHPA_1979__30_2_129_0.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [19]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "guan2021",
+      "id": "ref-guan2021",
+      "number": 20,
+      "title": "Formalization of Euler–Lagrange Equation Set Based on Variational Calculus in HOL Light",
+      "citation": "Yong Guan, Jingzhi Zhang, Guohui Wang, Ximeng Li, Zhiping Shi, and Yongdong Li. Formalization of Euler–Lagrange equation set based on variational calculus in HOL Light. Journal of Automated Reasoning, 65(1):1–29, 2021.",
+      "authors": "Yong Guan; Jingzhi Zhang; Guohui Wang; Ximeng Li; Zhiping Shi; Yongdong Li",
+      "year": "2021",
+      "bibliography": {
+        "label": "Reference [20]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        8
+      ],
+      "contribution": "Formalizes variational calculus in HOL Light, including the fundamental lemma and Euler–Lagrange equations, with an application to least resistance in gas flow.",
+      "use": "Credits a checked variational derivation predating AOCM, so the historical comparison does not imply that earlier formalizations all assumed Euler–Lagrange equations.",
+      "passage": "Publisher abstract, identifying the variational calculus, fundamental lemma, Euler–Lagrange equation set and gas-flow application.",
+      "categories": [
+        "computation",
+        "lagrangian",
+        "history"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://link.springer.com/article/10.1007/s10817-020-09549-w"
+        }
+      ]
+    },
+    {
+      "key": "hamel1927",
+      "id": "ref-hamel1927",
+      "number": 21,
+      "title": "Die Axiome der Mechanik",
+      "citation": "Georg Hamel. Die Axiome der Mechanik. In Richard Grammel, editor, Handbuch der Physik, Band 5: Grundlagen der Mechanik. Mechanik der Punkte und starren Körper, pages 1–42. Springer, Berlin, 1927. English translation by D. H. Delphenich: The Axioms of Mechanics.",
+      "authors": "Georg Hamel",
+      "year": "1927",
+      "contribution": "Organizes mechanical axioms and distinguishes motion regularity, mass constancy, interaction determination, and the force–acceleration equation.",
+      "use": "Identifies an earlier axiomatic account of motion, mass, and force, and supports the distinction between specifying what determines force and stating the force–acceleration relation.",
+      "passage": "Section II.a, paragraphs 2–3 and axioms I.a, I.c, I.e–I.f.",
+      "categories": [
+        "foundations",
+        "history",
+        "newton"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/hamel_-_axioms_of_mechanics.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [21]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        6,
+        25
+      ]
+    },
+    {
+      "key": "hamilton1834",
+      "id": "ref-hamilton1834",
+      "number": 22,
+      "title": "On a General Method in Dynamics",
+      "citation": "William Rowan Hamilton. On a general method in dynamics. Philosophical Transactions of the Royal Society of London, 124:247–308, 1834. Electronic edition edited by David R. Wilkins.",
+      "authors": "William Rowan Hamilton",
+      "year": "1834",
+      "contribution": "Organizes conservative dynamics through a characteristic function whose endpoint derivatives recover momenta.",
+      "use": "Places the comparison of formulations in the history of characteristic functions depending on endpoints and energy. The historical discussion connects this method with later first-order position–momentum equations.",
+      "passage": "Introductory Remarks.",
+      "categories": [
+        "history",
+        "hamiltonian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [22]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "hamilton1835",
+      "id": "ref-hamilton1835",
+      "number": 23,
+      "title": "Second Essay on a General Method in Dynamics",
+      "citation": "William Rowan Hamilton. Second essay on a general method in dynamics. Philosophical Transactions of the Royal Society of London, 125:95–144, 1835. Electronic edition edited by David R. Wilkins.",
+      "authors": "William Rowan Hamilton",
+      "year": "1835",
+      "contribution": "Develops the principal function with elapsed time, canonical equations for conjugate positions and momenta, and applications to perturbations.",
+      "use": "Documents the principal-function treatment with elapsed time and the transformation to first-order equations for positions and conjugate momenta.",
+      "passage": "Introductory Remarks; Section 3.",
+      "categories": [
+        "history",
+        "hamiltonian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/SecEssay.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [23]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "hertz1899",
+      "id": "ref-hertz1899",
+      "number": 24,
+      "title": "The Principles of Mechanics Presented in a New Form",
+      "citation": "Heinrich Hertz. The Principles of Mechanics Presented in a New Form. Macmillan, London, 1899. German original published posthumously in 1894.",
+      "authors": "Heinrich Hertz",
+      "year": "1899",
+      "contribution": "Presents a mechanical system based on masses and constraints, and distinguishes logical admissibility, empirical correctness, and suitability of representations.",
+      "use": "Presents a historical alternative based on observable and concealed masses and their connections, with a straightest-path law for independent systems and force introduced as an auxiliary quantity.",
+      "passage": "Introduction, opening discussion and Part III.",
+      "categories": [
+        "history",
+        "foundations",
+        "constraints"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://en.wikisource.org/wiki/The_Principles_of_Mechanics_Presented_in_a_New_Form"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [24]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        6
+      ]
+    },
+    {
+      "key": "hilbert1902",
+      "id": "ref-hilbert1902",
+      "number": 25,
+      "title": "Mathematical Problems",
+      "citation": "David Hilbert. Mathematical problems. Bulletin of the American Mathematical Society, 8(10):437–479, 1902. Translated by Mary Winston Newson from the address presented in 1900.",
+      "authors": "David Hilbert",
+      "year": "1902",
+      "contribution": "Calls for mathematical treatment of physical axioms, comparison of axiomatic systems, and relations between particle and continuum descriptions.",
+      "use": "Places the project within Hilbert's call for mathematical treatment of physical axioms and identifies his particle-to-continuum limiting problem as a longer-term direction.",
+      "passage": "Problem 6.",
+      "categories": [
+        "history",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1090/S0002-9904-1902-00923-3"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [25]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        4,
+        6
+      ]
+    },
+    {
+      "key": "holm2009geometric",
+      "id": "ref-holm2009geometric",
+      "number": 26,
+      "title": "Geometric Mechanics and Symmetry: From Finite to Infinite Dimensions",
+      "citation": "Darryl D. Holm, Tanya Schmah, and Cristina Stoica. Geometric Mechanics and Symmetry: From Finite to Infinite Dimensions, volume 12 of Oxford Texts in Applied and Engineering Mathematics. Oxford University Press, Oxford, 2009.",
+      "authors": "Darryl D. Holm; Tanya Schmah; Cristina Stoica",
+      "year": "2009",
+      "contribution": "Organizes geometric mechanics through variational and Hamiltonian descriptions, constraints, symmetry, and reduction, with finite-dimensional and continuum applications.",
+      "use": "Explains the shared geometric organization of mechanics in the historical discussion and the additional ideal-reaction assumption in the formal-body remark after the ideal-reaction definition.",
+      "passage": "Historical context: Preface and Section 1.3. Formal body: Section 1.3, pp. 17–18.",
+      "categories": [
+        "geometry",
+        "constraints",
+        "lagrangian",
+        "hamiltonian",
+        "continuum"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.ma.imperial.ac.uk/~dholm/classnotes/GMS-FinalMar09.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://academic.oup.com/book/53910"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [26]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        7,
+        75
+      ]
+    },
+    {
+      "key": "kanai1948",
+      "id": "ref-kanai1948",
+      "number": 27,
+      "title": "On the Quantization of the Dissipative Systems",
+      "citation": "E. Kanai. On the quantization of the dissipative systems. Progress of Theoretical Physics, 3(4):440–442, 1948.",
+      "authors": "E. Kanai",
+      "year": "1948",
+      "contribution": "Gives a time-dependent Hamiltonian representation of a damped oscillator in work on quantizing dissipative systems.",
+      "use": "Provides the original damped-oscillator equation and time-dependent Hamiltonian corresponding to the Lagrangian used in AOCM’s variational comparison.",
+      "passage": "pp. 440–441: damped-oscillator equation and time-dependent Hamiltonian.",
+      "categories": [
+        "oscillations",
+        "correspondence",
+        "lagrangian",
+        "hamiltonian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://academic.oup.com/ptp/article-pdf/3/4/440/5250274/3-4-440.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [27]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        27,
+        60,
+        70
+      ]
+    },
+    {
+      "key": "kirchhoff1876",
+      "id": "ref-kirchhoff1876",
+      "number": 28,
+      "title": "Vorlesungen über mathematische Physik: Mechanik",
+      "citation": "Gustav Kirchhoff. Vorlesungen über mathematische Physik: Mechanik. B. G. Teubner, Leipzig, 1876.",
+      "authors": "Gustav Kirchhoff",
+      "year": "1876",
+      "contribution": "Frames mechanics as the description of motion and specifies accelerations using position, velocity, time, and initial state data.",
+      "use": "Provides a historical precedent for separating a mathematical description of motion from an unclear causal definition of force.",
+      "passage": "Preface, pp. iii–iv; Lecture I, §1.",
+      "categories": [
+        "history",
+        "foundations",
+        "newton"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://rcin.org.pl/Content/77882/PDF/WA35_3306_6674_Vorlesungen.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [28]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        6,
+        15
+      ]
+    },
+    {
+      "key": "klein1962",
+      "id": "ref-klein1962",
+      "number": 29,
+      "title": "Espaces variationnels et mécanique",
+      "citation": "Joseph Klein. Espaces variationnels et mécanique. Annales de l'Institut Fourier, 12:1–124, 1962.",
+      "authors": "Joseph Klein",
+      "year": "1962",
+      "contribution": "Develops intrinsic nonconservative mechanics on tangent and direction bundles, with position- and velocity-dependent generalized forces.",
+      "use": "Credits an early geometric treatment close to AOCM’s force laws and tangent-state constructions.",
+      "passage": "Introduction; Sections 29–34, pp. 71–81.",
+      "categories": [
+        "history",
+        "geometry",
+        "newton",
+        "lagrangian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.numdam.org/item/10.5802/aif.120.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [29]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "lagrange1997",
+      "id": "ref-lagrange1997",
+      "number": 30,
+      "title": "Analytical Mechanics",
+      "citation": "J. L. Lagrange. Analytical Mechanics, volume 191 of Boston Studies in the Philosophy of Science. Kluwer Academic Publishers, Dordrecht, 1997. Translated and edited by Auguste Boissonnade and Victor N. Vagliente. English translation of the second French edition (1811–1815); first edition published in 1788.",
+      "authors": "J. L. Lagrange",
+      "year": "1997",
+      "contribution": "Seeks general procedures for forming mechanical equations and establishing the relations, validity, and scope of mechanical principles.",
+      "use": "Documents Lagrange’s stated aim of systematic equation formation and relations among mechanical principles. The modern ideal-holonomic explanation is supported separately by Arnold.",
+      "passage": "Preface to the First Edition, p. 7.",
+      "categories": [
+        "history",
+        "lagrangian",
+        "constraints"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-94-015-8903-1"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [30]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "landau1976mechanics",
+      "id": "ref-landau1976mechanics",
+      "number": 31,
+      "title": "Mechanics",
+      "citation": "L. D. Landau and E. M. Lifshitz. Mechanics, volume 1 of Course of Theoretical Physics. Pergamon Press, Oxford, New York, third edition, 1976.",
+      "authors": "L. D. Landau; E. M. Lifshitz",
+      "year": "1976",
+      "contribution": "Presents analytical mechanics from position–velocity initial data and the action principle, including conservation laws, symmetry, and oscillations.",
+      "use": "Provides the formal-body physical account of position–velocity state data and L(t,q,v), and a comparison for common mass scaling in free-particle mechanics.",
+      "passage": "Formal body: §§1–2; §4.",
+      "categories": [
+        "lagrangian",
+        "foundations",
+        "inference"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.sciencedirect.com/book/9780750628969/mechanics"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [31]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        15,
+        31
+      ]
+    },
+    {
+      "key": "lee2013smooth",
+      "id": "ref-lee2013smooth",
+      "number": 32,
+      "title": "Introduction to Smooth Manifolds",
+      "citation": "John M. Lee. Introduction to Smooth Manifolds, volume 218 of Graduate Texts in Mathematics. Springer, New York, 2nd edition, 2013.",
+      "authors": "John M. Lee",
+      "year": "2013",
+      "contribution": "Develops smooth manifolds, tangent and cotangent structures, vector fields, differential forms, and the geometric constructions used in the manuscript.",
+      "use": "Provides standard manifold, tangent/cotangent, vector-bundle and vector-field constructions used in the formal setup and local notation.",
+      "passage": "Chapters 3–5, 8–11 and 14–15.",
+      "categories": [
+        "geometry"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-1-4419-9982-5"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [32]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        9,
+        10,
+        12,
+        62,
+        79
+      ]
+    },
+    {
+      "key": "lee2018riemannian",
+      "id": "ref-lee2018riemannian",
+      "number": 33,
+      "title": "Introduction to Riemannian Manifolds",
+      "citation": "John M. Lee. Introduction to Riemannian Manifolds, volume 176 of Graduate Texts in Mathematics. Springer, 2nd edition, 2018.",
+      "authors": "John M. Lee",
+      "year": "2018",
+      "contribution": "Develops Riemannian metrics, affine and Levi–Civita connections, geodesics, and covariant differentiation.",
+      "use": "Provides background on connections, torsion, metric compatibility and the Levi–Civita connection used in AOCM’s covariant force and energy discussion.",
+      "passage": "Chapters 4–5; notation and the reference-connection and kinetic-energy remarks.",
+      "categories": [
+        "geometry",
+        "newton",
+        "energy"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-3-319-91755-9"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [33]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        23,
+        35,
+        76,
+        80,
+        106
+      ]
+    },
+    {
+      "key": "levyleblond1969",
+      "id": "ref-levyleblond1969",
+      "number": 34,
+      "title": "Group-Theoretical Foundations of Classical Mechanics: The Lagrangian Gauge Problem",
+      "citation": "Jean-Marc Lévy-Leblond. Group-theoretical foundations of classical mechanics: The Lagrangian gauge problem. Communications in Mathematical Physics, 12(1):64–79, 1969.",
+      "authors": "Jean-Marc Lévy-Leblond",
+      "year": "1969",
+      "contribution": "Studies Galilean symmetry and the freedom to change a Lagrangian by terms that preserve its equations of motion.",
+      "use": "Explains why Galilean invariance of equations need not mean strict invariance of a Lagrangian: an endpoint term can change the action without changing the equations.",
+      "passage": "Opening discussion, pp. 64–65; the Galilean comparison remark.",
+      "categories": [
+        "frames",
+        "lagrangian"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/BF01646436"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [34]",
+        "url": "output/pdf/aocm.pdf#page=111"
+      },
+      "citedPages": [
+        61
+      ]
+    },
+    {
+      "key": "lewis2017foundations",
+      "id": "ref-lewis2017foundations",
+      "number": 35,
+      "title": "The Physical Foundations of Geometric Mechanics",
+      "citation": "Andrew D. Lewis. The physical foundations of geometric mechanics. Journal of Geometric Mechanics, 9(4):487–574, 2017.",
+      "authors": "Andrew D. Lewis",
+      "year": "2017",
+      "contribution": "Constructs a geometric account of interconnected rigid bodies, kinetic metrics, force covectors and constraints, and relates Newton–Euler equations to forced Euler–Lagrange equations.",
+      "use": "Supports the distinction between configuration constraints and further velocity constraints, the physical construction of kinetic metrics, and force covectors interpreted through work and power. The historical discussion compares this close foundational framework; its Riemannian treatment is a mathematical antecedent.",
+      "passage": "Sections 1.1, 5.4–5.5, 6.4–6.5, 7.5, 8.3 and 8.6.",
+      "categories": [
+        "foundations",
+        "geometry",
+        "newton",
+        "constraints"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.aimsciences.org/article/doi/10.3934/jgm.2017019"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [35]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        7,
+        10,
+        23,
+        24
+      ]
+    },
+    {
+      "key": "mach1907",
+      "id": "ref-mach1907",
+      "number": 36,
+      "title": "The Science of Mechanics: A Critical and Historical Account of Its Development",
+      "citation": "Ernst Mach. The Science of Mechanics: A Critical and Historical Account of Its Development. Open Court Publishing Company, Chicago, 3rd, revised and enlarged edition, 1907. German first edition 1883; first English edition 1893.",
+      "authors": "Ernst Mach",
+      "year": "1907",
+      "contribution": "Critically examines mechanical concepts, including absolute space, inertia, and the role of other bodies in interpreting rotation.",
+      "use": "Documents criticism of absolute-space interpretations, particularly the rotating-bucket argument and the role of other bodies.",
+      "passage": "Chapter II, Section VI.",
+      "categories": [
+        "history",
+        "foundations",
+        "frames"
+      ],
+      "links": [],
+      "bibliography": {
+        "label": "Reference [36]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        6
+      ]
+    },
+    {
+      "key": "malament2012",
+      "id": "ref-malament2012",
+      "number": 37,
+      "title": "Topics in the Foundations of General Relativity and Newtonian Gravitation Theory",
+      "citation": "David B. Malament. Topics in the Foundations of General Relativity and Newtonian Gravitation Theory. University of Chicago Press, Chicago, 2012.",
+      "authors": "David B. Malament",
+      "year": "2012",
+      "contribution": "Develops spacetime frameworks for relativity and Newtonian gravitation, making temporal, spatial, and inertial structures explicit.",
+      "use": "Supplies a spacetime account in which temporal, spatial, and inertial structures are explicit additional data, supporting the formal-body distinction between coordinate consistency and a specified inertial structure.",
+      "passage": "Section 4.1: classical spacetime data and compatible derivative operator.",
+      "categories": [
+        "foundations",
+        "frames",
+        "geometry"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sites.socsci.uci.edu/~dmalamen/bio/GR.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [37]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        32
+      ]
+    },
+    {
+      "key": "marsdenweinstein1974",
+      "id": "ref-marsdenweinstein1974",
+      "number": 38,
+      "title": "Reduction of Symplectic Manifolds with Symmetry",
+      "citation": "Jerrold Marsden and Alan Weinstein. Reduction of symplectic manifolds with symmetry. Reports on Mathematical Physics, 5(1):121–130, 1974.",
+      "authors": "Jerrold Marsden; Alan Weinstein",
+      "year": "1974",
+      "contribution": "Constructs symplectic reduction at fixed momentum under regularity and group-action hypotheses, and shows that invariant Hamiltonian dynamics descends.",
+      "use": "Distinguishes symmetry reduction from AOCM’s restriction to a fixed holonomic configuration manifold and supports the relative-equilibrium comparison.",
+      "passage": "Sections 2–3, Theorem 1; Section 5, Corollary 3; Section 6, Theorem 5.",
+      "categories": [
+        "history",
+        "geometry",
+        "hamiltonian",
+        "correspondence"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.cds.caltech.edu/~marsden/bib/1974/01-MaWe1974/MaWe1974.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [38]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        8
+      ]
+    },
+    {
+      "key": "marsden1999introduction",
+      "id": "ref-marsden1999introduction",
+      "number": 39,
+      "title": "Introduction to Mechanics and Symmetry: A Basic Exposition of Classical Mechanical Systems",
+      "citation": "Jerrold E. Marsden and Tudor S. Ratiu. Introduction to Mechanics and Symmetry: A Basic Exposition of Classical Mechanical Systems, volume 17 of Texts in Applied Mathematics. Springer, New York, 2nd edition, 1999.",
+      "authors": "Jerrold E. Marsden; Tudor S. Ratiu",
+      "year": "1999",
+      "contribution": "Develops geometric Lagrangian and Hamiltonian mechanics, Legendre correspondence, constraints, symmetry, and reduction.",
+      "use": "Credits the standard action, fiber derivative, Lagrangian energy, regularity distinctions, Legendre correspondence, constrained variational construction, and canonical momentum translation in the historical discussion and corresponding formal-body remarks.",
+      "passage": "Sections 7.1–7.5; Theorem 7.4.3; Exercise 7.1-1, p. 183; Theorems 8.3.1–8.3.3; Sections 8.4 and 6.6.",
+      "categories": [
+        "correspondence",
+        "geometry",
+        "lagrangian",
+        "hamiltonian",
+        "constraints",
+        "oscillations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://pages.jh.edu/rrynasi1/PhysicalPrinciples/textbooks/Marsden%2BRatiu1999IntroductionToMechanics%2BSymmetry.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.cds.caltech.edu/~marsden/books/Mechanics_and_Symmetry.html"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [39]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        4,
+        7,
+        27,
+        53,
+        59,
+        69,
+        72,
+        79,
+        83
+      ]
+    },
+    {
+      "key": "marsdenwest2001",
+      "id": "ref-marsdenwest2001",
+      "number": 40,
+      "title": "Discrete Mechanics and Variational Integrators",
+      "citation": "Jerrold E. Marsden and Matthew West. Discrete mechanics and variational integrators. Acta Numerica, 10:357–514, 2001.",
+      "authors": "Jerrold E. Marsden; Matthew West",
+      "year": "2001",
+      "contribution": "Develops variational integrators and discrete mechanics, with an explicit continuous treatment of forced variational and Hamiltonian mechanics.",
+      "use": "Credits the continuous forced Euler–Lagrange/Hamiltonian correspondence used in the worked family of driven and damped systems.",
+      "passage": "Sections 3.1.1–3.1.3, pp. 421–422.",
+      "categories": [
+        "correspondence",
+        "lagrangian",
+        "hamiltonian",
+        "computation"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.cds.caltech.edu/~marsden/bib/2001/09-MaWe2001/MaWe2001.pdf"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1017/S096249290100006X"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [40]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        96
+      ]
+    },
+    {
+      "key": "martens2018",
+      "id": "ref-martens2018",
+      "number": 41,
+      "title": "Against Laplacian Reduction of Newtonian Mass to Spatiotemporal Quantities",
+      "citation": "Niels C. M. Martens. Against Laplacian reduction of Newtonian mass to spatiotemporal quantities. Foundations of Physics, 48(5):591–609, 2018.",
+      "authors": "Niels C. M. Martens",
+      "year": "2018",
+      "contribution": "Examines whether mass data are dispensable for predictive Newtonian gravitation, a question distinct from unrestricted recovery of mass from motion.",
+      "use": "Places the question of omitting mass from a predictive initial state beside the distinct problem of recovering masses from observed histories.",
+      "passage": "Historical context and the formal-body mass-scale remark: the author’s abstract, identifying whether mass is required in the predictive initial state for Newtonian gravitation.",
+      "categories": [
+        "foundations",
+        "inference",
+        "celestial"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s10701-018-0149-0"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [41]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        31
+      ]
+    },
+    {
+      "key": "mckinsey1953",
+      "id": "ref-mckinsey1953",
+      "number": 42,
+      "title": "Axiomatic Foundations of Classical Particle Mechanics",
+      "citation": "J. C. C. McKinsey, A. C. Sugar, and Patrick Suppes. Axiomatic foundations of classical particle mechanics. Journal of Rational Mechanics and Analysis, 2(2):253–272, 1953.",
+      "authors": "J. C. C. McKinsey; A. C. Sugar; Patrick Suppes",
+      "year": "1953",
+      "contribution": "Defines classical particle-mechanical systems using mathematical primitives and axioms, and studies independence and nondefinability of mechanical quantities.",
+      "use": "Credits an explicit set-theoretic axiomatization of particle mechanics, its primitive quantities, and its analysis of identifiability and interaction decomposition. It supplies a predecessor and comparison in the introduction, historical discussion, and formal body; no equivalence with AOCM is asserted.",
+      "passage": "Sections 2–3 (pp. 256–258) and 6; pp. 270–271 on interaction decomposition.",
+      "categories": [
+        "foundations",
+        "history",
+        "inference",
+        "particles"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/axiomatic_foundations_of_classical_particle_mechanics_2.pdf"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1512/iumj.1953.2.52012"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [42]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        6,
+        31
+      ]
+    },
+    {
+      "key": "mckinseysuppes1953",
+      "id": "ref-mckinseysuppes1953",
+      "number": 43,
+      "title": "Philosophy and the Axiomatic Foundations of Physics",
+      "citation": "J. C. C. McKinsey and Patrick Suppes. Philosophy and the axiomatic foundations of physics. In Proceedings of the Eleventh International Congress of Philosophy, volume 6, pages 49–54, 1953.",
+      "authors": "J. C. C. McKinsey; Patrick Suppes",
+      "year": "1953",
+      "contribution": "Explains axiomatization through classes of mathematical tuples satisfying stated conditions, with theorems proved in background mathematics.",
+      "use": "Clarifies how AOCM’s explicit mechanical principles and model classes relate to earlier axiomatization within existing mathematics.",
+      "passage": "Pages 49–51.",
+      "categories": [
+        "history",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/philosophy_and_the_axiomatic_foundations_of_physics_4_0.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [43]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        6
+      ]
+    },
+    {
+      "key": "mckinseysuppes1955",
+      "id": "ref-mckinseysuppes1955",
+      "number": 44,
+      "title": "On the Notion of Invariance in Classical Mechanics",
+      "citation": "J. C. C. McKinsey and Patrick Suppes. On the notion of invariance in classical mechanics. The British Journal for the Philosophy of Science, 5(20):290–302, 1955.",
+      "authors": "J. C. C. McKinsey; Patrick Suppes",
+      "year": "1955",
+      "contribution": "Defines transformations of mechanical systems and distinguishes invariance of a model class from invariance of its quantities.",
+      "use": "Provides a predecessor for AOCM’s distinctions among reference transformations, preservation of motion families and preservation of observables.",
+      "passage": "Sections 2–3, pp. 295–298.",
+      "categories": [
+        "history",
+        "foundations",
+        "frames"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/notion_of_invariance_in_classical_mechanics_9.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [44]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        6
+      ]
+    },
+    {
+      "key": "munozdiaz2008",
+      "id": "ref-munozdiaz2008",
+      "number": 45,
+      "title": "The Structure of Time and Inertial Forces in Lagrangian Mechanics",
+      "citation": "Jesús Muñoz Díaz. The structure of time and inertial forces in Lagrangian mechanics. arXiv:0801.4151v1, 2008.",
+      "authors": "Jesús Muñoz Díaz",
+      "year": "2008",
+      "contribution": "Establishes a correspondence between work forms and second-order dynamics for a fixed nondegenerate metric, and examines geometric time and inertial forces.",
+      "use": "Credits the fixed-metric force-form/second-order-field correspondence, kinetic-energy identity, and the classical external-time construction with unit clock rate.",
+      "passage": "Introduction, p. 2; Theorems 1.3 and 1.7; Section 2, equation (24).",
+      "categories": [
+        "newton",
+        "correspondence",
+        "energy",
+        "geometry"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/0801.4151v1"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://arxiv.org/pdf/0801.4151v1"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [45]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        7,
+        27,
+        36
+      ]
+    },
+    {
+      "key": "munozlecanda2021",
+      "id": "ref-munozlecanda2021",
+      "number": 46,
+      "title": "Newtonian Mechanics in a Riemannian Manifold",
+      "citation": "Miguel C. Muñoz-Lecanda. Newtonian mechanics in a Riemannian manifold. arXiv:2112.10171v1, 2021. Journal reference: RAC Ciencias 32 (2020), 1–27.",
+      "authors": "Miguel C. Muñoz-Lecanda",
+      "year": "2021",
+      "contribution": "Treats Newtonian mechanics on a Riemannian configuration manifold, including time-dependent forces, velocity-dependent forces, and ideal constraints.",
+      "use": "Credits covariant Newtonian mechanics, potential-energy balance, ideal holonomic projection and reaction reconstruction along trajectories, including established time- and velocity-dependent force treatments.",
+      "passage": "Sections 2.1–2.3, 3.1–3.2 and 5.",
+      "categories": [
+        "newton",
+        "constraints",
+        "correspondence",
+        "energy"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/pdf/2112.10171v1"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [46]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        7,
+        24,
+        37,
+        75,
+        77
+      ]
+    },
+    {
+      "key": "newton1846",
+      "id": "ref-newton1846",
+      "number": 47,
+      "title": "The Mathematical Principles of Natural Philosophy",
+      "citation": "Isaac Newton. The Mathematical Principles of Natural Philosophy. Daniel Adee, New York, 1846. Translated by Andrew Motte; revised and corrected by N. W. Chittenden. First published in Latin in 1687; English translation first published in 1729.",
+      "authors": "Isaac Newton",
+      "year": "1846",
+      "contribution": "States laws of motion and develops deductions from force assumptions and inferences from motions, including central-force, momentum, and gravitational results.",
+      "use": "Supplies primary history for the relation between motion and force, the distinct second and third laws, and the momentum and center-of-mass consequences of the laws.",
+      "passage": "Author’s Preface; Laws I–III and Corollaries III–IV; Book I, Propositions I–II and XI.",
+      "categories": [
+        "history",
+        "newton",
+        "particles",
+        "celestial"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [47]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        5,
+        39,
+        41,
+        46
+      ]
+    },
+    {
+      "key": "noether1918",
+      "id": "ref-noether1918",
+      "number": 48,
+      "title": "Invariante Variationsprobleme",
+      "citation": "Emmy Noether. Invariante Variationsprobleme. Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, pages 235–257, 1918. English translation by M. A. Tavel, Invariant Variation Problems, Transport Theory and Statistical Physics 1 (1971), 183–207.",
+      "authors": "Emmy Noether",
+      "year": "1918",
+      "contribution": "Relates continuous symmetries of variational problems to conservation laws and differential identities through two distinct theorems.",
+      "use": "Credits the first theorem relating finite-parameter continuous action symmetries to conservation laws and motivates a general symmetry theorem beyond the current special cases.",
+      "passage": "Section 1, Theorem I.",
+      "categories": [
+        "energy",
+        "lagrangian",
+        "history"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/physics/0503066"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [48]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "nollseguin2010",
+      "id": "ref-nollseguin2010",
+      "number": 49,
+      "title": "Basic Concepts of Thermomechanics",
+      "citation": "Walter Noll and Brian Seguin. Basic concepts of thermomechanics. Journal of Elasticity, 101(2):121–151, 2010.",
+      "authors": "Walter Noll; Brian Seguin",
+      "year": "2010",
+      "contribution": "Develops systems, additive interactions, and balance principles; under its hypotheses, interaction reciprocity follows from balance for every part.",
+      "use": "Provides a continuum axiomatization with systems, parts and interactions, and supports the formal-body comparison showing how reciprocity follows from additive interactions and balance for every part.",
+      "passage": "Historical context: Introduction and Sections 1–3. Formal-body reciprocity remark: Sections 2 and 8, including Definition 2, Theorem 3, Definition 9, equations (8.1)–(8.2), and Remark 6.",
+      "categories": [
+        "foundations",
+        "newton",
+        "particles",
+        "continuum"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s10659-010-9253-x"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [49]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        6,
+        39
+      ]
+    },
+    {
+      "key": "norton2003causation",
+      "id": "ref-norton2003causation",
+      "number": 50,
+      "title": "Causation as Folk Science",
+      "citation": "John D. Norton. Causation as folk science. Philosophers' Imprint, 3(4):1–22, 2003.",
+      "authors": "John D. Norton",
+      "year": "2003",
+      "contribution": "Uses a mechanically specified dome with delayed-start solutions in a broader philosophical argument about causation.",
+      "use": "Credits the dome construction and its delayed-start solutions in the formal example of nonunique motion.",
+      "passage": "Section 3.",
+      "categories": [
+        "determinism",
+        "boundaries",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sites.pitt.edu/~jdnorton/papers/003004.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [50]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        20
+      ]
+    },
+    {
+      "key": "norton2008dome",
+      "id": "ref-norton2008dome",
+      "number": 51,
+      "title": "The Dome: An Unexpectedly Simple Failure of Determinism",
+      "citation": "John D. Norton. The dome: An unexpectedly simple failure of determinism. Philosophy of Science, 75(5):786–798, 2008.",
+      "authors": "John D. Norton",
+      "year": "2008",
+      "contribution": "Examines the dome’s nonunique Newtonian motions and the assumptions that affect whether the idealized model is admitted.",
+      "use": "Supports the formal-body explanation of the physical dome, its scalar extension, and its nonsmooth apex relative to AOCM’s smooth holonomic class.",
+      "passage": "Section 2.1; Section 3.3, p. 794.",
+      "categories": [
+        "determinism",
+        "boundaries",
+        "constraints"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sites.pitt.edu/~jdnorton/papers/DomePSA2006_final.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [51]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        20
+      ]
+    },
+    {
+      "key": "pellegrino1986",
+      "id": "ref-pellegrino1986",
+      "number": 52,
+      "title": "Matrix Analysis of Statically and Kinematically Indeterminate Frameworks",
+      "citation": "Sergio Pellegrino and C. R. Calladine. Matrix analysis of statically and kinematically indeterminate frameworks. International Journal of Solids and Structures, 22(4):409–428, 1986.",
+      "authors": "Sergio Pellegrino; C. R. Calladine",
+      "year": "1986",
+      "contribution": "Uses an equilibrium matrix to distinguish structural mechanisms and states of self-stress, including nonzero internal forces with zero external resultants.",
+      "use": "Provides the equilibrium-matrix and self-stress interpretation of nonzero pair forces with zero resultant at every particle.",
+      "passage": "§2; the equilibrium-map remark.",
+      "categories": [
+        "particles",
+        "statics",
+        "constraints",
+        "inference"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.pellegrino.caltech.edu/s/matrixanalysis.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [52]",
+        "url": "output/pdf/aocm.pdf#page=112"
+      },
+      "citedPages": [
+        50
+      ]
+    },
+    {
+      "key": "poincare1905",
+      "id": "ref-poincare1905",
+      "number": 53,
+      "title": "Science and Hypothesis",
+      "citation": "Henri Poincaré. Science and Hypothesis. The Contemporary Science Series. Walter Scott Publishing, London, 1905. French original first published in 1902.",
+      "authors": "Henri Poincaré",
+      "year": "1905",
+      "contribution": "Examines definitions, conventions, and empirical claims in mechanics, including force, mass, inertia, and the identification of isolated systems.",
+      "use": "Explains why defining force does not itself test a force law, and why identifying isolated systems and the empirical content of principles requires care.",
+      "passage": "Chapter VI, pp. 110–119; Chapter VIII, pp. 152–155.",
+      "categories": [
+        "history",
+        "foundations",
+        "inference"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.gutenberg.org/files/37157/37157-pdf.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [53]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        6
+      ]
+    },
+    {
+      "key": "pulte2012",
+      "id": "ref-pulte2012",
+      "number": 54,
+      "title": "Rational Mechanics in the Eighteenth Century: On Structural Developments of a Mathematical Science",
+      "citation": "Helmut Pulte. Rational mechanics in the eighteenth century: On structural developments of a mathematical science. Berichte zur Wissenschaftsgeschichte, 35(3):183–199, 2012.",
+      "authors": "Helmut Pulte",
+      "year": "2012",
+      "contribution": "Analyzes how eighteenth-century rational mechanics organized principles and problems into mathematical systems.",
+      "use": "Explains the changing roles of mechanical principles in deductive systems and documents the 1743 publication of d’Alembert’s Traité de dynamique.",
+      "passage": "Sections 4–5; p. 198, note 19.",
+      "categories": [
+        "history",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.pe.ruhr-uni-bochum.de/mam/wtundwg/content/team/pulte/rational_mechanics_in_the_eighteenth_century.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [54]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "silkenat2022",
+      "id": "ref-silkenat2022",
+      "number": 55,
+      "title": "Mechanizing Lagrangian Mechanics in Isabelle/HOL",
+      "citation": "Dawson Silkenat. Mechanizing Lagrangian mechanics in Isabelle/HOL. 4th year project report, School of Informatics, University of Edinburgh, 2022.",
+      "authors": "Dawson Silkenat",
+      "year": "2022",
+      "contribution": "Formalizes a framework in Isabelle/HOL with Euler–Lagrange equations as starting assumptions, then derives example equations and conservation results, including a version of Noether’s theorem.",
+      "use": "Acknowledges prior proof-assistant work on Lagrangian mechanics while identifying its starting assumptions and the results derived from them.",
+      "passage": "Sections 3.1 and 3.4; Chapters 4–5.",
+      "categories": [
+        "computation",
+        "lagrangian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://project-archive.inf.ed.ac.uk/ug4/20223079/ug4_proj.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [55]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        8
+      ]
+    },
+    {
+      "key": "simon1947",
+      "id": "ref-simon1947",
+      "number": 56,
+      "title": "The Axioms of Newtonian Mechanics",
+      "citation": "Herbert A. Simon. The axioms of Newtonian mechanics. The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science, Series 7, 38(287):888–905, 1947.",
+      "authors": "Herbert A. Simon",
+      "year": "1947",
+      "contribution": "Studies conditional reconstruction of mass coefficients from histories and balance conditions, including existence and uniqueness of ratios and distinctions between force components and resultants.",
+      "use": "Credits recovery of constant mass coefficients from particle histories under momentum and angular-momentum conditions, with positivity treated separately, and the distinction between resultant forces and component interactions.",
+      "passage": "Section II, Definition 3, Theorems I and I a, and Physical Hypothesis II, pp. 892–895; Section V, Definitions 10–15.",
+      "categories": [
+        "inference",
+        "frames",
+        "particles",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1080/14786444708561148"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [56]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        6,
+        39,
+        47,
+        50
+      ]
+    },
+    {
+      "key": "simon1954",
+      "id": "ref-simon1954",
+      "number": 57,
+      "title": "The Axiomatization of Classical Mechanics",
+      "citation": "Herbert A. Simon. The axiomatization of classical mechanics. Philosophy of Science, 21(4):340–343, 1954.",
+      "authors": "Herbert A. Simon",
+      "year": "1954",
+      "contribution": "Distinguishes mathematical definitions and consequences from physical hypotheses, and analyzes the obligations of observational definitions in mechanics.",
+      "use": "Distinguishes definitions, mathematical consequences and physical hypotheses. The historical comparison and formal-body remarks apply this distinction to supplied mechanical data, their physical interpretation, and identification from motion.",
+      "passage": "Historical context: Sections 1–4. Formal-body methodological remarks: pp. 340–343, especially Section 2.",
+      "categories": [
+        "foundations",
+        "inference"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1086/287371"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [57]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        6,
+        13,
+        25,
+        29,
+        31
+      ]
+    },
+    {
+      "key": "smale1970",
+      "id": "ref-smale1970",
+      "number": 58,
+      "title": "Topology and Mechanics. I",
+      "citation": "Stephen Smale. Topology and mechanics. I. Inventiones Mathematicae, 10(4):305–331, 1970.",
+      "authors": "Stephen Smale",
+      "year": "1970",
+      "contribution": "Studies energy and momentum together in the topology of mechanical systems, including relative equilibria.",
+      "use": "Locates relative-equilibrium and energy–momentum methods among important geometric extensions beyond the present AOCM results.",
+      "passage": "Part I; the regular-momentum relative-equilibrium characterization is corroborated by Marsden–Weinstein (1974), Section 6, Theorem 5.",
+      "categories": [
+        "history",
+        "hamiltonian",
+        "nonlinear"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://link.springer.com/article/10.1007/BF01418778"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.cds.caltech.edu/~marsden/bib/1974/01-MaWe1974/MaWe1974.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [58]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        8
+      ]
+    },
+    {
+      "key": "sneed1971",
+      "id": "ref-sneed1971",
+      "number": 59,
+      "title": "Classical Particle Mechanics",
+      "citation": "Joseph D. Sneed. Classical particle mechanics. In The Logical Structure of Mathematical Physics, pages 110–153. D. Reidel, Dordrecht, 1971.",
+      "authors": "Joseph D. Sneed",
+      "year": "1971",
+      "contribution": "Separates mathematical characterizations of particle-mechanical structures from the empirical claims made when applying them.",
+      "use": "Supports the formal-body distinction between defining an evolution model mathematically and justifying its application to a physical system.",
+      "passage": "Chapter VI, pp. 110–111; cited in the physical-adequacy remark after the evolution-model definition.",
+      "categories": [
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-94-010-3066-3_6"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [59]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        13
+      ]
+    },
+    {
+      "key": "souriau1997",
+      "id": "ref-souriau1997",
+      "number": 60,
+      "title": "Structure of Dynamical Systems: A Symplectic View of Physics",
+      "citation": "Jean-Marie Souriau. Structure of Dynamical Systems: A Symplectic View of Physics, volume 149 of Progress in Mathematics. Birkhäuser, Boston, 1997. Translated by C. H. Cushman-de Vries; translation edited by R. H. Cushman and G. M. Tuynman. French original, Structure des systèmes dynamiques, published in 1970.",
+      "authors": "Jean-Marie Souriau",
+      "year": "1997",
+      "contribution": "Presents mechanics through symplectic spaces of motions, product principles for independent systems and dynamical group actions.",
+      "use": "Compares AOCM’s clock, state domain and evolution field with an explicitly axiomatic symplectic alternative.",
+      "passage": "Section 13, (13.0)–(13.1), in the English translation of the 1970 French work.",
+      "categories": [
+        "history",
+        "foundations",
+        "geometry",
+        "hamiltonian"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://empg.maths.ed.ac.uk/Activities/Souriau/Souriau.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [60]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        7
+      ]
+    },
+    {
+      "key": "sussmanwisdom2015",
+      "id": "ref-sussmanwisdom2015",
+      "number": 61,
+      "title": "Structure and Interpretation of Classical Mechanics",
+      "citation": "Gerald Jay Sussman and Jack Wisdom. Structure and Interpretation of Classical Mechanics. MIT Press, Cambridge, MA, second edition, 2015.",
+      "authors": "Gerald Jay Sussman; Jack Wisdom",
+      "year": "2015",
+      "contribution": "Uses explicit functional and computational notation to clarify mechanical expressions, configurations, trajectories, and variational constructions.",
+      "use": "Explains configurations versus coordinate labels, and the distinction between a Lagrangian function and its evaluation along a history. Its functional notation and executable procedures support the project’s aim of reducing ambiguity; the pendulum example remains useful for explanation.",
+      "passage": "Preface; Sections 1.1–1.5 and 1.10.1; the distinction between the Lagrangian and its path evaluation is explicit in Section 1.5.",
+      "categories": [
+        "geometry",
+        "lagrangian",
+        "computation"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/preface001.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter001.html"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://mitpress.mit.edu/9780262028967/structure-and-interpretation-of-classical-mechanics/"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [61]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        8,
+        9,
+        10,
+        85
+      ]
+    },
+    {
+      "key": "tatumclassical",
+      "id": "ref-tatumclassical",
+      "number": 62,
+      "title": "Classical Mechanics",
+      "citation": "Jeremy B. Tatum. Classical mechanics. University of Victoria, online notes. Chapter 3; accessed 17 October 2026.",
+      "authors": "Jeremy B. Tatum",
+      "year": "",
+      "contribution": "Presents classical mechanics with explicit conventions for angular momentum relative to a moving reference point.",
+      "use": "Exhibits a convention for angular momentum using velocities relative to a moving point, for comparison with AOCM’s observable using the original velocities.",
+      "passage": "§3.12, equation (3.12.2).",
+      "categories": [
+        "particles",
+        "frames"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.astro.uvic.ca/~tatum/classmechs/class3.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [62]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        42
+      ]
+    },
+    {
+      "key": "teschl2012ode",
+      "id": "ref-teschl2012ode",
+      "number": 63,
+      "title": "Ordinary Differential Equations and Dynamical Systems",
+      "citation": "Gerald Teschl. Ordinary Differential Equations and Dynamical Systems, volume 140 of Graduate Studies in Mathematics. American Mathematical Society, 2012.",
+      "authors": "Gerald Teschl",
+      "year": "2012",
+      "contribution": "Develops existence, uniqueness, maximal continuation, and dependence on initial data for ordinary differential equations.",
+      "use": "Supplies the local Lipschitz sufficient criterion, Peano existence for continuous fields, maximal continuation, continuous dependence, and smooth local Hamiltonian evolution. The paper separates these mathematical facts from the subset currently formalized in Lean.",
+      "passage": "Sections 2.2 and 2.4; Theorems 2.13 and 2.19; smooth local ODE evolution.",
+      "categories": [
+        "determinism",
+        "nonlinear"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [63]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        14,
+        19,
+        20,
+        73,
+        106
+      ]
+    },
+    {
+      "key": "leanreference2026",
+      "id": "ref-leanreference2026",
+      "number": 64,
+      "title": "The Lean Language Reference",
+      "citation": "The Lean Developers. The Lean language reference. Online documentation, version 4.32.0-rc1, 2026. Accessed 25 November 2026.",
+      "authors": "The Lean Developers",
+      "year": "2026",
+      "contribution": "Documents Lean’s language and logical foundations, including axioms and inspection of declaration dependencies.",
+      "use": "Supports the statement that the Lean proofs are kernel-checked; the cited manual version matches the pinned Lean toolchain.",
+      "passage": "Sections 8.4–8.5 (version 4.32.0-rc1).",
+      "categories": [
+        "computation"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://lean-lang.org/doc/reference/4.32.0-rc1/Axioms/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://lean-lang.org/doc/reference/4.32.0-rc1/"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [64]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "mathlib2020",
+      "id": "ref-mathlib2020",
+      "number": 65,
+      "title": "The Lean Mathematical Library",
+      "citation": "The mathlib Community. The Lean mathematical library. In Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs, pages 367–381. Association for Computing Machinery, 2020.",
+      "authors": "The mathlib Community",
+      "year": "2020",
+      "contribution": "Describes the organization and development of a shared mathematical library for Lean.",
+      "use": "Credits mathlib as the mathematical library used by the Lean development.",
+      "passage": "Sections 3–5; Sections 4–5 for shared structures and reuse.",
+      "categories": [
+        "computation"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/1910.09336v2"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1145/3372885.3373824"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://arxiv.org/pdf/1910.09336v2"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [65]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        5
+      ]
+    },
+    {
+      "key": "physlib2026",
+      "id": "ref-physlib2026",
+      "number": 66,
+      "title": "Physlib: The Lean Physics Library",
+      "citation": "The Physlib community. Physlib: The Lean physics library. Software repository, 2026. Source snapshot, 29 November 2026.",
+      "authors": "The Physlib community",
+      "year": "2026",
+      "contribution": "Defines smooth Lagrangian systems on configuration manifolds; proves action-stationarity/Euler–Lagrange equivalence in a normed-space specialization and equation correspondences for the harmonic oscillator.",
+      "use": "Acknowledges existing Lean work on actual action variation and comparisons of Newtonian, Lagrangian and Hamiltonian equations, while distinguishing its stated settings from AOCM’s realization framework.",
+      "passage": "Lagrangian/Basic: LagrangianSystem and action. Lagrangian/FirstVariation: hasDerivAt_action_variation. Lagrangian/CriticalPoint: IsCriticalPoint and isCriticalPoint_iff_eulerLagrange. HarmonicOscillator/Basic: equationOfMotion_tfae.",
+      "categories": [
+        "computation",
+        "lagrangian",
+        "hamiltonian",
+        "newton",
+        "correspondence"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://github.com/leanprover-community/physlib/tree/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://raw.githubusercontent.com/leanprover-community/physlib/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/Physlib/ClassicalMechanics/Lagrangian/Basic.lean"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://raw.githubusercontent.com/leanprover-community/physlib/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/Physlib/ClassicalMechanics/Lagrangian/FirstVariation.lean"
+        },
+        {
+          "label": "Source 4",
+          "url": "https://raw.githubusercontent.com/leanprover-community/physlib/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean"
+        },
+        {
+          "label": "Source 5",
+          "url": "https://raw.githubusercontent.com/leanprover-community/physlib/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [66]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        8
+      ]
+    },
+    {
+      "key": "tongdynamics",
+      "id": "ref-tongdynamics",
+      "number": 67,
+      "title": "Classical Dynamics",
+      "citation": "David Tong. Classical dynamics. University of Cambridge lecture notes. Accessed 10 November 2026.",
+      "authors": "David Tong",
+      "year": "",
+      "contribution": "Presents analytical dynamics, variational methods, conservation laws, Hamiltonian mechanics, and phase-space preservation with worked mechanical interpretations.",
+      "use": "Supports center-of-mass energy and internal work, reduced mass, stationary action, boundary-term freedom, cyclic coordinates, Hamiltonian evolution, Poisson brackets and phase-volume preservation. The collision-free two-body example uses its mutual gravitational potential and kinetic-plus-potential energy as the standard physical model.",
+      "passage": "Formal body: Section 1.3.2, equation (1.23); Section 1.3.2, equation (1.24); Section 2.5.4, equation (2.107); Sections 2.1–2.2; Section 2.3.3; Sections 4.1 and 4.3; Section 4.2; Section 1.3.3; Section 2.3.1.",
+      "categories": [
+        "lagrangian",
+        "hamiltonian",
+        "energy",
+        "particles",
+        "celestial"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.damtp.cam.ac.uk/user/tong/dynamics.html"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [67]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        44,
+        45,
+        50,
+        56,
+        61,
+        71,
+        73,
+        80,
+        82,
+        89
+      ]
+    },
+    {
+      "key": "touboul2022microscope",
+      "id": "ref-touboul2022microscope",
+      "number": 68,
+      "title": "MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle",
+      "citation": "Pierre Touboul, Gilles Métris, Manuel Rodrigues, et al. MICROSCOPE mission: Final results of the test of the equivalence principle. Physical Review Letters, 129(12):121102, 2022.",
+      "authors": "Pierre Touboul; Gilles Métris; Manuel Rodrigues; others",
+      "year": "2022",
+      "contribution": "Reports the MICROSCOPE satellite’s final test of universality of free fall for the tested materials and experimental conditions.",
+      "use": "Provides a concrete test of universality of free fall for titanium- and platinum-alloy test masses, with finite reported uncertainties.",
+      "passage": "Abstract: final universality-of-free-fall result for titanium- and platinum-alloy test masses.",
+      "categories": [
+        "celestial",
+        "inference",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/2209.15487"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1103/PhysRevLett.129.121102"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [68]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        89
+      ]
+    },
+    {
+      "key": "vandiver2011",
+      "id": "ref-vandiver2011",
+      "number": 69,
+      "title": "Impulse, Torque, and Angular Momentum for a System of Particles",
+      "citation": "J. Kim Vandiver. Impulse, torque, and angular momentum for a system of particles. Lecture 5, 2.003SC Engineering Dynamics, MIT OpenCourseWare, 2011. Transcript.",
+      "authors": "J. Kim Vandiver",
+      "year": "2011",
+      "contribution": "Derives angular-momentum balances with a moving moment reference while retaining the particle velocities measured in the original frame.",
+      "use": "Supports the angular-momentum balance about a moving point using the original particle momenta, and its center-of-mass specialization.",
+      "passage": "Lecture 5 transcript, pp. 13–16.",
+      "categories": [
+        "particles",
+        "frames"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/resources/lecture-5-impulse-torque-and-angular-momentum-for-a-system-of-particles/"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [69]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        42,
+        43
+      ]
+    },
+    {
+      "key": "wendl2022",
+      "id": "ref-wendl2022",
+      "number": 70,
+      "title": "Differential Geometry I and II, 2021–2022",
+      "citation": "Chris Wendl. Differential geometry I and II, 2021–2022, 2022. Lecture notes; accessed 17 October 2026.",
+      "authors": "Chris Wendl",
+      "year": "2022",
+      "contribution": "Develops differential forms and the conditions separating local closedness from global exactness of a one-form.",
+      "use": "Supports the distinction between locally defined potentials and a global scalar potential, including the closed-path integral criterion for exactness.",
+      "passage": "§13.2, especially Lemma 13.15; the potential-decomposition remark.",
+      "categories": [
+        "geometry",
+        "energy"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www2.mathematik.hu-berlin.de/~wendl/Sommer2022/Diffgeo2/lecturenotes.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [70]",
+        "url": "output/pdf/aocm.pdf#page=113"
+      },
+      "citedPages": [
+        36
+      ]
+    },
+    {
+      "key": "werne2022",
+      "id": "ref-werne2022",
+      "number": 71,
+      "title": "Mechanising Newtonian Mechanics in Isabelle",
+      "citation": "Lars Werne. Mechanising Newtonian mechanics in Isabelle. Honours project, School of Informatics, University of Edinburgh, 2022.",
+      "authors": "Lars Werne",
+      "year": "2022",
+      "bibliography": {
+        "label": "Reference [71]",
+        "url": "output/pdf/aocm.pdf#page=114"
+      },
+      "citedPages": [
+        8
+      ],
+      "contribution": "Axiomatizes Newtonian particle mechanics in Isabelle on Euclidean vector spaces and derives force relations, energy results and a simple harmonic oscillator equation.",
+      "use": "Provides a direct proof-assistant precedent for explicit mechanical axioms and their mathematical consequences.",
+      "passage": "Chapter 5: Section 5.1, pp. 21–24; Section 5.2, pp. 25–30; Section 5.3, pp. 31–33.",
+      "categories": [
+        "computation",
+        "newton",
+        "particles",
+        "history"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://project-archive.inf.ed.ac.uk/ug4/20223088/ug4_proj.pdf"
+        }
+      ]
+    },
+    {
+      "key": "wilczek2004",
+      "id": "ref-wilczek2004",
+      "number": 72,
+      "title": "Whence the Force of F = ma? I: Culture Shock",
+      "citation": "Frank Wilczek. Whence the force of F = ma? I: Culture shock. Physics Today, 57(10):11–12, 2004.",
+      "authors": "Frank Wilczek",
+      "year": "2004",
+      "contribution": "Examines tacit assumptions about interactions, constraints, and friction behind applications of Newton’s force–acceleration equation.",
+      "use": "Explains the tacit interaction, constraint-reaction, and friction assumptions behind applications of F=ma. Used in the history and the discussion of what an interaction law supplies.",
+      "passage": "pp. 11–12, especially “Problems with F=ma” and “The culture of force.”",
+      "categories": [
+        "newton",
+        "constraints",
+        "foundations"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://physicstoday.aip.org/opinion/whence-the-force-of-f-ma-i-culture-shock"
+        },
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1063/1.1825251"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [72]",
+        "url": "output/pdf/aocm.pdf#page=114"
+      },
+      "citedPages": [
+        25
+      ]
+    },
+    {
+      "key": "xia1992noncollision",
+      "id": "ref-xia1992noncollision",
+      "number": 73,
+      "title": "The Existence of Noncollision Singularities in Newtonian Systems",
+      "citation": "Zhihong Xia. The existence of noncollision singularities in Newtonian systems. Annals of Mathematics, 135(3):411–468, 1992.",
+      "authors": "Zhihong Xia",
+      "year": "1992",
+      "contribution": "Constructs a Newtonian five-body solution with a finite-time noncollision singularity.",
+      "use": "Provides a genuinely Newtonian example of finite-time breakdown without a limiting collision configuration, distinguishing uniqueness from completeness.",
+      "passage": "Introduction and main construction statement for the five-body system in three dimensions.",
+      "categories": [
+        "celestial",
+        "determinism",
+        "boundaries"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://annals.math.princeton.edu/1992/135-3/p01"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [73]",
+        "url": "output/pdf/aocm.pdf#page=114"
+      },
+      "citedPages": [
+        22
+      ]
+    },
+    {
+      "key": "zwanzig1973",
+      "id": "ref-zwanzig1973",
+      "number": 74,
+      "title": "Nonlinear Generalized Langevin Equations",
+      "citation": "Robert Zwanzig. Nonlinear generalized Langevin equations. Journal of Statistical Physics, 9(3):215–220, 1973.",
+      "authors": "Robert Zwanzig",
+      "year": "1973",
+      "contribution": "Derives generalized Langevin equations with memory and fluctuating terms after eliminating variables from a larger system.",
+      "use": "Shows how eliminating environmental variables can produce memory terms, explaining why a reduced position–velocity state may fail to determine evolution by itself.",
+      "passage": "pp. 217–219, especially equations (13) and (22).",
+      "categories": [
+        "foundations",
+        "statistical",
+        "boundaries"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://courses.physics.ucsd.edu/2020/Fall/physics210b/Zwanzig1973_NonlinearGeneralizedLangevinEq.pdf"
+        }
+      ],
+      "bibliography": {
+        "label": "Reference [74]",
+        "url": "output/pdf/aocm.pdf#page=114"
+      },
+      "citedPages": [
+        15
+      ]
+    }
+  ],
+  "manifest": {
+    "output/pdf/aocm.pdf": "3a0ebb6f4c5e5a863aa5ae8790d7d34ee241a54793c40a1d10449f719b518d43",
+    "paper/aocm.tex": "69ad67cc87331baa622fd8bdc00ce64edd1be9279412f8a4ffc207ab2729fb1a",
+    "paper/content.tex": "89f518b91457296be75fe19e69796abd1d1d6e431b413adfea14311e9b4cae60",
+    "paper/sections/abstract.tex": "73e3a84153f017e7101d057bfb4f8696e08369300cb9e1cc7d7d52241f86e9a7",
+    "paper/sections/acknowledgment.tex": "77711456637a333a32850149ce73d4705ddb6972c1ea05f90253dac8eb97b3f2",
+    "paper/sections/conclusion.tex": "649a5bc289488c5a8e9c19fd23628a336fe8b74d9ee0fa37976c8f21374eb91e",
+    "paper/sections/formalization.tex": "78911c7f4e99de4f05f5c632600c3cfe712bd3881d428522e32b399b1d61bb7c",
+    "paper/sections/historical-background.tex": "4ed0e62bc9c9bb3ea4d495a42eb8edd5b9813fd07f6817d692f7cd5092dfa8e3",
+    "paper/sections/introduction.tex": "df58e8b8280b1607b7d428e9b07652986419d39d1a405642032482ea4d404e96",
+    "paper/sections/main.tex": "63f0c4769e7563ad7510422d691438be0fedf87b5305a518b8d26e684fe7bd9f",
+    "paper/sections/notation-index.tex": "fafbc3c017438a1753edf3dbc343286905b9e59da6e2baad688a038c7a7d72d2",
+    "paper/sections/preamble.tex": "7f85030523ee51f511e282f0718e731cd5b6025e9ca3541c00dbfa39b8f80808",
+    "paper/sections/references.bib": "f52377d7a610376e3df39bef26d02465dd491ba81991dccec7dfdc63dc6678d2",
+    "paper/sections/technical-support.tex": "a50e33d1342aa3bf91878f76d6789b77d589300c0360d9f74335c10bc79aa1d6",
+    "scripts/build_reference_inventory.py": "df0a5c7ae5ffc5aaf3832dea66d96150883141ca13f3c812fb427e8b53224848"
+  }
+}

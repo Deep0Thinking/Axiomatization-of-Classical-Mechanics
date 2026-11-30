@@ -1,0 +1,21 @@
+{
+  "name": "aocm-website",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prepare:data": "node scripts/prepare-data.mjs",
+    "dev": "npm run build && python3 scripts/preview.py",
+    "build": "node scripts/build.mjs",
+    "preview": "python3 scripts/preview.py",
+    "check": "node scripts/check.mjs",
+    "export:api": "node scripts/export-api.mjs",
+    "export:blueprint": "python3 ../scripts/build_verso_blueprint.py"
+  },
+  "devDependencies": {
+    "jsdom": "21.1.2"
+  }
+}

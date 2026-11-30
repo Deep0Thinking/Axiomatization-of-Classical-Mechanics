@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+  <head>
+    <meta charset="UTF-8">
+    <title>{% if page.home %}{{ site.title | escape }}{% else %}{{ page.title | escape }} · AOCM{% endif %}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#233d56">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/project.css' | relative_url }}?v={{ site.data.assets.projectStyle }}">
+  </head>
+  <body>
+    <a id="skip-to-content" href="#content">Skip to the content.</a>
+    <header class="page-header{% unless page.home %} page-header-compact{% endunless %}" role="banner">
+      <h1 class="project-name">{{ page.title | default: site.title | escape }}</h1>
+      {% if page.home %}
+      <h2 class="project-tagline"><a href="{{ site.author_url }}" rel="author">{{ site.author | escape }}</a></h2>
+      {% endif %}
+      <nav aria-label="Project navigation">
+        {% for item in site.data.navigation %}
+        {% if item.external %}{% assign target = item.url %}{% else %}{% assign target = item.url | relative_url %}{% endif %}
+        {% if item.url == '/coverage.html' %}{% assign target = target | append: '?v=' | append: site.data.assets.coveragePage %}{% endif %}
+        <a class="btn" href="{{ target }}">{% include icon.html name=item.icon %} {{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+    <main id="content" class="main-content" role="main">
+      {% unless page.home %}<p><a href="{{ '/' | relative_url }}">AOCM</a></p>{% endunless %}
+      {{ content }}
+    </main>
+  </body>
+</html>

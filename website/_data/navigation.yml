@@ -1,0 +1,16 @@
+- title: Paper
+  url: /paper.html
+  icon: paper
+- title: Coverage
+  url: /coverage.html
+  icon: coverage
+- title: Blueprint
+  url: /blueprint/
+  icon: blueprint
+- title: Documentation
+  url: /documentation/
+  icon: documentation
+- title: GitHub
+  url: https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics
+  icon: github
+  external: true

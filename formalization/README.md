@@ -1,0 +1,86 @@
+# AOCM in Lean
+
+The library formalizes the manuscript's mathematical definitions and results.
+The [paper map](paper-map.json) records their corresponding declarations.
+
+## Build
+
+Install the pinned Lean toolchain, then run from this directory:
+
+```sh
+lake exe cache get
+lake build
+```
+
+The default targets are the library (`AOCM`), interface tests (`AOCMTest`) and
+axiom audit (`AOCMChecks`). Lean and dependency versions are pinned in
+`lean-toolchain` and `lake-manifest.json`.
+See the [build guide](../docs/BUILDING.md) for full verification and documentation.
+
+## Using the library
+
+Import `AOCM` or select a subject module.
+
+| Import | Purpose |
+| --- | --- |
+| `AOCM.Evolution.LocalMotion` | Evolution models and motions on a state manifold. |
+| `AOCM.Evolution.Continuation` | Maximal motion, continuation and completeness. |
+| `AOCM.Evolution.FirstIntegral` | Observable rates and conservation. |
+| `AOCM.Evolution.Identification` | Identification of a field from all its local motions. |
+| `AOCM.Force.NewtonianModel` | Newtonian models and evolution. |
+| `AOCM.Lagrangian.Model` | Variational models and regular realization. |
+| `AOCM.Hamiltonian.EvolutionModel` | Cotangent Hamiltonian models. |
+| `AOCM.Constraints.EvolutionModel` | Ideal holonomic models. |
+| `AOCM.Particles.EvolutionModel` | Finite-particle models. |
+| `AOCM.Models.Realization` | Realizations and comparisons of models. |
+| `AOCM.Models.RodForest.Model` | Rail-supported systems assembled from supplied data. |
+
+The [usage guide](docs/USAGE.md) covers construction, constraints, applied forces
+and applications. The [architecture guide](ARCHITECTURE.md) describes module
+boundaries; [contribution conventions](../CONTRIBUTING.md#lean-conventions)
+apply to library changes.
+
+## Scope
+
+`EvolutionModel` bundles a finite-dimensional state manifold, a nonempty open
+time–state domain, and a clock-normalized field with local existence and
+uniqueness of classical C¹ motions. Ambient field continuity is not required.
+Second-order mechanics adds the tangent-state interpretation and the
+configuration–velocity condition. Force, energy and momentum require
+additional mechanical data.
+
+A mechanical model supplies data within a formulation with a fixed principle.
+`P.IsMotion` applies that principle; `P.Motion I` collects the admissible
+histories satisfying it. With `open scoped AOCM`, `E ⤇ P` states exact motion
+correspondence through the prescribed lift. The internal `MotionSpecification`
+helper supports these proofs without adding data to the mechanical model.
+
+Regular Lagrangians admit evolution realizations; singular Lagrangians are
+valid model data but need not admit such a realization on their full domain.
+Legendre correspondence uses inverse branches, or a global state-space map
+under hyperregularity. Neither local determinism nor a global state-space
+correspondence implies global-in-time existence. Equal motions need not
+identify masses, forces or observables.
+
+These are model classes within existing mathematics. Physical interpretation
+and applicability remain separate questions. Moving and nonholonomic
+constraints, singular dynamics, impacts, memory and continuum models require
+further constructions. See the manuscript's
+[conclusion](../paper/sections/conclusion.tex).
+
+## Verification records
+
+| File | Record |
+| --- | --- |
+| `validation/last-run.json` | Checked source hashes and toolchain. |
+| `validation/axioms.json` | Compiled axiom dependencies. |
+| `validation/comparator.json` | Export and kernel replay, with checked scope and source hashes. |
+| `validation/architecture.json` | Module dependency graph. |
+| `checked-baseline.json` | Protected declarations and admission status. |
+| `paper-map.json` | Manuscript-to-Lean correspondence. |
+
+The permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
+`deferred-proofs.json` is empty. Website proof status uses the admission audit
+and paper map; the build also checks Comparator record freshness.
+Kernel checking verifies encoded statements;
+agreement with manuscript statements requires review.

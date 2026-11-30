@@ -1,0 +1,33 @@
+theme: jekyll-theme-cayman
+title: "Hilbert’s Sixth Problem: Axiomatization of Classical Mechanics"
+description: "An axiomatic formal framework for classical mechanics, with formalization in Lean 4."
+author: "Louis (Yiyang) Liu"
+author_url: "https://github.com/Deep0Thinking"
+repository_url: "https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics"
+url: "https://deep0thinking.github.io"
+baseurl: "/Axiomatization-of-Classical-Mechanics"
+lang: en
+destination: dist
+markdown: kramdown
+sass:
+  sourcemap: never
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - node_modules
+  - vendor
+  - scripts
+  - reference
+  - site.config.mjs
+  - public
+  - dist
+  - .bundle
+  - .jekyll-cache

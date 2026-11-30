@@ -1,0 +1,3181 @@
+{
+  "schemaVersion": 1,
+  "edition": "aocm.pdf",
+  "scope": "Every named formal block in the current manuscript has an admission-free Lean representation. Compilation and the axiom audit check the stated Lean propositions; semantic correspondence with the manuscript is reviewed separately.",
+  "blocks": [
+    {
+      "title": "State manifold",
+      "status": "definition",
+      "declarations": [
+        "AOCM.StateManifold"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Evolution domain",
+      "status": "definition",
+      "declarations": [
+        "AOCM.StateDomain"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Time projection",
+      "status": "definition",
+      "declarations": [
+        "AOCM.StateDomain.time",
+        "AOCM.StateDomain.time_smooth"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Configuration manifold",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Configuration",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold.Configuration"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Velocity",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold.Velocity"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Kinematic state",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold.KinematicState"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Velocities on a circle",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.tangent_representation",
+        "AOCM.Pendulum.tangent_representation_injective",
+        "AOCM.Pendulum.inclusion_embedding",
+        "AOCM.SphereGeometry.unit_sphere_inclusion_embedding"
+      ],
+      "note": "The original sphere inclusion is proved to be a smooth embedding, retaining mathlib’s stereographic atlas. Its actual manifold differential is injective and has range exactly the perpendicular ambient vectors. The intrinsic tangent fiber and both directions of its original ambient remodel are preserved."
+    },
+    {
+      "title": "States on a circle",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.state_representation"
+      ],
+      "note": "The original equivalence is constructed from the actual tangent bundle to tagged ambient position–velocity pairs satisfying unit norm and orthogonality. Injectivity retains both the base point and its fiber vector; surjectivity follows from the exact differential range."
+    },
+    {
+      "title": "Kinematic evolution space",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold.EvolutionSpace"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Kinematic evolution state",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold.state"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Configuration projection",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionDomain.configuration"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Configuration history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationHistory"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Velocity along a history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationHistory.velocity"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Time--state history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationHistory.timeStateHistory"
+      ],
+      "note": "The preferred name makes the physical clock explicit; stateHistory remains a compatible spelling."
+    },
+    {
+      "title": "Admissible history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.AdmissibleHistory"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Evolution field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField"
+      ],
+      "note": "A clock-normalized tangent section, with no ambient continuity requirement. IsContinuous, IsLocallyLipschitz and IsC1 are additional analytic properties."
+    },
+    {
+      "title": "Evolution equation",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField.SatisfiesEquation"
+      ],
+      "note": "The raw-field predicate states the integral-curve equation before an evolution model is supplied. Clock normalization is separate."
+    },
+    {
+      "title": "Local existence",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField.HasLocalExistence",
+        "AOCM.EvolutionField.exists_motion_through",
+        "AOCM.EvolutionField.hasLocalExistence_iff",
+        "AOCM.EvolutionField.exists_motion_of_integralCurveAt"
+      ],
+      "note": "The C¹ integral-curve germ certificate is proved equivalent to existence of a clock-normalized C¹ motion through every admitted state. The proof translates the curve parameter to physical time and assumes no ambient field continuity."
+    },
+    {
+      "title": "Local uniqueness",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField.HasLocalUniqueness",
+        "AOCM.EvolutionModel.Motion.eq_on_overlap",
+        "AOCM.EvolutionField.hasLocalUniqueness_iff"
+      ],
+      "note": "Local uniqueness of arbitrary-parameter C¹ germs is proved equivalent to neighborhood agreement of clock-normalized C¹ motions with a common state. This equivalence requires neither existence nor ambient field regularity."
+    },
+    {
+      "title": "Evolution model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionModel",
+        "AOCM.EvolutionModelOn",
+        "AOCM.EvolutionField.IsLocallyDeterministic"
+      ],
+      "note": "The common model bundles its state manifold, admitted domain and field together with direct local existence and uniqueness for classical C¹ motion germs. Neither ambient continuity nor global completeness is required."
+    },
+    {
+      "title": "Evolution motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionModel.Motion",
+        "AOCM.EvolutionModel.IsMotion"
+      ],
+      "note": "A classical time–state motion is defined relative to its certified evolution model, with the normalized clock and integral-curve equation."
+    },
+    {
+      "title": "Clock identity",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionField.time_eq_initial_add_interval"
+      ],
+      "note": "The unit clock component and chain rule suffice; no field differentiability, local existence or uniqueness is assumed."
+    },
+    {
+      "title": "Local Lipschitz regularity (time--state charts)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField.IsLocallyLipschitz"
+      ],
+      "note": "The local bound uses centered smooth charts of the admitted time–state manifold and the actual tangent-coordinate field. It bounds all extended coordinates, including time; it is not the weaker state-only Lipschitz criterion for a time-dependent equation."
+    },
+    {
+      "title": "Picard--Lindel\\\"of: local existence and uniqueness",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionField.locallyWellPosed_of_isLocallyLipschitz",
+        "AOCM.exists_uniform_manifold_curves_of_localLipschitz",
+        "AOCM.isMIntegralCurveAt_eventuallyEq_of_localLipschitz",
+        "AOCM.EvolutionModel.exists_motion_through",
+        "AOCM.EvolutionModel.Motion.eq_on_overlap"
+      ],
+      "note": "Local Lipschitz bounds in extended-state charts give quantitative Picard data, two-sided local existence and uniqueness. Chart transfer and the clock identity produce normalized motions; germ uniqueness propagates over overlaps. Global existence and differentiable dependence on initial data are not asserted."
+    },
+    {
+      "title": "Local existence and uniqueness (\\(C^1\\) fields)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.exists_motion_through",
+        "AOCM.EvolutionModel.Motion.eq_on_overlap",
+        "AOCM.EvolutionField.locallyWellPosed_of_contMDiff"
+      ],
+      "note": "C¹ regularity proves both direct local classical motion conditions and permits construction of an evolution model. It is a sufficient criterion, not a model requirement."
+    },
+    {
+      "title": "Second-order vector field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField.IsSecondOrder",
+        "AOCM.EvolutionModel.IsSecondOrder",
+        "AOCM.SecondOrderField"
+      ],
+      "note": "Second order is a property relative to specified tangent-state geometry. SecondOrderField retains the raw normalized field, a C¹ certificate and the configuration-component identity. Its C¹ certificate proves determinism when constructing the associated model."
+    },
+    {
+      "title": "Induced state coordinates",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationChart",
+        "AOCM.ConfigurationChart.stateChart",
+        "AOCM.ConfigurationChart.stateChart_apply",
+        "AOCM.ConfigurationChart.stateChart_target",
+        "AOCM.ConfigurationChart.stateChart_smooth",
+        "AOCM.ConfigurationChart.stateChart_symm_smooth",
+        "AOCM.ConfigurationChart.stateChart_derivative_injective"
+      ],
+      "note": "Constructed from an arbitrary compatible smooth configuration chart. The source is the admitted part over the chart, the target is its exact coordinate image, both directions are smooth, and the derivative is injective."
+    },
+    {
+      "title": "Coordinate characterization of second-order fields",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConfigurationChart.secondOrder_iff_coordinate_accelerations",
+        "AOCM.ConfigurationChart.existsUnique_acceleration",
+        "AOCM.ConfigurationChart.coordinateField_contMDiff"
+      ],
+      "note": "Full equivalence for every compatible smooth chart meeting D. The induced chart and inverse are constructed; C¹ acceleration on its exact open image and uniqueness are proved. The converse recovers the intrinsic time and configuration conditions."
+    },
+    {
+      "title": "Configuration motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionModel.IsConfigurationMotion",
+        "AOCM.EvolutionModel.ConfigurationMotion",
+        "AOCM.EvolutionModelOn.isConfigurationMotion_iff"
+      ],
+      "note": "The direct model-relative IsConfigurationMotion predicate is membership of the lifted configuration history in the evolution motion family. The regular ConfigurationMotion API and its bridge provide the C¹ second-order reconstruction used here."
+    },
+    {
+      "title": "Configuration--evolution motion correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.configurationMotionEquiv_stateHistory",
+        "AOCM.EvolutionModel.configurationMotionEquiv_configurationMotionOfStateMotion",
+        "AOCM.EvolutionModel.configurationMotionOfStateMotion_configurationMotionEquiv",
+        "AOCM.EvolutionModel.existsUnique_configurationMotion",
+        "AOCM.EvolutionModel.configurationMotionEquiv_extends_iff"
+      ],
+      "note": "For the specified C¹ second-order field, state and configuration curves describe the same evolution model. The canonical interfaces reconstruct the C² configuration history and prove inverse identities and uniqueness. The correspondence preserves and reflects extension to a larger interval."
+    },
+    {
+      "title": "Equation of motion (coordinate form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConfigurationChart.isMotion_iff_coordinate_equation",
+        "AOCM.ConfigurationChart.stateHistory_derivative",
+        "AOCM.ConfigurationChart.coordinateHistory_state"
+      ],
+      "note": "The actual manifold IsMotion predicate is equivalent in both directions to the second-order coordinate equation on the original open time interval. Uses the constructed C¹ coordinate acceleration, the history chain rule and proved injectivity of the induced-chart derivative."
+    },
+    {
+      "title": "Coordinate covariance: one motion in two coordinates",
+      "status": "proved",
+      "declarations": [
+        "AOCM.IntervalCoordinates.exponential_chart_smooth",
+        "AOCM.IntervalCoordinates.exponential_velocity",
+        "AOCM.IntervalCoordinates.exponential_acceleration",
+        "AOCM.IntervalCoordinates.exponential_free_iff",
+        "AOCM.IntervalCoordinates.identity_acceleration",
+        "AOCM.IntervalCoordinates.identity_exponential_acceleration"
+      ],
+      "note": "The exponential chart and inverse, velocity and acceleration formulas, equivalence of the two coordinate equations, and the explicit history γ(t)=t are checked on arbitrary nonempty open time intervals."
+    },
+    {
+      "title": "Evolution realization",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MotionSpecification.Realizes",
+        "AOCM.EvolutionModel.Realizes",
+        "AOCM.MotionSpecification.RealizedBy",
+        "AOCM.RealizationRelation"
+      ],
+      "note": "The paper uses unbundled motion families and prescribed injective lifts. Lean’s internal MotionSpecification helper encodes admissible histories and the same lift; exact predicate correspondence plus reconstruction is equivalent to equality of lifted motion families. The public typed relation directly relates a concrete mechanical model to its evolution realization."
+    },
+    {
+      "title": "Evolution realization: exact motion correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MotionSpecification.Realizes.existsUnique_history",
+        "AOCM.MotionSpecification.Realizes.motionEquiv_bijective",
+        "AOCM.MotionSpecification.Realizes.motionEquiv_curve",
+        "AOCM.EvolutionModel.Realizes.motionEquiv_curve",
+        "AOCM.EvolutionModel.Realizes.existsUnique_history"
+      ],
+      "note": "Model realization gives a bijection between native motions and motions of the certified evolution model on the same interval. The forward map is exactly the specified lift, and every model motion has a unique native history. Lift injectivity and reconstruction are proved components of this correspondence."
+    },
+    {
+      "title": "Evolution realization: motion criterion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MotionSpecification.Realizes.ofMotionEquiv",
+        "AOCM.MotionSpecification.Realizes.isMotion_iff_exists_lift"
+      ],
+      "note": "With an injective candidate-history lift extending the native lift, exact lifted motion correspondence gives the native-law criterion for every candidate. Lean encodes the extended candidate space in History and derives the realization predicate from a lift-preserving motion equivalence."
+    },
+    {
+      "title": "All local motions determine the law",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionField.eq_iff_same_motions"
+      ],
+      "note": "On a common state manifold and domain, all normalized classical local motions determine the field. The Lean field-level theorem needs local C¹ existence for one raw field only; every evolution model supplies this certificate."
+    },
+    {
+      "title": "Evolution realization: uniqueness of the field",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MotionSpecification.Realizes.field_unique"
+      ],
+      "note": "Exact native-law correspondence under the fixed clock, domain and history lift determines the realizing field. The field-level theorem uses local existence; every evolution model carries that proof."
+    },
+    {
+      "title": "Initial state of a motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionModel.Motion.HasInitialState"
+      ],
+      "note": "An evolution motion passes through its stated time–state pair at the physical time."
+    },
+    {
+      "title": "Maximal motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionModel.Motion.IsMaximal",
+        "AOCM.EvolutionModel.Motion.Extends"
+      ],
+      "note": "Maximality compares normalized evolution motions of the same model by restriction."
+    },
+    {
+      "title": "Local determinism: unique maximal motion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.existsUnique_maximal_motion",
+        "AOCM.EvolutionModel.exists_maximal_motion_extending_all"
+      ],
+      "note": "Every evolution model supplies local existence and uniqueness by construction. Gluing compatible C¹ motions yields the unique maximal interval and motion through each initial state. No ambient field continuity or configuration interpretation is used."
+    },
+    {
+      "title": "Initial state of a configuration motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Motion.HasInitialState",
+        "AOCM.EvolutionModel.configurationMotionEquiv_hasInitialState_iff"
+      ],
+      "note": "The prescribed time–state lift preserves and reflects initial-state data for a configuration motion."
+    },
+    {
+      "title": "Maximal configuration motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Motion.IsMaximal",
+        "AOCM.EvolutionModel.configurationMotionEquiv_isMaximal_iff",
+        "AOCM.EvolutionModel.configurationMotionEquiv_extends_iff",
+        "AOCM.Motion.Extends"
+      ],
+      "note": "Configuration maximality is exactly maximality of its canonical time–state lift; extensions are preserved and reflected."
+    },
+    {
+      "title": "Unique maximal configuration motion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.existsUnique_maximal_configurationMotion",
+        "AOCM.EvolutionModel.exists_maximal_configurationMotion_extending_all",
+        "AOCM.MechanicalModel.maximalMotion_toEvolutionMotion",
+        "AOCM.MechanicalModel.maximalInterval_eq_evolution"
+      ],
+      "note": "The generic maximal motion transports through the configuration–evolution bijection to the unique maximal configuration motion and the same maximal interval."
+    },
+    {
+      "title": "Norton's dome (scalar extension): nonunique solutions",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Norton.acceleration_continuous",
+        "AOCM.Norton.not_locally_lipschitz",
+        "AOCM.Norton.delayed_regular",
+        "AOCM.Norton.delayed_equation",
+        "AOCM.Norton.delayed_initial",
+        "AOCM.Norton.distinct_delays",
+        "AOCM.Norton.nonunique",
+        "AOCM.Norton.deriv_delayed",
+        "AOCM.Norton.deriv_deriv_delayed",
+        "AOCM.Norton.exists_delayed_ne_of_isOpen",
+        "AOCM.Norton.delayedState_isMIntegralCurve",
+        "AOCM.Norton.delayedMotion_initial",
+        "AOCM.Norton.evolutionField_nonunique",
+        "AOCM.Norton.delayedState_not_eventuallyEq",
+        "AOCM.Norton.evolutionField_not_hasLocalUniqueness",
+        "AOCM.Norton.evolutionField_not_isC1",
+        "AOCM.Norton.no_model_with_evolutionField"
+      ],
+      "note": "The explicit C² delayed histories lift to C¹ motions of the raw continuous Norton field. Distinct delays share initial data and differ on every initial neighborhood, disproving local uniqueness. This field cannot be the field of an AOCM evolution model. The failed Lipschitz test alone is not used to infer nonuniqueness."
+    },
+    {
+      "title": "Unique evolution without local Lipschitz continuity",
+      "status": "proved",
+      "declarations": [
+        "AOCM.LowRegularity.coordinateField_continuous",
+        "AOCM.LowRegularity.trajectory_hasDerivAt",
+        "AOCM.LowRegularity.local_integralCurve_eq_trajectory",
+        "AOCM.LowRegularity.globalMotion_initial",
+        "AOCM.LowRegularity.globalMotion_unique",
+        "AOCM.LowRegularity.continuous_wellPosed_not_isC1",
+        "AOCM.LowRegularity.velocity_not_locally_lipschitz",
+        "AOCM.LowRegularity.velocity_not_locally_lipschitz_at_axis"
+      ],
+      "note": "Explicit smooth trajectories certify local existence and uniqueness for the triangular field despite failure of local Lipschitz continuity. Those certificates construct an actual deterministic model."
+    },
+    {
+      "title": "Discontinuous field with unique classical motions",
+      "status": "proved",
+      "declarations": [
+        "AOCM.DiscontinuousEvolution.trajectory_hasDerivAt",
+        "AOCM.DiscontinuousEvolution.trajectory_contDiff",
+        "AOCM.DiscontinuousEvolution.globalMotion_initial",
+        "AOCM.DiscontinuousEvolution.globalMotion_unique",
+        "AOCM.DiscontinuousEvolution.field_not_isContinuous",
+        "AOCM.DiscontinuousEvolution.deterministic_not_continuous",
+        "AOCM.DiscontinuousEvolution.rate_not_continuousAt_zero",
+        "AOCM.DiscontinuousEvolution.coordinateField_not_continuousAt_axis"
+      ],
+      "note": "The step field has explicit smooth affine trajectories and direct local existence and uniqueness certificates, although the ambient field is discontinuous at every state on the axis. Continuous dependence is treated by the separate following example."
+    },
+    {
+      "title": "Failure of continuous dependence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.DiscontinuousEvolution.timeOne_not_continuous"
+      ],
+      "note": "The time-one map is discontinuous at the origin, using the same deterministic step-field model as the preceding example. This separates continuous dependence from unique classical motion."
+    },
+    {
+      "title": "Completeness",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionModel.IsComplete",
+        "AOCM.EvolutionModel.isComplete_iff_global_motions",
+        "AOCM.EvolutionModel.isConfigurationComplete_iff_isComplete",
+        "AOCM.MechanicalModel.isComplete_iff_evolutionComplete"
+      ],
+      "note": "Every admitted state has a unique maximal motion by the model contract. Completeness additionally requires each such motion to exist for all real times, in both directions."
+    },
+    {
+      "title": "Finite-time blow-up: smooth incomplete dynamics",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Blowup.exists_smooth_incomplete_model",
+        "AOCM.Blowup.history_equation",
+        "AOCM.Blowup.motion_initialState",
+        "AOCM.Blowup.motion_position",
+        "AOCM.Blowup.scalar_tendsto_atTop",
+        "AOCM.Blowup.no_continuous_extension",
+        "AOCM.Blowup.motion_maximal",
+        "AOCM.Blowup.maximal_interval"
+      ],
+      "note": "An actual full-domain mechanical model with a smooth intrinsic field and motion is constructed. The real line is represented by one-dimensional Euclidean space with an explicit continuous linear equivalence to ℝ. The equation, initial state, reciprocal history, one-sided divergence, nonextension, exact maximal interval and incompleteness are proved."
+    },
+    {
+      "title": "Mass metric",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MassMetric",
+        "AOCM.MassMetric.flat_bijective",
+        "AOCM.MassMetric.sharp_flat",
+        "AOCM.MassMetric.flat_sharp",
+        "AOCM.MassMetric.sharp_smooth",
+        "AOCM.MassMetric.sharp_force_contMDiff"
+      ],
+      "note": "A smooth positive-definite symmetric bilinear field on the actual tangent bundle. Index lowering is proved bijective; its fiberwise continuous linear inverse is constructed and proved smooth in the actual Hom bundle. Raising a C¹ force family therefore gives a C¹ tangent family."
+    },
+    {
+      "title": "Reference connection",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ReferenceConnection",
+        "AOCM.ReferenceConnection.leibniz",
+        "AOCM.ReferenceConnection.torsion_identity",
+        "AOCM.ReferenceConnection.apply_smooth",
+        "AOCM.ReferenceConnection.difference_symmetric",
+        "AOCM.ReferenceConnection.cov_contMDiffOn",
+        "AOCM.ReferenceConnection.cov_eq_of_frame_firstJet"
+      ],
+      "note": "A smooth mathlib Koszul connection with vanishing torsion. Product rule, torsion identity, symmetry of the difference tensor and local smoothness on open sets are proved. The local frame formula proves first-jet dependence. Covariant differentiation of C¹ fields along C² histories is constructed separately from these same data."
+    },
+    {
+      "title": "Covariant acceleration of a history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.C1HistoryField",
+        "AOCM.ReferenceConnection.along",
+        "AOCM.ReferenceConnection.along_eq_local",
+        "AOCM.ReferenceConnection.along_continuous",
+        "AOCM.ConfigurationHistory.velocityField",
+        "AOCM.ReferenceConnection.acceleration"
+      ],
+      "note": "The actual velocity of a C² history is a C¹ tangent field along that history. Its covariant derivative is constructed from the supplied connection, with local-frame independence and continuity proved. No ambient extension of the field, nonzero velocity, metric, or injective-history assumption is used."
+    },
+    {
+      "title": "Coordinate acceleration relative to a connection",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConfigurationChart.history_acceleration_components",
+        "AOCM.ConfigurationChart.history_velocity_expansion",
+        "AOCM.ConfigurationChart.history_acceleration_expansion",
+        "AOCM.ConfigurationChart.connectionCoefficient_smooth",
+        "AOCM.IntervalCoordinates.velocity_component_derivative"
+      ],
+      "note": "The local connection coefficients give the covariant acceleration components of the supplied C² history."
+    },
+    {
+      "title": "Continuity of covariant acceleration",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ReferenceConnection.acceleration_continuous"
+      ],
+      "note": "The covariant acceleration of a C2 configuration history is continuous as a tangent-bundle-valued map."
+    },
+    {
+      "title": "Generalized force law",
+      "status": "definition",
+      "declarations": [
+        "AOCM.GeneralizedForceLaw",
+        "AOCM.GeneralizedForceLaw.zero",
+        "AOCM.MassMetric.forceOfVector"
+      ],
+      "note": "A C¹ covector family over the configuration projection, using the actual cotangent Hom bundle. Zero laws exist on every admitted domain; metric lowering of a C¹ tangent-vector family gives a force law."
+    },
+    {
+      "title": "Force history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ForceHistory",
+        "AOCM.GeneralizedForceLaw.alongHistory",
+        "AOCM.GeneralizedForceLaw.alongHistory_contMDiff"
+      ],
+      "note": "A continuous covector field along the specified configuration history. Evaluating a C¹ force law along an admissible C² history yields such a family, with C¹ regularity proved."
+    },
+    {
+      "title": "Newtonian principle: Newton's second law (covariant form)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.NewtonianPrinciple"
+      ],
+      "note": "The Newtonian principle is a condition on an admissible configuration history for specified metric, connection and force data."
+    },
+    {
+      "title": "Newtonian model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.NewtonianModel",
+        "AOCM.NewtonianModel.IsMotion"
+      ],
+      "note": "The tuple supplies the mechanical data. Its fixed physical-law predicate is represented by IsMotion, independently of an associated evolution model; no extra law or solution family is freely supplied."
+    },
+    {
+      "title": "Newtonian motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.NewtonianModel.IsMotion",
+        "AOCM.NewtonianModel.Motion"
+      ],
+      "note": "The native motion family consists exactly of candidate histories satisfying the mechanicalModel's physical-law predicate. Lean represents this family by the corresponding subtype Motion."
+    },
+    {
+      "title": "Covariant acceleration of a second-order field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ReferenceConnection.lawAcceleration",
+        "AOCM.MaximalMotion.initialTime",
+        "AOCM.MaximalMotion.state_initialTime",
+        "AOCM.ReferenceConnection.lawAcceleration_eq_local"
+      ],
+      "note": "Uses the proved maximal motion through the state, evaluated at its recorded time. Transport to the recorded configuration fiber uses a proved state equality. Agreement with the local coordinate expression is proved; it is not supplied as defining data."
+    },
+    {
+      "title": "Force associated with a second-order field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MassMetric.associatedForce",
+        "AOCM.MassMetric.associatedForce_apply",
+        "AOCM.MassMetric.associatedForce_on_motion"
+      ],
+      "note": "The supplied mass metric lowers the covariant acceleration of the second-order field to a covector at the same configuration. Force-law regularity follows from proved acceleration regularity and smoothness of the metric; the force–dynamics correspondence proves bijectivity."
+    },
+    {
+      "title": "Force--dynamics correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.associatedForce_bijective",
+        "AOCM.MassMetric.associatedForce_injective",
+        "AOCM.MassMetric.associatedForce_lawOfForce",
+        "AOCM.MassMetric.lawOfForce_associatedForce"
+      ],
+      "note": "The original associated-force map is bijective for fixed Q, D, mass metric and reference connection. Smooth index raising gives a C¹ acceleration family; local second-order fields are constructed and their overlap agreement and global C¹ regularity are proved through an intrinsic connection operator. Both inverse identities hold. No extra chart-compatibility or metric-compatibility assumption is added."
+    },
+    {
+      "title": "Newtonian evolution field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MassMetric.lawOfForce",
+        "AOCM.MassMetric.lawOfForce_acceleration",
+        "AOCM.MassMetric.lawOfForce_coordinate_equation",
+        "AOCM.MassMetric.existsUnique_lawOfForce"
+      ],
+      "note": "The prescribed C¹ force yields a constructed second-order law with acceleration g-sharp F. Existence and uniqueness for the defining force identity are proved. Its coordinate acceleration is df(g-sharp F) minus the quadratic connection term, on the exact open chart image; no extension outside that image is assumed."
+    },
+    {
+      "title": "Newton's equation (covariant form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.NewtonianModel.isMotion_iff_Newton",
+        "AOCM.MassMetric.isMotion_iff_Newton",
+        "AOCM.ReferenceConnection.connector_stateTangent"
+      ],
+      "note": "For every admissible C² history, the original state-motion equation is equivalent to g-flat of its actual covariant acceleration equaling the prescribed force along its state history. The reverse direction uses the actual state derivative and proved kinematic identities; it does not assume motion, completeness, a global chart, nonzero velocity or injectivity."
+    },
+    {
+      "title": "Newtonian realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.NewtonianModel.toEvolutionModel_motion_iff",
+        "AOCM.NewtonianModel.realizes",
+        "AOCM.NewtonianModel.realizesModel",
+        "AOCM.NewtonianModel.realization_unique",
+        "AOCM.NewtonianModel.existsUnique_realization"
+      ],
+      "note": "The supplied mechanical data determine an evolution model realizing the native principle through the prescribed lift, uniquely on the fixed state space and admitted domain."
+    },
+    {
+      "title": "Associated evolution model (Newtonian)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.NewtonianModel.toEvolutionModel",
+        "AOCM.NewtonianModel.toEvolutionModel_isSecondOrder",
+        "AOCM.NewtonianModel.toEvolutionModel_field"
+      ],
+      "note": "The mechanicalModel constructs the common evolution model directly and proves its second-order property."
+    },
+    {
+      "title": "Newtonian--evolution motion correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.NewtonianModel.motionEquiv_bijective",
+        "AOCM.NewtonianModel.motionEquiv_curve"
+      ],
+      "note": "The prescribed history lift gives a bijection from native motions to evolution motions on each interval; the corresponding projection is its inverse."
+    },
+    {
+      "title": "Maximality under Newtonian realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.NewtonianModel.motionEquiv_restrict",
+        "AOCM.NewtonianModel.motionEquiv_extends_iff",
+        "AOCM.NewtonianModel.motionEquiv_isMaximal_iff"
+      ],
+      "note": "Lift and projection commute with restriction and preserve and reflect extensions, giving the stated maximality criterion on the same admitted domain."
+    },
+    {
+      "title": "Reconstructed force history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MassMetric.reconstructedForce",
+        "AOCM.MassMetric.reconstructedForce_apply",
+        "AOCM.MassMetric.reconstructedForce_eq_prescribed_iff"
+      ],
+      "note": "Constructed for every C² history by lowering its actual covariant acceleration. Cotangent-bundle continuity is proved; agreement with a prescribed force along an admissible history is equivalent to motion."
+    },
+    {
+      "title": "One history does not determine the law",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ReferenceExamples.one_history"
+      ],
+      "note": "The original two laws are proved distinct by their accelerations at an explicit admitted state. The stationary zero history is a motion of both laws on every original time interval, using the actual Cartesian motion criterion."
+    },
+    {
+      "title": "Dynamical equivalence (fixed state space and clock)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MotionSpecification.DynamicallyEquivalent"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Dynamical equivalence: common evolution",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MotionSpecification.Realizes.dynamicallyEquivalent_iff_field_eq"
+      ],
+      "note": "For realizations on the same state manifold, domain, and clock, equality of lifted motion families is equivalent to equality of fields."
+    },
+    {
+      "title": "Dynamical equivalence: native-motion correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MotionSpecification.Realizes.motionEquivTo_lift",
+        "AOCM.MotionSpecification.Realizes.motionEquivTo_unique"
+      ],
+      "note": "After identifying equal realizing fields, the native-motion bijection preserves the supplied lifts and is uniquely characterized by that property."
+    },
+    {
+      "title": "Change of reference connection",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.compensatedForce_apply",
+        "AOCM.MassMetric.change_reference"
+      ],
+      "note": "Proved without admissions. The actual acceleration changes by S(v,v), where S is the connection difference. The compensating force is constructed as a C¹ law, its displayed formula is proved, and the force–dynamics bijection gives equality of the entire laws."
+    },
+    {
+      "title": "Common mass--force scaling",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.common_scaling"
+      ],
+      "note": "The positive rescaled mass metric and rescaled C¹ force are constructed. Bijectivity proves equality of their force-determined laws, with no deferred proof dependency."
+    },
+    {
+      "title": "Geodesic motion (affinely parametrized)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ReferenceConnection.IsFreeHistory"
+      ],
+      "note": "The actual covariant acceleration vanishes at every time of the supplied C² history. The existing physical time parameter is retained."
+    },
+    {
+      "title": "Unforced motions",
+      "status": "proved",
+      "declarations": [
+        "AOCM.NewtonianModel.unforced_iff"
+      ],
+      "note": "For a motion of the supplied Newtonian mechanicalModel, zero force along the state history is equivalent to zero actual covariant acceleration. Proved from the checked Newton equation and injectivity of index lowering."
+    },
+    {
+      "title": "Newton's first law (Cartesian form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Cartesian.newton_first_law"
+      ],
+      "note": "Proved without admissions in every finite dimension, with dimension three as the paper specialization. The actual smooth torsion-free Cartesian connection is constructed from ordinary differentiation; its covariant history acceleration equals the actual second derivative."
+    },
+    {
+      "title": "Cartesian change of description",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Cartesian.Change",
+        "AOCM.Cartesian.Change.apply"
+      ],
+      "note": "C² time-dependent orthogonal maps and C² translations act on actual C² histories, keeping the original clock."
+    },
+    {
+      "title": "Inertial Cartesian change",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Cartesian.Change.IsInertial"
+      ],
+      "note": "Preservation of every freely moving history on the original interval, using the now checked standard flat connection."
+    },
+    {
+      "title": "Galilean transformations (fixed clock)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Cartesian.Change.inertial_iff_galilean"
+      ],
+      "note": "Both directions proved without admissions on the original open interval. Constant free histories make the translation and rotated vectors affine; orthogonality forces the rotation to be constant. Conversely, constant orthogonal maps and affine translations preserve every affine history. No interaction symmetry or time transformation is assumed."
+    },
+    {
+      "title": "Fictitious force (uniformly accelerating frame)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ReferenceExamples.accelerating_frame",
+        "AOCM.IntervalCoordinates.acceleration_sub"
+      ],
+      "note": "The original translated C² history is constructed on the same time interval. Its actual acceleration is −a, and the original mass-weighted covector identity holds against every test vector. Positive mass and nonzero a show that the translated history is not free in the original reference connection."
+    },
+    {
+      "title": "Velocity-independent force law",
+      "status": "definition",
+      "declarations": [
+        "AOCM.GeneralizedForceLaw.IsVelocityIndependent"
+      ],
+      "note": "Quantifies over every pair of admitted velocities at the same time and configuration; the two force values lie in exactly the same cotangent fiber."
+    },
+    {
+      "title": "Identification with velocity-independent forces",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.velocityIndependent_identification"
+      ],
+      "note": "Both directions are proved without admissions, with Q, D and the mass metric fixed. Openness supplies velocity variations near each admitted state; velocity independence, finite differences and symmetry force the connection difference to vanish on pi_D(D). The force identity then gives F = F′. Connection agreement is expressed by the actual difference tensor, without asserting equality of arbitrary values on nondifferentiable fields."
+    },
+    {
+      "title": "Rest histories do not identify the connection",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ReferenceExamples.rest_histories",
+        "AOCM.Cartesian.exists_constant_coefficient_connection"
+      ],
+      "note": "An actual smooth torsion-free constant-coefficient connection is constructed, with the original formula on all vector fields and the stated history equation. Every constant history is free for both connections, but evaluation of their actual difference tensor on a constant basis field proves that they do not agree. No connection existence or acceleration formula is assumed."
+    },
+    {
+      "title": "First integral",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField.IsFirstIntegral",
+        "AOCM.EvolutionField.observableRate",
+        "AOCM.EvolutionModel.IsFirstIntegral",
+        "AOCM.EvolutionModel.observableRate"
+      ],
+      "note": "The observable is C¹ on the admitted domain; its directional derivative is evaluated on the raw field. Ambient field continuity is unnecessary for this pointwise definition."
+    },
+    {
+      "title": "Characterization of first integrals",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.firstIntegral_iff_constant_on_motions",
+        "AOCM.EvolutionModel.observableRate_on_motion",
+        "AOCM.TimeInterval.scalarDeriv_zero_iff_constant",
+        "AOCM.EvolutionModel.firstIntegral_constant_on_motion"
+      ],
+      "note": "The chain rule proves forward conservation along any classical motion. The converse uses the local existence bundled in every model; no ambient field continuity or second-order hypothesis is needed."
+    },
+    {
+      "title": "Dissipation: energy-return obstruction",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.dissipation_zero_on_Icc_of_energy_eq"
+      ],
+      "note": "A C¹ observable with continuous nonnegative loss has zero loss throughout a positive-length segment when its endpoint values agree. The trajectory calculation needs no ambient field continuity, configuration, metric, force or energy lower bound. The common model supplies determinism independently."
+    },
+    {
+      "title": "Metric compatibility",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ReferenceConnection.IsMetricCompatible"
+      ],
+      "note": "The actual differential of the metric pairing equals the sum of the two covariant-derivative pairings, for locally differentiable tangent sections at each point. This states vanishing covariant derivative of the metric, independently of any equation of motion or energy theorem."
+    },
+    {
+      "title": "Kinetic energy",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MassMetric.kineticEnergy",
+        "AOCM.MassMetric.kineticEnergy_smooth",
+        "AOCM.MassMetric.kineticEnergy_nonnegative",
+        "AOCM.MassMetric.kineticEnergy_eq_zero_iff"
+      ],
+      "note": "The function one half of the mass metric evaluated twice on the recorded velocity. Smoothness, nonnegativity and the exact zero-velocity criterion are proved. No conservation claim is made."
+    },
+    {
+      "title": "Power",
+      "status": "definition",
+      "declarations": [
+        "AOCM.GeneralizedForceLaw.power",
+        "AOCM.GeneralizedForceLaw.power_contMDiff",
+        "AOCM.GeneralizedForceLaw.power_alongHistory"
+      ],
+      "note": "Force-covector evaluation on the recorded velocity. Regularity and evaluation along a history are checked; the work–energy theorem is mapped separately."
+    },
+    {
+      "title": "Work--energy theorem (differential form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.work_energy",
+        "AOCM.MassMetric.work_energy_on_motion"
+      ],
+      "note": "Both the state identity and the along-motion identity are proved without admissions. A local-frame product rule extends metric compatibility to state-dependent vector families, yielding the kinetic-energy derivative identity; force substitution and the motion chain rule give the stated formulas."
+    },
+    {
+      "title": "Potential decomposition",
+      "status": "definition",
+      "declarations": [
+        "AOCM.PotentialDomain",
+        "AOCM.PotentialDomain.Covers",
+        "AOCM.PotentialOn",
+        "AOCM.PotentialDecompositionOn",
+        "AOCM.DomainPotential.timeDerivative",
+        "AOCM.DomainPotential.configurationDifferential",
+        "AOCM.DomainPotential.rate_onStates"
+      ],
+      "note": "A C² scalar potential on a nonempty open time–configuration domain B covering D, a residual C¹ force, and their exact force identity. The local differential and chain rule are proved at admitted points; smooth extension across excluded points is not assumed. Global potentials embed by restriction."
+    },
+    {
+      "title": "Mechanical energy",
+      "status": "definition",
+      "declarations": [
+        "AOCM.PotentialDecompositionOn.mechanicalEnergy",
+        "AOCM.PotentialDecompositionOn.mechanicalEnergy_contMDiff"
+      ],
+      "note": "Kinetic energy plus the chosen potential on B evaluated at admitted states, with C¹ regularity proved from the coverage condition."
+    },
+    {
+      "title": "Mechanical-energy balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.PotentialDecompositionOn.mechanicalEnergy_balance"
+      ],
+      "note": "The actual energy rate equals the potential time derivative plus residual-force power. The proof combines metric-compatible kinetic balance with the chain rule on the open base domain B."
+    },
+    {
+      "title": "Conservation of mechanical energy",
+      "status": "proved",
+      "declarations": [
+        "AOCM.PotentialDecompositionOn.mechanicalEnergy_conserved"
+      ],
+      "note": "Metric compatibility, zero explicit potential time derivative at admitted states, and zero residual force imply the actual first-integral predicate. No potential extension across excluded configurations is required."
+    },
+    {
+      "title": "Strict dissipation: energy-return obstruction",
+      "status": "proved",
+      "declarations": [
+        "AOCM.SecondOrderField.configuration_constant_on_Icc_of_energy_eq"
+      ],
+      "note": "Equal endpoint energies imply constant configuration on the closed time segment, with continuous nonnegative loss that vanishes only at zero velocity."
+    },
+    {
+      "title": "No nonconstant periodic motion under strict dissipation",
+      "status": "proved",
+      "declarations": [
+        "AOCM.SecondOrderField.configuration_constant_of_periodic_state_of_factorization"
+      ],
+      "note": "The energy factors through the actual tangent state; a positive-period kinematic history on all real times is constant. No autonomous-law or completeness premise is introduced."
+    },
+    {
+      "title": "Newtonian particle model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Model",
+        "AOCM.Particles.Model.toNewtonianModel",
+        "AOCM.Particles.Model.toEvolutionModel",
+        "AOCM.Particles.Model.Motion"
+      ],
+      "note": "Finite positive constant masses and C¹ component forces on a nonempty open domain construct a Newtonian mechanicalModel and its associated evolution model. Its motion correspondence is inherited from Newtonian mechanics. Its physical law defines the family of permitted histories; no independent solution family is stored."
+    },
+    {
+      "title": "Newton's second law (constant-mass form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.newton_second_law",
+        "AOCM.Particles.Model.realizesModel"
+      ],
+      "note": "Both directions proved without admissions: the original manifold motion predicate is equivalent to the component constant-mass Newton equations. The proof identifies flat acceleration with the second derivative and tests the assembled force covector on individual particle components."
+    },
+    {
+      "title": "Force decomposition: external and pair contributions",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Interaction"
+      ],
+      "note": "C¹ external and pair laws with the exact net-force identity; diagonal pair forces are canonically zero."
+    },
+    {
+      "title": "Newton's third law (reciprocal form)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Interaction.Reciprocal"
+      ],
+      "note": "Pairwise equal and opposite force values."
+    },
+    {
+      "title": "Central pair forces",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Interaction.Central"
+      ],
+      "note": "Vanishing of the actual exterior product of separation and pair force."
+    },
+    {
+      "title": "Total linear momentum",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Model.linearMomentum"
+      ],
+      "note": "The mass-weighted sum of recorded particle velocities."
+    },
+    {
+      "title": "Linear-momentum balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.linearMomentum_balance"
+      ],
+      "note": "Proved without admissions: differentiate the constant mass-weighted velocity map, apply the component Newton equations, and cancel reciprocal internal forces. No centrality or conservative-force assumption is required."
+    },
+    {
+      "title": "Conservation of total linear momentum",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.linearMomentum_conserved"
+      ],
+      "note": "Proved without admission dependencies from linear-momentum balance, zero external resultant, momentum regularity and the checked zero-derivative criterion on the original open interval."
+    },
+    {
+      "title": "Center of mass",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Model.centerOfMass",
+        "AOCM.Particles.Model.totalMass_positive"
+      ],
+      "note": "Mass-weighted configuration average; positivity of total mass is proved."
+    },
+    {
+      "title": "Center-of-mass theorem",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.centerOfMass_balance"
+      ],
+      "note": "Proved without admissions: the constant center-of-mass map commutes with the two history derivatives. Positivity of total mass and linear-momentum balance give M times the actual center acceleration equal to the external resultant."
+    },
+    {
+      "title": "Total angular momentum",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Model.angularMomentum"
+      ],
+      "note": "The mass-weighted exterior products q_i ∧ v_i in the actual exterior square, for arbitrary dimension."
+    },
+    {
+      "title": "Angular-momentum balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.angularMomentum_balance"
+      ],
+      "note": "Proved without admissions in every finite spatial dimension using the actual exterior square. The continuous bilinear product rule and component Newton equations give total torque; reciprocal central pair forces cancel the internal contribution."
+    },
+    {
+      "title": "Conservation of total angular momentum",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.angularMomentum_conserved"
+      ],
+      "note": "Proved without admission dependencies from angular-momentum balance, checked C¹ regularity and the zero-derivative criterion on the original interval. Reciprocity, centrality and zero external torque about the same fixed origin are retained."
+    },
+    {
+      "title": "Angular momentum about a reference-point history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.angularMomentumAbout"
+      ],
+      "note": "Defined for every C² particle history and every C¹ reference-point history, without assuming motion or forcing."
+    },
+    {
+      "title": "Angular-momentum balance (moving reference point)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.angularMomentumAbout_balance"
+      ],
+      "note": "Proved without admissions for an arbitrary C¹ reference-point history, retaining absolute Cartesian particle momenta. Differentiate L_R = L - R wedge P to obtain external torque about R minus R-dot wedge P; no extra reference acceleration or regularity hypothesis is added."
+    },
+    {
+      "title": "Angular-momentum balance about the center of mass",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.angularMomentumAbout_center_balance"
+      ],
+      "note": "Proved without admissions. The center-map derivative is P/M, so its exterior product with P is zero. This cancels the transport term without requiring the center of mass to move at constant velocity."
+    },
+    {
+      "title": "Angular momentum (moving reference point): zero torque without conservation",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Examples.moving_origin"
+      ],
+      "note": "A force-free straight-line particle and a transverse moving reference point have angular momentum mt(e₁∧e₂), with nonzero derivative m(e₁∧e₂). The actual exterior product and intrinsic history derivatives are used."
+    },
+    {
+      "title": "Center-of-mass velocity",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Model.centerVelocity"
+      ],
+      "note": "Mass-weighted recorded velocity."
+    },
+    {
+      "title": "Center-of-mass kinetic energy",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Model.centerKineticEnergy"
+      ],
+      "note": "Kinetic energy of total mass moving at the center velocity."
+    },
+    {
+      "title": "Relative kinetic energy",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Model.relativeKineticEnergy"
+      ],
+      "note": "Sum of kinetic energies relative to the center velocity."
+    },
+    {
+      "title": "König's theorem",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.konig"
+      ],
+      "note": "Proved for the actual particle mass metric. The mass-weighted center identity and expansion of squared norms give the decomposition, without any force or motion hypothesis."
+    },
+    {
+      "title": "Center-of-mass kinetic-energy balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.centerKineticEnergy_balance"
+      ],
+      "note": "Proved by the bilinear product rule and linear-momentum balance. Positive constant total mass cancels; reciprocity leaves external resultant power at the center velocity."
+    },
+    {
+      "title": "Relative kinetic-energy balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.relativeKineticEnergy_balance"
+      ],
+      "note": "Proved by subtracting center kinetic power from the checked total work–energy identity. Ordered reciprocal pair contributions combine into the unordered-pair relative power sum; internal work is retained, without centrality or conservativity assumptions."
+    },
+    {
+      "title": "Internal damping: momentum conservation with kinetic-energy loss",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Examples.internal_damping"
+      ],
+      "note": "The reciprocal internal damping example has conserved linear momentum and relative kinetic-energy rate −b(v₁−v₂)²."
+    },
+    {
+      "title": "No internal propulsion: uniform center-of-mass motion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Model.centerOfMass_affine"
+      ],
+      "note": "Fixed positive particle masses, reciprocal internal forces and zero external resultant on the evolution domain. The conclusion concerns the whole-system center of mass on the admitted interval."
+    },
+    {
+      "title": "Balance operator of a particle history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.balanceOperator"
+      ],
+      "note": "The actual acceleration and torque-balance linear map into continuous functions. Continuity is proved from the C² history, continuous coordinate projections and the continuous exterior product."
+    },
+    {
+      "title": "Mass-ratio identification: balance-kernel criterion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.positive_balance_kernel_iff",
+        "AOCM.Particles.balance_kernel_rank_iff"
+      ],
+      "note": "Both equivalences are proved. Strictly positive masses allow small perturbations in any kernel direction; a single positive ray therefore forces a one-dimensional kernel. The converse and rank–nullity equivalence are checked with the original hypotheses."
+    },
+    {
+      "title": "A two-particle history determines a mass ratio",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Examples.two_particle_mass_ratio"
+      ],
+      "note": "The positive kernel is exactly (c, 2c), c > 0. Explicit quadratic histories, constant reciprocal central pair forces and the component Newton equations realize every allowed common scale without admission dependencies."
+    },
+    {
+      "title": "An unaccelerated particle leaves a mass ratio free",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Examples.third_mass_free"
+      ],
+      "note": "The positive kernel is exactly (c, c, b), c > 0 and b > 0. The constructed realization has no force involving the stationary third particle and is checked for every allowed parameter pair."
+    },
+    {
+      "title": "Hooke's law: two-particle spring model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.Spring.domain",
+        "AOCM.Particles.Spring.mechanicalModel",
+        "AOCM.Particles.Spring.ordered_open",
+        "AOCM.Particles.Spring.forceValue_regular"
+      ],
+      "note": "Constructs the ordered two-particle Newtonian spring model from the specified positive parameters. The paired proof verifies the nonempty open domain and smooth force laws. Potential and energy identification are proved in the following energy proposition. The redundant pair-decomposition assertion has no subsequent use; its checked Lean theorem is retained."
+    },
+    {
+      "title": "Mechanical-energy conservation (two-particle spring)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Spring.potential_identity",
+        "AOCM.Particles.Spring.energy_conserved"
+      ],
+      "note": "The force--potential identity identifies the displayed function as the spring model's mechanical energy; time independence and metric compatibility imply conservation along every motion."
+    },
+    {
+      "title": "Spring-parameter identification (particle histories)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Spring.full_history_identification"
+      ],
+      "note": "The spring motion equations and the parameter algebra are checked without admission dependencies. The full-interval acceleration condition is retained; this is not merely a one-time fit."
+    },
+    {
+      "title": "An unextended spring gives no mass information",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Spring.unextended_history"
+      ],
+      "note": "One explicit affine unextended history remains in the ordered domain and satisfies the checked spring equations for every positive mass/stiffness triple."
+    },
+    {
+      "title": "Mass identification (separation history)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Spring.separation_identification"
+      ],
+      "note": "Both directions of the reduced-mass criterion are checked. One nonzero extension identifies the parameter combination; a fixed-center C² reconstruction realizes every compatible mass pair throughout the original positive separation history."
+    },
+    {
+      "title": "Equilibrium operator (central pair forces)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.equilibriumLinear",
+        "AOCM.Particles.equilibriumOperator"
+      ],
+      "note": "Actual central-force equilibrium operator for a finite allowed-edge graph, with the standard Euclidean adjoint."
+    },
+    {
+      "title": "Pair-force solvability (pointwise)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.pointwise_pair_existence",
+        "AOCM.Particles.pointwise_pair_range"
+      ],
+      "note": "Existence of pair coefficients is equivalent to membership in the equilibrium image and to orthogonality to the adjoint kernel."
+    },
+    {
+      "title": "Pair-force solution family (pointwise)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.pointwise_pair_fiber"
+      ],
+      "note": "Every nonempty coefficient solution set is a translate of the equilibrium-operator kernel."
+    },
+    {
+      "title": "Pair-force uniqueness (pointwise)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.pointwise_pair_unique"
+      ],
+      "note": "For a compatible resultant, uniqueness of its coefficient family is equivalent to a trivial equilibrium-operator kernel."
+    },
+    {
+      "title": "Balanced resultants without a central pair realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Examples.balanced_not_realizable"
+      ],
+      "note": "The three collinear positions and vertical resultants are checked explicitly: total resultant and exterior torque vanish, while a vertical coordinate functional annihilates every equilibrium image and takes value one on the prescribed resultant. Thus no central pair coefficients realize it."
+    },
+    {
+      "title": "Central pair-force realization",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Particles.PairProblem",
+        "AOCM.Particles.PairProblem.IsRealization"
+      ],
+      "note": "C¹ coefficient laws solving the pointwise equilibrium equation; prescribed external laws and separated allowed endpoints retained."
+    },
+    {
+      "title": "Central pair-force correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.PairProblem.coefficient_correspondence"
+      ],
+      "note": "The original bijection is proved with an explicit C¹ forward construction and inverse coefficient recovery. Exterior-product centrality implies parallelism in every finite spatial dimension; separated endpoints make the scalar coefficient unique and C¹. Reciprocity, zero disallowed forces and the exact net-force sums are checked without an injectivity assumption on the equilibrium operator."
+    },
+    {
+      "title": "Pair-force identification (regular laws)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.PairProblem.regular_pair_identification",
+        "AOCM.Particles.PairProblem.regular_pair_formula"
+      ],
+      "note": "The original global equivalence and inverse-Gram formula are proved. The equilibrium operator is smooth, the prescribed internal resultant is C¹, and pointwise injectivity makes the Gram inverse C¹. Pointwise image membership yields one unique C¹ coefficient realization on the whole admitted domain. The separate central pair-force correspondence identifies coefficient families with interaction decompositions."
+    },
+    {
+      "title": "Identical dynamics with different pair forces",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Particles.Examples.invisible_pair_forces"
+      ],
+      "note": "The ordered open domain supports two distinct C¹ reciprocal central pair decompositions of the same Newtonian mechanicalModel with zero net force. The nonzero cycle cancels at each particle; its separation coefficients and distinctness are checked."
+    },
+    {
+      "title": "Lagrangian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Canonical momentum",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.momentum"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Velocity Hessian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.velocityHessian",
+        "AOCM.Lagrangian.velocityHessian_symmetric"
+      ],
+      "note": "The actual second fiber derivative is symmetric by local smoothness and equality of mixed derivatives. The auxiliary extension is used only near admitted states; no invertibility or positivity of the Hessian is assumed."
+    },
+    {
+      "title": "Regular Lagrangian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.IsRegular"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Singular Lagrangian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.IsSingular"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Action functional",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.action"
+      ],
+      "note": "Compact-interval C2 histories in the paper are represented in Lean by total maps that are C2 on a neighborhood of the interval. The action integral is evaluated only on that interval; values of the total extension outside it are not additional mechanical data."
+    },
+    {
+      "title": "Admissible fixed-endpoint variation",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.Variation"
+      ],
+      "note": "Variations have a C² extension to an open neighborhood of the full parameter rectangle and fixed endpoints."
+    },
+    {
+      "title": "Stationary-action history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.IsStationary"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Lagrangian principle: Hamilton's principle (fixed endpoints)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.LagrangianPrinciple"
+      ],
+      "note": "The Lagrangian principle reuses fixed-endpoint stationarity; regularity is not assumed."
+    },
+    {
+      "title": "Lagrangian model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.LagrangianModel",
+        "AOCM.LagrangianModel.IsMotion"
+      ],
+      "note": "The tuple supplies the mechanical data. Its fixed physical-law predicate is represented by IsMotion, independently of an associated evolution model; no extra law or solution family is freely supplied."
+    },
+    {
+      "title": "Lagrangian motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.LagrangianModel.IsMotion",
+        "AOCM.LagrangianModel.Motion"
+      ],
+      "note": "The native motion family consists exactly of candidate histories satisfying the mechanicalModel's physical-law predicate. Lean represents this family by the corresponding subtype Motion."
+    },
+    {
+      "title": "Hamilton's principle: Euler--Lagrange criterion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.stationary_iff_eulerLagrange",
+        "AOCM.Lagrangian.Variation.stateMap_contMDiffOn",
+        "AOCM.Lagrangian.Variation.integrand_contDiffAt",
+        "AOCM.Lagrangian.Variation.action_hasDerivAt",
+        "AOCM.Lagrangian.Variation.action_deriv_inChart",
+        "AOCM.Lagrangian.Variation.parameterVector_endpoint",
+        "AOCM.Lagrangian.isStationary_iff_integral_firstVariation",
+        "AOCM.Lagrangian.stationary_of_eulerLagrange",
+        "AOCM.Lagrangian.Variation.initial_stateMap",
+        "AOCM.Lagrangian.Variation.initial_momentum_rate",
+        "AOCM.Lagrangian.Variation.firstVariation_eq_pairing_rate",
+        "AOCM.Lagrangian.Variation.action_deriv_eq_zero_of_eulerLagrange",
+        "AOCM.Lagrangian.Variation.exists_coordinatePerturbation",
+        "AOCM.Lagrangian.Variation.exists_prescribed_coordinate_variation",
+        "AOCM.Lagrangian.integral_coordinate_variation_eq_zero",
+        "AOCM.Lagrangian.eulerLagrange_of_stationary",
+        "AOCM.Lagrangian.integral_component_variation_eq_zero",
+        "AOCM.Lagrangian.partialV_scalarDeriv_eq_deriv_history",
+        "AOCM.eq_zero_of_integral_polynomial_tests",
+        "AOCM.deriv_eq_of_integral_variations"
+      ],
+      "note": "Both directions of the original stationary-action/Euler–Lagrange criterion are checked. Sufficiency follows by differentiating the intrinsic momentum–variation pairing and using the fixed endpoints. For necessity, the actual admitted local C² coordinate tests yield the component first-variation identity. Local C¹ momentum permits integration by parts; positive endpoint-zero quadratic tests force each continuous residual to vanish. The ordinary derivative is identified with the original intrinsic time derivative. The public theorem name, statement and hypotheses are unchanged; its proof now resides in EulerLagrange after its dependencies. No regular Hessian, global chart, completeness or stronger variation regularity is assumed."
+    },
+    {
+      "title": "Regular Lagrangian evolution field",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.dynamics_stationary",
+        "AOCM.Lagrangian.dynamics_coordinate",
+        "AOCM.Lagrangian.regularAcceleration_contDiffAt",
+        "AOCM.Lagrangian.coordinateEulerLagrange_iff_regularAcceleration",
+        "AOCM.Lagrangian.eulerLagrangeResidual_transition",
+        "AOCM.Lagrangian.regularFieldInChart_eq",
+        "AOCM.Lagrangian.regularField_contMDiff",
+        "AOCM.Lagrangian.regularLaw_motion_iff_stationary",
+        "AOCM.Lagrangian.dynamics_eq_regularLaw",
+        "AOCM.Lagrangian.existsUnique_coordinate_dynamics",
+        "AOCM.Lagrangian.eq_dynamics_of_coordinate"
+      ],
+      "note": "A unique smooth second-order field satisfies the pointwise Euler–Lagrange coordinate equations. Invertibility of the velocity Hessian determines its acceleration; coordinate covariance supplies a global field. Stationary-history correspondence is stated separately."
+    },
+    {
+      "title": "Lagrangian realization (regular)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.LagrangianModel.toEvolutionModel_motion_iff",
+        "AOCM.LagrangianModel.realizes",
+        "AOCM.LagrangianModel.realizesModel",
+        "AOCM.LagrangianModel.realization_unique",
+        "AOCM.LagrangianModel.existsUnique_realization"
+      ],
+      "note": "The supplied mechanical data determine an evolution model realizing the native principle through the prescribed lift, uniquely on the fixed state space and admitted domain."
+    },
+    {
+      "title": "Associated evolution model (regular Lagrangian)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.LagrangianModel.toEvolutionModel",
+        "AOCM.LagrangianModel.toEvolutionModel_isSecondOrder",
+        "AOCM.LagrangianModel.toEvolutionModel_field"
+      ],
+      "note": "The mechanicalModel constructs the common evolution model directly and proves its second-order property."
+    },
+    {
+      "title": "Lagrangian--evolution motion correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.LagrangianModel.motionEquiv_bijective",
+        "AOCM.LagrangianModel.motionEquiv_curve"
+      ],
+      "note": "The prescribed native-to-evolution motion bijection and its inverse."
+    },
+    {
+      "title": "Maximality under Lagrangian realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.LagrangianModel.motionEquiv_isMaximal_iff",
+        "AOCM.LagrangianModel.motionEquiv_extends_iff",
+        "AOCM.LagrangianModel.motionEquiv_restrict"
+      ],
+      "note": "Preservation and reflection of maximality within the prescribed domains."
+    },
+    {
+      "title": "Singular Lagrangian: obstruction to full-domain realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.VariationalExamples.singular_unique_history",
+        "AOCM.VariationalExamples.singularLagrangian_hessian",
+        "AOCM.VariationalExamples.singularLagrangian_stationary",
+        "AOCM.Lagrangian.stationary_iff_eulerLagrange_chart",
+        "AOCM.VariationalExamples.singularModel_not_realizes"
+      ],
+      "note": "The singular stationary-action law excludes some states of its original full tangent domain. Exact realization would require a local native motion through every admitted state, so no deterministic model on that domain can realize it. Reduced-domain descriptions are not excluded."
+    },
+    {
+      "title": "Natural Lagrangian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.MassMetric.naturalLagrangianOn",
+        "AOCM.MassMetric.naturalLagrangianOn_restrict_full"
+      ],
+      "note": "The smooth function K−U on D, for U smooth on an open base domain covering D. Restricting a globally defined potential to the full base domain recovers the earlier construction exactly."
+    },
+    {
+      "title": "Regularity of a natural Lagrangian",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.naturalOn_velocityHessian",
+        "AOCM.MassMetric.naturalOn_regular"
+      ],
+      "note": "Natural Lagrangian regularity."
+    },
+    {
+      "title": "Newtonian--Lagrangian correspondence (natural systems)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.naturalOn_stationary_iff_Newton",
+        "AOCM.MassMetric.naturalOn_motion_iff"
+      ],
+      "note": "The natural Lagrangian and conservative Newtonian model have the same native motions on the stated admitted domain."
+    },
+    {
+      "title": "Natural systems: equality of evolution models",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.naturalOn_evolutionModel_eq"
+      ],
+      "note": "Equality of the associated Newtonian and Lagrangian evolution models."
+    },
+    {
+      "title": "Cyclic coordinate",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.IsCyclic"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Cyclic coordinate: conserved canonical momentum",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.cyclic_momentum_constant",
+        "AOCM.Lagrangian.momentum_coordinateVector",
+        "AOCM.Lagrangian.cyclic_momentum_constantOn"
+      ],
+      "note": "Cyclicity and stationarity imply constant canonical momentum on every chart-contained subinterval J of the original motion interval I. The theorem uses the original history and its actual first variation; neither global chart containment nor regularity of the velocity Hessian is required."
+    },
+    {
+      "title": "Lagrangian energy",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.energy"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Lagrangian-energy balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.energy_balance",
+        "AOCM.Lagrangian.energy_inChart",
+        "AOCM.Lagrangian.timeDerivative_inChart",
+        "AOCM.Lagrangian.coordinateMomentum_history_rate",
+        "AOCM.ConfigurationChart.extendedStateHistory_deriv_components"
+      ],
+      "note": "The original Lagrangian energy-balance theorem is checked. The actual energy is p(v)-L in a local chart; the actual fixed-configuration, fixed-velocity time derivative equals the coordinate time partial. The original state-history tangent has components (1,v,a), and the Euler–Lagrange equations identify the momentum rate on every vector. The product and chain rules cancel the position/velocity terms, leaving minus the explicit time partial. A chart is chosen at each time, with no global-chart, regular-Hessian or autonomy assumption."
+    },
+    {
+      "title": "Natural Lagrangian energy: mechanical energy",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.naturalOn_energy"
+      ],
+      "note": "The actual momentum formula identifies Lagrangian energy with kinetic energy plus the potential value at an admitted point of B."
+    },
+    {
+      "title": "Caldirola--Kanai oscillator: energy distinctions",
+      "status": "proved",
+      "declarations": [
+        "AOCM.VariationalExamples.caldirola_kanai",
+        "AOCM.VariationalExamples.CaldirolaKanai.lagrangian_apply",
+        "AOCM.VariationalExamples.CaldirolaKanai.momentum",
+        "AOCM.VariationalExamples.CaldirolaKanai.hessian",
+        "AOCM.VariationalExamples.CaldirolaKanai.regular",
+        "AOCM.VariationalExamples.CaldirolaKanai.energy",
+        "AOCM.VariationalExamples.CaldirolaKanai.stationary",
+        "AOCM.VariationalExamples.CaldirolaKanai.mechanicalEnergy_decay"
+      ],
+      "note": "The complete original example is proved. The actual smooth exponential-weighted oscillator Lagrangian has the stated fiber momentum, invertible velocity Hessian and weighted energy. Its intrinsic stationary-action predicate is equivalent to the damped oscillator equation. Along every original stationary history, the ordinary mechanical-energy derivative is minus mass times damping times squared velocity. The original positive parameter hypotheses and every clause are retained."
+    },
+    {
+      "title": "Lagrangian boundary-term freedom",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.boundary_stationary"
+      ],
+      "note": "Proved without admissions for the original fixed-endpoint variations. C² slices have continuous admitted state lifts; the chain rule and fundamental theorem of calculus give the endpoint action shift. Fixed endpoints make this shift constant near parameter zero, so the actual first variations agree. No Euler–Lagrange equivalence is used."
+    },
+    {
+      "title": "Lagrangian boundary term: canonical momentum",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.boundary_momentum"
+      ],
+      "note": "Adding a total derivative shifts canonical momentum by the configuration differential of the boundary function."
+    },
+    {
+      "title": "Lagrangian boundary term: velocity Hessian",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.boundary_velocityHessian"
+      ],
+      "note": "Boundary terms leave the velocity Hessian unchanged."
+    },
+    {
+      "title": "Lagrangian boundary term: energy",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.boundary_energy"
+      ],
+      "note": "The Lagrangian energy shift under a boundary term."
+    },
+    {
+      "title": "Cotangent phase space",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold.PhaseSpace"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Cotangent projection",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold.phaseProjection"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Induced cotangent coordinates",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationChart.cotangentChart",
+        "AOCM.ConfigurationChart.cotangentChart_spec"
+      ],
+      "note": "The actual coordinate covector map and explicit inverse are smooth on the full chart source and target; both inverse identities are proved. The partial homeomorphism and its specification are admission-free."
+    },
+    {
+      "title": "Liouville one-form",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Canonical.liouville"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Canonical two-form",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Canonical.form",
+        "AOCM.Canonical.form_chart_independent"
+      ],
+      "note": "The original minus-d-Liouville construction is proved independent of the chosen configuration chart. The overlap pullback rule and symmetry of second derivatives prove the cancellation explicitly."
+    },
+    {
+      "title": "Canonical two-form (cotangent coordinates)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Canonical.coordinate_form",
+        "AOCM.Canonical.formInChart_apply"
+      ],
+      "note": "Coordinate formula for the canonical two-form; the one-form calculation is in the proof."
+    },
+    {
+      "title": "Canonical symplectic structure",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Canonical.closed",
+        "AOCM.Canonical.nondegenerate",
+        "AOCM.Canonical.alternating",
+        "AOCM.Canonical.form_smooth",
+        "AOCM.Canonical.form_regular"
+      ],
+      "note": "The canonical two-form is smooth, closed, and nondegenerate on the cotangent manifold."
+    },
+    {
+      "title": "Hamiltonian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Hamiltonian",
+        "AOCM.PhaseDomain"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Admissible phase history",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Hamiltonian.AdmissibleHistory"
+      ],
+      "note": "A C¹ phase history is bundled with admission into the given time–phase domain, independently of Hamilton’s equations."
+    },
+    {
+      "title": "Time--phase lift",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CotangentHamiltonianModel.liftHistory"
+      ],
+      "note": "The prescribed lift adds the physical time to an admitted phase history; phase projection is its inverse."
+    },
+    {
+      "title": "Hamiltonian principle: Hamilton's equations (symplectic form)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HamiltonianPrinciple"
+      ],
+      "note": "The principle is the native symplectic equation on an already-admitted phase history, before solving for its field."
+    },
+    {
+      "title": "Cotangent Hamiltonian model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CotangentHamiltonianModel",
+        "AOCM.CotangentHamiltonianModel.IsMotion"
+      ],
+      "note": "The tuple supplies the mechanical data. Its fixed physical-law predicate is represented by IsMotion, independently of an associated evolution model; no extra law or solution family is freely supplied."
+    },
+    {
+      "title": "Hamiltonian motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CotangentHamiltonianModel.IsMotion",
+        "AOCM.CotangentHamiltonianModel.Motion",
+        "AOCM.Hamiltonian.SatisfiesSymplecticEquation"
+      ],
+      "note": "The native motion family consists exactly of candidate histories satisfying the mechanicalModel's physical-law predicate. Lean represents this family by the corresponding subtype Motion."
+    },
+    {
+      "title": "Hamiltonian vector field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Canonical.field",
+        "AOCM.Canonical.field_characterization",
+        "AOCM.Canonical.field_unique",
+        "AOCM.Canonical.field_smooth",
+        "AOCM.Hamiltonian.field",
+        "AOCM.Canonical.sharp_smooth",
+        "AOCM.Canonical.differential_smooth"
+      ],
+      "note": "The symplectic equation determines the field uniquely on each open time slice. A Hamiltonian mechanicalModel has a nonempty admitted time–phase domain; individual time slices may be empty."
+    },
+    {
+      "title": "Hamiltonian motion: symplectic and vector-field equations",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.isMotion_iff_symplecticEquation",
+        "AOCM.Hamiltonian.eq_field_iff_symplecticEquation"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Extended Hamiltonian field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Hamiltonian.evolutionField"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Hamiltonian evolution field",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.liftedField_smooth",
+        "AOCM.Hamiltonian.evolutionField_time_component",
+        "AOCM.Hamiltonian.evolutionField_phase_component",
+        "AOCM.Hamiltonian.eq_evolutionField_of_phase_component",
+        "AOCM.Hamiltonian.existsUnique_evolutionField"
+      ],
+      "note": "The smooth Hamiltonian evolution field has unit clock and the prescribed tangent phase projection. Those two components uniquely determine the field; no motion correspondence or momentum-Hessian regularity is assumed."
+    },
+    {
+      "title": "Hamiltonian realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.CotangentHamiltonianModel.toEvolutionModel_motion_iff",
+        "AOCM.CotangentHamiltonianModel.realizes",
+        "AOCM.CotangentHamiltonianModel.realizesModel",
+        "AOCM.CotangentHamiltonianModel.realization_unique",
+        "AOCM.CotangentHamiltonianModel.existsUnique_realization"
+      ],
+      "note": "The supplied mechanical data determine an evolution model realizing the native principle through the prescribed lift, uniquely on the fixed state space and admitted domain."
+    },
+    {
+      "title": "Associated evolution model (cotangent Hamiltonian)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CotangentHamiltonianModel.toEvolutionModel",
+        "AOCM.CotangentHamiltonianModel.toEvolutionModel_field"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Hamiltonian--evolution motion correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.CotangentHamiltonianModel.motionEquiv_bijective",
+        "AOCM.CotangentHamiltonianModel.motionEquiv_curve"
+      ],
+      "note": "The prescribed native-to-evolution motion bijection and its inverse."
+    },
+    {
+      "title": "Maximality under Hamiltonian realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.CotangentHamiltonianModel.motionEquiv_isMaximal_iff",
+        "AOCM.CotangentHamiltonianModel.motionEquiv_extends_iff",
+        "AOCM.CotangentHamiltonianModel.motionEquiv_restrict"
+      ],
+      "note": "Preservation and reflection of maximality within the prescribed domains."
+    },
+    {
+      "title": "Hamilton's equations (canonical coordinates)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.motion_iff_coordinates",
+        "AOCM.Canonical.eq_sharp_iff_coordinates",
+        "AOCM.Hamiltonian.phaseDifferential_chart",
+        "AOCM.Hamiltonian.field_iff_coordinates"
+      ],
+      "note": "Both directions of the original geometric-motion/coordinate-equation equivalence are checked in every induced cotangent chart. The derivatives are those of the actual totalized Hamiltonian chart expression, evaluated only at admitted states; no independent coordinate acceleration law is supplied."
+    },
+    {
+      "title": "Hamiltonian evolution with singular momentum Hessian",
+      "status": "proved",
+      "declarations": [
+        "AOCM.PositionHamiltonian.hamiltonian_apply",
+        "AOCM.PositionHamiltonian.field_coordinates",
+        "AOCM.PositionHamiltonian.history_isMotion",
+        "AOCM.PositionHamiltonian.motion_coordinates",
+        "AOCM.PositionHamiltonian.motion_momentum_coordinate",
+        "AOCM.PositionHamiltonian.existsUnique_global_motion",
+        "AOCM.PositionHamiltonian.complete",
+        "AOCM.PositionHamiltonian.momentum_hessian_zero",
+        "AOCM.PositionHamiltonian.velocityRule_not_injective"
+      ],
+      "note": "The actual smooth Hamiltonian on the cotangent bundle of the Cartesian line has the displayed global solution through every admitted state. The uniqueness and completeness proofs use the common evolution model; the vanishing momentum Hessian and noninjective velocity rule are proved for this same Hamiltonian."
+    },
+    {
+      "title": "Legendre map",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.legendre"
+      ],
+      "note": "The actual momentum covector family and time-preserving Legendre map are proved smooth on the original open evolution domain. No Hessian invertibility is needed for smoothness."
+    },
+    {
+      "title": "Regularity: local Legendre invertibility",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.regular_iff_localLegendre",
+        "AOCM.Lagrangian.momentum_coordinate",
+        "AOCM.Lagrangian.velocityHessian_coordinate",
+        "AOCM.Lagrangian.legendreCoordinates_bijective_iff",
+        "AOCM.Lagrangian.legendre_in_coordinates",
+        "AOCM.localDiffeomorph_of_bijective_fderiv",
+        "AOCM.localDiffeomorphAt_chart_iff"
+      ],
+      "note": "Both directions of the original local Legendre criterion are checked. Differentiation in the admitted velocity fiber identifies coordinate momentum and its vertical derivative with the actual momentum and velocity Hessian. The time–configuration identity blocks make the coordinate Legendre derivative bijective exactly when that Hessian is. The inverse function theorem constructs a smooth local inverse on the original open chart domain; smooth coordinate changes transfer it to the actual Legendre map. Conversely an actual local diffeomorphism has a bijective derivative. No positive Hessian, global inverse, surjectivity or motion correspondence is assumed."
+    },
+    {
+      "title": "Hyperregular Lagrangian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.IsHyperregular"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Regularity without global Legendre invertibility",
+      "status": "proved",
+      "declarations": [
+        "AOCM.VariationalExamples.regular_not_hyperregular",
+        "AOCM.VariationalExamples.expCosLagrangian_det",
+        "AOCM.VariationalExamples.expCosLagrangian_regular",
+        "AOCM.VariationalExamples.expCosLagrangian_momentum_ne_zero",
+        "AOCM.VariationalExamples.expCosLagrangian_periodic",
+        "AOCM.VariationalExamples.expCosLagrangian_not_injective",
+        "AOCM.VariationalExamples.expCosLagrangian_not_hyperregular"
+      ],
+      "note": "The original regular-but-not-hyperregular example is proved in full. The actual derivative of L(v)=exp(v₀)cos(v₁) gives the stated momentum, Hessian determinant and bijective Hessian. Momentum never vanishes and is 2π-periodic in v₁; distinct actual states therefore have the same base-retaining Legendre value. This proves failure of injectivity and hyperregularity without weakening the original claim."
+    },
+    {
+      "title": "Legendre Hamiltonian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.Branch.hamiltonian"
+      ],
+      "note": "The actual Lagrangian energy is proved smooth; transporting it through the given smooth branch inverse constructs the Hamiltonian without admissions."
+    },
+    {
+      "title": "Lagrangian--Hamiltonian correspondence (regular branch)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.Branch.stationary_iff_hamiltonian",
+        "AOCM.Lagrangian.Branch.reconstruct_unique",
+        "AOCM.Lagrangian.Branch.history_bijection",
+        "AOCM.Lagrangian.Branch.nativeMotionEquiv_phaseLift",
+        "AOCM.Lagrangian.Branch.nativeMotionEquiv_state"
+      ],
+      "note": "The specified local Legendre branch gives a native-motion bijection with phase projection as inverse. The inverse reconstructs a C² configuration history from a C¹ Hamiltonian history within those domains."
+    },
+    {
+      "title": "Legendre correspondence: evolution fields",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.Branch.evolutionField_conjugacy"
+      ],
+      "note": "Legendre conjugacy of evolution fields."
+    },
+    {
+      "title": "Legendre correspondence: preservation of maximality",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.Branch.modelMotionEquiv_isMaximal_iff",
+        "AOCM.Lagrangian.Branch.modelMotionEquiv_extends_iff",
+        "AOCM.Lagrangian.Branch.modelMotionEquiv_restrict"
+      ],
+      "note": "Branch-relative maximality correspondence."
+    },
+    {
+      "title": "Newtonian--Lagrangian--Hamiltonian correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.naturalHamiltonianOn_apply",
+        "AOCM.MassMetric.three_formulationsOn",
+        "AOCM.MassMetric.natural_reconstructOn",
+        "AOCM.MassMetric.naturalBranchOn_restrictedLagrangian",
+        "AOCM.MassMetric.naturalBranchOn_hamiltonian",
+        "AOCM.MassMetric.naturalBranchOn_phaseLift",
+        "AOCM.Lagrangian.Branch.history_bijection"
+      ],
+      "note": "The metric Legendre diffeomorphism identifies all velocity and momentum fibers over the same open B. The explicit Hamiltonian and unique C² Newtonian/Lagrangian reconstruction of every C¹ Hamiltonian motion are proved. Energy identification is stated separately. This is global over admitted domains, not a completeness assertion."
+    },
+    {
+      "title": "Energy identification for natural systems",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.naturalHamiltonianOn_legendre_energy",
+        "AOCM.MassMetric.naturalOn_energy"
+      ],
+      "note": "The Hamiltonian pulled back along the metric Legendre map equals Lagrangian energy, and natural Lagrangian energy equals kinetic plus potential energy on the admitted domain. These identities do not imply conservation for time-dependent data."
+    },
+    {
+      "title": "Caldirola--Kanai Hamiltonian",
+      "status": "proved",
+      "declarations": [
+        "AOCM.VariationalExamples.caldirola_kanai",
+        "AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_apply",
+        "AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_legendre_energy",
+        "AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_motion",
+        "AOCM.VariationalExamples.CaldirolaKanai.inverseState_legendre",
+        "AOCM.VariationalExamples.CaldirolaKanai.legendre_inverseState",
+        "AOCM.VariationalExamples.CaldirolaKanai.hyperregular"
+      ],
+      "note": "The Legendre construction gives the displayed Hamiltonian and canonical equations, which reproduce the linearly damped oscillator. The exponential momentum map and its inverse are verified globally."
+    },
+    {
+      "title": "Poisson bracket (canonical form)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Canonical.bracket",
+        "AOCM.Canonical.bracket_regular"
+      ],
+      "note": "The original differential-on-field formula is proved smooth, so its packaging as a smooth observable is now a checked construction. No extra regularity is supplied as data."
+    },
+    {
+      "title": "Poisson algebra of observables",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Canonical.bracket_algebra",
+        "AOCM.Canonical.bracket_jacobi",
+        "AOCM.Canonical.bracket_coordinates",
+        "AOCM.Canonical.field_add",
+        "AOCM.Canonical.field_smul",
+        "AOCM.Canonical.bracketValue_antisymm",
+        "AOCM.Canonical.observableInChart_fderiv",
+        "AOCM.Canonical.bracket_inChart",
+        "AOCM.Canonical.field_coordinates",
+        "AOCM.constantBracket_jacobi",
+        "AOCM.ConfigurationManifold.phasePoissonMap_skew",
+        "AOCM.Canonical.observableInChart_contDiffAt",
+        "AOCM.Canonical.bracket_constantInChart",
+        "AOCM.Canonical.observableInChart_bracket_eventuallyEq"
+      ],
+      "note": "The full canonical coordinate formula, bilinearity, antisymmetry, Leibniz rule and Jacobi identity are checked for the original constructed bracket. In each induced cotangent chart, the bracket agrees locally with the constant skew canonical bracket. The product rule and symmetry of the three Hessians prove Jacobi, and local agreement transfers the identity to the actual manifold bracket. No global chart or additional hypothesis is assumed."
+    },
+    {
+      "title": "Hamiltonian evolution of observables",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.observable_evolution",
+        "AOCM.Hamiltonian.phaseDifferential_apply",
+        "AOCM.Hamiltonian.timeDerivative_eq_mfderiv"
+      ],
+      "note": "The chain rule along the original admitted C¹ phase history gives the explicit time derivative plus the Hamiltonian contribution. Both terms are identified with actual partial differentials of the given observable; this is a checked theorem."
+    },
+    {
+      "title": "Hamiltonian-energy balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.energy_balance"
+      ],
+      "note": "Along a Hamiltonian motion, the derivative of the Hamiltonian equals its explicit time derivative."
+    },
+    {
+      "title": "Conservation of an autonomous Hamiltonian",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.energy_constant"
+      ],
+      "note": "Conservation under a vanishing explicit time derivative."
+    },
+    {
+      "title": "Canonical transformation (time-independent)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CanonicalTransformation"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Canonical covariance of Hamiltonian dynamics",
+      "status": "proved",
+      "declarations": [
+        "AOCM.CanonicalTransformation.covariance",
+        "AOCM.CanonicalTransformation.transformed_covariance",
+        "AOCM.CanonicalTransformation.extend_mfderiv",
+        "AOCM.CanonicalTransformation.mapState_contMDiff",
+        "AOCM.CanonicalTransformation.phaseDifferential_mapState",
+        "AOCM.CanonicalTransformation.field_mapState",
+        "AOCM.CanonicalTransformation.mapHistory_isMotion",
+        "AOCM.CanonicalTransformation.transformed_regular"
+      ],
+      "note": "The transformed smooth Hamiltonian is constructed with its required values. Differentiating the actual local pullback identity and preserving the canonical two-form proves the vector-field transformation. Smooth transformed histories solve the new equation on the original interval; the inverse canonical transformation gives the prescribed pointwise inverse. The original full motion-bijection theorem and its constructed-Hamiltonian instance are checked without admissions."
+    },
+    {
+      "title": "Canonical momentum shift",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MomentumShift.inverse_shift",
+        "AOCM.MomentumShift.shift_inverse",
+        "AOCM.MomentumShift.canonical",
+        "AOCM.MomentumShift.shift_contMDiff",
+        "AOCM.MomentumShift.inverse_eq_shift_neg",
+        "AOCM.MomentumShift.liouville_shift",
+        "AOCM.MomentumShift.shiftInChart_fderiv",
+        "AOCM.MomentumShift.shift_derivative_inChart",
+        "AOCM.MomentumShift.form_shift"
+      ],
+      "note": "The original exact momentum shift and its stated inverse form a smooth diffeomorphism of the actual cotangent bundle. The Liouville form changes by the pullback of the generating scalar differential. In induced charts the tangent map adds the actual Hessian; Hessian symmetry cancels the extra terms and proves preservation of the canonical two-form. All parts of the original example are checked."
+    },
+    {
+      "title": "Local Hamiltonian evolution",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Hamiltonian.LocalEvolution"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Symplecticity of Hamiltonian evolution",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.LocalEvolution.symplectic",
+        "AOCM.alternating_pullback_rate_zero",
+        "AOCM.Hamiltonian.LocalEvolution.inParameters_time",
+        "AOCM.Hamiltonian.LocalEvolution.hamiltonian_pairing",
+        "AOCM.Hamiltonian.LocalEvolution.inChart_pairing_rate_zero",
+        "AOCM.Hamiltonian.LocalEvolution.pullback_initial",
+        "AOCM.Hamiltonian.LocalEvolution.pullback_regular_rate"
+      ],
+      "note": "The original local symplectic-preservation theorem is checked. The Hamiltonian equation gives a local exact-differential identity for the canonical time–space pairing. Symmetry of second derivatives makes the pulled-back two-form have zero time derivative. Centered input charts and local output charts transfer this to the actual manifold family; connectedness of the original time interval and the given initial identity yield preservation. No completeness, global chart, autonomous Hamiltonian or assumed symplecticity is added."
+    },
+    {
+      "title": "Liouville's theorem: preservation of phase volume",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Hamiltonian.LocalEvolution.liouville"
+      ],
+      "note": "The original Liouville volume-form proof is unchanged and now admission-free through the completed symplectic-preservation theorem. Preservation of each two-form factor proves preservation of the defined normalized alternating product, including its zero-dimensional convention. The result concerns the supplied local evolution, without asserting a complete flow."
+    },
+    {
+      "title": "Linear damping: obstruction for mechanical phase coordinates",
+      "status": "proved",
+      "declarations": [
+        "AOCM.DampingObstruction.no_hamiltonian",
+        "AOCM.DampingObstruction.required_partials",
+        "AOCM.Cartesian.cotangentChart_apply",
+        "AOCM.Cartesian.cotangentChart_symm_apply"
+      ],
+      "note": "The nonexistence theorem is checked on every nonempty open time–phase domain in the fixed mechanical momentum coordinates. The actual Hamilton equations force position and momentum partials whose mixed derivatives differ by the positive damping coefficient. Local equality on an open neighborhood and Hessian symmetry give the contradiction. The theorem does not exclude Hamiltonian descriptions using different momentum variables or an enlarged state space."
+    },
+    {
+      "title": "Holonomic constraint (time-independent)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicConstraint"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Configuration degrees of freedom",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConfigurationManifold"
+      ],
+      "note": "The configuration-degree count is the dim field already supplied by ConfigurationManifold. This definition names that existing dimensional datum; it introduces no additional field or assumption."
+    },
+    {
+      "title": "Induced time--state map",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicConstraint.stateMap"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Virtual displacement (holonomic)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicConstraint.VirtualDisplacement"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Virtual work",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicConstraint.virtualWork"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Ideal constraint reaction",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicConstraint.IsIdealReaction",
+        "AOCM.HolonomicConstraint.reactionSpace"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Holonomic Newtonian principle: Newton's second law with an ideal reaction",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianPrinciple"
+      ],
+      "note": "The principle requires ambient Newton balance with a continuous ideal reaction; it is stated independently of intrinsic evolution."
+    },
+    {
+      "title": "Holonomic Newtonian model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel",
+        "AOCM.HolonomicNewtonianModel.IsMotion"
+      ],
+      "note": "The tuple supplies the mechanical data. Its fixed physical-law predicate is represented by IsMotion, independently of an associated evolution model; no extra law or solution family is freely supplied."
+    },
+    {
+      "title": "Holonomic Newtonian motion",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.IsMotion",
+        "AOCM.HolonomicNewtonianModel.Motion",
+        "AOCM.HolonomicNewtonianModel.IsIdealMotion"
+      ],
+      "note": "The native motion family consists exactly of candidate histories satisfying the mechanicalModel's physical-law predicate. Lean represents this family by the corresponding subtype Motion."
+    },
+    {
+      "title": "Induced force law",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.inducedForce",
+        "AOCM.HolonomicNewtonianModel.inducedForce_regular",
+        "AOCM.HolonomicConstraint.exists_inducedMetric",
+        "AOCM.HolonomicConstraint.differential_injective",
+        "AOCM.HolonomicConstraint.pullbackForm_regular",
+        "AOCM.HolonomicConstraint.inducedMetric_apply"
+      ],
+      "note": "The C¹ induced covector is obtained by pairing the C¹ applied force with the smooth tangent map. The induced metric is constructed from the ambient metric and embedding; differential injectivity supplies positivity. Acceleration projection and ambient–intrinsic motion correspondence are proved separately."
+    },
+    {
+      "title": "Induced Newtonian model",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.toNewtonianModel"
+      ],
+      "note": "The smooth ambient metric and embedding, together with the C¹ applied force, construct the induced metric, Levi–Civita connection and C¹ intrinsic force. The constructor verifies the Newtonian mechanicalModel requirements; a reaction history is not an extra input."
+    },
+    {
+      "title": "Induced Levi--Civita acceleration",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicConstraint.induced_acceleration",
+        "AOCM.Coordinates.residual_tangentLift",
+        "AOCM.MassMetric.natural_residual_tangent",
+        "AOCM.MassMetric.kinetic_residual_tangent",
+        "AOCM.HolonomicConstraint.kineticLagrangian_pullback",
+        "AOCM.HolonomicConstraint.induced_connector",
+        "AOCM.HolonomicConstraint.mapHistory_velocity"
+      ],
+      "note": "The exact original C²-history theorem is proved for the actual Levi–Civita connections and choice-defined induced metric. The scalar kinetic pullback and momentum identities give a rectangular coordinate residual transformation; the natural residual equals the metric-lowered connector. Differentiating the actual embedded history yields acceleration projection. No projection identity, motion condition or equal-dimension assumption is added."
+    },
+    {
+      "title": "D'Alembert--Lagrange principle (holonomic): ambient--intrinsic correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic"
+      ],
+      "note": "The ideal ambient Newton equation, vanishing virtual work of its residual, and intrinsic Newton equation are equivalent for the prescribed admissible history."
+    },
+    {
+      "title": "Ideal reaction along a holonomic motion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.reaction_unique"
+      ],
+      "note": "Unique reaction residual along an ideal motion."
+    },
+    {
+      "title": "Holonomic Newtonian realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.toEvolutionModel_motion_iff",
+        "AOCM.HolonomicNewtonianModel.realizes",
+        "AOCM.HolonomicNewtonianModel.realizesModel",
+        "AOCM.HolonomicNewtonianModel.realization_unique",
+        "AOCM.HolonomicNewtonianModel.existsUnique_realization"
+      ],
+      "note": "The supplied mechanical data determine an evolution model realizing the native principle through the prescribed lift, uniquely on the fixed state space and admitted domain."
+    },
+    {
+      "title": "Associated evolution model (holonomic Newtonian)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.toEvolutionModel",
+        "AOCM.HolonomicNewtonianModel.toEvolutionModel_isSecondOrder",
+        "AOCM.HolonomicNewtonianModel.toEvolutionModel_field"
+      ],
+      "note": "The mechanicalModel constructs the common evolution model directly and proves its second-order property."
+    },
+    {
+      "title": "Holonomic Newtonian--evolution motion correspondence",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.motionEquiv_bijective",
+        "AOCM.HolonomicNewtonianModel.motionEquiv_curve"
+      ],
+      "note": "The prescribed native-to-evolution motion bijection and its inverse."
+    },
+    {
+      "title": "Maximality under holonomic Newtonian realization",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.motionEquiv_isMaximal_iff",
+        "AOCM.HolonomicNewtonianModel.motionEquiv_extends_iff",
+        "AOCM.HolonomicNewtonianModel.motionEquiv_restrict"
+      ],
+      "note": "Preservation and reflection of maximality within the prescribed domains."
+    },
+    {
+      "title": "Local determinism (ideal holonomic constraints): unique maximal motion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.maximal_ideal_extending_all",
+        "AOCM.HolonomicNewtonianModel.unique_maximal_ideal_motion"
+      ],
+      "note": "The induced Newtonian mechanicalModel and ideal-motion correspondence transfer the unique maximal motion and its universal extension property. Maximality does not assert completeness."
+    },
+    {
+      "title": "Holonomic reduction (natural Lagrangian)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.natural_reduction",
+        "AOCM.HolonomicNewtonianModel.pullPotential_differential"
+      ],
+      "note": "The manifold chain rule identifies the induced force with the conservative force of the pulled-back potential. The original stationary-action equivalence is stated as equality of the holonomic Newtonian and resulting Lagrangian native motion families; the hypotheses are unchanged."
+    },
+    {
+      "title": "Holonomic degrees of freedom: regular constraint count",
+      "status": "proved",
+      "declarations": [
+        "AOCM.regular_constraint_manifold",
+        "AOCM.exists_regular_level_embedding",
+        "AOCM.exists_levelNormalChart",
+        "AOCM.level_inclusion_embedding"
+      ],
+      "note": "A nonempty regular level carries the smooth configuration manifold and inclusion with configuration dimension dim(M) − k."
+    },
+    {
+      "title": "Tangent spaces of a regular constraint",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConstraintEquations.tangent_eq_kernel"
+      ],
+      "note": "Tangent-space kernel characterization."
+    },
+    {
+      "title": "Dimension of constrained position--velocity data",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConstraintEquations.dimension_and_tangent"
+      ],
+      "note": "Dimension of open admitted position-velocity data; uses the original tangent model-space dimension equality."
+    },
+    {
+      "title": "Lagrange multipliers: representation of ideal reactions",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConstraintEquations.ideal_iff_multipliers"
+      ],
+      "note": "The original unique-multiplier characterization is proved: tangent-kernel equality identifies ideal reactions with the annihilator of the constraint differential kernel; the dual-map range gives existence, and original differential independence gives uniqueness. No regular-level-manifold construction is assumed."
+    },
+    {
+      "title": "Constraint Gram matrix",
+      "status": "definition",
+      "declarations": [
+        "AOCM.ConstraintEquations.gram"
+      ],
+      "note": "Constraint Gram matrix."
+    },
+    {
+      "title": "Positive definiteness of the constraint Gram matrix",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConstraintEquations.gram_positive"
+      ],
+      "note": "Positive definiteness of that matrix."
+    },
+    {
+      "title": "Constraint acceleration residual",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.multiplierRHS"
+      ],
+      "note": "The typed residual b in the twice-differentiated constraint equation."
+    },
+    {
+      "title": "Constraint multiplier field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.multipliers"
+      ],
+      "note": "The multiplier field lambda=-G^{-1}b."
+    },
+    {
+      "title": "Reconstructed constraint reaction field",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.reactionState"
+      ],
+      "note": "The reconstructed covector field R."
+    },
+    {
+      "title": "Regularity of the constraint reaction field",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.reactionState_regular"
+      ],
+      "note": "C1 regularity of reconstructed reaction."
+    },
+    {
+      "title": "Lagrange multipliers (holonomic): reaction reconstruction",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.multiplier_reconstruction",
+        "AOCM.HolonomicNewtonianModel.constraint_acceleration",
+        "AOCM.HolonomicNewtonianModel.reactionState_ideal",
+        "AOCM.HolonomicNewtonianModel.reactionValue_eq_state_of_ideal"
+      ],
+      "note": "Native ideal motion is equivalent to the ambient Newton equation with the reconstructed multiplier reaction; the given constraint differentiation fixes its coefficients."
+    },
+    {
+      "title": "Particle on a sphere: nonzero ideal reaction",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicExamples.sphere_reaction",
+        "AOCM.Cartesian.scalarMassMetric_acceleration",
+        "AOCM.SphericalConstraint.exists_constraint",
+        "AOCM.SphericalConstraint.scalar_hessian",
+        "AOCM.SphericalConstraint.unforced_ideal_iff_ambient",
+        "AOCM.HolonomicExamples.unforced_ideal_iff_free"
+      ],
+      "note": "The original complete example is proved. A positive-radius sphere is constructed as an actual regular embedded level set, with its original dimension and equation. The constant scalar mass metric, constraint differential and Levi–Civita Hessian give the exact Gram entry, multiplier and inward radial reaction. Ideality and nonzero reaction at nonzero speed are proved. Both original motion equivalences hold: the ambient centripetal equation and intrinsic free motion for the induced metric."
+    },
+    {
+      "title": "Constrained equilibrium",
+      "status": "definition",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.IsEquilibrium"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Principle of virtual work (equilibrium)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.equilibrium_iff_virtualWork",
+        "AOCM.HolonomicNewtonianModel.constant_ideal_iff",
+        "AOCM.HolonomicNewtonianModel.constant_appliedAlong",
+        "AOCM.ReferenceConnection.acceleration_eq_zero_of_constant"
+      ],
+      "note": "The exact original equivalence is checked. Constant histories have zero velocity and actual covariant acceleration; the checked ideal-motion residual criterion then reduces to zero virtual work. Full-domain admissibility constructs the constant history, and the original time-independence hypothesis identifies the applied force with its time-zero rest value. No global constraint equations are used."
+    },
+    {
+      "title": "Constrained potential energy: equilibrium criterion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.equilibrium_iff_critical",
+        "AOCM.HolonomicNewtonianModel.pullScalar_differential"
+      ],
+      "note": "For the stated conservative full-domain model, equilibrium is equivalent to criticality of the pulled-back autonomous potential."
+    },
+    {
+      "title": "Constrained potential energy: equilibrium multipliers",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.equilibrium_iff_multipliers"
+      ],
+      "note": "Multiplier criterion for autonomous potential equilibria."
+    },
+    {
+      "title": "Constrained potential energy: second variation",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.second_variation",
+        "AOCM.HolonomicNewtonianModel.augmentedPotential_pullback",
+        "AOCM.HolonomicNewtonianModel.augmentedPotential_critical",
+        "AOCM.MassMetric.hessian_pullback_of_critical"
+      ],
+      "note": "At a constrained critical point, the pulled-back potential Hessian is the restriction of the augmented-potential ambient Hessian."
+    },
+    {
+      "title": "Potential energy: sufficient condition for a strict minimum",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.hessian_minimum_test"
+      ],
+      "note": "Positive-definite Hessian at a critical point implies a strict local minimum."
+    },
+    {
+      "title": "Potential energy: necessary second-order condition for a minimum",
+      "status": "proved",
+      "declarations": [
+        "AOCM.MassMetric.hessian_minimum_test"
+      ],
+      "note": "A local minimum at a critical point has positive-semidefinite Hessian."
+    },
+    {
+      "title": "Simple pendulum (Newtonian model)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Pendulum.Parameters",
+        "AOCM.Pendulum.Parameters.metric",
+        "AOCM.Pendulum.Parameters.potential",
+        "AOCM.Pendulum.Parameters.mechanicalModel"
+      ],
+      "note": "The supplied positive parameters construct the actual unit-circle Newtonian model. Physical position is length times unit configuration, giving mass times length squared in the metric. Its intrinsic, ambient, angular and energy consequences have separate blocks."
+    },
+    {
+      "title": "Tangent projection on the circle",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Pendulum.projection",
+        "AOCM.Pendulum.projection_apply",
+        "AOCM.Pendulum.projection_existsUnique"
+      ],
+      "note": "The ambient orthogonal projection is proved perpendicular to the unit position. The actual tangent-space remodel gives an intrinsic preimage, and differential injectivity proves uniqueness. The original choice-defined projection and its evaluation theorem are now admission-free."
+    },
+    {
+      "title": "Simple pendulum equation (intrinsic form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.Parameters.intrinsic_equation",
+        "AOCM.Pendulum.Parameters.potential_configurationDifferential",
+        "AOCM.Pendulum.Parameters.force_flat_projection"
+      ],
+      "note": "The actual potential differential pairs ambient vertical displacement with m g ℓ. Tangent projection preserves pairing against tangent vectors, and the scaled metric gives projected acceleration −(g/ℓ)Πq e₂. The original Newton equivalence and metric injectivity prove both directions for every original admitted history."
+    },
+    {
+      "title": "Simple pendulum equation (ambient form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.Parameters.ambient_equation",
+        "AOCM.Pendulum.ambient_acceleration",
+        "AOCM.Pendulum.normal_acceleration",
+        "AOCM.Pendulum.Parameters.isMotion_iff_ambient_history",
+        "AOCM.ReferenceConnection.acceleration_eq_of_difference_eq_zero",
+        "AOCM.AdmissibleHistory.isMotion_iff_evolution",
+        "AOCM.Motion.toEvolutionMotion_ofEvolutionMotion"
+      ],
+      "note": "Both directions of the original equivalence are proved. The induced-metric acceleration identity gives the tangential part; differentiating tangency gives the inward normal term −‖v‖²q. Inclusion-derivative injectivity recovers the intrinsic velocity condition from the C¹ state curve. The existing reconstruction theorem then produces the required C² history with exactly that normalized state lift. The original C¹ hypothesis is not strengthened. The paper now expresses the left side as membership in the associated evolution-model motion family, using the checked lift/reconstruction bridge."
+    },
+    {
+      "title": "Simple pendulum equation (angular coordinates)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.Parameters.angular_equation",
+        "AOCM.CircleKinematics.history_acceleration",
+        "AOCM.CircleKinematics.projected_vertical",
+        "AOCM.CircleKinematics.tangent_ne_zero"
+      ],
+      "note": "The theorem retains every supplied C² angular lift. The sine–cosine parameterization has a nonzero unit tangent, velocity θ̇ times that tangent, and acceleration θ̈ times the tangent minus θ̇² times position. Projecting the vertical vector gives sin(θ) times the tangent. The ambient-history equivalence and scalar cancellation give both directions of the original angular equation. No single-chart or global-lift-existence hypothesis is added."
+    },
+    {
+      "title": "Mechanical-energy conservation (simple pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.Parameters.energy_conserved",
+        "AOCM.ReferenceConnection.IsMetricCompatible.scaled",
+        "AOCM.Pendulum.Parameters.potential_timeDerivative"
+      ],
+      "note": "Positive constant metric scaling preserves compatibility with the same circle Levi–Civita connection. The original potential has zero explicit time derivative and zero residual force. Its exact kinetic-plus-potential expression is the general mechanical energy, so the existing energy theorem proves the original first-integral statement."
+    },
+    {
+      "title": "Completeness (simple pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.Parameters.complete",
+        "AOCM.Pendulum.projection_smooth",
+        "AOCM.Pendulum.compact_state_container",
+        "AOCM.Pendulum.Parameters.energy_surface_bounded",
+        "AOCM.Pendulum.Parameters.maximal_interval_eq_top",
+        "AOCM.MechanicalModel.isComplete_iff_evolutionComplete"
+      ],
+      "note": "The original model is proved complete in both time directions. The choice-defined projection is smooth by its inverse-metric expression. Its continuous state map sends a compact time window, the actual compact circle and a closed ambient velocity ball to a compact set of full admitted states containing every state with those bounds. The original conserved energy supplies a uniform speed bound. The proved compact-escape theorems exclude bounded upper and lower maximal-time endpoints; order connectedness then makes the maximal interval all real times. Configuration compactness alone is not substituted for state compactness. The configuration-completeness bridge identifies this conclusion with completeness of the associated evolution model."
+    },
+    {
+      "title": "Vertical rest motions (simple pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.Parameters.vertical_rest_motion"
+      ],
+      "note": "For every time interval, either explicitly constructed vertical point gives a constant motion of the exact Pendulum.Parameters.mechanicalModel used in this application. The intrinsic equation and vanishing tangent projection prove this directly; no identification with a separately constructed radius-r manifold is assumed."
+    },
+    {
+      "title": "Potential-energy extrema (simple pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Pendulum.Parameters.potential_strict_extrema"
+      ],
+      "note": "The exact Pendulum.Parameters potential has strict global bottom and top extrema. The theorem quantifies over every other point of the actual unit-circle configuration and every time; positive mass, gravity and length give strict inequalities."
+    },
+    {
+      "title": "Quadratic-drag pendulum (Newtonian model)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.QuadraticDragPendulum.mechanicalModel",
+        "AOCM.QuadraticDragPendulum.ambientApplied_regular",
+        "AOCM.QuadraticDragPendulum.angularRate_of_lift"
+      ],
+      "note": "The C1 quadratic-drag force constructs the circle holonomic model and its induced Newtonian model. The paper specializes to positive gravity and drag and unit mass/length."
+    },
+    {
+      "title": "Mechanical-energy dissipation (quadratic-drag pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.QuadraticDragPendulum.energy_eq",
+        "AOCM.QuadraticDragPendulum.energy_balance"
+      ],
+      "note": "The actual pendulum energy has derivative −c|ω|³ at every admitted state."
+    },
+    {
+      "title": "Strict energy loss (quadratic-drag pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.QuadraticDragPendulum.energy_rate_nonpos",
+        "AOCM.QuadraticDragPendulum.energy_rate_eq_zero_iff"
+      ],
+      "note": "Nonpositivity and the exact zero-rate criterion imply strict negativity exactly at nonzero velocity when c > 0."
+    },
+    {
+      "title": "Absence of nonconstant periodic motion (quadratic-drag pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.QuadraticDragPendulum.angularRate_eq_zero_iff",
+        "AOCM.QuadraticDragPendulum.energy_eq",
+        "AOCM.QuadraticDragPendulum.energy_balance",
+        "AOCM.QuadraticDragPendulum.powerLoss_eq_zero_iff",
+        "AOCM.QuadraticDragPendulum.configuration_constant_of_periodic_state"
+      ],
+      "note": "The actual unit-circle constraint and C¹ drag construct the model. Positive drag makes cubic power loss strict; the periodic-state obstruction applies without a global angular lift."
+    },
+    {
+      "title": "Prescribed gravitational field (Newtonian model)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Gravity.mechanicalModel",
+        "AOCM.Gravity.force_regular",
+        "AOCM.scalarDifferential_contMDiffAt_of_succ"
+      ],
+      "note": "The prescribed C2 potential gives a C1 cotangent force; the independent inertial and passive masses construct the scaled-metric Newtonian model."
+    },
+    {
+      "title": "Gravitational acceleration: passive-to-inertial mass ratio",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Gravity.acceleration_equation"
+      ],
+      "note": "The original equivalence is proved for every admitted C² history using the Newton equation and inverse of the scaled metric. No higher potential or history regularity is assumed; every original hypothesis is retained."
+    },
+    {
+      "title": "Universality of free fall: mass-ratio criterion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Gravity.universality_iff_ratio"
+      ],
+      "note": "The original proof now has no admission dependencies: actual law accelerations agree at the same nonzero-field state exactly when the two passive-to-inertial mass ratios agree. The nonzero-field assumption and both original positive mass assumptions remain unchanged."
+    },
+    {
+      "title": "Two-body gravitation (Newtonian model)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.TwoBodyGravity.Parameters.mechanicalModel",
+        "AOCM.TwoBodyGravity.Parameters.mechanicalModel_force",
+        "AOCM.TwoBodyGravity.collisionFree_isOpen",
+        "AOCM.TwoBodyGravity.collisionFree_nonempty"
+      ],
+      "note": "The positive particle masses and collision-free base construct the Newtonian particle model. The assembled force is proved equal to the negative differential of the supplied inverse-distance potential."
+    },
+    {
+      "title": "Newton's equations (two-body gravity)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.TwoBodyGravity.Parameters.newton_equations",
+        "AOCM.TwoBodyGravity.Parameters.mechanicalModel_force",
+        "AOCM.TwoBodyGravity.conservativeForce_apply",
+        "AOCM.TwoBodyGravity.potential_differential"
+      ],
+      "note": "The exact motion predicate is equivalent to the particle Newton equations with actual ambient acceleration; the conservative-force identity identifies the supplied -dU model. The displayed two components are the definitional forcePair cases."
+    },
+    {
+      "title": "Legendre transform (two-body gravity)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.TwoBodyGravity.Parameters.lagrangian_formula",
+        "AOCM.TwoBodyGravity.Parameters.lagrangian_momentum",
+        "AOCM.TwoBodyGravity.Parameters.legendreDiffeomorph_apply"
+      ],
+      "note": "The natural Lagrangian yields the metric momentum map pᵢ = mᵢvᵢ on the collision-free tangent domain."
+    },
+    {
+      "title": "Hamiltonian (two-body gravity)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.TwoBodyGravity.Parameters.hamiltonian_formula"
+      ],
+      "note": "The inverse metric Legendre map gives the stated kinetic-minus-inverse-distance Hamiltonian on the collision-free cotangent domain."
+    },
+    {
+      "title": "Motion correspondence (two-body gravity)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.TwoBodyGravity.Parameters.stationary_iff_motion",
+        "AOCM.TwoBodyGravity.Parameters.motion_iff_hamiltonian",
+        "AOCM.TwoBodyGravity.Parameters.hamiltonian_reconstruct"
+      ],
+      "note": "The constituent checked declarations establish this extracted result for the same supplied two-body mechanicalModel; no collision continuation, completeness or orbit classification is asserted."
+    },
+    {
+      "title": "Mechanical-energy conservation (two-body gravity)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.TwoBodyGravity.potential_timeDerivative",
+        "AOCM.TwoBodyGravity.Parameters.energy_formula",
+        "AOCM.TwoBodyGravity.Parameters.energy_conserved"
+      ],
+      "note": "The constituent checked declarations establish this extracted result for the same supplied two-body mechanicalModel; no collision continuation, completeness or orbit classification is asserted."
+    },
+    {
+      "title": "Rooted rail--rod geometry",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.Geometry"
+      ],
+      "note": "The ordered-parent encoding represents a finite rooted forest, with one rail-supported root per component."
+    },
+    {
+      "title": "Rail--rod constraint map",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.Geometry.equations",
+        "AOCM.RodForest.Geometry.equations_eq_zero_iff",
+        "AOCM.RodForest.Geometry.scalarDerivative"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Rod-forest constraint regularity",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.Geometry.equations_regular"
+      ],
+      "note": "The tree order and positive rod lengths give a surjective constraint derivative at every zero-level configuration."
+    },
+    {
+      "title": "Rod-forest configuration manifold",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.Geometry.exists_configuration",
+        "AOCM.RodForest.Geometry.configuration",
+        "AOCM.RodForest.Geometry.constraint",
+        "AOCM.RodForest.Geometry.constraintEquations"
+      ],
+      "note": "The supplied zero-level point permits the regular-level manifold and its embedding to be constructed."
+    },
+    {
+      "title": "Rod-forest tangent spaces",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConstraintEquations.tangent_eq_kernel",
+        "AOCM.RodForest.Geometry.constraintEquations_function"
+      ],
+      "note": "The differential of the regular-level inclusion has image exactly the kernel of the supplied forest constraint derivative."
+    },
+    {
+      "title": "Rod-forest degrees of freedom",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.Geometry.configuration_dim"
+      ],
+      "note": "The configuration dimension is r + 2e."
+    },
+    {
+      "title": "Rod-forest mechanical data",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData"
+      ],
+      "note": "Lean admits C¹ drives; the paper uses their smooth specialization. The compatible witness certifies nonempty admission without supplying a trajectory."
+    },
+    {
+      "title": "Rod-forest evolution domain",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.baseDomain",
+        "AOCM.RodForest.MechanicalData.domain",
+        "AOCM.RodForest.MechanicalData.admitted_nonempty"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Rod forest (holonomic Newtonian model)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.ambientMetric",
+        "AOCM.RodForest.MechanicalData.ambientApplied",
+        "AOCM.RodForest.MechanicalData.mechanicalModel",
+        "AOCM.RodForest.MechanicalData.potentialDecomposition"
+      ],
+      "note": "The applied force is constructed from the potential differential, particle drag and independent drive before constructing dynamics."
+    },
+    {
+      "title": "Rod-forest initial-state representation",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.existsUnique_initialState"
+      ],
+      "note": "A compatible admitted ambient position and tangent velocity determine exactly one intrinsic time–state pair."
+    },
+    {
+      "title": "Rod-forest initial-value problem",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.existsUnique_initialState",
+        "AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion"
+      ],
+      "note": "The compatible ambient initial data determine a unique maximal ideal motion through their unique intrinsic initial state."
+    },
+    {
+      "title": "Rod-forest constraint Hessian",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.constraint_curvature",
+        "AOCM.RodForest.MechanicalData.jacobian_second_derivative"
+      ],
+      "note": "The actual Cartesian second derivative has zero rail entries and squared relative-speed rod entries."
+    },
+    {
+      "title": "Rod-forest constraint Gram matrix",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConstraintEquations.gram_positive",
+        "AOCM.RodForest.Geometry.exists_configuration_of_equations",
+        "AOCM.RodForest.MechanicalData.gram_positive",
+        "AOCM.RodForest.MechanicalData.gram_cartesian"
+      ],
+      "note": "Positive masses and independent constraint covectors give a positive-definite Gram matrix. The Cartesian identification is J M⁻¹ Jᵀ."
+    },
+    {
+      "title": "Rod-forest reaction multipliers",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.multipliers",
+        "AOCM.RodForest.MechanicalData.multipliers_formula",
+        "AOCM.RodForest.MechanicalData.multipliers_cartesian"
+      ],
+      "note": "The constructed covariant multipliers have the displayed inverse-Gram Cartesian formula."
+    },
+    {
+      "title": "Rod-forest reaction reconstruction",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.reaction_formula",
+        "AOCM.RodForest.MechanicalData.reaction_cartesian",
+        "AOCM.RodForest.MechanicalData.reaction_unique_cartesian"
+      ],
+      "note": "The ideal reaction along a native motion is the reconstructed constraint covector Jᵀλ, evaluated on ambient virtual displacements."
+    },
+    {
+      "title": "Rod-forest equations of motion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.motion_iff_cartesian_newton"
+      ],
+      "note": "Both directions identify native ideal motion with the reconstructed Cartesian Newton equation."
+    },
+    {
+      "title": "Rod-forest mechanical energy",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.energy",
+        "AOCM.RodForest.MechanicalData.energy_formula"
+      ],
+      "note": "The constructed energy is the induced kinetic energy plus the supplied potential."
+    },
+    {
+      "title": "Rod-forest energy balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.residual_power",
+        "AOCM.RodForest.MechanicalData.energy_balance_on_motion",
+        "AOCM.RodForest.MechanicalData.reaction_power_zero"
+      ],
+      "note": "The energy derivative is the explicit potential time derivative plus drive power minus viscous losses; ideal reactions contribute zero power."
+    },
+    {
+      "title": "Rod-forest rest criterion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical"
+      ],
+      "note": "Admission is required throughout the stated interval. Only the tangential drive at rest must vanish; normal forces may be balanced by ideal reactions."
+    },
+    {
+      "title": "Rod-forest residual force",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.residual",
+        "AOCM.RodForest.MechanicalData.ambientResidual"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Rod-forest natural Lagrangian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.lagrangian"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Rod-forest natural Hamiltonian",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.hamiltonian"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Forced Hamiltonian motion (rod forests)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Hamiltonian.IsForcedMotion",
+        "AOCM.Hamiltonian.forcedField",
+        "AOCM.Hamiltonian.externalWork",
+        "AOCM.Lagrangian.Branch.phaseForce"
+      ],
+      "note": "The residual force is transported by the inverse metric Legendre map. The paper writes the intrinsic covector equation; Lean applies the inverse symplectic map to that equation in IsForcedMotion. Both representations give qdot = H_p and pdot = -H_q + F_res."
+    },
+    {
+      "title": "Newtonian--Lagrangian--Hamiltonian correspondence (forced rod forests)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.ideal_iff_forcedEulerLagrange",
+        "AOCM.RodForest.MechanicalData.ideal_iff_lagrangeDAlembert",
+        "AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian"
+      ],
+      "note": "The four native, forced variational, and forced Hamiltonian conditions agree for the prescribed configuration history; the same residual force is retained."
+    },
+    {
+      "title": "Forced phase-motion correspondence (rod forests)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique",
+        "AOCM.RodForest.MechanicalData.forcedHamiltonian_history_bijection"
+      ],
+      "note": "The metric phase lift and phase projection give inverse bijections between ideal configuration motions and forced Hamiltonian phase histories."
+    },
+    {
+      "title": "Cart--pendulum parameter tuple",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CartChainBenchmark.Parameters"
+      ],
+      "note": "The parameter structure records exactly the positive lengths, masses, stiffnesses, gravitational coupling and frequency; nonnegative uniform gravity and drag; and unrestricted spring centers and drive amplitude. Equality of inertial and gravitational mass parameters is stipulated in this model. The paper writes the concrete tuple as chi and its scalar spring centers as s_i, distinct from the forest specification and vector-valued rail offsets; the Lean field names are retained."
+    },
+    {
+      "title": "Cart--pendulum geometry",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CartChainBenchmark.forestGeometry"
+      ],
+      "note": "The geometry has two rail roots, three rods with parents (0, 2, 3), and transverse rail offsets (0, 0) and (b, 0)."
+    },
+    {
+      "title": "Cart--pendulum configuration manifold",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CartChainBenchmark.forestGeometry",
+        "AOCM.CartChainBenchmark.forestGeometry_equations",
+        "AOCM.CartChainBenchmark.forestGeometry_restingPosition",
+        "AOCM.RodForest.Geometry.exists_configuration"
+      ],
+      "note": "The two-root, three-rod parent data construct the regular level. A hanging configuration proves nonemptiness; the regularity and degree-of-freedom conclusions are separated into a proposition."
+    },
+    {
+      "title": "Cart--pendulum degrees of freedom",
+      "status": "proved",
+      "declarations": [
+        "AOCM.CartChainBenchmark.Parameters.forestData_dimension"
+      ],
+      "note": "The two-root, three-rod configuration manifold has dimension eight."
+    },
+    {
+      "title": "Cart--pendulum potential",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CartChainBenchmark.Parameters.potentialValue",
+        "AOCM.CartChainBenchmark.Parameters.ambientPotential",
+        "AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt"
+      ],
+      "note": "The potential includes uniform gravity, both ground springs, the finite-rest-length coupling spring and all ten unordered gravitational pairs. The smooth potential is restricted to the collision-free ambient open set; no smooth extension through collisions is used."
+    },
+    {
+      "title": "Cart--pendulum mechanical data",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CartChainBenchmark.Parameters.forestData",
+        "AOCM.CartChainBenchmark.collisionFree_isOpen",
+        "AOCM.CartChainBenchmark.Parameters.restingPosition_collisionFree",
+        "AOCM.CartChainBenchmark.forestGeometry_restingPosition",
+        "AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt",
+        "AOCM.Particles.harmonicDrive_onStates_smooth",
+        "AOCM.CartChainBenchmark.Parameters.forestData_equations",
+        "AOCM.CartChainBenchmark.Parameters.forestData_applied"
+      ],
+      "note": "The constructor supplies the exact geometry, potential, masses, drag, harmonic drive and admitted witness to RodForest.MechanicalData. Its proof establishes regularity and collision-free admission; the witness is not assumed to be an equilibrium."
+    },
+    {
+      "title": "Cart--pendulum (holonomic Newtonian model)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.CartChainBenchmark.Parameters.forestData",
+        "AOCM.RodForest.MechanicalData.domain",
+        "AOCM.RodForest.MechanicalData.ambientMetric",
+        "AOCM.RodForest.MechanicalData.ambientApplied",
+        "AOCM.RodForest.MechanicalData.mechanicalModel",
+        "AOCM.CartChainBenchmark.Parameters.forestData_applied"
+      ],
+      "note": "The existing rod-forest holonomic Newtonian constructor is specialized at CartChainBenchmark.Parameters.forestData. The resulting model is the same model denoted M_C,vartheta_chi, with the collision-free domain, positive particle metric and original potential, drag and harmonic drive; no new model alias or independent evolution law is introduced."
+    },
+    {
+      "title": "Motion correspondence (cart--pendulum)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic",
+        "AOCM.RodForest.MechanicalData.ideal_iff_evolution",
+        "AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian",
+        "AOCM.MassMetric.naturalBranchOn_phaseLift"
+      ],
+      "note": "Specializing the checked holonomic and rod-forest correspondences at CartChainBenchmark.Parameters.forestData identifies the four stated conditions: native ideal motion, induced Newtonian motion, its time-state lift as an evolution motion, and its metric phase lift as a forced Hamiltonian motion. The phase lift is the displayed (gamma, g-flat gamma-dot), and the transported residual retains both drag and drive on the original admitted domain."
+    },
+    {
+      "title": "Cart--pendulum initial-value problem",
+      "status": "proved",
+      "declarations": [
+        "AOCM.CartChainBenchmark.Parameters.forestData_equations",
+        "AOCM.RodForest.MechanicalData.existsUnique_initialState",
+        "AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion"
+      ],
+      "note": "The cart mechanical data specialize the compatible-state construction and unique maximal ideal-motion theorem."
+    },
+    {
+      "title": "Cart--pendulum reaction forces",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.reaction_formula",
+        "AOCM.RodForest.MechanicalData.rail_reaction_work",
+        "AOCM.RodForest.MechanicalData.rod_reaction_work",
+        "AOCM.CartChainBenchmark.forestGeometry_link",
+        "AOCM.CartChainBenchmark.forestGeometry_equations"
+      ],
+      "note": "The displayed Euclidean reaction vector is represented in Lean through the reconstructed reaction covector and its rail/rod virtual-work formulas. Specializing the forest geometry gives the five displayed particle components; no separate theorem states that assembled vector equality."
+    },
+    {
+      "title": "Cart--pendulum rod tension",
+      "status": "definition",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.tension",
+        "AOCM.RodForest.MechanicalData.rodForce_eq_tension"
+      ],
+      "note": "The signed tension is −λ times rod length; positive values pull the endpoints together and negative values represent compression."
+    },
+    {
+      "title": "Cart--pendulum energy balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.energy_formula",
+        "AOCM.RodForest.MechanicalData.energy_balance_on_motion",
+        "AOCM.Cartesian.potentialOfConfiguration_timeDerivative",
+        "AOCM.Particles.harmonicDrive_power",
+        "AOCM.RodForest.MechanicalData.reaction_power_zero",
+        "AOCM.CartChainBenchmark.Parameters.forestData_energy_balance",
+        "AOCM.CartChainBenchmark.Parameters.forestData_energy",
+        "AOCM.CartChainBenchmark.Parameters.forestData_potential_timeDerivative",
+        "AOCM.CartChainBenchmark.Parameters.forestData_drive_power"
+      ],
+      "note": "For the assembled cart specification, the physical kinetic and potential energy and its derivative along every ideal motion are identified explicitly. The balance uses the original harmonic drive and all five drag coefficients, with no power identity supplied as an assumption."
+    },
+    {
+      "title": "Cart--pendulum dissipation",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.energy_rate_nonpos",
+        "AOCM.RodForest.MechanicalData.energy_balance_on_motion",
+        "AOCM.Cartesian.potentialOfConfiguration_timeDerivative",
+        "AOCM.Particles.harmonicDrive_power",
+        "AOCM.CartChainBenchmark.Parameters.forestData_energy_rate_nonpos"
+      ],
+      "note": "Zero drive amplitude and the stored nonnegative drag coefficients imply a nonpositive derivative of the assembled cart energy along every ideal motion."
+    },
+    {
+      "title": "Cart--pendulum energy conservation",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.energy_conserved",
+        "AOCM.Cartesian.potentialOfConfiguration_timeDerivative",
+        "AOCM.Particles.harmonicDrive_power",
+        "AOCM.SecondOrderField.firstIntegral_iff_constant_on_motions",
+        "AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic",
+        "AOCM.CartChainBenchmark.Parameters.forestData_energy_constant"
+      ],
+      "note": "Zero drive amplitude and zero drag imply equality of the assembled cart energy at any two times in every ideal motion interval."
+    },
+    {
+      "title": "Coordinate covariance: transformation of acceleration",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ConfigurationChart.acceleration_transform",
+        "AOCM.ConfigurationChart.transition_state",
+        "AOCM.Coordinates.transition_fderiv",
+        "AOCM.ConfigurationChart.stateDerivative_change"
+      ],
+      "note": "Actual derivatives of the transition between arbitrary smooth configuration charts. The state transition is identified explicitly; differentiating it gives the quadratic velocity term in the transformation of the constructed C¹ coordinate accelerations."
+    },
+    {
+      "title": "Gluing second-order fields",
+      "status": "proved",
+      "declarations": [
+        "AOCM.CoordinateLawCover.existsUnique_law",
+        "AOCM.CoordinateLawCover.law_acceleration",
+        "AOCM.CoordinateLawCover.compatible_iff_existsUnique_law",
+        "AOCM.CoordinateLawCover.ofLaw_reconstruct"
+      ],
+      "note": "C¹ accelerations on exact coordinate images, in a chart family covering D, determine a unique global second-order law precisely when the explicit transformation formula holds on overlaps. Local regularity, overlap agreement, recovery of all supplied maps and reconstruction of an existing law are proved; no global acceleration extension is assumed."
+    },
+    {
+      "title": "Local formula for covariant acceleration",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ReferenceConnection.lawAcceleration_components",
+        "AOCM.ReferenceConnection.lawAcceleration_coordinate_components",
+        "AOCM.ReferenceConnection.localLawAcceleration_overlap"
+      ],
+      "note": "The supplied second-order field has covariant acceleration components a + C(u,u) in every induced state chart."
+    },
+    {
+      "title": "Regularity of covariant field acceleration",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ReferenceConnection.lawAcceleration_contMDiff"
+      ],
+      "note": "C¹ regularity of the covariant acceleration family follows from its local coordinate formula, without differentiable dependence of maximal motions."
+    },
+    {
+      "title": "Covariant acceleration along a motion",
+      "status": "proved",
+      "declarations": [
+        "AOCM.ReferenceConnection.lawAcceleration_on_motion",
+        "AOCM.ConfigurationChart.motion_acceleration_eq_local"
+      ],
+      "note": "For every admitted motion and every admitted time, the law’s covariant acceleration at the lifted state equals the history’s actual covariant acceleration. Only a chart neighborhood of the evaluation point is used; no chart containing the entire motion, nonzero velocity, injectivity or completeness assumption is added."
+    },
+    {
+      "title": "Uniform local existence",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionField.HasUniformLocalExistence",
+        "AOCM.EvolutionField.hasLocalExistence_of_uniform"
+      ],
+      "note": "The certificate supplies one two-sided lifetime for all initial states in an open neighborhood. Its autonomous parameter is centered at zero; time translation and the clock identity produce normalized trajectories centered at each state’s recorded time. Uniform existence implies pointwise local existence."
+    },
+    {
+      "title": "Uniform local existence (\\(C^1\\) fields)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.exists_uniform_coordinate_curves",
+        "AOCM.exists_uniform_manifold_curves",
+        "AOCM.exists_uniform_curves_on_compact"
+      ],
+      "note": "The C¹ field gives quantitative Picard data and a common positive lifetime for nearby initial points, with solutions remaining in the selected chart. Compactness gives a uniform lifetime on any compact subset. Both time directions are included."
+    },
+    {
+      "title": "Continuation criterion: escape from compact subsets",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.Motion.escapes_compact_at_upper_bound",
+        "AOCM.EvolutionModel.Motion.escapes_compact_at_lower_bound",
+        "AOCM.EvolutionModel.Motion.escapes_compact_near_sup",
+        "AOCM.EvolutionModel.Motion.escapes_compact_near_inf"
+      ],
+      "note": "Under uniform local existence, every maximal motion eventually leaves each compact subset near either finite endpoint of its interval."
+    },
+    {
+      "title": "Kinetic-energy balance (general connection)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.NewtonianModel.general_kinetic_balance",
+        "AOCM.ReferenceConnection.metricDerivative_product_rule",
+        "AOCM.ReferenceConnection.metricDerivative_eq_extend",
+        "AOCM.ReferenceConnection.metricDerivative_eq_zero_iff",
+        "AOCM.MassMetric.general_kinetic_rate",
+        "AOCM.MassMetric.general_work_energy_on_motion"
+      ],
+      "note": "The balance identity holds for every Newtonian mechanicalModel, without metric compatibility. The covariant metric derivative is constructed on the actual tangent fibers, and its vanishing is proved equivalent to metric compatibility. The kinetic identity and acceleration-change theorem give both the pointwise rate formula and its motion version."
+    }
+  ]
+}

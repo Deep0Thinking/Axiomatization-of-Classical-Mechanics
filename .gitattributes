@@ -1,0 +1,17 @@
+# Generated documentation snapshots and manuscript-to-Verso exports.
+website/reference/** linguist-generated=true
+formalization/verso/AOCMVerso/Chapters/** linguist-generated=true
+formalization/verso/AOCMVerso/Declarations/** linguist-generated=true
+formalization/verso/AOCMVerso/Blueprint.lean linguist-generated=true
+formalization/verso/AOCMVerso/Conventions.lean linguist-generated=true
+formalization/verso/AOCMVerso/References.lean linguist-generated=true
+formalization/verso/AOCMVerso/Registry.lean linguist-generated=true
+
+# Third-party browser runtimes, retained with their licenses.
+formalization/verso/assets/vendor/** linguist-vendored=true
+
+# Disable line-ending conversion for these license copies.
+# Allow the upstream CRLF terminators and final blank lines in whitespace checks.
+formalization/verso/assets/vendor/hpcc-wasm-LICENSE -text whitespace=cr-at-eol
+formalization/verso/assets/vendor/verso-LICENSE -text whitespace=-blank-at-eof
+LICENSE-PAPER -text whitespace=-blank-at-eof

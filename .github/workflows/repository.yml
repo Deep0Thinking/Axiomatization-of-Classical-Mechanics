@@ -1,0 +1,92 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repository-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install validation dependencies
+        run: python3 -m pip install -r requirements.txt
+      - name: Check repository paths, guide links and paper inputs
+        run: python3 scripts/check_repository.py
+      - name: Check Lean dependency policy
+        run: |
+          python3 scripts/test_lean_architecture.py
+          python3 scripts/check_lean_architecture.py
+      - name: Check validation report comparison rules
+        run: |
+          python3 scripts/test_formalization_validation.py
+          python3 scripts/test_comparator_validation.py
+          python3 scripts/test_paper_validation.py
+          python3 scripts/test_public_boundary.py
+
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install the pinned toolchain and restore dependency caches
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: formalization
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+          use-github-cache: 'true'
+      - name: Build library and contracts; rerun and compare the trust audit
+        run: python3 scripts/check_formalization.py --check --timeout 3600
+      - name: Check Comparator record freshness
+        run: python3 scripts/check_comparator.py --check-record
+
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install paper build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk lmodern texlive-bibtex-extra texlive-latex-extra texlive-fonts-recommended texlive-science
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+      - name: Check manuscript and Blueprint validators
+        run: .venv/bin/python scripts/test_verso_blueprint.py
+      - name: Verify the distributed manuscript
+        run: |
+          .venv/bin/python scripts/paper_validation.py
+          .venv/bin/python scripts/build_coverage.py --check
+          .venv/bin/python scripts/check_public_release.py --source-only
+      - name: Rebuild manuscript and source correspondence
+        run: |
+          .venv/bin/python scripts/build_paper.py
+          .venv/bin/python scripts/build_formalization_status.py
+          # TeX versions can change pagination; resolve locations in the rebuilt PDF.
+          .venv/bin/python scripts/build_coverage.py
+          .venv/bin/python scripts/build_coverage.py --check

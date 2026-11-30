@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript revision you used."
+title: "Hilbert's Sixth Problem: Axiomatization of Classical Mechanics"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Liu
+    given-names: "Louis (Yiyang)"
+repository-code: "https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics"
+url: "https://deep0thinking.github.io/Axiomatization-of-Classical-Mechanics/"
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "Hilbert's Sixth Problem: Axiomatization of Classical Mechanics"
+  authors:
+    - family-names: Liu
+      given-names: "Louis (Yiyang)"
+  year: 2026
+  version: "2026-11-29"
+  notes: "Preprint, revision 29 November 2026."
+  url: "https://deep0thinking.github.io/Axiomatization-of-Classical-Mechanics/paper.html"

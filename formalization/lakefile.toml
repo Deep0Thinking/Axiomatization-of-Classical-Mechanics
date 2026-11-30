@@ -1,0 +1,27 @@
+name = "aocm"
+version = "0.1.0"
+defaultTargets = ["AOCM", "AOCMTest", "AOCMChecks"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+# Retain the revision used by the checked mathlib development.
+rev = "232c5be1450cb3e59fd3486ab87393af0a98986e"
+
+# Keep mathlib last so its pinned transitive dependency sources take precedence.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "89a18ed210e8f7a9f13f607f3492c40426d0fe56"
+
+[[lean_lib]]
+name = "AOCM"
+
+[[lean_lib]]
+name = "AOCMChecks"
+
+[[lean_lib]]
+name = "AOCMTest"

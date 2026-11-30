@@ -1,0 +1,1044 @@
+{
+  "modules": 248,
+  "directProjectImports": 483,
+  "groups": {
+    "Constraints": 23,
+    "Coordinates": 12,
+    "Dynamics": 13,
+    "Energy": 8,
+    "Evolution": 13,
+    "Examples": 34,
+    "Force": 17,
+    "Geometry": 29,
+    "Hamiltonian": 21,
+    "Kinematics": 12,
+    "Lagrangian": 28,
+    "Models": 26,
+    "Particles": 9,
+    "Reference": 3
+  },
+  "imports": {
+    "AOCM.Constraints.Construction": [
+      "AOCM.Constraints.RegularLevel",
+      "AOCM.Constraints.Tangent",
+      "AOCM.Energy.PotentialDomain"
+    ],
+    "AOCM.Constraints.EmbeddingLift": [
+      "AOCM.Constraints.EmbeddingTangent"
+    ],
+    "AOCM.Constraints.EmbeddingTangent": [
+      "AOCM.Constraints.HolonomicBasic"
+    ],
+    "AOCM.Constraints.Equations": [
+      "AOCM.Constraints.HolonomicBasic",
+      "AOCM.Lagrangian.MetricHessian"
+    ],
+    "AOCM.Constraints.Equilibrium": [
+      "AOCM.Constraints.Holonomic",
+      "AOCM.Kinematics.FullDomain",
+      "AOCM.Lagrangian.MetricHessian"
+    ],
+    "AOCM.Constraints.EquilibriumDomain": [
+      "AOCM.Constraints.Equilibrium",
+      "AOCM.Energy.PotentialDomain",
+      "AOCM.Kinematics.RestHistory"
+    ],
+    "AOCM.Constraints.EvolutionModel": [
+      "AOCM.Constraints.Holonomic",
+      "AOCM.Force.NewtonianModel"
+    ],
+    "AOCM.Constraints.Forced": [
+      "AOCM.Constraints.Holonomic",
+      "AOCM.Lagrangian.ForcedNatural"
+    ],
+    "AOCM.Constraints.Holonomic": [
+      "AOCM.Constraints.HolonomicProjection",
+      "AOCM.Force.HistoryOperations",
+      "AOCM.Lagrangian.Natural"
+    ],
+    "AOCM.Constraints.HolonomicBasic": [
+      "AOCM.Lagrangian.NaturalBasic"
+    ],
+    "AOCM.Constraints.HolonomicProjection": [
+      "AOCM.Constraints.HolonomicBasic",
+      "AOCM.Lagrangian.NaturalResidual",
+      "AOCM.Lagrangian.PullbackCalculus"
+    ],
+    "AOCM.Constraints.IdealMultipliers": [
+      "AOCM.Constraints.Tangent"
+    ],
+    "AOCM.Constraints.MultiplierFields": [
+      "AOCM.Constraints.Equations",
+      "AOCM.Geometry.MatrixRegularity"
+    ],
+    "AOCM.Constraints.MultiplierReconstruction": [
+      "AOCM.Constraints.Holonomic",
+      "AOCM.Constraints.IdealMultipliers",
+      "AOCM.Constraints.MultiplierFields",
+      "AOCM.Kinematics.FullDomain"
+    ],
+    "AOCM.Constraints.Multipliers": [
+      "AOCM.Constraints.MultiplierReconstruction",
+      "AOCM.Constraints.RegularLevel",
+      "AOCM.Constraints.SecondVariation"
+    ],
+    "AOCM.Constraints.NaturalDomain": [
+      "AOCM.Constraints.Holonomic",
+      "AOCM.Constraints.PotentialDomain"
+    ],
+    "AOCM.Constraints.PotentialDomain": [
+      "AOCM.Constraints.Construction",
+      "AOCM.Energy.PotentialConstruction",
+      "AOCM.Lagrangian.NaturalDomain"
+    ],
+    "AOCM.Constraints.PotentialSlice": [
+      "AOCM.Constraints.HolonomicBasic",
+      "AOCM.Geometry.OpenSubsetDerivative",
+      "AOCM.Kinematics.OpenConfiguration",
+      "AOCM.Lagrangian.MetricHessianCoordinates",
+      "AOCM.Lagrangian.NaturalDomain"
+    ],
+    "AOCM.Constraints.Rayleigh": [
+      "AOCM.Constraints.Construction",
+      "AOCM.Lagrangian.Rayleigh"
+    ],
+    "AOCM.Constraints.RegularLevel": [
+      "AOCM.Constraints.HolonomicBasic",
+      "AOCM.Geometry.LevelSet"
+    ],
+    "AOCM.Constraints.SecondVariation": [
+      "AOCM.Constraints.Equations",
+      "AOCM.Constraints.Equilibrium",
+      "AOCM.Lagrangian.MetricHessianCoordinates"
+    ],
+    "AOCM.Constraints.SecondVariationDomain": [
+      "AOCM.Constraints.Equations",
+      "AOCM.Constraints.PotentialDomain",
+      "AOCM.Constraints.PotentialSlice"
+    ],
+    "AOCM.Constraints.Tangent": [
+      "AOCM.Constraints.EmbeddingTangent",
+      "AOCM.Constraints.Equations"
+    ],
+    "AOCM.Coordinates.Basic": [],
+    "AOCM.Coordinates.Construction": [
+      "AOCM.Coordinates.Motion"
+    ],
+    "AOCM.Coordinates.Dynamics": [
+      "AOCM.Coordinates.StateChart",
+      "AOCM.Dynamics.Basic"
+    ],
+    "AOCM.Coordinates.Gluing": [
+      "AOCM.Coordinates.LocalLaw",
+      "AOCM.Dynamics.LocalMotion"
+    ],
+    "AOCM.Coordinates.History": [
+      "AOCM.Coordinates.IntervalHistory",
+      "AOCM.Kinematics.History"
+    ],
+    "AOCM.Coordinates.IntervalHistory": [
+      "AOCM.Coordinates.Basic",
+      "AOCM.Kinematics.TimeInterval"
+    ],
+    "AOCM.Coordinates.LocalLaw": [
+      "AOCM.Coordinates.Transformation"
+    ],
+    "AOCM.Coordinates.Motion": [
+      "AOCM.Coordinates.Dynamics",
+      "AOCM.Kinematics.StateDerivative"
+    ],
+    "AOCM.Coordinates.StateChart": [
+      "AOCM.Coordinates.History"
+    ],
+    "AOCM.Coordinates.StateCurve": [
+      "AOCM.Coordinates.Dynamics"
+    ],
+    "AOCM.Coordinates.TangentLift": [
+      "AOCM.Coordinates.Basic"
+    ],
+    "AOCM.Coordinates.Transformation": [
+      "AOCM.Coordinates.Construction"
+    ],
+    "AOCM.Dynamics.Basic": [
+      "AOCM.Dynamics.StateSpace",
+      "AOCM.Evolution.LocalEvolution",
+      "AOCM.Kinematics.History"
+    ],
+    "AOCM.Dynamics.Continuation": [
+      "AOCM.Dynamics.UniformLocalEvolution"
+    ],
+    "AOCM.Dynamics.CurveRegularity": [
+      "AOCM.Dynamics.LocalEvolution",
+      "AOCM.Evolution.CurveRegularity"
+    ],
+    "AOCM.Dynamics.EvolutionModel": [
+      "AOCM.Dynamics.MotionLifting",
+      "AOCM.Dynamics.StateSpace",
+      "AOCM.Evolution.Basic"
+    ],
+    "AOCM.Dynamics.EvolutionProperties": [
+      "AOCM.Dynamics.EvolutionResults",
+      "AOCM.Evolution.Continuation"
+    ],
+    "AOCM.Dynamics.EvolutionResults": [
+      "AOCM.Dynamics.Continuation",
+      "AOCM.Dynamics.EvolutionModel"
+    ],
+    "AOCM.Dynamics.LocalEvolution": [
+      "AOCM.Dynamics.Basic"
+    ],
+    "AOCM.Dynamics.LocalMotion": [
+      "AOCM.Dynamics.MotionLifting",
+      "AOCM.Evolution.Identification"
+    ],
+    "AOCM.Dynamics.MaximalMotion": [
+      "AOCM.Dynamics.LocalMotion"
+    ],
+    "AOCM.Dynamics.MotionLifting": [
+      "AOCM.Dynamics.CurveRegularity",
+      "AOCM.Kinematics.TimeInterval"
+    ],
+    "AOCM.Dynamics.MotionSpecification": [
+      "AOCM.Dynamics.EvolutionModel",
+      "AOCM.Evolution.MotionSpecification"
+    ],
+    "AOCM.Dynamics.StateSpace": [
+      "AOCM.Kinematics.BundleTopology",
+      "AOCM.Kinematics.Configuration",
+      "AOCM.Kinematics.StateManifold"
+    ],
+    "AOCM.Dynamics.UniformLocalEvolution": [
+      "AOCM.Dynamics.MaximalMotion",
+      "AOCM.Evolution.UniformLocalEvolution"
+    ],
+    "AOCM.Energy.Balance": [
+      "AOCM.Energy.Basic",
+      "AOCM.Energy.FirstIntegral",
+      "AOCM.Force.NewtonEquation",
+      "AOCM.Geometry.Connection.Metric"
+    ],
+    "AOCM.Energy.Basic": [
+      "AOCM.Force.Basic"
+    ],
+    "AOCM.Energy.Dissipation": [
+      "AOCM.Energy.FirstIntegral",
+      "AOCM.Evolution.Dissipation",
+      "AOCM.Kinematics.HistoryRigidity"
+    ],
+    "AOCM.Energy.FirstIntegral": [
+      "AOCM.Dynamics.LocalMotion",
+      "AOCM.Evolution.FirstIntegral",
+      "AOCM.Kinematics.ScalarDerivative",
+      "AOCM.Kinematics.StateDerivative"
+    ],
+    "AOCM.Energy.ForceComposition": [
+      "AOCM.Energy.Basic",
+      "AOCM.Force.Composition"
+    ],
+    "AOCM.Energy.GeneralBalance": [
+      "AOCM.Energy.Balance",
+      "AOCM.Force.AccelerationComparison",
+      "AOCM.Geometry.Connection.MetricDerivative"
+    ],
+    "AOCM.Energy.PotentialConstruction": [
+      "AOCM.Energy.PotentialDomain"
+    ],
+    "AOCM.Energy.PotentialDomain": [
+      "AOCM.Energy.Balance"
+    ],
+    "AOCM.Evolution.Basic": [
+      "AOCM.Kinematics.StateManifold",
+      "AOCM.Kinematics.TimeInterval"
+    ],
+    "AOCM.Evolution.Continuation": [
+      "AOCM.Evolution.UniformLocalEvolution"
+    ],
+    "AOCM.Evolution.CurveRegularity": [],
+    "AOCM.Evolution.Dissipation": [
+      "AOCM.Evolution.FirstIntegral",
+      "AOCM.Kinematics.ScalarMonotonicity"
+    ],
+    "AOCM.Evolution.FirstIntegral": [
+      "AOCM.Evolution.LocalMotion",
+      "AOCM.Kinematics.ScalarDerivative"
+    ],
+    "AOCM.Evolution.Identification": [
+      "AOCM.Evolution.LocalMotion"
+    ],
+    "AOCM.Evolution.Lipschitz": [
+      "AOCM.Evolution.UniformLocalEvolution"
+    ],
+    "AOCM.Evolution.LocalEvolution": [
+      "AOCM.Evolution.Basic",
+      "AOCM.Evolution.CurveRegularity"
+    ],
+    "AOCM.Evolution.LocalMotion": [
+      "AOCM.Evolution.CurveRegularity",
+      "AOCM.Evolution.LocalEvolution"
+    ],
+    "AOCM.Evolution.MaximalMotion": [
+      "AOCM.Evolution.LocalMotion"
+    ],
+    "AOCM.Evolution.MotionSpecification": [
+      "AOCM.Evolution.Identification"
+    ],
+    "AOCM.Evolution.RealizationTransport": [
+      "AOCM.Evolution.MaximalMotion",
+      "AOCM.Evolution.MotionSpecification"
+    ],
+    "AOCM.Evolution.UniformLocalEvolution": [
+      "AOCM.Evolution.MaximalMotion"
+    ],
+    "AOCM.Examples.AlongHistory": [
+      "AOCM.Geometry.Connection.Acceleration",
+      "AOCM.Kinematics.FullDomain"
+    ],
+    "AOCM.Examples.Basic": [
+      "AOCM.Coordinates.Basic"
+    ],
+    "AOCM.Examples.Blowup": [
+      "AOCM.Dynamics.Continuation",
+      "AOCM.Models.Cartesian"
+    ],
+    "AOCM.Examples.CaldirolaKanaiHamiltonian": [
+      "AOCM.Examples.CaldirolaKanaiLagrangian",
+      "AOCM.Examples.CartesianPhase",
+      "AOCM.Hamiltonian.Legendre"
+    ],
+    "AOCM.Examples.CaldirolaKanaiLagrangian": [
+      "AOCM.Examples.VariationalBasic"
+    ],
+    "AOCM.Examples.CartChain.Domain": [
+      "AOCM.Energy.PotentialDomain",
+      "AOCM.Examples.CartChain.Geometry"
+    ],
+    "AOCM.Examples.CartChain.Dynamics": [
+      "AOCM.Constraints.MultiplierReconstruction",
+      "AOCM.Examples.CartChain.Energy"
+    ],
+    "AOCM.Examples.CartChain.Energy": [
+      "AOCM.Examples.CartChain.Force"
+    ],
+    "AOCM.Examples.CartChain.Force": [
+      "AOCM.Constraints.EvolutionModel",
+      "AOCM.Examples.CartChain.Potential",
+      "AOCM.Particles.AppliedForces"
+    ],
+    "AOCM.Examples.CartChain.Forced": [
+      "AOCM.Constraints.Forced",
+      "AOCM.Constraints.Rayleigh",
+      "AOCM.Examples.CartChain.Energy",
+      "AOCM.Hamiltonian.ForcedNatural",
+      "AOCM.Models.ParticleDissipation"
+    ],
+    "AOCM.Examples.CartChain.Forest": [
+      "AOCM.Examples.CartChain.Geometry",
+      "AOCM.Models.RodForest.Geometry"
+    ],
+    "AOCM.Examples.CartChain.ForestModel": [
+      "AOCM.Examples.CartChain.Force",
+      "AOCM.Examples.CartChain.Forest",
+      "AOCM.Models.RodForest.Energy",
+      "AOCM.Models.RodForest.Model"
+    ],
+    "AOCM.Examples.CartChain.Geometry": [
+      "AOCM.Constraints.Construction",
+      "AOCM.Models.ParticleComponents"
+    ],
+    "AOCM.Examples.CartChain.Potential": [
+      "AOCM.Examples.CartChain.Domain",
+      "AOCM.Models.InteractionPotential"
+    ],
+    "AOCM.Examples.CartChain.Reduction": [
+      "AOCM.Constraints.EquilibriumDomain",
+      "AOCM.Constraints.NaturalDomain",
+      "AOCM.Constraints.SecondVariationDomain",
+      "AOCM.Examples.CartChain.Energy"
+    ],
+    "AOCM.Examples.CartesianPhase": [
+      "AOCM.Hamiltonian.Basic",
+      "AOCM.Models.Cartesian"
+    ],
+    "AOCM.Examples.DiscontinuousEvolution": [
+      "AOCM.Examples.LowRegularity"
+    ],
+    "AOCM.Examples.Hamiltonian": [
+      "AOCM.Examples.CartesianPhase",
+      "AOCM.Hamiltonian.Coordinates"
+    ],
+    "AOCM.Examples.Holonomic": [
+      "AOCM.Constraints.Multipliers",
+      "AOCM.Models.ConstrainedPendulum",
+      "AOCM.Models.Pendulum",
+      "AOCM.Models.SphericalConstraint"
+    ],
+    "AOCM.Examples.LowRegularity": [
+      "AOCM.Evolution.LocalMotion",
+      "AOCM.Examples.Norton"
+    ],
+    "AOCM.Examples.Norton": [],
+    "AOCM.Examples.NortonEvolution": [
+      "AOCM.Examples.LowRegularity"
+    ],
+    "AOCM.Examples.Particles": [
+      "AOCM.Particles.Identification"
+    ],
+    "AOCM.Examples.PositionHamiltonian": [
+      "AOCM.Evolution.Continuation",
+      "AOCM.Examples.CartesianPhase",
+      "AOCM.Hamiltonian.EvolutionModel"
+    ],
+    "AOCM.Examples.QuadraticDragObstruction": [
+      "AOCM.Energy.Dissipation",
+      "AOCM.Examples.QuadraticDragPendulum"
+    ],
+    "AOCM.Examples.QuadraticDragPendulum": [
+      "AOCM.Constraints.Construction",
+      "AOCM.Constraints.Holonomic",
+      "AOCM.Models.Pendulum",
+      "AOCM.Models.QuadraticDrag",
+      "AOCM.Particles.AppliedForces"
+    ],
+    "AOCM.Examples.QuadraticDragVariational": [
+      "AOCM.Constraints.Forced",
+      "AOCM.Examples.QuadraticDragPendulum",
+      "AOCM.Hamiltonian.ForcedNatural"
+    ],
+    "AOCM.Examples.RealizationObstruction": [
+      "AOCM.Examples.VariationalSingular",
+      "AOCM.Models.Realization"
+    ],
+    "AOCM.Examples.Reference": [
+      "AOCM.Kinematics.FullDomain",
+      "AOCM.Models.CartesianConnection"
+    ],
+    "AOCM.Examples.TwoBodyGravity": [
+      "AOCM.Hamiltonian.NaturalDomain",
+      "AOCM.Models.InteractionPotential",
+      "AOCM.Models.ParticleComponents",
+      "AOCM.Particles.MassMetricDual"
+    ],
+    "AOCM.Examples.Variational": [
+      "AOCM.Examples.CaldirolaKanaiHamiltonian",
+      "AOCM.Examples.VariationalRegular",
+      "AOCM.Examples.VariationalSingular"
+    ],
+    "AOCM.Examples.VariationalBasic": [
+      "AOCM.Hamiltonian.Basic",
+      "AOCM.Models.CartesianLagrangian"
+    ],
+    "AOCM.Examples.VariationalRegular": [
+      "AOCM.Examples.VariationalBasic",
+      "AOCM.Hamiltonian.Legendre"
+    ],
+    "AOCM.Examples.VariationalSingular": [
+      "AOCM.Examples.VariationalBasic"
+    ],
+    "AOCM.Force.Acceleration": [
+      "AOCM.Dynamics.MaximalMotion",
+      "AOCM.Force.StateRegularity"
+    ],
+    "AOCM.Force.AccelerationComparison": [
+      "AOCM.Force.ConnectorCoordinates"
+    ],
+    "AOCM.Force.Associated": [
+      "AOCM.Force.Acceleration",
+      "AOCM.Force.Basic"
+    ],
+    "AOCM.Force.Basic": [
+      "AOCM.Geometry.Connection.Basic",
+      "AOCM.Geometry.MassMetric",
+      "AOCM.Kinematics.History"
+    ],
+    "AOCM.Force.Composition": [
+      "AOCM.Force.Basic"
+    ],
+    "AOCM.Force.ConnectorCoordinates": [
+      "AOCM.Force.StateConnector"
+    ],
+    "AOCM.Force.Construction": [
+      "AOCM.Coordinates.LocalLaw",
+      "AOCM.Force.ConnectorCoordinates"
+    ],
+    "AOCM.Force.Correspondence": [
+      "AOCM.Force.Associated",
+      "AOCM.Force.Construction",
+      "AOCM.Force.IndexRaising"
+    ],
+    "AOCM.Force.EvolutionModel": [
+      "AOCM.Dynamics.EvolutionModel",
+      "AOCM.Force.NewtonEquation"
+    ],
+    "AOCM.Force.HistoryOperations": [
+      "AOCM.Force.Basic"
+    ],
+    "AOCM.Force.IndexRaising": [
+      "AOCM.Force.Basic",
+      "AOCM.Geometry.MetricDuality"
+    ],
+    "AOCM.Force.LocalAcceleration": [
+      "AOCM.Geometry.Connection.CoordinateAcceleration"
+    ],
+    "AOCM.Force.NewtonEquation": [
+      "AOCM.Force.Correspondence",
+      "AOCM.Kinematics.StateDerivative"
+    ],
+    "AOCM.Force.NewtonianModel": [
+      "AOCM.Dynamics.MotionSpecification",
+      "AOCM.Force.EvolutionModel"
+    ],
+    "AOCM.Force.Reconstruction": [
+      "AOCM.Force.NewtonEquation"
+    ],
+    "AOCM.Force.StateConnector": [
+      "AOCM.Force.Acceleration",
+      "AOCM.Kinematics.ScalarDerivative"
+    ],
+    "AOCM.Force.StateRegularity": [
+      "AOCM.Force.LocalAcceleration"
+    ],
+    "AOCM.Geometry.BundleRegularity": [
+      "AOCM.Geometry.Connection.Frames",
+      "AOCM.Geometry.LinearMapRegularity",
+      "AOCM.Geometry.MassMetric"
+    ],
+    "AOCM.Geometry.Connection.Acceleration": [
+      "AOCM.Geometry.Connection.AlongHistory",
+      "AOCM.Geometry.Connection.HistoryFieldRegularity"
+    ],
+    "AOCM.Geometry.Connection.AlongHistory": [
+      "AOCM.Geometry.Connection.HistoryField"
+    ],
+    "AOCM.Geometry.Connection.Basic": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Geometry.Connection.Coefficients": [
+      "AOCM.Geometry.Connection.Frames",
+      "AOCM.Geometry.Connection.Local"
+    ],
+    "AOCM.Geometry.Connection.CoordinateAcceleration": [
+      "AOCM.Coordinates.Motion",
+      "AOCM.Geometry.Connection.CoordinateFrame",
+      "AOCM.Geometry.Connection.Expansion"
+    ],
+    "AOCM.Geometry.Connection.CoordinateFrame": [
+      "AOCM.Coordinates.StateChart",
+      "AOCM.Geometry.Connection.Local"
+    ],
+    "AOCM.Geometry.Connection.Expansion": [
+      "AOCM.Geometry.Connection.Acceleration"
+    ],
+    "AOCM.Geometry.Connection.Frames": [
+      "AOCM.Geometry.Connection.Basic"
+    ],
+    "AOCM.Geometry.Connection.HistoryField": [
+      "AOCM.Geometry.Connection.Restriction",
+      "AOCM.Kinematics.ScalarDerivative"
+    ],
+    "AOCM.Geometry.Connection.HistoryFieldRegularity": [
+      "AOCM.Geometry.Connection.HistoryField"
+    ],
+    "AOCM.Geometry.Connection.Koszul": [
+      "AOCM.Geometry.Connection.Metric"
+    ],
+    "AOCM.Geometry.Connection.KoszulRegularity": [
+      "AOCM.Geometry.BundleRegularity",
+      "AOCM.Geometry.Connection.Koszul",
+      "AOCM.Geometry.MetricDuality"
+    ],
+    "AOCM.Geometry.Connection.Local": [
+      "AOCM.Geometry.Connection.Basic"
+    ],
+    "AOCM.Geometry.Connection.Metric": [
+      "AOCM.Geometry.Connection.Basic",
+      "AOCM.Geometry.MassMetric"
+    ],
+    "AOCM.Geometry.Connection.MetricDerivative": [
+      "AOCM.Geometry.Connection.KoszulRegularity"
+    ],
+    "AOCM.Geometry.Connection.Restriction": [
+      "AOCM.Geometry.Connection.Coefficients",
+      "AOCM.Kinematics.History"
+    ],
+    "AOCM.Geometry.DifferentialForms": [],
+    "AOCM.Geometry.InteractionCalculus": [],
+    "AOCM.Geometry.LevelSet": [
+      "AOCM.Coordinates.StateChart",
+      "AOCM.Geometry.Submersion"
+    ],
+    "AOCM.Geometry.LinearMapRegularity": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Geometry.LocalDiffeomorph": [],
+    "AOCM.Geometry.MassMetric": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Geometry.MatrixRegularity": [],
+    "AOCM.Geometry.MetricDuality": [
+      "AOCM.Geometry.MassMetric"
+    ],
+    "AOCM.Geometry.OpenSubsetDerivative": [],
+    "AOCM.Geometry.ScalarDifferential": [
+      "AOCM.Geometry.MassMetric"
+    ],
+    "AOCM.Geometry.SecondDerivative": [],
+    "AOCM.Geometry.Submersion": [
+      "AOCM.Geometry.LocalDiffeomorph"
+    ],
+    "AOCM.Hamiltonian.Basic": [
+      "AOCM.Hamiltonian.Motion"
+    ],
+    "AOCM.Hamiltonian.Canonical": [
+      "AOCM.Geometry.DifferentialForms",
+      "AOCM.Hamiltonian.Cotangent"
+    ],
+    "AOCM.Hamiltonian.Coordinates": [
+      "AOCM.Hamiltonian.Observables"
+    ],
+    "AOCM.Hamiltonian.Cotangent": [
+      "AOCM.Coordinates.StateChart",
+      "AOCM.Geometry.LinearMapRegularity",
+      "AOCM.Geometry.MassMetric"
+    ],
+    "AOCM.Hamiltonian.Evolution": [
+      "AOCM.Hamiltonian.Observables"
+    ],
+    "AOCM.Hamiltonian.EvolutionModel": [
+      "AOCM.Evolution.LocalEvolution",
+      "AOCM.Evolution.MotionSpecification",
+      "AOCM.Hamiltonian.Motion",
+      "AOCM.Hamiltonian.StateSpace",
+      "AOCM.Hamiltonian.SymplecticMotion"
+    ],
+    "AOCM.Hamiltonian.Field": [
+      "AOCM.Geometry.OpenSubsetDerivative",
+      "AOCM.Hamiltonian.Canonical"
+    ],
+    "AOCM.Hamiltonian.Forced": [
+      "AOCM.Hamiltonian.Motion"
+    ],
+    "AOCM.Hamiltonian.ForcedLegendre": [
+      "AOCM.Hamiltonian.Forced",
+      "AOCM.Hamiltonian.LegendreCorrespondence",
+      "AOCM.Lagrangian.Forced"
+    ],
+    "AOCM.Hamiltonian.ForcedNatural": [
+      "AOCM.Hamiltonian.ForcedReconstruction",
+      "AOCM.Hamiltonian.NaturalDomain",
+      "AOCM.Lagrangian.ForcedNatural"
+    ],
+    "AOCM.Hamiltonian.ForcedReconstruction": [
+      "AOCM.Hamiltonian.ForcedLegendre"
+    ],
+    "AOCM.Hamiltonian.Legendre": [
+      "AOCM.Hamiltonian.Basic",
+      "AOCM.Hamiltonian.LegendreCoordinates",
+      "AOCM.Kinematics.FullDomain",
+      "AOCM.Lagrangian.Basic"
+    ],
+    "AOCM.Hamiltonian.LegendreCalculus": [
+      "AOCM.Hamiltonian.Legendre",
+      "AOCM.Lagrangian.Conservation"
+    ],
+    "AOCM.Hamiltonian.LegendreCoordinates": [
+      "AOCM.Geometry.LocalDiffeomorph",
+      "AOCM.Hamiltonian.Basic",
+      "AOCM.Lagrangian.Coordinates"
+    ],
+    "AOCM.Hamiltonian.LegendreCorrespondence": [
+      "AOCM.Coordinates.StateCurve",
+      "AOCM.Hamiltonian.LegendreCalculus"
+    ],
+    "AOCM.Hamiltonian.Motion": [
+      "AOCM.Hamiltonian.Field"
+    ],
+    "AOCM.Hamiltonian.Natural": [
+      "AOCM.Hamiltonian.LegendreCorrespondence",
+      "AOCM.Lagrangian.Natural"
+    ],
+    "AOCM.Hamiltonian.NaturalDomain": [
+      "AOCM.Hamiltonian.LegendreCorrespondence",
+      "AOCM.Lagrangian.NaturalDomain"
+    ],
+    "AOCM.Hamiltonian.Observables": [
+      "AOCM.Hamiltonian.Basic",
+      "AOCM.Kinematics.ScalarDerivative"
+    ],
+    "AOCM.Hamiltonian.StateSpace": [
+      "AOCM.Hamiltonian.Cotangent",
+      "AOCM.Kinematics.BundleTopology",
+      "AOCM.Kinematics.StateManifold"
+    ],
+    "AOCM.Hamiltonian.SymplecticMotion": [
+      "AOCM.Hamiltonian.Motion"
+    ],
+    "AOCM.Kinematics.BundleTopology": [],
+    "AOCM.Kinematics.Configuration": [],
+    "AOCM.Kinematics.FullDomain": [
+      "AOCM.Kinematics.History"
+    ],
+    "AOCM.Kinematics.History": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Kinematics.HistoryRigidity": [
+      "AOCM.Kinematics.History",
+      "AOCM.Kinematics.TimeInterval"
+    ],
+    "AOCM.Kinematics.OpenConfiguration": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Kinematics.RestHistory": [
+      "AOCM.Kinematics.FullDomain"
+    ],
+    "AOCM.Kinematics.ScalarDerivative": [
+      "AOCM.Kinematics.History",
+      "AOCM.Kinematics.TimeInterval"
+    ],
+    "AOCM.Kinematics.ScalarMonotonicity": [
+      "AOCM.Kinematics.ScalarDerivative"
+    ],
+    "AOCM.Kinematics.StateDerivative": [
+      "AOCM.Kinematics.History",
+      "AOCM.Kinematics.TimeInterval"
+    ],
+    "AOCM.Kinematics.StateManifold": [],
+    "AOCM.Kinematics.TimeInterval": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Lagrangian.Basic": [
+      "AOCM.Coordinates.Dynamics",
+      "AOCM.Geometry.Connection.CoordinateFrame",
+      "AOCM.Geometry.MassMetric",
+      "AOCM.Kinematics.ScalarDerivative"
+    ],
+    "AOCM.Lagrangian.Conservation": [
+      "AOCM.Coordinates.Motion",
+      "AOCM.Lagrangian.EulerLagrange"
+    ],
+    "AOCM.Lagrangian.CoordinateCovariance": [
+      "AOCM.Coordinates.Transformation",
+      "AOCM.Lagrangian.CoordinateDynamics"
+    ],
+    "AOCM.Lagrangian.CoordinateDynamics": [
+      "AOCM.Coordinates.Construction",
+      "AOCM.Lagrangian.EulerLagrange"
+    ],
+    "AOCM.Lagrangian.Coordinates": [
+      "AOCM.Lagrangian.Basic"
+    ],
+    "AOCM.Lagrangian.Dynamics": [
+      "AOCM.Dynamics.LocalMotion",
+      "AOCM.Lagrangian.CoordinateCovariance"
+    ],
+    "AOCM.Lagrangian.EulerLagrange": [
+      "AOCM.Lagrangian.FirstVariation",
+      "AOCM.Lagrangian.FundamentalLemma",
+      "AOCM.Lagrangian.TestVariation"
+    ],
+    "AOCM.Lagrangian.FirstVariation": [
+      "AOCM.Lagrangian.Coordinates"
+    ],
+    "AOCM.Lagrangian.Forced": [
+      "AOCM.Force.Basic",
+      "AOCM.Lagrangian.Conservation"
+    ],
+    "AOCM.Lagrangian.ForcedCriterion": [
+      "AOCM.Lagrangian.ForcedVariation"
+    ],
+    "AOCM.Lagrangian.ForcedNatural": [
+      "AOCM.Lagrangian.ForcedCriterion",
+      "AOCM.Lagrangian.PotentialForces"
+    ],
+    "AOCM.Lagrangian.ForcedVariation": [
+      "AOCM.Lagrangian.ForcedWork"
+    ],
+    "AOCM.Lagrangian.ForcedWork": [
+      "AOCM.Lagrangian.Forced"
+    ],
+    "AOCM.Lagrangian.FundamentalLemma": [],
+    "AOCM.Lagrangian.Hessian": [
+      "AOCM.Lagrangian.Basic"
+    ],
+    "AOCM.Lagrangian.MetricHessian": [
+      "AOCM.Lagrangian.NaturalBasic"
+    ],
+    "AOCM.Lagrangian.MetricHessianCoordinates": [
+      "AOCM.Geometry.Connection.CoordinateFrame",
+      "AOCM.Geometry.SecondDerivative",
+      "AOCM.Lagrangian.MetricHessian"
+    ],
+    "AOCM.Lagrangian.Model": [
+      "AOCM.Dynamics.EvolutionModel",
+      "AOCM.Dynamics.MotionSpecification",
+      "AOCM.Lagrangian.Dynamics"
+    ],
+    "AOCM.Lagrangian.Natural": [
+      "AOCM.Lagrangian.NaturalCoordinates",
+      "AOCM.Reference.Changes"
+    ],
+    "AOCM.Lagrangian.NaturalBasic": [
+      "AOCM.Energy.Balance",
+      "AOCM.Geometry.Connection.KoszulRegularity",
+      "AOCM.Lagrangian.Basic",
+      "AOCM.Reference.Changes"
+    ],
+    "AOCM.Lagrangian.NaturalCoordinates": [
+      "AOCM.Lagrangian.Dynamics",
+      "AOCM.Lagrangian.NaturalBasic"
+    ],
+    "AOCM.Lagrangian.NaturalDomain": [
+      "AOCM.Energy.PotentialDomain",
+      "AOCM.Lagrangian.Natural"
+    ],
+    "AOCM.Lagrangian.NaturalResidual": [
+      "AOCM.Kinematics.FullDomain",
+      "AOCM.Lagrangian.NaturalCoordinates"
+    ],
+    "AOCM.Lagrangian.PotentialForces": [
+      "AOCM.Energy.ForceComposition",
+      "AOCM.Energy.PotentialConstruction",
+      "AOCM.Lagrangian.NaturalDomain"
+    ],
+    "AOCM.Lagrangian.PullbackCalculus": [
+      "AOCM.Coordinates.TangentLift"
+    ],
+    "AOCM.Lagrangian.Rayleigh": [
+      "AOCM.Energy.ForceComposition",
+      "AOCM.Lagrangian.Basic"
+    ],
+    "AOCM.Lagrangian.RayleighQuadratic": [
+      "AOCM.Lagrangian.Rayleigh"
+    ],
+    "AOCM.Lagrangian.TestVariation": [
+      "AOCM.Lagrangian.FirstVariation"
+    ],
+    "AOCM.Models.Cartesian": [
+      "AOCM.Coordinates.Construction",
+      "AOCM.Kinematics.FullDomain",
+      "AOCM.Models.Euclidean"
+    ],
+    "AOCM.Models.CartesianConnection": [
+      "AOCM.Models.CartesianReference"
+    ],
+    "AOCM.Models.CartesianLagrangian": [
+      "AOCM.Lagrangian.CoordinateCovariance",
+      "AOCM.Models.Cartesian"
+    ],
+    "AOCM.Models.CartesianReference": [
+      "AOCM.Energy.FirstIntegral",
+      "AOCM.Models.Cartesian",
+      "AOCM.Reference.Changes"
+    ],
+    "AOCM.Models.Circle": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Models.CircleKinematics": [
+      "AOCM.Coordinates.Motion"
+    ],
+    "AOCM.Models.ConstrainedPendulum": [
+      "AOCM.Constraints.EmbeddingLift",
+      "AOCM.Models.CircleKinematics",
+      "AOCM.Models.SphericalConstraint"
+    ],
+    "AOCM.Models.Euclidean": [
+      "AOCM.Kinematics.Configuration"
+    ],
+    "AOCM.Models.EuclideanMetric": [
+      "AOCM.Lagrangian.NaturalBasic",
+      "AOCM.Models.CartesianReference",
+      "AOCM.Reference.AccelerationComparison"
+    ],
+    "AOCM.Models.Gravity": [
+      "AOCM.Geometry.ScalarDifferential",
+      "AOCM.Kinematics.FullDomain",
+      "AOCM.Lagrangian.Natural"
+    ],
+    "AOCM.Models.InteractionPotential": [
+      "AOCM.Geometry.InteractionCalculus",
+      "AOCM.Lagrangian.PotentialForces",
+      "AOCM.Models.Cartesian"
+    ],
+    "AOCM.Models.ParticleComponents": [
+      "AOCM.Energy.PotentialDomain",
+      "AOCM.Geometry.InteractionCalculus",
+      "AOCM.Lagrangian.MetricHessian",
+      "AOCM.Particles.Basic"
+    ],
+    "AOCM.Models.ParticleDissipation": [
+      "AOCM.Lagrangian.RayleighQuadratic",
+      "AOCM.Particles.AppliedForces"
+    ],
+    "AOCM.Models.Pendulum": [
+      "AOCM.Constraints.Holonomic",
+      "AOCM.Coordinates.StateCurve",
+      "AOCM.Dynamics.Continuation",
+      "AOCM.Kinematics.FullDomain",
+      "AOCM.Models.Cartesian",
+      "AOCM.Models.Circle",
+      "AOCM.Models.CircleKinematics",
+      "AOCM.Models.SphereEmbedding",
+      "AOCM.Particles.Basic",
+      "AOCM.Reference.AccelerationComparison",
+      "AOCM.Reference.MetricScaling"
+    ],
+    "AOCM.Models.QuadraticDrag": [],
+    "AOCM.Models.Realization": [
+      "AOCM.Constraints.EvolutionModel",
+      "AOCM.Evolution.MotionSpecification",
+      "AOCM.Force.NewtonianModel",
+      "AOCM.Hamiltonian.EvolutionModel",
+      "AOCM.Hamiltonian.LegendreCorrespondence",
+      "AOCM.Hamiltonian.SymplecticMotion",
+      "AOCM.Lagrangian.Model",
+      "AOCM.Lagrangian.Natural",
+      "AOCM.Lagrangian.NaturalDomain",
+      "AOCM.Particles.EvolutionModel"
+    ],
+    "AOCM.Models.RealizationTransport": [
+      "AOCM.Evolution.RealizationTransport",
+      "AOCM.Models.Realization"
+    ],
+    "AOCM.Models.RodForest.Cartesian": [
+      "AOCM.Models.RodForest.Dynamics",
+      "AOCM.Particles.CartesianMetric"
+    ],
+    "AOCM.Models.RodForest.Correspondence": [
+      "AOCM.Constraints.EquilibriumDomain",
+      "AOCM.Constraints.Forced",
+      "AOCM.Hamiltonian.ForcedNatural",
+      "AOCM.Models.RodForest.Energy"
+    ],
+    "AOCM.Models.RodForest.Dynamics": [
+      "AOCM.Constraints.MultiplierReconstruction",
+      "AOCM.Models.RodForest.Model"
+    ],
+    "AOCM.Models.RodForest.Energy": [
+      "AOCM.Models.RodForest.Model"
+    ],
+    "AOCM.Models.RodForest.Geometry": [
+      "AOCM.Constraints.Construction",
+      "AOCM.Models.ParticleComponents"
+    ],
+    "AOCM.Models.RodForest.Interactions": [
+      "AOCM.Models.InteractionPotential",
+      "AOCM.Models.ParticleComponents"
+    ],
+    "AOCM.Models.RodForest.Model": [
+      "AOCM.Constraints.EvolutionModel",
+      "AOCM.Constraints.PotentialDomain",
+      "AOCM.Models.RodForest.Geometry",
+      "AOCM.Models.RodForest.Interactions",
+      "AOCM.Particles.AppliedForces"
+    ],
+    "AOCM.Models.SphereEmbedding": [
+      "AOCM.Geometry.LevelSet",
+      "AOCM.Models.Euclidean"
+    ],
+    "AOCM.Models.SphericalConstraint": [
+      "AOCM.Constraints.Equations",
+      "AOCM.Constraints.RegularLevel",
+      "AOCM.Lagrangian.MetricHessian",
+      "AOCM.Models.EuclideanMetric"
+    ],
+    "AOCM.Particles.AppliedForces": [
+      "AOCM.Energy.ForceComposition",
+      "AOCM.Models.ParticleComponents"
+    ],
+    "AOCM.Particles.Balance": [
+      "AOCM.Particles.Basic"
+    ],
+    "AOCM.Particles.Basic": [
+      "AOCM.Energy.Balance",
+      "AOCM.Models.CartesianReference"
+    ],
+    "AOCM.Particles.CartesianMetric": [
+      "AOCM.Models.ParticleComponents",
+      "AOCM.Particles.MassMetricDual",
+      "AOCM.Reference.AccelerationComparison"
+    ],
+    "AOCM.Particles.CenterOfMass": [
+      "AOCM.Particles.Balance"
+    ],
+    "AOCM.Particles.EvolutionModel": [
+      "AOCM.Force.NewtonianModel",
+      "AOCM.Particles.Basic"
+    ],
+    "AOCM.Particles.Identification": [
+      "AOCM.Particles.Balance"
+    ],
+    "AOCM.Particles.MassMetricDual": [
+      "AOCM.Particles.Basic"
+    ],
+    "AOCM.Particles.Spring": [
+      "AOCM.Particles.Identification"
+    ],
+    "AOCM.Reference.AccelerationComparison": [
+      "AOCM.Geometry.Connection.Acceleration"
+    ],
+    "AOCM.Reference.Changes": [
+      "AOCM.Force.AccelerationComparison",
+      "AOCM.Force.Reconstruction"
+    ],
+    "AOCM.Reference.MetricScaling": [
+      "AOCM.Geometry.Connection.Metric",
+      "AOCM.Reference.Changes"
+    ]
+  },
+  "isolatedDependencyCounts": {
+    "AOCM.Dynamics.MaximalMotion": 16,
+    "AOCM.Energy.FirstIntegral": 19,
+    "AOCM.Lagrangian.Basic": 20,
+    "AOCM.Hamiltonian.Basic": 15,
+    "AOCM.Force.AccelerationComparison": 42,
+    "AOCM.Reference.AccelerationComparison": 13,
+    "AOCM.Hamiltonian.Cotangent": 9,
+    "AOCM.Hamiltonian.Canonical": 11,
+    "AOCM.Hamiltonian.Field": 13,
+    "AOCM.Hamiltonian.Motion": 14,
+    "AOCM.Evolution.Basic": 3,
+    "AOCM.Evolution.LocalMotion": 6,
+    "AOCM.Hamiltonian.EvolutionModel": 25,
+    "AOCM.Dynamics.EvolutionResults": 22,
+    "AOCM.Evolution.MaximalMotion": 7,
+    "AOCM.Evolution.UniformLocalEvolution": 8,
+    "AOCM.Evolution.Continuation": 9,
+    "AOCM.Evolution.FirstIntegral": 9,
+    "AOCM.Evolution.Identification": 7,
+    "AOCM.Dynamics.EvolutionProperties": 24,
+    "AOCM.Evolution.Dissipation": 11,
+    "AOCM.Evolution.MotionSpecification": 8,
+    "AOCM.Evolution.Lipschitz": 9,
+    "AOCM.Evolution.RealizationTransport": 10
+  },
+  "testModules": [
+    "AOCMTest.ApplicationsContract",
+    "AOCMTest.CartChain",
+    "AOCMTest.CenterOfMass",
+    "AOCMTest.ConstrainedDomains",
+    "AOCMTest.ConstraintRegularity",
+    "AOCMTest.Contracts",
+    "AOCMTest.DiscontinuousEvolution",
+    "AOCMTest.Dissipation",
+    "AOCMTest.Evolution",
+    "AOCMTest.EvolutionModels",
+    "AOCMTest.ForcedMechanics",
+    "AOCMTest.Hamiltonian",
+    "AOCMTest.HamiltonianEvolution",
+    "AOCMTest.LowRegularity",
+    "AOCMTest.ModelConstruction",
+    "AOCMTest.MotionSpecification",
+    "AOCMTest.ParticleEvolution",
+    "AOCMTest.PositionHamiltonian",
+    "AOCMTest.PotentialDomains",
+    "AOCMTest.RealizationTransport",
+    "AOCMTest.RodForest",
+    "AOCMTest.RodForestMechanics",
+    "AOCMTest.Smoke"
+  ],
+  "defaultTargets": [
+    "AOCM",
+    "AOCMTest",
+    "AOCMChecks"
+  ],
+  "result": "pass"
+}

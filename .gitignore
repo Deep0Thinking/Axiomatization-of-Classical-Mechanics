@@ -1,0 +1,45 @@
+# Downloaded dependencies and local caches
+.lake/
+lake-packages/
+node_modules/
+/website/dist/
+/website/reference/
+/website/_data/*.json
+/website/.bundle/
+/website/.jekyll-cache/
+/website/.jekyll-metadata
+/website/vendor/
+/website/public/data/
+/website/public/output/
+/website/public/blueprint/
+/website/public/documentation/
+/formalization/verso/_out/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.olean
+*.ilean
+*.trace
+
+# Temporary builds, experiments and rendered previews
+/tmp/
+*.log
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.bcf
+*.run.xml
+
+# Old local snapshots are not public source material.
+/old/
+
+# Machine-local configuration
+.env
+.env.*
+!.env.example

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "inputs": {
+    "paper/aocm.tex": "69ad67cc87331baa622fd8bdc00ce64edd1be9279412f8a4ffc207ab2729fb1a",
+    "paper/content.tex": "89f518b91457296be75fe19e69796abd1d1d6e431b413adfea14311e9b4cae60",
+    "paper/sections/abstract.tex": "73e3a84153f017e7101d057bfb4f8696e08369300cb9e1cc7d7d52241f86e9a7",
+    "paper/sections/acknowledgment.tex": "77711456637a333a32850149ce73d4705ddb6972c1ea05f90253dac8eb97b3f2",
+    "paper/sections/conclusion.tex": "649a5bc289488c5a8e9c19fd23628a336fe8b74d9ee0fa37976c8f21374eb91e",
+    "paper/sections/formalization.tex": "78911c7f4e99de4f05f5c632600c3cfe712bd3881d428522e32b399b1d61bb7c",
+    "paper/sections/historical-background.tex": "4ed0e62bc9c9bb3ea4d495a42eb8edd5b9813fd07f6817d692f7cd5092dfa8e3",
+    "paper/sections/introduction.tex": "df58e8b8280b1607b7d428e9b07652986419d39d1a405642032482ea4d404e96",
+    "paper/sections/main.tex": "63f0c4769e7563ad7510422d691438be0fedf87b5305a518b8d26e684fe7bd9f",
+    "paper/sections/notation-index.tex": "fafbc3c017438a1753edf3dbc343286905b9e59da6e2baad688a038c7a7d72d2",
+    "paper/sections/preamble.tex": "7f85030523ee51f511e282f0718e731cd5b6025e9ca3541c00dbfa39b8f80808",
+    "paper/sections/references.bib": "f52377d7a610376e3df39bef26d02465dd491ba81991dccec7dfdc63dc6678d2",
+    "paper/sections/technical-support.tex": "a50e33d1342aa3bf91878f76d6789b77d589300c0360d9f74335c10bc79aa1d6",
+    "requirements.txt": "3cc8b6ead605a8e4a3ee7a5ac954719fdba39dfdabc85d448bdda72688127b2b",
+    "scripts/build_paper.py": "890514f246f8be8c3478b8421cc4643fb47ee45251234fce838467b45597eb86",
+    "scripts/check_paper_logs.py": "09beb8aa39ca3d080505a169ba5bd5367125a00d13b2d68ff45d8ab5b043d23b",
+    "scripts/paper_validation.py": "5b8028d7664344f0b90d660c3147b2db204b75ba6fa13ee2d54c8acaacf7e715"
+  },
+  "artifacts": {
+    "output/pdf/aocm.pdf": "3a0ebb6f4c5e5a863aa5ae8790d7d34ee241a54793c40a1d10449f719b518d43"
+  }
+}

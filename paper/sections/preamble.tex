@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amsthm,amsfonts,amssymb,mathrsfs}
+\usepackage[only,Mapsto]{stmaryrd}
+\usepackage{accsupp}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{microtype,xurl,needspace,etoolbox,booktabs,array,longtable}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\setcounter{tocdepth}{2}
+\hypersetup{bookmarksdepth=2}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+
+\newlength{\aocmblocksep}
+\setlength{\aocmblocksep}{8pt}
+% Inner title parentheses are upright and regular-weight; title words stay italic.
+\ExplSyntaxOn
+\NewDocumentCommand{\aocmheadingtitle}{m}
+ {
+  \group_begin:
+  \tl_set:Nn \l_tmpa_tl {#1}
+  \tl_replace_all:Nnn \l_tmpa_tl {(} {\textnormal{(}}
+  \tl_replace_all:Nnn \l_tmpa_tl {)} {\textnormal{)}}
+  \textit{\tl_use:N \l_tmpa_tl}
+  \group_end:
+ }
+\ExplSyntaxOff
+\newtheoremstyle{formal}{\aocmblocksep}{\aocmblocksep}{\normalfont}{}{\bfseries}{.}{.5em}
+ {\thmname{#1}\thmnumber{ #2}\thmnote{ {\normalfont\textbf{(}\aocmheadingtitle{#3}\textbf{)}}}}
+\theoremstyle{formal}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{formal}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem*{example}{Example}
+\newtheorem*{remark}{Remark}
+\newtheorem*{notation}{Notation}
+\newtheorem*{remark*}{Remark}
+\tcbset{aocmblock/.style={enhanced,breakable=false,sharp corners,
+ colback=white,colframe=black!40,boxrule=0.35pt,
+ left=8pt,right=8pt,top=1pt,bottom=1pt,
+ before skip=\aocmblocksep,after skip=\aocmblocksep},
+ aocmproof/.style={enhanced,breakable,sharp corners,
+ colback=white,boxrule=0pt,frame hidden,
+ borderline west={0.35pt}{0pt}{black!40},
+ left=8pt,right=8pt,top=0pt,bottom=0pt,
+ before skip=\aocmblocksep,after skip=\aocmblocksep}}
+\tcolorboxenvironment{definition}{aocmblock,breakable=false}
+\tcolorboxenvironment{theorem}{aocmblock}
+\tcolorboxenvironment{proposition}{aocmblock,breakable=false}
+\tcolorboxenvironment{lemma}{aocmblock}
+\tcolorboxenvironment{example}{aocmblock}
+\tcolorboxenvironment{remark}{aocmblock,breakable=false}
+\tcolorboxenvironment{notation}{aocmblock,breakable=false}
+\tcolorboxenvironment{proof}{aocmproof,breakable=false}
+% Keep short statements with their separate proofs, using the same gap inside
+% and outside the pair as between all other adjacent blocks.
+\newenvironment{statementproof}
+ {\par\addvspace{\aocmblocksep}\nointerlineskip
+  \noindent\begin{minipage}{\linewidth}%
+  \tcbset{aocmblock/.append style={before skip=0pt,after skip=\aocmblocksep},
+   aocmproof/.append style={after skip=0pt}}}
+ {\end{minipage}\par\addvspace{\aocmblocksep}}
+\renewcommand{\proofname}{\textnormal{\textbf{Proof}}}
+\pretocmd{\section}{\Needspace{12\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{10\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{8\baselineskip}}{}{}
+\newcommand{\R}{\mathbb R}
+\newcommand{\realizes}{%
+  \mathrel{\BeginAccSupp{method=hex,unicode,ActualText=2907}%
+    \Mapsto\EndAccSupp{}}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\EL}{\mathcal{EL}}
+\newcommand{\FL}{\mathbb{F}L}
+\newcommand{\Open}{\mathcal O_+}
+\newcommand{\Intervals}{\mathcal I}
+\newcommand{\X}{\mathfrak X}
+\newcommand{\SODE}{\operatorname{SODE}}
+\newcommand{\CMS}{\operatorname{CMS}}
+\newcommand{\Diff}{\operatorname{Diff}}
+\newcommand{\Riem}{\operatorname{Riem}}
+\newcommand{\Frc}{\operatorname{Force}}
+\newcommand{\FI}{\operatorname{FI}}
+\newcommand{\Reg}{\operatorname{Reg}}
+\newcommand{\Hyp}{\operatorname{Hyp}}

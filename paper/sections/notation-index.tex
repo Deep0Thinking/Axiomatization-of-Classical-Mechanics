@@ -1,0 +1,103 @@
+\clearpage
+\section{Notation Index}
+\phantomsection\label{sec:notation}
+
+Recurring notation is listed below. Symbols used only within one
+construction remain local to that construction. Standard geometric notation
+is introduced beside its first use.
+
+\begingroup\small
+\renewcommand{\arraystretch}{1.15}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{\fill}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.28\linewidth}>{\raggedright\arraybackslash}p{.43\linewidth}>{\raggedright\arraybackslash}p{.23\linewidth}@{}}
+\toprule
+Symbol & Meaning or type & Reference\\
+\midrule
+\endfirsthead
+\toprule
+Symbol & Meaning or type & Reference\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\multicolumn{3}{@{}l}{\textit{Evolution}}\\[3pt]
+\(S\); \(s\in S\) & State manifold and state & \ref{def:state-manifold}\\
+\(D\subseteq\R\times S\), \(\tau_D\) & Evolution domain; time projection \(D\to\R\) & \ref{def:domain}, \ref{def:time-projection}\\
+\(\Gamma\), \(\mathscr E=(S,D,\Gamma)\) & Clock-normalized field; model with local existence and uniqueness & \ref{def:evolution-field}, \ref{def:evolution-model}\\
+\(\eta\), \(\operatorname{Mot}_{\mathscr E}(I)\) & Evolution motion; family of such motions on \(I\) & \ref{def:evolution-motion}\\
+\(z_0=(t_0,s_0)\) & Initial time--state pair & \ref{def:initial-state}\\
+\(\eta_{z_0},\ I_{z_0}\) & Unique maximal motion and interval & Theorem~\ref{thm:local}\\
+\(M=(M_I)_I\), \(\ell=(\ell_I)_I\) & Native motion families; prescribed injective lifts & \ref{def:evolution-realization}\\
+\(\mathscr E\realizes_\ell M\) & Exact realization through the lifts \(\ell_I\) & \ref{def:evolution-realization}\\
+\(H\), \(\Gamma H\) & Scalar observable; derivative along \(\Gamma\) & \hyperref[not:field-derivative]{Field derivative}\\[6pt]
+\multicolumn{3}{@{}l}{\textit{Configurations and histories}}\\[3pt]
+\(T_xf,\ Tf,\ df_x,\ Dg_y\) & Tangent maps and coordinate differentials & \hyperref[sec:differentiation]{Differential notation}\\
+\(\mathbf1_t,\ \dot\gamma(t)\) & Unit time tangent; velocity along a curve & \hyperref[not:curve-derivatives]{Curve notation}\\
+\(Q\); \(q\in Q\) & Configuration manifold and configuration & \ref{def:configuration}\\
+\(v_q\in T_qQ\), \((q,v_q)\in TQ\) & Velocity at \(q\); kinematic state & \ref{def:velocity}, \ref{def:state}\\
+\(\mathcal E_Q=\mathbb R\times TQ\) & Kinematic evolution space & \ref{def:evolution}\\
+\(z=(t,(q,v_q)),\ \pi_D\) & Kinematic evolution state; configuration projection & \ref{def:kinematic-evolution-state}, \ref{def:configuration-projection}\\
+\(\gamma,\ \operatorname{Adm}_D(I)\) & Configuration history; admissible histories & \ref{def:configuration-history}, \ref{def:history}\\
+\(\ell_\gamma\) & Time--state lift of \(\gamma\) & \ref{def:state-history}\\
+\(\operatorname{SODE}^1(D)\) & \(C^1\) second-order fields on \(D\) & \ref{def:law}\\
+\(\operatorname{Mot}_{\mathscr E,Q}(I)\) & Configuration motions of \(\mathscr E\) relative to \(Q\) & \ref{def:motion}\\
+\(\gamma_{z_0}\) & Maximal configuration motion with initial state \(z_0=(t_0,(q_0,v_{q_0}))\) & \ref{def:configuration-initial-state}, Theorem~\ref{cor:maximal-configuration-motion}\\[6pt]
+\multicolumn{3}{@{}l}{\textit{Mechanical models}}\\[3pt]
+\(\mathcal M_F=(Q,D,g,\nabla,F)\) & Newtonian model & \ref{def:force-presentation}\\
+\(\mathcal M_L=(Q,D,L)\) & Lagrangian model & \ref{def:lagrangian-presentation}\\
+\(\mathcal M_H=(Q,\Omega,H)\) & Cotangent Hamiltonian model & \ref{def:cotangent-hamiltonian-presentation}\\
+\(\mathcal M_C=(M,h,Q,i,D,\widetilde F)\) & Holonomic Newtonian model & \ref{def:holonomic-presentation}\\
+\(\operatorname{Mot}_{\mathcal M_F}(I),\ \operatorname{Mot}_{\mathcal M_L}(I)\),
+\(\operatorname{Mot}_{\mathcal M_H}(I),\ \operatorname{Mot}_{\mathcal M_C}(I)\) & Native motions selected by the corresponding principle & \ref{def:newtonian-motion}, \ref{def:lagrangian-motion}, \ref{def:hamiltonian-motion}, \ref{def:ideal-motion}\\
+\(\mathscr E\realizes\mathcal M_F\) & Realization of a model; likewise for \(\mathcal M_L,\mathcal M_H,\mathcal M_C\) & \hyperref[not:newtonian-realization]{Newtonian}, \hyperref[not:lagrangian-realization]{Lagrangian}, \hyperref[not:hamiltonian-realization]{Hamiltonian}, \hyperref[not:holonomic-realization]{holonomic notation}\\
+\(\mathscr E_{\mathcal M_F},\ \mathscr E_{\mathcal M_L}\),
+\(\mathscr E_{\mathcal M_H},\ \mathscr E_{\mathcal M_C}\) & Associated evolution models; \(L\) regular in the Lagrangian case & \ref{def:force-evolution-model}, \ref{def:lagrangian-evolution-model}, \ref{def:hamiltonian-evolution-model}, \ref{def:holonomic-evolution-model}\\[6pt]
+\end{longtable}
+\clearpage
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.28\linewidth}>{\raggedright\arraybackslash}p{.43\linewidth}>{\raggedright\arraybackslash}p{.23\linewidth}@{}}
+\toprule
+Symbol & Meaning or type & Reference\\
+\midrule
+\endfirsthead
+\toprule
+Symbol & Meaning or type & Reference\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\multicolumn{3}{@{}l}{\textit{Newtonian mechanics and constraints}}\\[3pt]
+\(g,\ \nabla,\ \nabla^g\) & Mass metric; reference and Levi--Civita connections & \ref{def:mass-metric}, \ref{def:connection}; \hyperref[prereq:metric-operations]{Metric notation}\\
+\(g_q^\flat,\ g_q^\sharp\) & Metric map and its inverse & \hyperref[prereq:metric-operations]{Metric notation}\\
+\(A_{\nabla,\gamma},\ A_\nabla^\Gamma\) & Covariant acceleration of a history or field & \ref{def:covariant-acceleration}, \ref{def:law-acceleration}\\
+\(F\in\operatorname{Force}^1(D)\) & Generalized force law & \ref{def:force}\\
+\(\Gamma_{g,\nabla,F},\ F_{g,\nabla}^{\Gamma}\) & Field determined by force; force determined by a second-order field & \ref{def:newtonian-field}, Theorem~\ref{thm:force-correspondence}\\
+\(G\) & Force history along \(\gamma\) & \ref{def:force-history}\\
+\(K_g,\ P_F,\ U,\ E\) & Kinetic energy, power, potential, mechanical energy & \ref{def:kinetic}, \ref{def:power}, \ref{def:potential-decomposition}, \ref{def:energy}\\
+\(p_{\mathrm{tot}},\ c,\ L_{\mathrm{tot}}\) & Total momentum, center of mass, total angular momentum & Section~\ref{sec:particles}\\
+\(i,\ F_Q\) & Constraint embedding; induced force & \ref{def:holonomic-constraint}, \ref{def:induced-force}\\
+\(\mathcal R_{i,q},\ \rho\) & Ideal reaction covectors at \(i(q)\); reaction history & \ref{def:ideal-reaction}, \ref{def:holonomic-principle}\\
+\(G,\ b\) & Constraint Gram matrix; acceleration residual & \ref{def:constraint-gram}, \ref{def:constraint-acceleration-residual}\\
+\(\lambda,\ R\) & State-dependent constraint multipliers and reaction covectors & \ref{def:constraint-multiplier-field}, \ref{def:constraint-reaction-field}\\[6pt]
+\multicolumn{3}{@{}l}{\textit{Lagrangian and Hamiltonian mechanics}}\\[3pt]
+\(\mathcal A_{L,[a,b]}\) & Action functional on \([a,b]\) & \ref{def:action}\\
+\(L,\ p_{L},\ W_{L},\ E_{L}\) & Lagrangian, canonical momentum, velocity Hessian, Lagrangian energy & \ref{def:lagrangian}, \ref{def:canonical-momentum}, \ref{def:velocity-hessian}, \ref{def:lagrangian-energy}\\
+\(\mathcal P_Q=T^*Q,\ \rho_Q\) & Cotangent phase space; projection to \(Q\) & \ref{def:phase-space}, \ref{def:cotangent-projection}\\
+\(\zeta=(q,p_q),\ \sigma\) & Phase point; phase history & \ref{def:phase-space}, \ref{def:admissible-phase-history}\\
+\(\operatorname{Adm}_{\Omega}^{\mathrm{ph}}(I),\ \eta_\sigma\) & Admissible phase histories; time--phase lift & \ref{def:admissible-phase-history}, \ref{def:phase-history-lift}\\
+\(\theta_Q,\ \omega_Q\) & Liouville one-form; canonical symplectic form & \ref{def:liouville-form}, \ref{def:canonical-form}\\
+\(\Omega\subseteq\mathbb R\times T^*Q\), \(H\) & Hamiltonian domain; Hamiltonian & \ref{def:hamiltonian}\\
+\(\Gamma_{L},\ \widehat X_{H}\) & Field of a regular Lagrangian; extended Hamiltonian field & Proposition~\ref{prop:lagrangian-dynamics}, \ref{def:extended-hamiltonian-field}\\
+\(\mathbb F L,\ H_{L,V}\) & Legendre map; Hamiltonian on an inverse branch & \ref{def:legendre-map}, \ref{def:legendre-hamiltonian}\\
+\(\{f,h\}\) & Canonical Poisson bracket & \ref{def:poisson}\\
+\(\Phi_{t,s},\ \mu_Q\) & Local Hamiltonian evolution maps; symplectic volume form & \ref{def:hamiltonian-evolution}, Theorem~\ref{cor:liouville}\\[6pt]
+\multicolumn{3}{@{}l}{\textit{Rod-forest applications}}\\[3pt]
+\(\mathfrak T,\ \vartheta\) & Rail--rod geometry; rod-forest mechanical data & \ref{def:forest-geometry}, \ref{def:forest-specification}\\
+\(c:M\to\R^k\), \(Q=c^{-1}(\{0\})\) & Constraint map; configuration manifold & \ref{def:forest-equations}, Proposition~\ref{prop:forest-regularity}\\
+\(D_\vartheta,\ \mathcal M_{C,\vartheta}\) & Admitted evolution domain; holonomic Newtonian model & \ref{def:forest-domain}, \ref{def:forest-presentation}\\
+\(F_{\rm res}\) & Residual force after removal of the potential force & \ref{def:forest-residual}\\
+\(\operatorname{Mot}^{\mathrm{fH}}_\vartheta(I)\) & Forced Hamiltonian motions of the rod forest & \ref{def:forest-forced-phase-motion}\\
+\(\chi,\ \mathfrak T_\chi\) & Cart--pendulum parameters and geometry & \ref{def:cart-parameters}, \ref{def:cart-geometry}\\
+\(\vartheta_\chi,\ \mathcal M_{C,\vartheta_\chi}\) & Cart--pendulum data and holonomic Newtonian model & \ref{ex:cart-model}, \ref{def:cart-pendulum-model}\\
+\end{longtable}
+\endgroup

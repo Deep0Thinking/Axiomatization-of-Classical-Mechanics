@@ -1,0 +1,33 @@
+\input{sections/preamble}
+\title{Hilbert's Sixth Problem:\\
+Axiomatization of Classical Mechanics}
+\hypersetup{pdftitle={Hilbert's Sixth Problem: Axiomatization of Classical Mechanics},
+pdfauthor={Louis (Yiyang) Liu}}
+\author{Louis (Yiyang) Liu}
+\date{Working manuscript --- 29 November 2026}
+\begin{document}
+\maketitle
+\input{sections/abstract}
+\clearpage
+{\small\tableofcontents}
+\clearpage
+\input{sections/introduction}
+\input{sections/formalization}
+\input{sections/historical-background}
+\clearpage
+\setcounter{section}{0}
+\input{content}
+\input{sections/conclusion}
+\clearpage
+\appendix
+\input{sections/technical-support}
+\input{sections/notation-index}
+\input{sections/acknowledgment}
+\clearpage
+{\small
+\apptocmd{\thebibliography}{\setlength{\itemsep}{0pt}}{}{}
+\phantomsection\addcontentsline{toc}{section}{References}
+\bibliographystyle{plainurl}
+\bibliography{sections/references}
+}
+\end{document}

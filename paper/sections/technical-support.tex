@@ -1,0 +1,256 @@
+\section{Supporting Geometry and Analysis}
+\label{sec:technical-support}
+
+\subsection{Coordinate laws}
+
+\begin{statementproof}
+\begin{proposition}[Coordinate covariance: transformation of acceleration]
+\label{prop:chart-change}
+Let \(Q\) be a configuration manifold of dimension \(n\),
+\(D\subseteq\mathcal E_Q\) an evolution domain, and
+\(\Gamma\in\operatorname{SODE}^1(D)\). Let
+\(\varphi:\mathcal U\to\mathcal V\subseteq\R^n\) and
+\(\psi:\mathcal U'\to\mathcal V'\subseteq\R^n\) be charts of \(Q\), and put
+\[
+f:=\psi\circ\varphi^{-1}:
+\varphi(\mathcal U\cap\mathcal U')\longrightarrow
+\psi(\mathcal U\cap\mathcal U').
+\]
+For every \(z\in D\) with \(\pi_D(z)\in\mathcal U\cap\mathcal U'\),
+put \((t,(x,u)):=\widehat\varphi(z)\). Let
+\(a_\varphi\in C^1(\widehat D_\varphi,\R^n)\) and
+\(a_\psi\in C^1(\widehat D_\psi,\R^n)\) be the coordinate acceleration
+maps of \(\Gamma\).
+Then
+\[
+ a_\psi\bigl((t,(f(x),Df_xu))\bigr)
+ =Df_xa_\varphi\bigl((t,(x,u))\bigr)+D^2f_x[u,u].
+\]
+\end{proposition}
+\begin{proof}
+The state transition is
+\(\widehat f\bigl((t,(x,u))\bigr)=(t,(f(x),Df_xu))\).
+For \(a:=a_\varphi\bigl((t,(x,u))\bigr)\), its differential satisfies
+\[
+ D\widehat f_{(t,(x,u))}\bigl((1,(u,a))\bigr)
+ =(1,(Df_xu,Df_xa+D^2f_x[u,u])).
+\]
+Thus the displayed transformation rule is exactly the condition that the local fields
+represent the same tangent vector.
+\end{proof}
+\end{statementproof}
+
+\begin{statementproof}
+\begin{proposition}[Gluing second-order fields]
+\label{prop:gluing-laws}
+Let \(Q\) be a configuration manifold, \(D\subseteq\mathcal E_Q\)
+an evolution domain, and \(\mathcal A\) a smooth atlas of \(Q\).
+For each chart \(\varphi:\mathcal U\to\mathcal V\) in \(\mathcal A\)
+with \(D_{\mathcal U}\ne\varnothing\), let
+\(a_\varphi\in C^1(\widehat D_\varphi,\R^{\dim Q})\).
+For every pair of charts
+\(\varphi:\mathcal U\to\mathcal V\),
+\(\psi:\mathcal U'\to\mathcal V'\) in \(\mathcal A\) with
+\(D_{\mathcal U\cap\mathcal U'}\ne\varnothing\), put
+\(f:=\psi\circ\varphi^{-1}\) on their overlap and assume
+\[
+a_\psi((t,(f(x),Df_xu)))
+ =Df_xa_\varphi((t,(x,u)))+D^2f_x[u,u]
+\]
+whenever \((t,(x,u))\in\widehat\varphi(D_{\mathcal U\cap\mathcal U'})\).
+Then there is a unique
+\(\Gamma\in\operatorname{SODE}^1(D)\) whose acceleration map in each
+such chart \(\varphi\) is the prescribed \(a_\varphi\).
+\end{proposition}
+\begin{proof}
+Form each local field using the expression in Proposition~\ref{prop:coordinate-law}. The transition
+calculation in Proposition~\ref{prop:chart-change} makes these fields
+agree on overlaps. They therefore glue uniquely on the open cover of
+\(D\), and satisfy the defining conditions in Definition~\ref{def:law}.
+\end{proof}
+\end{statementproof}
+
+\subsection{Covariant acceleration}
+
+\begin{statementproof}
+\begin{proposition}[Local formula for covariant acceleration]
+\label{prop:covariant-law}
+Let \(Q\) be a configuration manifold, \(D\subseteq\mathcal E_Q\)
+an evolution domain, \(\nabla\) a reference connection on \(Q\),
+and \(\Gamma\in\operatorname{SODE}^1(D)\).
+For a chart \(\varphi:\mathcal U\to\mathcal V\) of \(Q\) with
+\(D_{\mathcal U}\ne\varnothing\), let
+\(a_\varphi\in C^1(\widehat D_\varphi,\R^{\dim Q})\) be the coordinate
+acceleration of \(\Gamma\), and \(C^k_{ij}\) the coefficients
+of \(\nabla\) in that chart. For \(\widehat z\in\widehat D_\varphi\), put
+\(\widehat A_\varphi(\widehat z):=d\varphi_q[A_\nabla^\Gamma(z)]\in\R^{\dim Q}\),
+where \(z:=\widehat\varphi^{-1}(\widehat z)\) and \(q:=\pi_D(z)\).
+For every \((t,(x,u))\in\widehat D_\varphi\) and
+\(k\in\{1,\ldots,\dim Q\}\), its components satisfy
+\[
+\widehat A_\varphi^k\bigl((t,(x,u))\bigr)
+ =a_\varphi^k\bigl((t,(x,u))\bigr)+\sum_{i,j}C^k_{ij}(x)u^iu^j.
+\]
+
+\end{proposition}
+\begin{proof}
+Fix \(z=(t,(q,v_q))\in D_{\mathcal U}\), and let \(\gamma_z\)
+be the maximal configuration motion used in
+Definition~\ref{def:law-acceleration}. Restrict it to a chart segment
+around \(t\). Proposition~\ref{prop:coordinate-motion} gives its
+coordinate second derivative as \(a_\varphi(\widehat\varphi(z))\).
+Substitution into Proposition~\ref{prop:history-acceleration} gives the formula.
+\end{proof}
+\end{statementproof}
+
+\begin{statementproof}
+\begin{proposition}[Regularity of covariant field acceleration]
+\label{cor:covariant-law-regularity}
+Let \(Q\) be a configuration manifold, \(D\subseteq\R\times TQ\)
+an evolution domain, \(\nabla\) a reference connection on \(Q\),
+and \(\Gamma\in\operatorname{SODE}^1(D)\). Then
+\[
+\bigl[z\mapsto(\pi_D(z),A_\nabla^\Gamma(z))\bigr]\in C^1(D,TQ).
+\]
+\end{proposition}
+\begin{proof}
+Each term of the coordinate formula in
+Proposition~\ref{prop:covariant-law} is \(C^1\).
+\end{proof}
+\end{statementproof}
+
+\begin{statementproof}
+\begin{proposition}[Covariant acceleration along a motion]
+\label{cor:acceleration-on-motion}
+Let \(Q\) be a configuration manifold, \(\mathscr E=(TQ,D,\Gamma)\)
+an evolution model with \(\Gamma\in\operatorname{SODE}^1(D)\), and
+\(\nabla\) a reference connection on \(Q\).
+For every nonempty open interval \(I\subseteq\R\) and every
+\(\gamma\in\operatorname{Mot}_{\mathscr E,Q}(I)\),
+\[
+A_\nabla^\Gamma(\ell_\gamma(t))=A_{\nabla,\gamma}(t)\qquad(t\in I).
+\]
+\end{proposition}
+\begin{proof}
+By Theorem~\ref{cor:maximal-configuration-motion}, \(\gamma\) is
+a restriction of the maximal configuration motion through
+\(\ell_\gamma(t)\). Their covariant accelerations therefore agree
+at \(t\).
+\end{proof}
+\end{statementproof}
+
+\subsection{Continuation at finite endpoints}
+
+\begin{definition}[Uniform local existence]
+\label{def:uniform-local-existence}
+An evolution model \(\mathscr E=(S,D,\Gamma)\) has
+\emph{uniform local existence} if and only if
+\[
+\begin{gathered}
+\forall z_0\in D\ \exists V\subseteq D\text{ open}\ \exists\varepsilon>0,
+\quad z_0\in V,\\
+\forall z=(t,s)\in V\ \exists\eta\in\operatorname{Mot}_{\mathscr E}
+ ((t-\varepsilon,t+\varepsilon)),\quad \eta(t)=z.
+\end{gathered}
+\]
+\end{definition}
+
+\begin{remark}
+\phantomsection\label{rem:uniform-existence-neighborhoods}
+Uniform local existence uses one interval radius for all initial states
+in a neighborhood \(V\); the radius may depend on its center \(z_0\).
+Local existence concerns each state separately.
+\end{remark}
+
+\begin{statementproof}
+\begin{proposition}[Uniform local existence (\(C^1\) fields)]
+\label{prop:c1-uniform-local-existence}
+An evolution model \(\mathscr E=(S,D,\Gamma)\) with
+\(\Gamma\in\mathfrak X^1(D)\) has uniform local existence.
+\end{proposition}
+\begin{proof}
+Choose a coordinate neighborhood with compact closure around an
+initial state. The coordinate field and its derivative are bounded
+on a smaller closed ball. The local existence estimate therefore
+gives a common positive lifetime for initial points in a still
+smaller ball. Applying the estimate in both time directions and
+using Proposition~\ref{prop:evolution-clock} gives the required
+normalized motions.
+\end{proof}
+\end{statementproof}
+
+\begin{statementproof}
+\begin{proposition}[Continuation criterion: escape from compact subsets]
+\label{prop:continuation}
+Let \(\mathscr E=(S,D,\Gamma)\) be an evolution model with
+uniform local existence, \(I\subseteq\R\) a nonempty open interval,
+and \(\eta\in\operatorname{Mot}_{\mathscr E}(I)\) a maximal motion.
+For every \(b\in\partial I\subseteq\R\) and every compact \(K\subseteq D\),
+\[
+\exists\delta>0\ \forall t\in I,\qquad
+|t-b|<\delta\ \Longrightarrow\ \eta(t)\notin K.
+\]
+\end{proposition}
+\begin{proof}
+The claim is immediate if \(K=\varnothing\). Otherwise, uniform local
+existence and a finite cover of \(K\) supply \(\varepsilon>0\) for which
+every initial state \((t,s)\in K\) has a motion on
+\((t-\varepsilon,t+\varepsilon)\).
+Suppose \(b\) is the upper endpoint. If \(t\in I\),
+\(b-\varepsilon<t\), and \(\eta(t)\in K\), start such
+a motion at \(\eta(t)\). The overlap argument in
+Theorem~\ref{thm:local} joins it to \(\eta\) and extends the motion
+past \(b\), contradicting maximality. Take \(\delta=\varepsilon\).
+The backward local existence interval gives the same conclusion
+when \(b\) is the lower endpoint.
+\end{proof}
+\end{statementproof}
+
+\begin{remark}
+\phantomsection\label{rem:uniform-existence-regularity}
+The \(C^1\) criterion above supplies the hypothesis for all mechanical
+models constructed here. Local Lipschitz bounds in the charts
+of Definition~\ref{def:local-lipschitz-field} also supply a uniform
+local lifetime by the same bounded-ball construction.
+For continuous finite-dimensional fields, the Peano local-existence
+estimate also gives uniform short lifetimes \cite[Theorem~2.19]{teschl2012ode}.
+Uniform local existence is not a defining condition of an evolution
+model; the continuation criterion assumes it explicitly.
+\end{remark}
+
+\subsection{Kinetic-energy balance without metric compatibility}
+
+\begin{statementproof}
+\begin{proposition}[Kinetic-energy balance (general connection)]
+\label{prop:general-kinetic-balance}
+Let \(\mathcal M_F=(Q,D,g,\nabla,F)\) be a Newtonian model, and set
+\(\Gamma:=\Gamma_{g,\nabla,F}\).
+Then, for every \(z=(t,(q,v_q))\in D\),
+\[
+ (\Gamma K_g)(z)
+ =P_F(z)+\tfrac12(\nabla_{v_q}g)_q(v_q,v_q).
+\]
+\end{proposition}
+\begin{proof}
+Fix \(z_0=(t_0,(q_0,v_{q_0}))\in D\). Local existence for
+\(\mathscr E_{\mathcal M_F}\) and
+Proposition~\ref{prop:newtonian-motion-correspondence} supply a native
+motion \(\gamma\in\operatorname{Mot}_{\mathcal M_F}(I)\) with
+\(\ell_\gamma(t_0)=z_0\). For \(t\in I\), put
+\(q:=\gamma(t)\) and \(v_q:=\dot\gamma(t)\).
+The covariant product rule \cite[Chapter~4]{lee2018riemannian} and
+the native Newtonian law give
+\[
+\begin{aligned}
+\frac{d}{dt}(K_g\circ\ell_\gamma)(t)
+ &=g_q(A_{\nabla,\gamma}(t),v_q)
+   +\tfrac12(\nabla_{v_q}g)_q(v_q,v_q)\\
+ &=F(\ell_\gamma(t))[v_q]
+   +\tfrac12(\nabla_{v_q}g)_q(v_q,v_q).
+\end{aligned}
+\]
+By the motion correspondence, \(\dot\ell_\gamma=\Gamma\circ\ell_\gamma\),
+so the left side is \((\Gamma K_g)(\ell_\gamma(t))\).
+Evaluating at \(t_0\) proves the identity at the arbitrary state \(z_0\).
+\end{proof}
+\end{statementproof}

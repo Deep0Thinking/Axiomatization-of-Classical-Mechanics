@@ -1,0 +1,300 @@
+\section*{Historical context and related work}
+\phantomsection\label{sec:historical-background}
+\addcontentsline{toc}{section}{Historical context and related work}
+
+AOCM's models and constructions have antecedents in analytical
+mechanics, explicit axiomatization, and geometric mechanics. The
+comparisons below concern both the results used here and alternative
+choices of mechanical primitives.
+
+\subsection*{Mechanical principles and reformulations}
+\phantomsection\label{intro:methods}
+
+\leavevmode\phantomsection\label{intro:newton}%
+Newton's \emph{Principia} (1687) combined general laws of motion with
+specified interactions and inferences from motions. Book~I
+relates central forces to the equal-area law and derives inverse-square
+attraction from an ellipse with force directed toward a fixed focus
+\cite[Author's Preface; Laws~I--III; Book~I,
+Propositions~I--II and~XI]{newton1846}.
+The distinction between supplying a force and inferring it from motion
+remains central to AOCM's identification questions.
+
+\leavevmode\phantomsection\label{intro:bernoulli}%
+Johann Bernoulli's letter to Varignon (1715) expressed equilibrium
+by cancellation of signed force--displacement products, now called virtual work
+\cite[ff.~354v--355r]{bernoulli1715}.
+D'Alembert's principle (1743) extended equilibrium methods to dynamics
+\cite[p.~198, note~19]{pulte2012}
+\cite[English translation, p.~89]{gauss1829}.
+
+\leavevmode\phantomsection\label{intro:euler}%
+Euler's \emph{Methodus inveniendi} (1744) developed differential
+conditions for variational extrema and applied variational methods
+to mechanical trajectories \cite[Chapter~II; Additamentum~II]{euler1744}.
+\leavevmode\phantomsection\label{intro:lagrange}%
+Lagrange's \emph{M\'ecanique analytique} (1788) sought systematic methods
+for forming equations and relating mechanical principles
+\cite[Preface to the First Edition, p.~7]{lagrange1997}.
+For fixed ideal holonomic constraints, the modern construction eliminates
+reactions by using compatible virtual displacements; potential forces
+then yield the Euler--Lagrange equations in independent configuration
+coordinates \cite[Sections~19 and~21]{arnold1989mathematical}.
+
+\leavevmode\phantomsection\label{intro:gauss}%
+Gauss (1829) characterized acceleration under ideal constraints by an
+instantaneous minimum of the mass-weighted deviation from unconstrained
+acceleration under the same applied forces. He argued that equivalent principles can make different
+features of a problem accessible
+\cite[English translation, pp.~89--91]{gauss1829}.
+\leavevmode\phantomsection\label{intro:hamilton}%
+Hamilton (1834, 1835) encoded conservative motions through functions
+of endpoint configurations and energy or time, and obtained first-order
+equations for positions and conjugate momenta
+\cite[Introductory Remarks]{hamilton1834}
+\cite[Introductory Remarks; Section~3]{hamilton1835}.
+These developments motivate AOCM's separate statements of mechanical
+principles and correspondence theorems: eliminating reactions or
+changing state variables requires hypotheses that must remain visible.
+
+\subsection*{Primitive quantities and axiomatization}
+\phantomsection\label{intro:quantities}
+
+\leavevmode\phantomsection\label{intro:kirchhoff}%
+Kirchhoff (1876) criticized defining force through an obscure notion of
+cause and instead emphasized complete, simple descriptions of motion
+\cite[Preface; Lecture~I, \S1]{kirchhoff1876}.
+\leavevmode\phantomsection\label{intro:mach}%
+Mach (1883) challenged the rotating-bucket argument for absolute rotation
+\cite[Chapter~II, Section~VI]{mach1907}.
+\leavevmode\phantomsection\label{intro:hertz}%
+Hertz (1894) reconstructed mechanics using observable and concealed
+masses and their connections, rather than primitive forces; his
+fundamental law prescribed constant-speed, straightest admissible motion
+\cite[Introduction, Part~III]{hertz1899}.
+These alternatives make the choice of primitives and reference
+structure a substantive part of an axiomatization.
+
+\leavevmode\phantomsection\label{intro:poincare}%
+Poincar\'e (1902) examined how definitions of force and judgments about
+isolated systems affect the empirical role of mechanical principles
+\cite[Chapter~VI, pp.~110--119; Chapter~VIII, pp.~152--155]{poincare1905}.
+\leavevmode\phantomsection\label{intro:axiomatization}\label{intro:hilbert}%
+Hilbert's Sixth Problem (1900) called for mathematical treatment of
+physical axioms, including their compatibility and the comparison of
+alternative systems \cite[Problem~6]{hilbert1902}.
+\leavevmode\phantomsection\label{intro:hamel}%
+Hamel (1927) distinguished motion regularity, constancy of mass,
+determination of forces, and the force--acceleration relation
+\cite[II.a, paragraphs~2--3, conditions~I.a, I.c, I.e--f]{hamel1927}.
+AOCM makes this separation for its geometric model classes.
+
+\leavevmode\phantomsection\label{intro:mckinsey-suppes}%
+McKinsey and Suppes (1953) described axiomatization by defining
+classes of mathematical tuples satisfying stated conditions; the
+resulting theorems are then proved within the background mathematics
+\cite[pp.~49--51]{mckinseysuppes1953}.
+AOCM likewise defines mechanical model classes within existing
+mathematics, with their mechanical principles stated explicitly.
+
+\leavevmode\phantomsection\label{intro:mss}%
+McKinsey, Sugar, and Suppes (1953) take particles, time, masses,
+position histories, and individual force histories as primitives,
+restricted by explicit axioms \cite[Sections~2--3]{mckinsey1953}.
+Their nondefinability arguments compare structures that agree on
+specified primitives but differ in another. They also distinguish the
+resultant force from its individual contributions
+\cite[Section~6, pp.~268--271]{mckinsey1953}.
+AOCM's Newtonian models instead supply force laws on time--velocity
+domains; the principle selects a family of compatible histories.
+
+\leavevmode\phantomsection\label{intro:invariance}%
+McKinsey and Suppes (1955) subsequently defined transformations of
+whole mechanical systems and distinguished invariance of a model
+class from invariance of its quantities
+\cite[Sections~2--3, pp.~295--298]{mckinseysuppes1955}.
+Section~\ref{sec:inertia} addresses related questions by specifying
+reference structure, transformations preserving free histories, and
+changes of mechanical data that preserve evolution. These are
+different comparisons, and need not preserve the same observables.
+
+\leavevmode\phantomsection\label{intro:simon}%
+Simon (1947) studied when particle histories determine constant mass
+coefficients through momentum and angular-momentum balances. Their
+common scale remains free, and positivity is a separate hypothesis
+\cite[Section~II, Definition~3, Theorems~I and~I\,a;
+Physical Hypothesis~II]{simon1947}.
+His later comparison distinguishes definitions, mathematical
+consequences, and physical hypotheses, with existence and uniqueness
+obligations for reconstructed quantities \cite[Sections~1--4]{simon1954}.
+AOCM's identification results pursue these questions for its stated
+model classes: they exhibit changes preserving all motions and give
+conditions removing particular ambiguities
+(Sections~\ref{sec:inertia} and~\ref{sec:particle-identification}).
+
+The scope of an axiomatization also matters. Noll and Seguin's
+coordinate-free thermomechanics begins with physical systems, their
+parts, interactions, and balance laws
+\cite[Introduction; Sections~1--3]{nollseguin2010}.
+That continuum framework addresses objects and constitutive questions
+beyond AOCM's present finite-dimensional mechanical models.
+
+\subsection*{Geometric mechanics}
+\phantomsection\label{intro:geometry}
+
+\leavevmode\phantomsection\label{intro:cartan}%
+Cartan's \emph{Le\c{c}ons sur les invariants int\'egraux} (1922)
+developed Poincar\'e's integral invariants through differential forms,
+relating Hamiltonian motion to the form
+\(\sum_i p_i\,dq^i-H\,dt\)
+\cite[Introduction; Chapter~I]{cartan1922}.
+Integral invariants connect variational equations with geometric
+preservation laws. AOCM uses the symplectic form in its Hamiltonian
+preservation results.
+
+\leavevmode\phantomsection\label{intro:klein}%
+Klein (1962) developed intrinsic descriptions of nonconservative
+systems on tangent and direction bundles, with generalized forces
+depending on position and velocity
+\cite[Introduction; Sections~29--34]{klein1962}.
+Abraham and Marsden's \emph{Foundations of Mechanics} (second edition,
+1978) organizes Hamiltonian dynamics, momentum maps, Lagrangian
+mechanics, and reduction in a common geometric setting
+\cite[Chapters~3--4]{abrahammarsden1978}.
+Arnold's treatment of configuration manifolds and ideal constraints
+provides another source for the constructions used here
+\cite[Sections~18--19]{arnold1989mathematical}.
+Holm, Schmah, and Stoica develop mechanics together with symmetry and
+reduction; their constrained-particle treatment distinguishes allowed
+configurations from the ideal-reaction assumption
+\cite[Preface; Section~1.3]{holm2009geometric}.
+
+\leavevmode\phantomsection\label{intro:souriau}%
+Souriau's \emph{Structure des syst\`emes dynamiques} (1970) gives
+an explicitly axiomatic alternative. His principles take the space
+of motions to be a connected symplectic manifold, prescribe its product
+for independently evolving systems, and require isolated systems to
+admit the Galilei group as a dynamical group
+\cite[Section~13, (13.0)--(13.1)]{souriau1997}.
+AOCM instead retains a specified clock, state domain, and evolution
+field, and compares the histories selected by mechanical principles.
+It does not construct Souriau's symplectic space of motions.
+
+\leavevmode\phantomsection\label{intro:geometric-antecedents}%
+Mu\~noz D\'iaz (2008) establishes the correspondence between second-order
+fields and force forms for a fixed nondegenerate metric
+\cite[Theorems~1.3 and~1.7]{munozdiaz2008}; Alonso-Blanco and
+Mu\~noz-D\'iaz use it in a field-theoretic extension
+\cite[Section~2, Theorem~2.1]{alonsomunoz2018}.
+Lewis relates force--work descriptions of interconnected bodies to
+forced Euler--Lagrange equations
+\cite[Sections~8.3 and~8.6]{lewis2017foundations}.
+Mu\~noz-Lecanda treats covariant Newtonian motion, ideal holonomic
+projection, and reaction reconstruction along trajectories
+\cite[Sections~2--3 and~5]{munozlecanda2021}.
+AOCM uses these established geometric constructions on open
+time--state domains. Its Newtonian model supplies a reference connection
+independently of the mass metric, and organizes the resulting motion
+correspondences through evolution realizations.
+
+The relation between Lagrangian and Hamiltonian descriptions requires
+separate hypotheses. Marsden and Ratiu distinguish the local Legendre
+correspondence provided by regularity from the global diffeomorphism
+supplied by hyperregularity
+\cite[Sections~7.2--7.4 and~8.3--8.4]{marsden1999introduction}.
+AOCM retains this distinction in its correspondence theorems.
+\leavevmode\phantomsection\label{intro:formulation-equivalence}%
+Barrett (2019) shows that comparisons of Lagrangian and Hamiltonian
+mechanics depend on the model classes and structure-preserving maps
+being compared \cite[Section~4]{barrett2019}.
+AOCM states motion correspondences for specified data and maps;
+these do not assert an unqualified equivalence of entire theories.
+
+\leavevmode\phantomsection\label{intro:variational}%
+Finding a Lagrangian for given dynamics is a different question.
+Bucataru and Constantinescu give Helmholtz conditions for local regular
+Lagrangian representations of time-dependent second-order dynamics
+\cite[Sections~2.1, 4--5]{bucataruconstantinescu2010}.
+AOCM compares motions for specified Lagrangians; it does not solve
+this general inverse problem.
+
+\leavevmode\phantomsection\label{intro:singular}%
+Dirac (1950) developed Hamiltonian dynamics when the
+momentum--velocity relation is not locally invertible
+\cite[Sections~1--2]{dirac1950}.
+Gotay and Nester (1979) treat degenerate Lagrangians through a
+presymplectic constraint algorithm and establish a Lagrangian--Hamiltonian
+equivalence theorem under almost-regularity and consistency hypotheses
+\cite[Sections~II--IV]{gotaynester1979}.
+These results concern a genuine extension of AOCM's current realization
+theorems. Admitting a singular Lagrangian as model data does not make
+the regular realization theorem applicable to it.
+
+\leavevmode\phantomsection\label{intro:noether}%
+Symmetry connects variational principles with conservation and reduction.
+Noether's first theorem (1918) relates finite-parameter continuous
+symmetries of the action to conservation laws along Euler--Lagrange
+motions \cite[Theorem~I]{noether1918}.
+AOCM develops particular balance and preservation laws; a general
+Noether theorem remains future work.
+\leavevmode\phantomsection\label{intro:smale}%
+Smale's \emph{Topology and Mechanics} (1970) studies the joint role
+of energy and momentum. At regular momentum values, relative
+equilibria---motions generated by a one-parameter symmetry group---are
+characterized by critical points of the energy--momentum map \cite{smale1970}
+\cite[Section~6, Theorem~5]{marsdenweinstein1974}.
+\leavevmode\phantomsection\label{intro:reduction}%
+Marsden and Weinstein (1974) construct reduced symplectic spaces by
+fixing momentum and identifying states related by the corresponding
+symmetries. Under their regularity and group-action hypotheses,
+invariant Hamiltonian dynamics descends to the quotient
+\cite[Sections~2--3 and~5]{marsdenweinstein1974}.
+This symmetry reduction differs from AOCM's restriction to a fixed
+holonomic configuration manifold. General momentum maps, symplectic
+reduction, and relative-equilibrium theory remain extensions of the
+present development.
+
+\subsection*{Formalizations of mechanics}
+\phantomsection\label{intro:formalization}
+
+\leavevmode\phantomsection\label{intro:executable-mechanics}%
+Sussman and Wisdom express mechanical calculations as executable
+procedures and distinguish state functions from their evaluation along
+paths \cite[Preface; Sections~1.3--1.5]{sussmanwisdom2015}.
+This computational account clarifies mechanical notation and constructions;
+proof-assistant developments additionally check deductions in a formal logic.
+
+\leavevmode\phantomsection\label{intro:fleuriot-paulson}%
+Fleuriot and Paulson (1998) mechanize geometric and infinitesimal
+arguments from Newton's \emph{Principia} in Isabelle, combining
+geometry theorem proving with nonstandard analysis
+\cite[Sections~3--5]{fleuriotpaulson1998}.
+\leavevmode\phantomsection\label{intro:guan}%
+Guan et al. (2021) formalize variational calculus in HOL Light, including
+the fundamental lemma and Euler--Lagrange equations \cite{guan2021}.
+\leavevmode\phantomsection\label{intro:werne}%
+Werne (2022) axiomatizes Newtonian particle mechanics in Isabelle using
+Euclidean vector spaces and derives force relations, energy results,
+and the simple harmonic oscillator equation \cite[Chapter~5]{werne2022}.
+\leavevmode\phantomsection\label{intro:silkenat}%
+Silkenat's Isabelle/HOL development (2022) takes the Euler--Lagrange
+equations as starting assumptions and derives example equations and
+conservation results, including a version of Noether's theorem
+\cite[Sections~3.1 and~3.4; Chapters~4--5]{silkenat2022}.
+
+\leavevmode\phantomsection\label{intro:physlib}%
+The cited Physlib revision defines Lagrangian systems on configuration
+manifolds and proves an equivalence between stationarity of the action
+and the Euler--Lagrange equations in a normed-space setting. It also
+relates Newtonian, Lagrangian, and Hamiltonian equations for the harmonic
+oscillator
+\cite[Lagrangian/Basic, Lagrangian/CriticalPoint, and
+HarmonicOscillator/Basic modules]{physlib2026}.
+
+AOCM's \hyperref[sec:formalization]{Lean development} connects
+independently defined mechanical principles to a common evolution
+interface. It proves the stationary-action criterion on configuration
+manifolds (Theorem~\ref{thm:euler-lagrange}), constructs evolution
+realizations, and relates their motions through specified maps. Its
+identification results, balance laws, and reusable constrained
+applications are developed through these common constructions.

@@ -1,0 +1,97 @@
+\section*{Introduction}
+\phantomsection\label{sec:introduction}
+\addcontentsline{toc}{section}{Introduction}
+
+Classical mechanics describes motion, equilibrium, and balance laws
+through several formulations. An axiomatization must make clear which
+mechanical structures and principles are assumed, what follows from
+them, and under what hypotheses their motions correspond. The
+Axiomatization of Classical Mechanics (AOCM) project develops an
+axiomatic formal framework for these questions, with formalization in
+Lean~4. Its aim is to state mechanical concepts and laws precisely,
+derive their consequences, and clarify ambiguities caused by unstated
+assumptions or changes in the role of quantities.
+
+Hilbert's Sixth Problem motivates the project through its call for a
+mathematical treatment of physical axioms \cite[Problem~6]{hilbert1902}.
+Earlier axiomatizations and geometric mechanics already provide
+rigorous accounts of many constructions used here. AOCM's contribution
+is their organization into explicit model classes and mechanical
+principles, the realization and correspondence theorems relating their
+motions, and the development of mechanical consequences and
+applications within a connected Lean library. The
+\hyperref[sec:historical-background]{historical discussion} identifies
+the relevant precedents and distinguishes established constructions
+from their role in this framework.
+
+\subsection*{Framework and method}
+
+A formulation specifies eligible mechanical data, admissible histories,
+and a principle. A model supplies particular data; its motions are
+exactly the admissible histories satisfying that principle. The
+Newtonian, Lagrangian, and Hamiltonian formulations use, respectively,
+the covariant force--acceleration equation, Hamilton's stationary-action
+principle, and Hamilton's equations. Fixed ideal holonomic mechanics
+includes constraint reactions with zero virtual work.
+
+A configuration manifold \(Q\) describes admissible configurations, including
+those restricted by constraints. A tangent state pairs a configuration
+with an allowed velocity; a cotangent state pairs it with momentum.
+Forces act on virtual displacements through covectors. These structures
+permit mechanical statements independent of a particular coordinate
+chart \cite[Sections~18--19]{arnold1989mathematical}
+\cite[Sections~7.2--7.4]{marsden1999introduction}.
+
+The common evolution model is \(\mathscr E=(S,D,\Gamma)\): a
+finite-dimensional smooth state manifold, an open nonempty domain
+\(D\subseteq\mathbb R\times S\), and a field with time component one and local existence and
+uniqueness of motion. Second-order mechanics uses \(S=TQ\); cotangent
+Hamiltonian mechanics uses \(S=T^*Q\). A realization theorem proves
+that the prescribed history lift gives a bijection between the motions
+selected by a mechanical principle and the evolution motions. The
+associated field is thereby justified by the mechanical law and an
+exact correspondence of solutions.
+
+\subsection*{Results and scope}
+\leavevmode\phantomsection\label{intro:contribution}%
+The formal development connects three groups of results.
+
+\begin{enumerate}
+\item \emph{Models, realizations, and correspondences.}
+Newtonian, regular Lagrangian, cotangent Hamiltonian, and fixed ideal
+holonomic Newtonian models have unique evolution realizations on their
+prescribed state spaces and domains, through their prescribed history lifts
+(Theorems~\ref{cor:force-evolution-motion},
+\ref{cor:lagrangian-evolution-motion},
+\ref{prop:hamiltonian-evolution-motion},
+and~\ref{cor:holonomic-evolution-motion}).
+Natural Lagrangians recover Newtonian equations for the mass metric's
+Levi--Civita connection and potential force
+(Theorem~\ref{thm:newton-lagrange}); the Legendre map relates Lagrangian
+and Hamiltonian motions on inverse branches
+(Theorem~\ref{thm:legendre-correspondence}); and ideal holonomic equations
+with ambient reactions correspond to intrinsic equations on the
+constraint manifold (Theorem~\ref{thm:holonomic-correspondence}).
+
+\item \emph{Mechanical consequences and applications.}
+The development proves energy and momentum balances, Hamiltonian
+preservation laws, reconstruction of ideal reactions, and equilibrium
+criteria. Section~\ref{sec:applications} applies the common
+constructions to pendula, gravitation, and driven and damped particle
+systems joined by rods and supported on rails. The last family shows
+how supplied geometry, masses, and interactions yield equations of
+motion, reactions, balance laws, and alternative descriptions within
+the same framework.
+
+\item \emph{Identification of evolution and mechanical data.}
+Determining motion from supplied data differs from recovering data
+from motion. The complete family of local time-parametrized motions
+determines the field on a fixed state space, domain, and clock
+(Proposition~\ref{prop:motion-family}). Section~\ref{sec:inertia}
+separates this result from recovery of mass, force, and reference
+connection: compensating changes preserve dynamics, while restrictions
+on the supplied forces can remove some ambiguities.
+Section~\ref{sec:particle-identification} gives identification criteria
+for mass ratios, spring parameters, and central pair forces under
+specified balance and interaction hypotheses.
+\end{enumerate}

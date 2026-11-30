@@ -1,0 +1,25 @@
+import VersoManual
+import VersoBlueprint.PreviewManifest
+import AOCMVerso.Blueprint
+
+open Verso Doc Verso.Genre.Manual
+
+open Verso.Output.Html in
+def aocmConfig : RenderConfig := {
+  htmlDepth := 2
+  extraFiles := [("assets/aocm.css", "aocm.css")]
+  extraHead := #[{{<link rel="stylesheet" href="/aocm.css"/>}}]
+  extraContents := #[{{<nav class="aocm-project-nav" aria-label="Project navigation">
+    <a href="/../">"AOCM"</a>
+    <a href="/../paper.html">"Paper"</a>
+    <a href="/../coverage.html">"Coverage"</a>
+    <a href="/">"Blueprint"</a>
+    <a href="/../documentation/">"Documentation"</a>
+  </nav>}}]
+}
+
+def main (args : List String) : IO UInt32 :=
+  Informal.PreviewManifest.blueprintMainWithPreviewData
+    (%doc AOCMVerso.Blueprint) args
+    (extensionImpls := by exact extension_impls%)
+    (config := aocmConfig)
