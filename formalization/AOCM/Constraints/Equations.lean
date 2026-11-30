@@ -1,6 +1,8 @@
-import AOCM.Constraints.HolonomicBasic
-import AOCM.Lagrangian.MetricHessian
-import Mathlib.LinearAlgebra.Matrix.PosDef
+module
+
+public import AOCM.Constraints.HolonomicBasic
+public import AOCM.Lagrangian.MetricHessian
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Regular constraint covectors and their Gram matrix
@@ -9,6 +11,8 @@ The supplied regular equations have independent actual differentials.
 Their inverse-metric Gram matrix is symmetric, positive definite and smooth.
 Tangent-kernel equality and regular-level-set construction are separate results.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

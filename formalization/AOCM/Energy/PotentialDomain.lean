@@ -1,4 +1,6 @@
-import AOCM.Energy.Balance
+module
+
+public import AOCM.Energy.Balance
 
 /-!
 # Potentials on open time–configuration domains
@@ -8,6 +10,8 @@ representative used for differentiation agrees with the potential on its open
 domain; all identities below are evaluated there. Global potentials remain a
 special case.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -1,6 +1,9 @@
-import AOCM.Evolution.LocalMotion
-import AOCM.Examples.Norton
-import Mathlib.Analysis.Calculus.ContDiff.RCLike
+module
+
+public import AOCM.Evolution.LocalMotion
+public import AOCM.Examples.Norton
+public import Mathlib.Analysis.Calculus.ContDiff.RCLike
+public import Mathlib.Analysis.Calculus.Deriv.Prod
 
 /-!
 # Deterministic evolution below local Lipschitz regularity
@@ -9,6 +12,8 @@ The triangular system `x' = 0`, `y' = sqrt |x|` has a continuous field and
 explicit unique global motions, although its field is not locally Lipschitz
 at the origin. It separates solvability from sufficient regularity criteria.
 -/
+
+@[expose] public section
 
 noncomputable section
 

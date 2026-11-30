@@ -1,4 +1,6 @@
-import AOCM.Hamiltonian.Motion
+module
+
+public import AOCM.Hamiltonian.Motion
 
 /-!
 # The native symplectic equation for Hamiltonian motion
@@ -9,6 +11,8 @@ phase differential of the supplied Hamiltonian. Admission to the original
 time–phase domain is part of this predicate. Nondegeneracy proves its
 equivalence to the existing solved-field motion equation.
 -/
+
+@[expose] public section
 
 noncomputable section
 

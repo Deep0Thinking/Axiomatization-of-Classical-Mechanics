@@ -1,7 +1,9 @@
-import AOCM.Lagrangian.FirstVariation
-import AOCM.Lagrangian.FundamentalLemma
-import AOCM.Lagrangian.TestVariation
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import AOCM.Lagrangian.FirstVariation
+public import AOCM.Lagrangian.FundamentalLemma
+public import AOCM.Lagrangian.TestVariation
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Stationary action and the Euler–Lagrange equations
@@ -14,6 +16,8 @@ Conversely, admitted local coordinate tests give an integral identity;
 integration by parts and a fixed-sign residual argument recover every component
 equation. Both directions use the original histories and variations.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

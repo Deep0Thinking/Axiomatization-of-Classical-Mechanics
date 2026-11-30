@@ -1,5 +1,7 @@
-import AOCM.Coordinates.Motion
-import AOCM.Lagrangian.EulerLagrange
+module
+
+public import AOCM.Coordinates.Motion
+public import AOCM.Lagrangian.EulerLagrange
 
 /-!
 # Cyclic momentum and Lagrangian energy balance
@@ -9,6 +11,8 @@ criterion. Coordinate formulas are identified with the original momentum,
 energy and explicit time derivative. No regular Hessian or global chart for
 the energy balance is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

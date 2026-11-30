@@ -1,4 +1,6 @@
-import AOCM.Geometry.Connection.Acceleration
+module
+
+public import AOCM.Geometry.Connection.Acceleration
 
 /-!
 # Acceleration under agreement of reference connections
@@ -7,6 +9,8 @@ The comparison uses the actual difference tensor and the history's local-frame
 expansion. It requires agreement only at the configuration under consideration,
 and does not identify the connections on nondifferentiable sections.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

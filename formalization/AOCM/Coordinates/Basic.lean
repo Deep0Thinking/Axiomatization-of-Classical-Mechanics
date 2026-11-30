@@ -1,7 +1,9 @@
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import Mathlib.Analysis.Calculus.Deriv.Prod
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Tactic
 
 /-!
 # Coordinate equations
@@ -12,6 +14,8 @@ coordinate-change example. The general manifold correspondence is proved in
 `AOCM.Coordinates.Dynamics` and `AOCM.Coordinates.Motion`. All derivatives below are
 mathlib derivatives, not independently supplied velocity variables.
 -/
+
+@[expose] public section
 
 noncomputable section
 

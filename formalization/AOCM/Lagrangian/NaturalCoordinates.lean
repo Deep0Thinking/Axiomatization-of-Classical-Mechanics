@@ -1,5 +1,7 @@
-import AOCM.Lagrangian.Dynamics
-import AOCM.Lagrangian.NaturalBasic
+module
+
+public import AOCM.Lagrangian.Dynamics
+public import AOCM.Lagrangian.NaturalBasic
 
 /-!
 # Covariant calculus of natural Lagrangians
@@ -9,6 +11,8 @@ identify the Euler–Lagrange residual with covariant acceleration plus the
 potential differential. All coordinate arguments use only a chart neighborhood
 of the admitted state; no global chart or complete flow is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

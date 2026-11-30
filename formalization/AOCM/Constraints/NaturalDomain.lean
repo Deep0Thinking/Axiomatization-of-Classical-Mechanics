@@ -1,5 +1,7 @@
-import AOCM.Constraints.Holonomic
-import AOCM.Constraints.PotentialDomain
+module
+
+public import AOCM.Constraints.Holonomic
+public import AOCM.Constraints.PotentialDomain
 
 /-!
 # Natural reduction and energy on open holonomic domains
@@ -8,6 +10,8 @@ Conservative ideal motion is equivalent to stationarity of the reduced natural
 Lagrangian. A supplied residual force gives the mechanical-energy balance.
 Neither result assumes a potential defined across an excluded configuration.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

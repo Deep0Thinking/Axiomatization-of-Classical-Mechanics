@@ -1,5 +1,7 @@
-import AOCM.Constraints.Construction
-import AOCM.Lagrangian.Rayleigh
+module
+
+public import AOCM.Constraints.Construction
+public import AOCM.Lagrangian.Rayleigh
 
 /-!
 # Rayleigh dissipation under fixed holonomic reduction
@@ -8,6 +10,8 @@ The actual admitted tangent map pulls back a C² dissipation potential. Its
 velocity differential, force and power are the corresponding virtual-work
 pullbacks. No globally defined angle or extension through excluded states is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -30,17 +34,17 @@ theorem pullRayleigh_fiberDerivative (z : D.Point) :
     (i.pullRayleigh D A h R).fiberDerivative z =
       (R.fiberDerivative (i.admittedStateMap D A h z)).comp
         (i.differential (D.configuration z)) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
-  letI : NormedAddCommGroup (M.Velocity (i.toFun (D.configuration z))) :=
+  let : NormedAddCommGroup (M.Velocity (i.toFun (D.configuration z))) :=
     inferInstanceAs (NormedAddCommGroup M.ModelSpace)
-  letI : NormedSpace ℝ (M.Velocity (i.toFun (D.configuration z))) :=
+  let : NormedSpace ℝ (M.Velocity (i.toFun (D.configuration z))) :=
     inferInstanceAs (NormedSpace ℝ M.ModelSpace)
-  letI : NormedAddCommGroup (M.Velocity (A.configuration (i.admittedStateMap D A h z))) :=
+  let : NormedAddCommGroup (M.Velocity (A.configuration (i.admittedStateMap D A h z))) :=
     inferInstanceAs (NormedAddCommGroup M.ModelSpace)
-  letI : NormedSpace ℝ (M.Velocity (A.configuration (i.admittedStateMap D A h z))) :=
+  let : NormedSpace ℝ (M.Velocity (A.configuration (i.admittedStateMap D A h z))) :=
     inferInstanceAs (NormedSpace ℝ M.ModelSpace)
   have he : (i.pullRayleigh D A h R).fiberFunction (D.time z) (D.configuration z) =ᶠ[𝓝 (D.velocity z)]
       (R.fiberFunction (D.time z) (i.toFun (D.configuration z)) ∘ i.differential (D.configuration z)) := by
@@ -49,9 +53,9 @@ theorem pullRayleigh_fiberDerivative (z : D.Point) :
     change M.state (D.time z) (i.toFun (D.configuration z))
       (i.differential (D.configuration z) v) ∈ A.openSet at ha
     unfold RayleighPotential.fiberFunction RayleighPotential.extend
-    rw [dif_pos hv]
+    rw [dite_eq_left hv]
     dsimp only [Function.comp_apply]
-    rw [dif_pos ha]
+    rw [dite_eq_left ha]
     rfl
   rw [RayleighPotential.fiberDerivative, he.fderiv_eq]
   exact (((R.fiberFunction_contDiffAt (i.admittedStateMap D A h z)).differentiableAt

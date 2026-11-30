@@ -1,8 +1,10 @@
-import Mathlib.Analysis.Calculus.ContDiff.Basic
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Local polynomial tests for the variational equation
@@ -11,6 +13,8 @@ Positive endpoint-zero quadratic polynomials detect a nonzero continuous
 residual on a sufficiently small interval. Integration by parts then recovers
 the differential equation from its scalar first-variation identity.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped ContDiff Topology Interval

@@ -1,5 +1,7 @@
-import AOCM.Evolution.LocalMotion
-import AOCM.Kinematics.ScalarDerivative
+module
+
+public import AOCM.Evolution.LocalMotion
+public import AOCM.Kinematics.ScalarDerivative
 
 /-!
 # First integrals of an evolution model
@@ -10,6 +12,8 @@ along every motion when the observable is C¹. The converse uses the local exist
 carried by the model; the forward proof uses only the motion equation. No configuration-space,
 force, Lagrangian, or Hamiltonian structure is required.
 -/
+
+@[expose] public section
 
 noncomputable section
 

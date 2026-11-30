@@ -1,6 +1,8 @@
-import AOCM.Force.Associated
-import AOCM.Force.Construction
-import AOCM.Force.IndexRaising
+module
+
+public import AOCM.Force.Associated
+public import AOCM.Force.Construction
+public import AOCM.Force.IndexRaising
 
 /-!
 # Force–dynamics correspondence
@@ -8,6 +10,8 @@ import AOCM.Force.IndexRaising
 The inverse is constructed for a prescribed C¹ force on the admitted domain.
 Smoothness, chart agreement and uniqueness are consequences of earlier proofs.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

@@ -1,5 +1,7 @@
-import AOCM.Dynamics.LocalEvolution
-import AOCM.Evolution.CurveRegularity
+module
+
+public import AOCM.Dynamics.LocalEvolution
+public import AOCM.Evolution.CurveRegularity
 
 /-!
 # Regularity of mechanical state curves

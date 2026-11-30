@@ -1,5 +1,7 @@
-import AOCM.Examples.CartChain.Domain
-import AOCM.Models.InteractionPotential
+module
+
+public import AOCM.Examples.CartChain.Domain
+public import AOCM.Models.InteractionPotential
 
 /-!
 # The cart–pendulum potential on its collision-free domain
@@ -8,6 +10,8 @@ The potential contains uniform gravity, two ground springs, a finite-rest-length
 coupling spring, and all ten Newtonian particle pairs. No smooth extension
 through collision is assumed. All derivatives are actual Fréchet derivatives.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

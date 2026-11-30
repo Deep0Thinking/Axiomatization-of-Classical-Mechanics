@@ -1,6 +1,8 @@
-import AOCM.Models.ParticleComponents
-import AOCM.Particles.MassMetricDual
-import AOCM.Reference.AccelerationComparison
+module
+
+public import AOCM.Models.ParticleComponents
+public import AOCM.Particles.MassMetricDual
+public import AOCM.Reference.AccelerationComparison
 
 /-!
 # Cartesian derivatives of the particle mass metric
@@ -8,6 +10,8 @@ import AOCM.Reference.AccelerationComparison
 Constant positive particle masses identify Levi–Civita acceleration with the
 ordinary second derivative, and the metric Hessian with its Cartesian form.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

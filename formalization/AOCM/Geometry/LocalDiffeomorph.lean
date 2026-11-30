@@ -1,5 +1,7 @@
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
-import Mathlib.Geometry.Manifold.LocalDiffeomorph
+module
+
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Local inverse and coordinate-transfer lemmas
@@ -7,6 +9,8 @@ import Mathlib.Geometry.Manifold.LocalDiffeomorph
 The inverse is constructed from the inverse function theorem on an open set.
 The chart-transfer criterion uses actual smooth partial inverses.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -46,7 +50,8 @@ theorem localDiffeomorph_of_bijective_fderiv {f : E → F} {s : Set E}
       have hB : HasFDerivAt e (B : E →L[ℝ] F) (e.symm y) :=
         (hreg.differentiableAt (by simp)).hasFDerivAt
       exact (e.contDiffAt_symm hy hB hreg).contMDiffAt.contMDiffWithinAt }
-  exact ⟨p, ⟨hfx.mem_toOpenPartialHomeomorph_source hA (by simp), hx⟩, fun _ _ => rfl⟩
+  exact p.isLocalDiffeomorphAt _ _ _
+    ⟨hfx.mem_toOpenPartialHomeomorph_source hA (by simp), hx⟩
 end Inverse
 
 section Triangular
@@ -108,7 +113,14 @@ variable {E F : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
 theorem localDiffeomorphAt_congr {f g : M → N} {x : M}
     (hf : IsLocalDiffeomorphAt I J ∞ f x) (heq : g =ᶠ[𝓝 x] f) :
     IsLocalDiffeomorphAt I J ∞ g x := by
-  obtain ⟨p,hx,hp⟩ := hf
+  let p := hf.localInverse.symm
+  have hx : x ∈ p.source := hf.localInverse_mem_target
+  have hp : Set.EqOn f p p.source := by
+    intro y hy
+    have h := hf.localInverse_right_inv (p.toPartialEquiv.map_source hy)
+    change f (p.invFun (p y)) = p y at h
+    rw [p.left_inv' hy] at h
+    exact h
   obtain ⟨s,hs,ho,hxs⟩ := mem_nhds_iff.mp heq
   let e := p.toOpenPartialHomeomorph.restrOpen s ho
   let r : PartialDiffeomorph I J M N ∞ := {
@@ -117,7 +129,21 @@ theorem localDiffeomorphAt_congr {f g : M → N} {x : M}
     open_target := e.open_target
     contMDiffOn_toFun := p.contMDiffOn.mono Set.inter_subset_left
     contMDiffOn_invFun := p.symm.contMDiffOn.mono Set.inter_subset_left }
-  exact ⟨r, ⟨hx,hxs⟩, fun y hy => (hs hy.2).trans (hp hy.1)⟩
+  have hr : Set.EqOn g r r.source := fun y hy => (hs hy.2).trans (hp hy.1)
+  let r' : PartialDiffeomorph I J M N ∞ := {
+    toFun := g
+    invFun := r.invFun
+    source := r.source
+    target := r.target
+    map_source' := fun y hy => (hr hy).symm ▸ r.toPartialEquiv.map_source hy
+    map_target' := fun _ hy => r.map_target' hy
+    left_inv' := fun y hy => (congrArg r.invFun (hr hy)).trans (r.left_inv' hy)
+    right_inv' := fun y hy => (hr (r.map_target' hy)).trans (r.right_inv' hy)
+    open_source := r.open_source
+    open_target := r.open_target
+    contMDiffOn_toFun := r.contMDiffOn_toFun.congr hr
+    contMDiffOn_invFun := r.contMDiffOn_invFun }
+  exact r'.isLocalDiffeomorphAt _ _ _ ⟨hx, hxs⟩
 
 /-- A smooth partial homeomorphism, packaged with its smooth inverse. -/
 def smoothPartial (e : OpenPartialHomeomorph M N)

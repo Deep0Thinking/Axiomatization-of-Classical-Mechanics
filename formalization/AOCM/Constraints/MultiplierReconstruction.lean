@@ -1,7 +1,9 @@
-import AOCM.Constraints.Holonomic
-import AOCM.Constraints.IdealMultipliers
-import AOCM.Constraints.MultiplierFields
-import AOCM.Kinematics.FullDomain
+module
+
+public import AOCM.Constraints.Holonomic
+public import AOCM.Constraints.IdealMultipliers
+public import AOCM.Constraints.MultiplierFields
+public import AOCM.Kinematics.FullDomain
 
 /-!
 # Reconstruction of ideal reactions from the inverse Gram matrix
@@ -9,6 +11,8 @@ import AOCM.Kinematics.FullDomain
 Twice differentiating the actual constraints along the original C² histories
 identifies the unique reaction with the supplied inverse-Gram formula.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

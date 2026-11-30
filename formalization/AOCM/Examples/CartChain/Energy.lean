@@ -1,4 +1,6 @@
-import AOCM.Examples.CartChain.Force
+module
+
+public import AOCM.Examples.CartChain.Force
 
 /-!
 # Energy of the constrained, driven and damped cart–pendulum model
@@ -7,6 +9,8 @@ The potential is pulled back only over admitted configurations. The induced
 metric gives the sum of the five particle kinetic energies. Driving supplies
 power and drag removes it; ideal constraint reactions do no work.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

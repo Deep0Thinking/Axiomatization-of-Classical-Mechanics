@@ -1,10 +1,14 @@
-import AOCM.Force.Basic
+module
+
+public import AOCM.Force.Basic
 
 /-!
 # Operations on continuous force histories
 
 Fiberwise subtraction preserves continuity in the actual cotangent bundle.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

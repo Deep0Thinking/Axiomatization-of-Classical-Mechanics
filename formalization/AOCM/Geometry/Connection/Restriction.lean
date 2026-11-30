@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Coefficients
-import AOCM.Kinematics.History
+module
+
+public import AOCM.Geometry.Connection.Coefficients
+public import AOCM.Kinematics.History
 
 /-!
 # Restricting ambient covariant derivatives to histories
@@ -9,6 +11,8 @@ independence of ambient extensions when such extensions exist. This does
 not assume that every vector field along a history has an ambient extension,
 and does not yet define covariant differentiation for arbitrary such fields.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -79,7 +83,7 @@ theorem cov_eq_of_agree_alongHistory_in_frame (Y Z : VectorField Q) (t : I.Point
   have he : (fun s => frameCoefficient e b Y i (γ s)) =ᶠ[𝓝 t]
       (fun s => frameCoefficient e b Z i (γ s)) := by
     filter_upwards [h] with s hs
-    exact congrArg (e.localFrame_coeff Q.model b i (γ s)) hs
+    exact congrArg (e.localFrameCoeff Q.model b i (γ s)) hs
   have hv := he.eq_of_nhds
   have hd := congrArg (fun L : ℝ →L[ℝ] ℝ => L 1)
     (he.mfderiv_eq (I := 𝓘(ℝ, ℝ)) (I' := 𝓘(ℝ, ℝ)))

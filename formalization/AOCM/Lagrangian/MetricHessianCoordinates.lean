@@ -1,6 +1,8 @@
-import AOCM.Geometry.Connection.CoordinateFrame
-import AOCM.Geometry.SecondDerivative
-import AOCM.Lagrangian.MetricHessian
+module
+
+public import AOCM.Geometry.Connection.CoordinateFrame
+public import AOCM.Geometry.SecondDerivative
+public import AOCM.Lagrangian.MetricHessian
 
 /-!
 # Hessians at critical configurations
@@ -10,6 +12,8 @@ with the ordinary second derivative in any configuration chart. The smooth
 pullback identity requires no compatibility of source and target metrics.
 Coordinate transfer gives the strict sufficient and weak necessary minimum tests.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix
@@ -88,7 +92,7 @@ theorem hessian_in_chart_of_critical (f : SmoothScalar Q) (φ : ConfigurationCha
     ((φ.constantCoordinateField_smooth w q hq).mdifferentiableAt (by simp)) u
   rw [hYq, he.mfderiv_eq] at hH
   let G : Q.ModelSpace → ℝ := fun x => fderiv ℝ F x w
-  have hdF := (((hF q hq).fderiv_right (m := 1) (by norm_num; exact WithTop.coe_le_coe.mpr le_top)).differentiableAt (by norm_num)).hasFDerivAt
+  have hdF := (((hF q hq).fderiv_right (m := 1) (by norm_num)).differentiableAt (by norm_num)).hasFDerivAt
   have hdG : HasFDerivAt G ((fderiv ℝ (fderiv ℝ F) (φ.chart q)).flip w) (φ.chart q) := by
     simpa only [ContinuousLinearMap.comp_zero, zero_add] using
       hdF.clm_apply (hasFDerivAt_const w (φ.chart q))
@@ -143,9 +147,13 @@ theorem hessian_pullback_of_critical (h : Q.Carrier → M.Carrier)
   have hUc : fderiv ℝ U (F a) = 0 := by
     rw [hFa]
     change fderiv ℝ (f ∘ ψ.chart.symm) (ψ.chart (h q)) = 0
-    rw [← mfderiv_eq_fderiv, mfderiv_comp _
-      (f.contMDiff.mdifferentiable (by simp) _) (hψi.mdifferentiableAt (by simp)),
-      ψ.chart.left_inv hx, hc, ContinuousLinearMap.zero_comp]
+    have hn : mfderiv 𝓘(ℝ, M.ModelSpace) 𝓘(ℝ, ℝ)
+        (f ∘ ψ.chart.symm) (ψ.chart (h q)) = 0 := by
+      rw [mfderiv_comp _
+        (f.contMDiff.mdifferentiable (by simp) _) (hψi.mdifferentiableAt (by simp)),
+        ψ.chart.left_inv hx, hc, ContinuousLinearMap.zero_comp]
+    rw [mfderiv_eq_fderiv] at hn
+    exact hn
   have he : U ∘ F =ᶠ[𝓝 a] P := by
     have hn : ∀ᶠ x in 𝓝 a, H x ∈ ψ.chart.source := by
       have hm : ψ.chart.source ∈ 𝓝 (H a) := by
@@ -209,9 +217,12 @@ theorem hessian_minimum_test (f : SmoothScalar Q) (q : Q.Carrier)
       (WithTop.coe_le_coe.mpr le_top)
   have hFc : fderiv ℝ F a = 0 := by
     change fderiv ℝ (f ∘ φ.chart.symm) a = 0
-    rw [← mfderiv_eq_fderiv, mfderiv_comp a
-      (f.contMDiff.mdifferentiable (by simp) _) (hφi.mdifferentiableAt (by simp)),
-      φ.chart.left_inv hq, hc, ContinuousLinearMap.zero_comp]
+    have hn : mfderiv 𝓘(ℝ, Q.ModelSpace) 𝓘(ℝ, ℝ) (f ∘ φ.chart.symm) a = 0 := by
+      rw [mfderiv_comp a
+        (f.contMDiff.mdifferentiable (by simp) _) (hφi.mdifferentiableAt (by simp)),
+        φ.chart.left_inv hq, hc, ContinuousLinearMap.zero_comp]
+    rw [mfderiv_eq_fderiv] at hn
+    exact hn
   let e := hφ.mfderiv hq
   have hrep (w : Q.ModelSpace) : g.hessian f q (e.symm w) (e.symm w) =
       fderiv ℝ (fderiv ℝ F) a w w := by

@@ -1,5 +1,7 @@
-import AOCM.Models.RodForest.Dynamics
-import AOCM.Models.RodForest.Correspondence
+module
+
+public import AOCM.Models.RodForest.Dynamics
+public import AOCM.Models.RodForest.Correspondence
 
 /-!
 # A branched mechanical system from physical component data
@@ -8,6 +10,8 @@ Four positive masses, three rigid rods, a rail, ground springs, a cross-branch
 spring, an inverse-distance attraction, viscous drag and a harmonic drive
 construct one model. No field, reaction or force decomposition is supplied.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

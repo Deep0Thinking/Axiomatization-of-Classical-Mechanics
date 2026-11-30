@@ -1,5 +1,7 @@
-import AOCM.Coordinates.LocalLaw
-import AOCM.Dynamics.LocalMotion
+module
+
+public import AOCM.Coordinates.LocalLaw
+public import AOCM.Dynamics.LocalMotion
 
 /-!
 # Gluing compatible coordinate accelerations
@@ -8,6 +10,8 @@ Gluing compatible second-order fields (`prop:gluing-laws`). A chart family cover
 acceleration is defined on precisely that chart's coordinate image. The
 explicit second-derivative compatibility rule produces one unique global law.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

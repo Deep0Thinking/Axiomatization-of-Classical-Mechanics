@@ -1,10 +1,14 @@
-import AOCM.Constraints.HolonomicProjection
-import AOCM.Force.HistoryOperations
-import AOCM.Lagrangian.Natural
+module
+
+public import AOCM.Constraints.HolonomicProjection
+public import AOCM.Force.HistoryOperations
+public import AOCM.Lagrangian.Natural
 
 /-!
 # Ideal holonomic constraints and ambient–intrinsic motion
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

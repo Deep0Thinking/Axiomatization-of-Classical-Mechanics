@@ -1,4 +1,6 @@
-import AOCM.Geometry.Connection.KoszulRegularity
+module
+
+public import AOCM.Geometry.Connection.KoszulRegularity
 
 /-!
 # The covariant derivative of the supplied mass metric
@@ -9,6 +11,8 @@ covariant derivative for the supplied reference connection. The extension
 formula removes the auxiliary compatible connection from its characterization.
 No coordinate inner product is substituted for the supplied metric.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

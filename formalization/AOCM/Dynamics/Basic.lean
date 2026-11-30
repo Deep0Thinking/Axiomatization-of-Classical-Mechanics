@@ -1,6 +1,8 @@
-import AOCM.Dynamics.StateSpace
-import AOCM.Evolution.LocalEvolution
-import AOCM.Kinematics.History
+module
+
+public import AOCM.Dynamics.StateSpace
+public import AOCM.Evolution.LocalEvolution
+public import AOCM.Kinematics.History
 
 /-!
 # Second-order hypotheses and configuration motions
@@ -10,6 +12,8 @@ manifold and second-order proof supply its configuration interpretation.
 The internal compatibility name `MechanicalModel` abbreviates shared evolution
 data with that interpretation.
 -/
+
+@[expose] public section
 
 noncomputable section
 

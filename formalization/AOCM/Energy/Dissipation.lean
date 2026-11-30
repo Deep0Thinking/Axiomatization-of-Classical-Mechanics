@@ -1,6 +1,8 @@
-import AOCM.Energy.FirstIntegral
-import AOCM.Evolution.Dissipation
-import AOCM.Kinematics.HistoryRigidity
+module
+
+public import AOCM.Energy.FirstIntegral
+public import AOCM.Evolution.Dissipation
+public import AOCM.Kinematics.HistoryRigidity
 
 /-!
 # Energy return under strict dissipation
@@ -10,6 +12,8 @@ Here a second-order interpretation and the condition that zero loss forces
 zero velocity imply a constant configuration. Time-independent energy then
 rules out nonconstant periodic position–velocity histories.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -1,10 +1,14 @@
-import AOCM.Particles.Balance
-import Mathlib.Analysis.InnerProductSpace.Adjoint
+module
+
+public import AOCM.Particles.Balance
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Mass-ratio and central pair-force identification
 -/
 
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -174,13 +178,13 @@ theorem edgeResultant_contDiff (e : Edge N) : ContDiff ℝ ∞ (fun q : Configur
   apply contDiff_pi.mpr
   intro i
   by_cases h₁ : i = e.val.1
-  · simp only [if_pos h₁]
+  · simp only [ite_eq_left h₁]
     exact (component N d e.val.2).contDiff.sub (component N d e.val.1).contDiff
-  · simp only [if_neg h₁]
+  · simp only [ite_eq_right h₁]
     by_cases h₂ : i = e.val.2
-    · simp only [if_pos h₂]
+    · simp only [ite_eq_left h₂]
       exact (component N d e.val.1).contDiff.sub (component N d e.val.2).contDiff
-    · simp only [if_neg h₂]
+    · simp only [ite_eq_right h₂]
       exact contDiff_const
 
 /-- The equilibrium operator is a smooth operator-valued function of the configuration. -/
@@ -192,7 +196,7 @@ theorem equilibriumOperator_contDiff (G : Finset (Edge N)) :
         (ConfigurationSpace N d) (ev e) (edgeResultant q e.val) := by
     funext q
     ext c
-    simp [equilibriumOperator, equilibriumLinear, ContinuousLinearMap.smulRightL, ev]
+    simp [equilibriumOperator, equilibriumLinear, ev]
   rw [he]
   apply ContDiff.sum
   intro e _
@@ -299,10 +303,10 @@ theorem pairValue_regular (coeff : B.CoefficientLaw) (i j : Fin N) :
   apply ContMDiff.sum
   intro e _
   by_cases h : (e.val.val.1 = i ∧ e.val.val.2 = j) ∨ (e.val.val.1 = j ∧ e.val.val.2 = i)
-  · simp only [if_pos h]
+  · simp only [ite_eq_left h]
     exact ((PiLp.proj 2 (fun _ : B.edges => ℝ) e).contMDiff.comp coeff.contMDiff).smul
       (((P.position_smooth j).of_le (by simp)).sub ((P.position_smooth i).of_le (by simp)))
-  · simp only [if_neg h]
+  · simp only [ite_eq_right h]
     exact contMDiff_const
 
 @[simp] theorem pairValue_diagonal (coeff : B.CoefficientLaw) (i : Fin N) (z : P.domain.Point) :
@@ -316,10 +320,10 @@ theorem pairValue_swap (coeff : B.CoefficientLaw) (i j : Fin N) (z : P.domain.Po
   intro e _
   by_cases h : (e.val.val.1 = i ∧ e.val.val.2 = j) ∨ (e.val.val.1 = j ∧ e.val.val.2 = i)
   · have hs := h.symm
-    simp only [if_pos h, if_pos hs, ← smul_neg, neg_sub]
+    simp only [ite_eq_left h, ite_eq_left hs, ← smul_neg, neg_sub]
   · have hs : ¬((e.val.val.1 = j ∧ e.val.val.2 = i) ∨
         (e.val.val.1 = i ∧ e.val.val.2 = j)) := fun hh => h hh.symm
-    simp only [if_neg h, if_neg hs, neg_zero]
+    simp only [ite_eq_right h, ite_eq_right hs, neg_zero]
 
 theorem pairValue_central (coeff : B.CoefficientLaw) (i j : Fin N) (z : P.domain.Point) :
     wedge (P.position i z - P.position j z) (B.pairValue coeff i j z) = 0 := by
@@ -337,7 +341,7 @@ theorem pairValue_of_not_allowed (coeff : B.CoefficientLaw) (i j : Fin N)
   classical
   apply Finset.sum_eq_zero
   intro e _
-  exact if_neg (fun he => h ⟨e.val, e.property, he⟩)
+  exact ite_eq_right (fun he => h ⟨e.val, e.property, he⟩)
 
 /-- Summing the ordered pair forces gives the corresponding equilibrium component. -/
 theorem sum_pairValue (coeff : B.CoefficientLaw) (i : Fin N) (z : P.domain.Point) :
@@ -417,7 +421,7 @@ theorem edgeCoefficient_regular (F : B.AllowedInteraction) (e : B.edges) :
 def coefficientsOfInteraction (F : B.AllowedInteraction) : B.CoefficientLaw :=
   ⟨fun z => WithLp.toLp 2 (fun e : B.edges => B.edgeCoefficient F e z),
     (PiLp.continuousLinearEquiv 2 ℝ (fun _ : B.edges => ℝ)).symm.toContinuousLinearMap.contMDiff.comp
-      (contMDiff_pi_space.mpr (B.edgeCoefficient_regular F))⟩
+      (contMDiff_pi_module_iff.mpr (B.edgeCoefficient_regular F))⟩
 
 @[simp] theorem coefficientsOfInteraction_apply (F : B.AllowedInteraction) (z : P.domain.Point)
     (e : B.edges) : B.coefficientsOfInteraction F z e = B.edgeCoefficient F e z := rfl
@@ -501,7 +505,7 @@ theorem internalResultant_regular : ContMDiff (Configuration N d).evolutionModel
     𝓘(ℝ, ConfigurationSpace N d) 1 B.internalResultant := by
   change ContMDiff _ _ _ (fun z => assembleCLM N d (fun i => P.force i z - B.external i z))
   exact (assembleCLM N d).contMDiff.comp
-    (contMDiff_pi_space.mpr (fun i => (P.force i).contMDiff.sub (B.external i).contMDiff))
+    (contMDiff_pi_module_iff.mpr (fun i => (P.force i).contMDiff.sub (B.external i).contMDiff))
 
 /-- Injectivity makes the finite-dimensional Gram operator invertible. -/
 theorem gram_invertible

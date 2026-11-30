@@ -1,9 +1,13 @@
-import AOCM.Force.NewtonEquation
+module
+
+public import AOCM.Force.NewtonEquation
 
 /-!
 # Reconstructed force histories
 -/
 
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

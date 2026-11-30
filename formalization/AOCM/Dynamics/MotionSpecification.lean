@@ -1,5 +1,7 @@
-import AOCM.Dynamics.EvolutionModel
-import AOCM.Evolution.MotionSpecification
+module
+
+public import AOCM.Dynamics.EvolutionModel
+public import AOCM.Evolution.MotionSpecification
 
 /-!
 # Native history adapters
@@ -9,6 +11,8 @@ principle to the internal `MotionSpecification` interface. The actual
 time-position-velocity lift retains the history; the principle selects the
 permitted motions without adding an independent motion family to a model.
 -/
+
+@[expose] public section
 
 noncomputable section
 

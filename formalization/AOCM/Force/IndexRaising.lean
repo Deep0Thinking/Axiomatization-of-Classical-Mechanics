@@ -1,6 +1,8 @@
-import AOCM.Force.Basic
-import AOCM.Geometry.MetricDuality
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import AOCM.Force.Basic
+public import AOCM.Geometry.MetricDuality
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # Smooth index raising
@@ -9,6 +11,8 @@ The inverse of the mass metric is already constructed fiberwise. Local Hom
 coordinates identify it with inversion of an invertible linear map, proving
 smoothness rather than adding it to the metric data.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

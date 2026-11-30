@@ -1,5 +1,7 @@
-import AOCM.Coordinates.StateCurve
-import AOCM.Hamiltonian.LegendreCalculus
+module
+
+public import AOCM.Coordinates.StateCurve
+public import AOCM.Hamiltonian.LegendreCalculus
 
 /-!
 # Lagrangian and Hamiltonian histories on a regular branch
@@ -10,6 +12,8 @@ and hence to stationarity of the original action. Conversely, the actual branch
 inverse and first Hamilton equation reconstruct a unique C² admitted history.
 Together these give the original bijection on every time interval.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval
@@ -195,7 +199,9 @@ theorem reverseStateHistory_coordinate_velocity (σ : Hamiltonian.History Q I)
     (fun s => φ.chart (B.domain.configuration (z s))) t (1:ℝ) = _
   rw [heq]
   have hA : mfderiv 𝓘(ℝ, Q.PhaseModelSpace) 𝓘(ℝ, Q.ModelSpace)
-      A (φ.cotangentChart (σ t)) = A := by rw [mfderiv_eq_fderiv,A.fderiv]
+      A (φ.cotangentChart (σ t)) = A := by
+    rw [mfderiv_eq_fderiv, A.fderiv]
+    rfl
   rw [hA] at hd
   exact hd.trans hpos
 

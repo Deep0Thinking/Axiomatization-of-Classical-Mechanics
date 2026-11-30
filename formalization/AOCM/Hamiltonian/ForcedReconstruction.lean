@@ -1,4 +1,6 @@
-import AOCM.Hamiltonian.ForcedLegendre
+module
+
+public import AOCM.Hamiltonian.ForcedLegendre
 
 /-!
 # Reverse reconstruction for forced Legendre dynamics
@@ -7,6 +9,8 @@ Every admitted C¹ forced phase motion reconstructs a unique C² configuration
 history on the same branch. The regularity gain uses the first Hamilton
 equation, which external momentum forces leave unchanged.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval
@@ -99,7 +103,9 @@ theorem forcedReverseStateHistory_coordinate_velocity (σ : Hamiltonian.History 
     (fun s => φ.chart (B.domain.configuration (z s))) t (1 : ℝ) = _
   rw [heq]
   have hA : mfderiv 𝓘(ℝ, Q.PhaseModelSpace) 𝓘(ℝ, Q.ModelSpace)
-      A (φ.cotangentChart (σ t)) = A := by rw [mfderiv_eq_fderiv, A.fderiv]
+      A (φ.cotangentChart (σ t)) = A := by
+    rw [mfderiv_eq_fderiv, A.fderiv]
+    rfl
   rw [hA] at hd
   exact hd.trans hpos
 

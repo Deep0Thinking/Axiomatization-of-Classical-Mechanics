@@ -1,5 +1,7 @@
-import AOCM.Examples.Particles
-import AOCM.Particles.CenterOfMass
+module
+
+public import AOCM.Examples.Particles
+public import AOCM.Particles.CenterOfMass
 
 /-!
 # Contracts for the obstruction to internal propulsion
@@ -8,6 +10,8 @@ The first contract starts with individual Newton equations and the explicit
 mass-weighted position. The second applies the result to an existing dissipative
 pair, allowing opposite nonzero particle velocities and decreasing relative kinetic energy.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

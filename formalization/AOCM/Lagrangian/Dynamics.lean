@@ -1,5 +1,7 @@
-import AOCM.Dynamics.LocalMotion
-import AOCM.Lagrangian.CoordinateCovariance
+module
+
+public import AOCM.Dynamics.LocalMotion
+public import AOCM.Lagrangian.CoordinateCovariance
 
 /-!
 # The unique smooth dynamics of a regular Lagrangian
@@ -9,6 +11,8 @@ law. Its motions are exactly the original stationary histories. Local motion
 existence and equality of motion families prove uniqueness of the field.
 The original choice-defined dynamics and its coordinate equation are retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Frames
-import AOCM.Geometry.Connection.Local
+module
+
+public import AOCM.Geometry.Connection.Frames
+public import AOCM.Geometry.Connection.Local
 
 /-!
 # Connection coefficients in compatible local frames
@@ -7,6 +9,8 @@ import AOCM.Geometry.Connection.Local
 The coefficient functions are extracted from the supplied connection and
 proved smooth. An arbitrary local frame need not be a coordinate frame.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -29,27 +33,27 @@ theorem coefficient_smooth (i j k : ι) :
     ContMDiffOn Q.model 𝓘(ℝ, ℝ) ∞ (conn.coefficient e b i j k) e.baseSet := by
   have hi := e.contMDiffOn_localFrame_baseSet (I := Q.model) ∞ b i
   have hj := e.contMDiffOn_localFrame_baseSet (I := Q.model) ∞ b j
-  exact contMDiffOn_baseSet_localFrame_coeff b
+  exact contMDiffOn_baseSet_localFrameCoeff b
     (conn.apply_contMDiffOn _ _ e.baseSet e.open_baseSet hi hj) k
 
 /-- The coefficients reconstruct the connection on the frame fields. -/
 theorem on_frame (i j : ι) (q : Q.Carrier) (hq : q ∈ e.baseSet) :
     conn.apply (e.localFrame b i) (e.localFrame b j) q =
       ∑ k, conn.coefficient e b i j k q • e.localFrame b k q :=
-  e.eq_sum_localFrame_coeff_smul (I := Q.model) (b := b) hq
+  e.eq_sum_localFrameCoeff_smul (I := Q.model) (b := b) hq
 
 omit [Fintype ι] in
 /-- In a general frame, torsion-freeness relates the antisymmetric coefficient
 part to the Lie bracket. Symmetry requires a commuting frame. -/
 theorem coefficient_torsion (i j k : ι) (q : Q.Carrier) (hq : q ∈ e.baseSet) :
     conn.coefficient e b i j k q - conn.coefficient e b j i k q =
-      e.localFrame_coeff Q.model b k q
+      e.localFrameCoeff Q.model b k q
         (_root_.VectorField.mlieBracket Q.model (e.localFrame b i) (e.localFrame b j) q) := by
   have hi := (contMDiffAt_localFrame_of_mem (I := Q.model) (n := 1) e b i hq).mdifferentiableAt
     (by simp)
   have hj := (contMDiffAt_localFrame_of_mem (I := Q.model) (n := 1) e b j hq).mdifferentiableAt
     (by simp)
-  have h := congrArg (e.localFrame_coeff Q.model b k q)
+  have h := congrArg (e.localFrameCoeff Q.model b k q)
     (conn.torsion_identity (e.localFrame b i) (e.localFrame b j) q hi hj)
   simpa only [coefficient, frameCoefficient, map_sub] using h
 
@@ -60,7 +64,7 @@ theorem frameCoefficient_frame (i k : ι) (q : Q.Carrier) (hq : q ∈ e.baseSet)
     frameCoefficient e b (e.localFrame b i) k q = if i = k then 1 else 0 := by
   classical
   unfold frameCoefficient
-  rw [e.localFrame_coeff_apply_of_mem_baseSet b hq (e.localFrame b i) k,
+  rw [e.localFrameCoeff_apply_of_mem_baseSet b hq (e.localFrame b i) k,
     e.localFrame_apply_of_mem_baseSet b hq]
   exact (e.basisAt b hq).repr_self_apply i k
 
@@ -74,10 +78,10 @@ theorem field_components (X Y : VectorField Q) (k : ι) (q : Q.Carrier) (hq : q 
       ∑ j, frameCoefficient e b Y j q *
         ∑ i, frameCoefficient e b X i q * conn.coefficient e b i j k q := by
   classical
-  let l := e.localFrame_coeff Q.model b k q
+  let l := e.localFrameCoeff Q.model b k q
   have hd (j : ι) : l (conn.cov (e.localFrame b j) q (X q)) =
       ∑ i, frameCoefficient e b X i q * conn.coefficient e b i j k q := by
-    conv_lhs => rw [e.eq_sum_localFrame_coeff_smul (I := Q.model) (b := b) (s := X) hq]
+    conv_lhs => rw [e.eq_sum_localFrameCoeff_smul (I := Q.model) (b := b) (s := X) hq]
     simp only [map_sum, map_smul, smul_eq_mul]
     rfl
   have hf (j : ι) : l (e.localFrame b j q) = if j = k then 1 else 0 :=

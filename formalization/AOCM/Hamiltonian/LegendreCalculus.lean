@@ -1,5 +1,7 @@
-import AOCM.Hamiltonian.Legendre
-import AOCM.Lagrangian.Conservation
+module
+
+public import AOCM.Hamiltonian.Legendre
+public import AOCM.Lagrangian.Conservation
 
 /-!
 # Differential calculus on a Legendre branch
@@ -9,6 +11,8 @@ Restriction preserves momentum and energy. Its derivative is invertible, and
 differentiating H ∘ FL = p(v) − L gives the full branch Hamiltonian differential.
 No new regularity or inverse assumption is added to the branch definition.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

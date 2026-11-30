@@ -1,6 +1,8 @@
-import AOCM.Energy.Balance
-import AOCM.Models.CartesianReference
-import Mathlib.LinearAlgebra.ExteriorPower.Basis
+module
+
+public import AOCM.Energy.Balance
+public import AOCM.Models.CartesianReference
+public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # Cartesian particle configurations and genuine exterior-square values
@@ -9,6 +11,8 @@ The Cartesian product is represented by a flattened Euclidean coordinate space;
 component/assembly maps are inverse. Bivectors use mathlib's exterior power,
 with its finite-dimensional topology supplied by its standard exterior basis.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -58,7 +62,7 @@ def assembleCLM (N d : ℕ) : (Fin N → Space d) →L[ℝ] ConfigurationSpace N
 theorem velocityProjection_smooth {N d : ℕ} (D : EvolutionDomain (Configuration N d)) :
     ContMDiff (Configuration N d).evolutionModel 𝓘(ℝ, ConfigurationSpace N d) ∞
       (fun z : D.Point => (show ConfigurationSpace N d from D.velocity z)) := by
-  letI : ChartedSpace (ModelProd ℝ (ModelProd (ConfigurationSpace N d)
+  let : ChartedSpace (ModelProd ℝ (ModelProd (ConfigurationSpace N d)
       (ConfigurationSpace N d))) D.Point :=
     inferInstanceAs (ChartedSpace (ModelProd ℝ (ModelProd (Configuration N d).ModelSpace
       (Configuration N d).ModelSpace)) D.Point)

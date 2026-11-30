@@ -1,5 +1,7 @@
-import AOCM.Geometry.DifferentialForms
-import AOCM.Hamiltonian.Cotangent
+module
+
+public import AOCM.Geometry.DifferentialForms
+public import AOCM.Hamiltonian.Cotangent
 
 /-!
 # Canonical one-form, two-form and symplectic duality
@@ -9,6 +11,8 @@ cotangent bundle. The proofs establish chart independence, closedness,
 nondegeneracy and smoothness, then construct the smooth inverse `Canonical.sharp`.
 No Hamiltonian function or equation of motion is required.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -56,7 +60,12 @@ theorem liouvilleInChart_pullback (φ ψ : ConfigurationChart Q) (x : Q.PhaseMod
   have hchain := mfderiv_comp x
     (ψ.cotangentChart_mdifferentiable.mdifferentiableAt hψ)
     (φ.cotangentChart_mdifferentiable.mdifferentiableAt_symm hx)
-  simp only [mfderiv_eq_fderiv] at hchain
+  have hnorm : mfderiv 𝓘(ℝ, Q.PhaseModelSpace) 𝓘(ℝ, Q.PhaseModelSpace)
+      (ψ.cotangentChart ∘ φ.cotangentChart.symm) x =
+      fderiv ℝ (ψ.cotangentChart ∘ φ.cotangentChart.symm) x := by
+    rw [mfderiv_eq_fderiv]
+    rfl
+  rw [hnorm] at hchain
   unfold liouvilleInChart
   rw [hchain, ψ.cotangentChart.left_inv hψ]
   apply ContinuousLinearMap.ext
@@ -149,10 +158,15 @@ theorem formInChart_apply (φ : ConfigurationChart Q) (ζ : Q.PhaseSpace)
     rw [φ.cotangentChart_spec.2.1]
     exact hζ
   have ht := φ.cotangentChart.map_source hs
+  let π : Q.PhaseModelSpace →L[ℝ] Q.ModelSpace := ContinuousLinearMap.fst ℝ _ _
+  let p : Q.PhaseModelSpace →L[ℝ] Q.CotangentModelSpace := ContinuousLinearMap.snd ℝ _ _
   let A : Q.PhaseModelSpace →L[ℝ] Q.PhaseModelSpace →L[ℝ] ℝ :=
-    ((ContinuousLinearMap.compL ℝ Q.PhaseModelSpace Q.ModelSpace ℝ).flip
-      (ContinuousLinearMap.fst ℝ Q.ModelSpace Q.CotangentModelSpace)).comp
-        (ContinuousLinearMap.snd ℝ Q.ModelSpace Q.CotangentModelSpace)
+    { toLinearMap :=
+        { toFun := fun z => (p z).comp π
+          map_add' := by intros; simp only [map_add, ContinuousLinearMap.add_comp]
+          map_smul' := by
+            intros; simp only [map_smul, RingHom.id_apply, ContinuousLinearMap.smul_comp] }
+      cont := p.continuous.clm_comp_const π }
   have heq : liouvilleInChart Q φ =ᶠ[𝓝 (φ.cotangentChart ζ)] A := by
     filter_upwards [φ.cotangentChart.open_target.mem_nhds ht] with y hy
     apply ContinuousLinearMap.ext
@@ -207,7 +221,12 @@ theorem formInChart_eq (φ ψ : ConfigurationChart Q) (ζ : Q.PhaseSpace)
     have hchain := mfderiv_comp x
       (ψ.cotangentChart_mdifferentiable.mdifferentiableAt hψx)
       (φ.cotangentChart_mdifferentiable.mdifferentiableAt_symm hx)
-    simp only [mfderiv_eq_fderiv] at hchain
+    have hnorm : mfderiv 𝓘(ℝ, Q.PhaseModelSpace) 𝓘(ℝ, Q.PhaseModelSpace)
+        (ψ.cotangentChart ∘ φ.cotangentChart.symm) x =
+        fderiv ℝ (ψ.cotangentChart ∘ φ.cotangentChart.symm) x := by
+      rw [mfderiv_eq_fderiv]
+      rfl
+    rw [hnorm] at hchain
     change (fderiv ℝ (ψ.cotangentChart ∘ φ.cotangentChart.symm) x).comp _ = _
     rw [hchain, hleft, ContinuousLinearMap.comp_assoc,
       φ.cotangentChart_mdifferentiable.symm_comp_deriv hφs, ContinuousLinearMap.comp_id]
@@ -269,7 +288,7 @@ theorem components_apply (φ : ConfigurationChart Q) (y : Q.PhaseModelSpace)
     components Q φ y u v = v.2 u.1 - u.2 v.1 := by
   have hs := φ.cotangentChart.map_target hy
   have hq : (φ.cotangentChart.symm y).proj ∈ φ.chart.source := by
-    simpa only [φ.cotangentChart_spec.2.1, Set.mem_setOf_eq] using hs
+    simpa only [φ.cotangentChart_spec.2.1, Set.mem_ofPred_eq] using hs
   have h := (coordinate_form Q φ (φ.cotangentChart.symm y) hq
     (mfderiv 𝓘(ℝ, Q.PhaseModelSpace) Q.cotangentModel φ.cotangentChart.symm y u)
     (mfderiv 𝓘(ℝ, Q.PhaseModelSpace) Q.cotangentModel φ.cotangentChart.symm y v)).2
@@ -425,7 +444,7 @@ theorem form_regular : ContMDiff Q.cotangentModel
   simp only [Bundle.Trivial.fiberBundle_trivializationAt', Bundle.Trivial.linearMapAt_trivialization,
     LinearMap.id_coe, id_eq]
   have hq : ζ.proj ∈ φ.chart.source := by
-    simpa only [φ.cotangentChart_spec.2.1, Set.mem_setOf_eq] using hφζ
+    simpa only [φ.cotangentChart_spec.2.1, Set.mem_ofPred_eq] using hφζ
   change form Q ζ (e.symm ζ u) (e.symm ζ v) =
     (a v ζ).2 (a u ζ).1 - (a u ζ).2 (a v ζ).1
   dsimp only [a]

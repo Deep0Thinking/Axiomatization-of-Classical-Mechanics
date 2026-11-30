@@ -1,6 +1,8 @@
-import AOCM.Examples.VariationalBasic
-import AOCM.Hamiltonian.Legendre
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import AOCM.Examples.VariationalBasic
+public import AOCM.Hamiltonian.Legendre
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 /-!
 # A regular Lagrangian without a global Legendre inverse
@@ -9,6 +11,8 @@ For L(v)=exp(v₀)cos(v₁), the actual velocity Hessian is bijective everywhere
 with determinant -exp(2v₀). The momentum never vanishes and is periodic in v₁;
 distinct actual states therefore have the same Legendre value.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

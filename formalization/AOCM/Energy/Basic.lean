@@ -1,4 +1,6 @@
-import AOCM.Force.Basic
+module
+
+public import AOCM.Force.Basic
 
 /-!
 # Kinetic energy and power
@@ -6,6 +8,8 @@ import AOCM.Force.Basic
 Kinetic energy, force power, and their regularity. These constructions use only supplied
 mass and force data; no conservation or work–energy theorem is asserted here.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

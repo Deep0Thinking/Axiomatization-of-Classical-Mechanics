@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.FirstVariation
+module
+
+public import AOCM.Lagrangian.FirstVariation
 
 /-!
 # Admitted local test variations
@@ -9,6 +11,8 @@ definition is unchanged. The prescribed position variation and its derivative
 are realized by actual admitted histories, giving the integral identity needed
 for the stationary-action-to-Euler–Lagrange implication.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.Forced
+module
+
+public import AOCM.Lagrangian.Forced
 
 /-!
 # Virtual work along admitted variations
@@ -8,6 +10,8 @@ action with external virtual work. The work uses the variation vector, not the
 velocity and not an additional potential. Extensions outside the admitted
 domain are solely total representatives for differentiation and integration.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval
@@ -24,7 +28,7 @@ def extend (z : Q.EvolutionSpace) : Q.Covector z.2.proj := by
   exact if h : z ∈ D.openSet then F.toFun ⟨z, h⟩ else 0
 
 @[simp] theorem extend_at (z : D.Point) : F.extend z.val = F.toFun z := by
-  simp only [extend, dif_pos z.property]
+  simp only [extend, dite_eq_left z.property]
 
 /-- The extended cotangent section is C¹ at every admitted state. -/
 theorem extend_contMDiffAt (z : D.Point) :

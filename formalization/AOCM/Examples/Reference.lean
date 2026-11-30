@@ -1,9 +1,13 @@
-import AOCM.Kinematics.FullDomain
-import AOCM.Models.CartesianConnection
+module
+
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Models.CartesianConnection
 
 /-!
 # Examples separating histories, laws, frames and connections
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

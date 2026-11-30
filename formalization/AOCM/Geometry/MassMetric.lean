@@ -1,8 +1,11 @@
-import AOCM.Kinematics.Configuration
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.Geometry.Manifold.VectorBundle.Hom
-import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-import Mathlib.Topology.VectorBundle.FiniteDimensional
+module
+
+public import AOCM.Kinematics.Configuration
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.Topology.VectorBundle.FiniteDimensional
 
 /-!
 # Cotangent types and mass metrics
@@ -10,6 +13,8 @@ import Mathlib.Topology.VectorBundle.FiniteDimensional
 The cotangent bundle is the actual Hom bundle from TQ to the trivial real line.
 The metric is supplied independently of the dynamics and of a connection.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

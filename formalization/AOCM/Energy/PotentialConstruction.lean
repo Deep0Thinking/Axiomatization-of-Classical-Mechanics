@@ -1,4 +1,6 @@
-import AOCM.Energy.PotentialDomain
+module
+
+public import AOCM.Energy.PotentialDomain
 
 /-!
 # Constructing and combining potentials on a common open domain
@@ -7,6 +9,8 @@ A formula is required to be smooth only at admitted base points. Finite sums
 use that same domain; its nonemptiness is supplied independently, so combining
 interaction domains never silently assumes that their intersection is nonempty.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

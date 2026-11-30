@@ -1,10 +1,14 @@
-import AOCM.Examples.CartesianPhase
-import AOCM.Hamiltonian.Coordinates
+module
+
+public import AOCM.Examples.CartesianPhase
+public import AOCM.Hamiltonian.Coordinates
 
 /-!
 # Momentum shifts and the damping obstruction
 -/
 
+
+@[expose] public section
 
 noncomputable section
 

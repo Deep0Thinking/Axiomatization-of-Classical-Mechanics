@@ -1,7 +1,9 @@
-import AOCM.Energy.PotentialDomain
-import AOCM.Geometry.InteractionCalculus
-import AOCM.Lagrangian.MetricHessian
-import AOCM.Particles.Basic
+module
+
+public import AOCM.Energy.PotentialDomain
+public import AOCM.Geometry.InteractionCalculus
+public import AOCM.Lagrangian.MetricHessian
+public import AOCM.Particles.Basic
 
 /-!
 # Components for finite particle models
@@ -11,6 +13,8 @@ coordinate; a physical line in three dimensions needs two such equations.
 Rod equations use relative displacement. Their combined rank must still be
 proved before constructing a constrained configuration manifold.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -46,7 +50,7 @@ def AvoidsPairs (s : Finset (Fin N × Fin N)) (x : ConfigurationSpace N d) : Pro
 /-- A finite collection of collision exclusions defines an open set. -/
 theorem avoidsPairs_isOpen (s : Finset (Fin N × Fin N)) :
     IsOpen {x : ConfigurationSpace N d | AvoidsPairs s x} := by
-  simp only [AvoidsPairs, Set.setOf_forall]
+  simp only [AvoidsPairs, Set.ofPred_forall]
   apply isOpen_iInter_of_finite
   intro ij
   apply isOpen_iInter_of_finite

@@ -1,5 +1,7 @@
-import AOCM.Constraints.Equations
-import AOCM.Geometry.MatrixRegularity
+module
+
+public import AOCM.Constraints.Equations
+public import AOCM.Geometry.MatrixRegularity
 
 /-!
 # Regularity of multiplier and reaction fields
@@ -8,6 +10,8 @@ The original inverse-Gram formula preserves the applied force regularity in the 
 ambient cotangent field. These constructions do not assume reaction
 reconstruction or tangent-kernel equality.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix
@@ -43,7 +47,7 @@ theorem embeddedVelocity_smooth :
 /-- The multiplier right-hand side retains exactly the applied-force regularity. -/
 theorem multiplierRHS_regular :
     ContMDiff C.configuration.evolutionModel 𝓘(ℝ, Fin k → ℝ) n (C.multiplierRHS f) := by
-  apply contMDiff_pi_space.mpr
+  apply contMDiff_pi_module_iff.mpr
   intro a z
   have hb := (C.constraint.embedding.contMDiff (C.domain.configuration z)).comp z
     (C.domain.configuration_smooth z)
@@ -68,14 +72,14 @@ theorem multipliers_regular :
     (f.gram_smooth C.ambientMetric a b).comp C.domain.configuration_smooth
   have hn (z : C.domain.Point) : (f.gram C.ambientMetric (C.domain.configuration z)).det ≠ 0 :=
     ((Matrix.isUnit_iff_isUnit_det _).mp (f.gram_positive C.ambientMetric _).isUnit).ne_zero
-  apply contMDiff_pi_space.mpr
+  apply contMDiff_pi_module_iff.mpr
   intro a
   change ContMDiff _ _ _ (fun z => -(∑ b, (f.gram C.ambientMetric (C.domain.configuration z))⁻¹ a b *
     C.multiplierRHS f z b))
   apply ContMDiff.neg
   apply ContMDiff.sum
   intro b _
-  exact ((matrix_inv_contMDiff hG hn a b).of_le C.regularity_le_smooth).mul ((contMDiff_pi_space.mp (C.multiplierRHS_regular f)) b)
+  exact ((matrix_inv_contMDiff hG hn a b).of_le C.regularity_le_smooth).mul ((contMDiff_pi_module_iff.mp (C.multiplierRHS_regular f)) b)
 
 theorem reactionState_regular : ContMDiff C.configuration.evolutionModel C.ambient.cotangentModel n
     (fun z => (⟨C.constraint.toFun (C.domain.configuration z), C.reactionState f z⟩ : C.ambient.CotangentBundle)) := by
@@ -97,7 +101,7 @@ theorem reactionState_regular : ContMDiff C.configuration.evolutionModel C.ambie
     have hα := (f.differential_smooth a (C.constraint.toFun (C.domain.configuration z))).comp z hb
     have hp := (Bundle.contMDiffAt_totalSpace.mp (hα.clm_bundle_apply (F₂ := ℝ)
       (E₂ := Bundle.Trivial C.ambient.Carrier ℝ) he)).2
-    exact ((contMDiff_pi_space.mp (C.multipliers_regular f)) a z).mul (hp.of_le C.regularity_le_smooth)
+    exact ((contMDiff_pi_module_iff.mp (C.multipliers_regular f)) a z).mul (hp.of_le C.regularity_le_smooth)
   convert! hs using 1
   funext y
   unfold ContinuousLinearMap.inCoordinates

@@ -1,5 +1,7 @@
-import AOCM.Coordinates.Basic
-import Mathlib.Analysis.Calculus.FDeriv.CompCLM
+module
+
+public import AOCM.Coordinates.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-!
 # Tangent lifts between configuration spaces
@@ -7,6 +9,8 @@ import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 The source and target may have different dimensions. The actual derivative
 records the first and second derivatives of the configuration map.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped ContDiff Topology

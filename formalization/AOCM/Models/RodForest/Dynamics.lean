@@ -1,5 +1,7 @@
-import AOCM.Constraints.MultiplierReconstruction
-import AOCM.Models.RodForest.Model
+module
+
+public import AOCM.Constraints.MultiplierReconstruction
+public import AOCM.Models.RodForest.Model
 
 /-!
 # Initial data and reactions of the constructed rod forest
@@ -8,6 +10,8 @@ Constraint preservation, unique maximal motion and reaction reconstruction
 follow from the supplied geometry and forces. No motion or reaction is added
 to the input specification.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

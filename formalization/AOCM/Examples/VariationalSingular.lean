@@ -1,4 +1,6 @@
-import AOCM.Examples.VariationalBasic
+module
+
+public import AOCM.Examples.VariationalBasic
 
 /-!
 # A singular Lagrangian with exactly one stationary history
@@ -7,6 +9,8 @@ For L(q,v)=q₀q₁ the actual velocity Hessian vanishes, while the intrinsic
 Euler–Lagrange criterion forces the complete configuration history to be zero.
 No Hessian regularity or unique-evolution theorem is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

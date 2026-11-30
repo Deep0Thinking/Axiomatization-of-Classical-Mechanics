@@ -1,5 +1,7 @@
-import AOCM.Geometry.MassMetric
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import AOCM.Geometry.MassMetric
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # Smooth metric duality
@@ -8,6 +10,8 @@ The inverse of the supplied mass metric is smooth in the actual Hom bundle.
 These metric-only results are shared by force reconstruction and the Koszul
 connection construction; no Newtonian model is required.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

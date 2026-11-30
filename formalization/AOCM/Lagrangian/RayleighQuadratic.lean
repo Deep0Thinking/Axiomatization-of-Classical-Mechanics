@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.Rayleigh
+module
+
+public import AOCM.Lagrangian.Rayleigh
 
 /-!
 # Quadratic Rayleigh dissipation
@@ -8,6 +10,8 @@ nonnegative dissipation potential. Its negative differential is the linear drag
 covector, and drag power is minus twice the dissipation potential. Zero and
 degenerate damping are admitted; positive definiteness is not required.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped ContDiff

@@ -1,10 +1,14 @@
-import AOCM.Particles.Identification
-import Mathlib.Geometry.Manifold.Algebra.Structures
+module
+
+public import AOCM.Particles.Identification
+public import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!
 # Ordered two-particle springs and parameter identification
 -/
 
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -107,7 +111,7 @@ theorem potential_identity (ℓ m₁ m₂ k : ℝ) (hm₁ : 0 < m₁) (hm₂ : 0
     rw [← h, mfderiv_eq_fderiv]
     have hd := ((((δ.hasFDerivAt (x := q)).sub_const ℓ).pow 2).const_mul (k / 2))
     rw [hd.fderiv]
-    simp only [smul_apply, smul_eq_mul, nsmul_eq_mul, Nat.cast_ofNat]
+    simp only [nsmul_eq_mul, Nat.cast_ofNat]
     change (k / 2) * ((2 : ℝ) * (extension ℓ z) ^ (2 - 1) * (w 1 - w 0)) = _
     ring
   ext w

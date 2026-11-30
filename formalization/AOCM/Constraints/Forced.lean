@@ -1,5 +1,7 @@
-import AOCM.Constraints.Holonomic
-import AOCM.Lagrangian.ForcedNatural
+module
+
+public import AOCM.Constraints.Holonomic
+public import AOCM.Lagrangian.ForcedNatural
 
 /-!
 # Forced variational reduction on an admitted constraint domain
@@ -9,6 +11,8 @@ residual identifies ideal constrained motion with the forced natural
 Euler–Lagrange equations and the Lagrange–d'Alembert principle. The potential
 need only be defined on an open base domain covering the admitted states.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

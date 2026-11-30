@@ -1,6 +1,25 @@
 """Negative tests for dependency regressions that a successful Lean build can miss."""
 import unittest
-from check_lean_architecture import validate_graph, validate_test_entry_points
+from check_lean_architecture import source_imports, validate_graph, validate_test_entry_points
+
+
+class ModuleImportTests(unittest.TestCase):
+    def test_module_visibility_and_phase_do_not_hide_dependencies(self):
+        source = """module
+public import AOCM.Kinematics.Basic
+import all AOCM.Dynamics.Basic
+public meta import Lean.Elab.Command
+meta import Lean.Util.CollectAxioms
+"""
+        self.assertEqual(source_imports(source), [
+            "AOCM.Kinematics.Basic", "AOCM.Dynamics.Basic", "Lean.Elab.Command",
+            "Lean.Util.CollectAxioms",
+        ])
+
+    def test_private_import_is_not_an_umbrella_export(self):
+        self.assertEqual(source_imports(
+            "public import AOCM.Kinematics.Basic\nimport AOCM.Dynamics.Basic\n",
+            public_only=True), ["AOCM.Kinematics.Basic"])
 
 
 class DependencyGuardTests(unittest.TestCase):

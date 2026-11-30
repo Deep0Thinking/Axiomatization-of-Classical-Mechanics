@@ -1,5 +1,7 @@
-import AOCM.Hamiltonian.LegendreCorrespondence
-import AOCM.Lagrangian.NaturalDomain
+module
+
+public import AOCM.Hamiltonian.LegendreCorrespondence
+public import AOCM.Lagrangian.NaturalDomain
 
 /-!
 # Natural Hamiltonians on open time–configuration domains
@@ -8,6 +10,8 @@ The metric Legendre map identifies all velocity and momentum fibers over the
 same declared base domain. This is a diffeomorphism between those open domains;
 no value of the potential at an excluded configuration is required.
 -/
+
+@[expose] public section
 
 noncomputable section
 

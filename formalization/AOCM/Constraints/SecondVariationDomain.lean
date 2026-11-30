@@ -1,7 +1,9 @@
-import AOCM.Constraints.Equations
-import AOCM.Constraints.PotentialDomain
-import AOCM.Constraints.PotentialSlice
-import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+module
+
+public import AOCM.Constraints.Equations
+public import AOCM.Constraints.PotentialDomain
+public import AOCM.Constraints.PotentialSlice
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # Constrained second variation on open configuration domains
@@ -11,6 +13,8 @@ Only the potential's restriction to the time slice is used. The constraint
 equations remain the original regular equations; none are extended across a
 singularity of the potential.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

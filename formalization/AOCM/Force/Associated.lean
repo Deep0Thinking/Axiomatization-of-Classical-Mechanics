@@ -1,5 +1,7 @@
-import AOCM.Force.Acceleration
-import AOCM.Force.Basic
+module
+
+public import AOCM.Force.Acceleration
+public import AOCM.Force.Basic
 
 /-!
 # The force family associated with an evolution law
@@ -8,6 +10,8 @@ The associated-force construction lowers the covariant acceleration with the sup
 The C¹ conclusion is proved. Bijectivity of the force–dynamics correspondence
 is a subsequent theorem, not a field of this definition.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

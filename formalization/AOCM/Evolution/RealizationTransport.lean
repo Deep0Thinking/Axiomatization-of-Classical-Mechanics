@@ -1,5 +1,7 @@
-import AOCM.Evolution.MaximalMotion
-import AOCM.Evolution.MotionSpecification
+module
+
+public import AOCM.Evolution.MaximalMotion
+public import AOCM.Evolution.MotionSpecification
 
 /-!
 # Restriction and maximality under faithful realization
@@ -13,6 +15,8 @@ the local existence and uniqueness already supplied by the evolution model.
 The last results also apply to correspondences between different state domains,
 provided an injective state map relates their prescribed lifts pointwise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

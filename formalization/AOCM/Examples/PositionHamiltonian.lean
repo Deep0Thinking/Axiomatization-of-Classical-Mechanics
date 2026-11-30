@@ -1,6 +1,8 @@
-import AOCM.Evolution.Continuation
-import AOCM.Examples.CartesianPhase
-import AOCM.Hamiltonian.EvolutionModel
+module
+
+public import AOCM.Evolution.Continuation
+public import AOCM.Examples.CartesianPhase
+public import AOCM.Hamiltonian.EvolutionModel
 
 /-!
 # A complete Hamiltonian with singular momentum Hessian
@@ -10,6 +12,8 @@ constant position and linearly decreasing momentum. Its actual Hamiltonian
 field determines a complete evolution model, although momentum cannot be
 recovered from velocity.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import AOCM.Particles.Basic
+module
+
+public import AOCM.Particles.Basic
 
 /-!
 # Particle interactions, momentum, center of mass and kinetic balances
 -/
 
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -128,7 +132,7 @@ theorem sum_pair_power (hF : F.Reciprocal) (z : P.domain.Point) (v : Fin N → S
       apply Finset.sum_congr rfl
       intro j _
       by_cases hij : i < j
-      · simp only [if_pos hij, hF j i z, inner_neg_left]
+      · simp only [ite_eq_left hij, hF j i z, inner_neg_left]
         rw [inner_sub_right, sub_eq_add_neg]
       · simp [hij]
 
@@ -141,7 +145,7 @@ variable (P : Model N d)
 def totalMass : ℝ := ∑ i, P.mass i
 
 theorem totalMass_positive : 0 < P.totalMass := by
-  haveI : Nonempty (Fin N) := Fin.pos_iff_nonempty.mp P.positive_particles
+  have : Nonempty (Fin N) := Fin.pos_iff_nonempty.mp P.positive_particles
   exact Finset.sum_pos (fun i _ => P.mass_positive i) Finset.univ_nonempty
 
 /-- Total linear momentum. -/
@@ -179,7 +183,7 @@ theorem linearMomentum_regular :
   have hv : ContMDiff (Configuration N d).evolutionModel
       𝓘(ℝ, ConfigurationSpace N d) 1
       (fun z : P.domain.Point => (show ConfigurationSpace N d from P.domain.velocity z)) := by
-    letI : ChartedSpace (ModelProd ℝ (ModelProd (ConfigurationSpace N d)
+    let : ChartedSpace (ModelProd ℝ (ModelProd (ConfigurationSpace N d)
         (ConfigurationSpace N d))) P.domain.Point :=
       inferInstanceAs (ChartedSpace (ModelProd ℝ (ModelProd (Configuration N d).ModelSpace
         (Configuration N d).ModelSpace)) P.domain.Point)
@@ -211,7 +215,7 @@ theorem angularMomentum_regular :
   have hv : ContMDiff (Configuration N d).evolutionModel
       𝓘(ℝ, ConfigurationSpace N d) 1
       (fun z : P.domain.Point => (show ConfigurationSpace N d from P.domain.velocity z)) := by
-    letI : ChartedSpace (ModelProd ℝ (ModelProd (ConfigurationSpace N d)
+    let : ChartedSpace (ModelProd ℝ (ModelProd (ConfigurationSpace N d)
         (ConfigurationSpace N d))) P.domain.Point :=
       inferInstanceAs (ChartedSpace (ModelProd ℝ (ModelProd (Configuration N d).ModelSpace
         (Configuration N d).ModelSpace)) P.domain.Point)

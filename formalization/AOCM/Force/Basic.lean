@@ -1,6 +1,8 @@
-import AOCM.Geometry.Connection.Basic
-import AOCM.Geometry.MassMetric
-import AOCM.Kinematics.History
+module
+
+public import AOCM.Geometry.Connection.Basic
+public import AOCM.Geometry.MassMetric
+public import AOCM.Kinematics.History
 
 /-!
 # Force laws, force histories and Newtonian models
@@ -8,6 +10,8 @@ import AOCM.Kinematics.History
 Forces are covectors over the actual configuration,
 with regularity in the cotangent Hom bundle. No dynamics is assumed here.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

@@ -1,4 +1,6 @@
-import AOCM.Examples.VariationalBasic
+module
+
+public import AOCM.Examples.VariationalBasic
 
 /-!
 # The Caldirola–Kanai Lagrangian
@@ -8,6 +10,8 @@ invertible Hessian, Euler–Lagrange equation and energy. Its stationary histori
 satisfy the damped oscillator equation and the ordinary mechanical-energy decay
 identity. The Lagrangian energy includes the exponential time factor.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

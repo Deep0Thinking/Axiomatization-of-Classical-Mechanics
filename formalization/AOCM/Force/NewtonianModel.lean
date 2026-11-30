@@ -1,5 +1,7 @@
-import AOCM.Dynamics.MotionSpecification
-import AOCM.Force.EvolutionModel
+module
+
+public import AOCM.Dynamics.MotionSpecification
+public import AOCM.Force.EvolutionModel
 
 /-!
 # Newtonian models and their motions
@@ -9,6 +11,8 @@ and force law determine the model. Newton's equation defines the native
 motion predicate; its histories correspond bijectively to the derived evolution
 model's normalized state motions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

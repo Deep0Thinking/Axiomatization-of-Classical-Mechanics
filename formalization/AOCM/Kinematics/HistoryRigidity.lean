@@ -1,6 +1,8 @@
-import AOCM.Kinematics.History
-import AOCM.Kinematics.TimeInterval
-import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+module
+
+public import AOCM.Kinematics.History
+public import AOCM.Kinematics.TimeInterval
+public import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 
 /-!
 # Histories with zero velocity on a time segment
@@ -8,6 +10,8 @@ import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 Zero velocity forces a configuration history to be constant on the specified
 segment, also when its configurations lie on a manifold rather than a vector space.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -1,7 +1,9 @@
-import AOCM.Constraints.EquilibriumDomain
-import AOCM.Constraints.Forced
-import AOCM.Hamiltonian.ForcedNatural
-import AOCM.Models.RodForest.Energy
+module
+
+public import AOCM.Constraints.EquilibriumDomain
+public import AOCM.Constraints.Forced
+public import AOCM.Hamiltonian.ForcedNatural
+public import AOCM.Models.RodForest.Energy
 
 /-!
 # Forced equations and equilibria of the rod forest
@@ -11,6 +13,8 @@ Hamiltonian descriptions. Drag and drive remain present. Rest criteria state
 admission and vanishing drive explicitly, without assuming global existence
 of any moving solution or stability of a critical configuration.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

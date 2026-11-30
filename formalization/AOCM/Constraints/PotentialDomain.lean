@@ -1,6 +1,8 @@
-import AOCM.Constraints.Construction
-import AOCM.Energy.PotentialConstruction
-import AOCM.Lagrangian.NaturalDomain
+module
+
+public import AOCM.Constraints.Construction
+public import AOCM.Energy.PotentialConstruction
+public import AOCM.Lagrangian.NaturalDomain
 
 /-!
 # Pulling potentials back through holonomic constraints
@@ -9,6 +11,8 @@ The potential is needed only on its admitted ambient base domain. Its inverse
 image under the fixed constraint embedding supplies the constrained domain.
 All differential identities include membership in that open set.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

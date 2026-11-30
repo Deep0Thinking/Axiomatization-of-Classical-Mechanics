@@ -1,7 +1,10 @@
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import Mathlib.Analysis.Calculus.Deriv.Abs
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Pow
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Mathlib.Analysis.Calculus.Deriv.Abs
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Scalar quadratic drag
@@ -10,6 +13,8 @@ The signed square is C¹, including at zero, but not C². Multiplication by a
 nonzero drag coefficient preserves this distinction. This elementary module
 does not import an application or assume an equation of motion.
 -/
+
+@[expose] public section
 
 noncomputable section
 open Set
@@ -35,8 +40,7 @@ theorem hasDerivAt_signedSquare (v : ℝ) :
       norm_num
     have hl : HasDerivWithinAt signedSquare 0 (Iic 0) 0 := by
       have hn : HasDerivAt (fun s : ℝ => -(s ^ 2)) 0 0 := by
-        convert! hpow.neg using 1
-        simp
+        simpa only [neg_one_mul, mul_zero] using hpow.const_mul (-1)
       apply hn.hasDerivWithinAt.congr_of_mem
       · intro s hs
         change s ≤ 0 at hs

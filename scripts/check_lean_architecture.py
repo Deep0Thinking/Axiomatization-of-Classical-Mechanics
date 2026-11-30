@@ -15,6 +15,13 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def source_imports(source, *, public_only=False):
+    """Read one-module-per-line imports, including Lean's visibility modifiers."""
+    pattern = r"^(?P<public>public\s+)?(?:meta\s+)?import(?:\s+all)?\s+(\S+)\s*$"
+    return [match.group(2) for match in re.finditer(pattern, source, re.M)
+            if not public_only or match.group("public")]
+
+
 def validate_graph(graph, policy, exports):
     """Reject cycles, missing sources, omitted exports and forbidden dependencies."""
     require(set(exports) == set(graph),
@@ -73,7 +80,7 @@ def check_architecture():
                 f"Module path must use UpperCamelCase components: {path}")
         module = ".".join(parts)
         source = path.read_text()
-        imports = re.findall(r"^import (\S+)\s*$", source, re.M)
+        imports = source_imports(source)
         require(imports == sorted(set(imports)), f"Unsorted or repeated imports: {module}")
         require("AOCM" not in imports, f"Library imports its own umbrella: {module}")
         require(not any(m.startswith(("AOCMTest", "AOCMChecks", "AOCMBlueprint", "Architect", "AOCMVerso", "Verso"))
@@ -82,12 +89,12 @@ def check_architecture():
         require("Mathlib" not in imports, f"Import the needed mathlib modules: {module}")
         require(re.search(r"/-!\n# [^\n]+\n", source), f"Missing module documentation: {module}")
         graph[module] = [m for m in imports if m.startswith("AOCM.")]
-    exports = re.findall(r"^import (\S+)\s*$", (LEAN / "AOCM.lean").read_text(), re.M)
+    exports = source_imports((LEAN / "AOCM.lean").read_text(), public_only=True)
     closures = validate_graph(graph, policy, exports)
     tests = sorted(".".join(p.relative_to(LEAN).with_suffix("").parts)
                    for p in (LEAN / "AOCMTest").rglob("*.lean"))
-    test_exports = re.findall(r"^import (\S+)\s*$", (LEAN / "AOCMTest.lean").read_text(), re.M)
-    audit_imports = re.findall(r"^import (\S+)\s*$", (LEAN / "AOCMChecks.lean").read_text(), re.M)
+    test_exports = source_imports((LEAN / "AOCMTest.lean").read_text(), public_only=True)
+    audit_imports = source_imports((LEAN / "AOCMChecks.lean").read_text())
     targets = tomllib.loads((LEAN / "lakefile.toml").read_text())["defaultTargets"]
     validate_test_entry_points(tests, test_exports, targets, audit_imports)
     require(set(targets) == {"AOCM", "AOCMTest", "AOCMChecks"},

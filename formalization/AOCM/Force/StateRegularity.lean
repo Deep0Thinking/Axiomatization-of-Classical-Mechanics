@@ -1,4 +1,6 @@
-import AOCM.Force.LocalAcceleration
+module
+
+public import AOCM.Force.LocalAcceleration
 
 /-!
 # Regularity of tangent-vector families on admitted states
@@ -6,6 +8,8 @@ import AOCM.Force.LocalAcceleration
 The base of each vector is the configuration recorded by the state. Fiberwise
 operations are checked in the actual tangent bundle.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

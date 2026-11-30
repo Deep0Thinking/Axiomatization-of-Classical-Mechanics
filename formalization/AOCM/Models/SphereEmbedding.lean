@@ -1,7 +1,9 @@
-import AOCM.Geometry.LevelSet
-import AOCM.Models.Euclidean
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Geometry.Manifold.Instances.Sphere
+module
+
+public import AOCM.Geometry.LevelSet
+public import AOCM.Models.Euclidean
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The standard sphere as a smooth embedded manifold
@@ -11,6 +13,8 @@ its regular radial equation restrict to charts compatible with that atlas.
 Their actual normal form proves that the original inclusion is a smooth
 embedding in every finite dimension.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -46,7 +50,7 @@ theorem unit_sphere_inclusion_embedding (n : ℕ) :
   classical
   let V := EuclideanSpace ℝ (Fin (n + 1))
   let E := EuclideanSpace ℝ (Fin n)
-  letI : Fact (Module.finrank ℝ V = n + 1) := ⟨by simp [V]⟩
+  let : Fact (Module.finrank ℝ V = n + 1) := ⟨by simp [V]⟩
   let Q : ConfigurationManifold := {
     dim := n
     Carrier := Metric.sphere (0 : V) 1
@@ -63,7 +67,7 @@ theorem unit_sphere_inclusion_embedding (n : ℕ) :
   have hf : ContDiff ℝ ∞ f := contDiff_const.mul ((contDiff_norm_sq ℝ).sub contDiff_const)
   have hz : Metric.sphere (0 : V) 1 = {x | f x = 0} := by
     ext x
-    simp only [Metric.mem_sphere, dist_zero_right, mem_setOf_eq]
+    simp only [Metric.mem_sphere, dist_zero_right, mem_ofPred_eq]
     dsimp [f]
     constructor
     · intro h
@@ -75,7 +79,7 @@ theorem unit_sphere_inclusion_embedding (n : ℕ) :
   have hdim : Module.finrank ℝ (E × ℝ) = Module.finrank ℝ V := by simp [E, V]
   let L : (E × ℝ) ≃L[ℝ] M.ModelSpace := ContinuousLinearEquiv.ofFinrankEq hdim
   refine ⟨?_, Topology.IsEmbedding.subtypeVal⟩
-  refine ⟨ℝ, inferInstance, inferInstance, ?_⟩
+  apply Manifold.IsImmersionOfComplement.isImmersion (F := ℝ)
   intro q
   have hqnorm : ‖q.val‖ = 1 := by simpa only [Metric.mem_sphere, dist_zero_right] using q.property
   have hdf : fderiv ℝ f q.val = innerSL ℝ q.val := by

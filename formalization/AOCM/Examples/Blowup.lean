@@ -1,6 +1,8 @@
-import AOCM.Dynamics.Continuation
-import AOCM.Models.Cartesian
-import Mathlib.Topology.Algebra.Order.Field
+module
+
+public import AOCM.Dynamics.Continuation
+public import AOCM.Models.Cartesian
+public import Mathlib.Topology.Algebra.Order.Field
 
 /-!
 # Finite-time blow-up: smooth incomplete dynamics
@@ -10,6 +12,8 @@ configuration space, with its explicit continuous linear equivalence to ℝ.
 The acceleration is smooth on the entire state space; the finite endpoint
 comes from the motion, not an artificial restriction of the evolution domain.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -112,6 +116,7 @@ theorem history_equation (t : interval.Point) :
     IntervalCoordinates.acceleration history t = acceleration (IntervalCoordinates.stateHistory history t) := by
   rw [history_acceleration, scalar_acceleration]
   simp [acceleration, IntervalCoordinates.stateHistory, history, scalarHistory]
+  rfl
 
 /-- The explicit solution is a motion of the bundled full-domain model. -/
 def motion : Motion model interval :=

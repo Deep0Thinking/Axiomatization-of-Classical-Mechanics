@@ -1,6 +1,8 @@
-import Mathlib.Topology.Bases
-import Mathlib.Topology.FiberBundle.Basic
-import Mathlib.Topology.Separation.Hausdorff
+module
+
+public import Mathlib.Topology.Bases
+public import Mathlib.Topology.FiberBundle.Basic
+public import Mathlib.Topology.Separation.Hausdorff
 
 /-!
 # Topology of bundle total spaces
@@ -9,6 +11,8 @@ The total space of a fiber bundle inherits second countability and Hausdorffness
 from its base and model fiber. These consequences supply the state-manifold
 hypotheses for tangent and cotangent bundles.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -31,8 +35,8 @@ theorem secondCountableTopology_totalSpace [SecondCountableTopology B]
     trivializationAt F E
   obtain ⟨s, hsc, hs⟩ := TopologicalSpace.countable_cover_nhds
     (fun b : B => (e b).open_baseSet.mem_nhds (mem_baseSet_trivializationAt F E b))
-  haveI : Countable s := hsc.to_subtype
-  haveI : ∀ b : s, SecondCountableTopology (e b.val).source := fun b =>
+  have : Countable s := hsc.to_subtype
+  have : ∀ b : s, SecondCountableTopology (e b.val).source := fun b =>
     (e b.val).toOpenPartialHomeomorph.secondCountableTopology_source
   apply secondCountableTopology_of_countable_cover (fun b : s => (e b.val).open_source)
   ext x

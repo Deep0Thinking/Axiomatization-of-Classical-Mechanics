@@ -1,5 +1,7 @@
-import AOCM.Hamiltonian.Basic
-import AOCM.Models.Cartesian
+module
+
+public import AOCM.Hamiltonian.Basic
+public import AOCM.Models.Cartesian
 
 /-!
 # Cartesian phase charts and Hamiltonians
@@ -8,6 +10,8 @@ The original Cartesian cotangent-chart identities are shared by the damping
 obstruction and variational examples. A smooth scalar phase formula defines
 an actual Hamiltonian on the full phase domain.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -72,7 +76,7 @@ theorem hamiltonian_inChart (f : ℝ × (configuration n).PhaseModelSpace → �
     (hf : ContDiff ℝ ∞ f) : (hamiltonian f hf).inChart (chart n) = f := by
   funext y
   unfold Hamiltonian.inChart Hamiltonian.extend
-  rw [dif_pos (show (y.1,(chart n).cotangentChart.symm y.2) ∈
+  rw [dite_eq_left (show (y.1,(chart n).cotangentChart.symm y.2) ∈
     (PhaseDomain.full (configuration n)).openSet from Set.mem_univ _)]
   change f (y.1, (chart n).cotangentChart ((chart n).cotangentChart.symm y.2)) = f y
   rw [cotangentChart_apply_symm]

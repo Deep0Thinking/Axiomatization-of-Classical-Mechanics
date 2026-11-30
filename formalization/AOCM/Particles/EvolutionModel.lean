@@ -1,5 +1,7 @@
-import AOCM.Force.NewtonianModel
-import AOCM.Particles.Basic
+module
+
+public import AOCM.Force.NewtonianModel
+public import AOCM.Particles.Basic
 
 /-!
 # Evolution derived from Newtonian particle data
@@ -9,6 +11,8 @@ model and its common evolution model. The native motion predicate is the
 component equation `mᵢ aᵢ = fᵢ`; its histories correspond bijectively to normalized
 state motions. No interaction decomposition or reciprocity assumption is required.
 -/
+
+@[expose] public section
 
 noncomputable section
 

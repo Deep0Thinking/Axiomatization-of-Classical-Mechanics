@@ -1,5 +1,7 @@
-import AOCM.Constraints.HolonomicBasic
-import AOCM.Geometry.LevelSet
+module
+
+public import AOCM.Constraints.HolonomicBasic
+public import AOCM.Geometry.LevelSet
 
 /-!
 # Construction of a regular holonomic configuration manifold
@@ -9,6 +11,8 @@ actual smooth embedding. Its dimension and image follow from the constructed
 normal charts. The existing ambient hypotheses also provide an equivalent
 carrier in the independently quantified universe of the original theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -32,15 +36,15 @@ theorem exists_regular_level_embedding.{u, v} (M : ConfigurationManifold.{u}) (k
       q.val ∈ c.chart.source := fun q => exists_levelNormalChart M k hkm f q.val (hreg q.val q.property)
   choose c hc using hex
   let S := {x // f x = 0}
-  letI : SecondCountableTopology S := Topology.IsInducing.subtypeVal.secondCountableTopology
-  letI : Nonempty S := hne.to_subtype
-  letI : Small.{v} S := small_of_secondCountable_t0 S
+  let : SecondCountableTopology S := Topology.IsInducing.subtypeVal.secondCountableTopology
+  let : Nonempty S := hne.to_subtype
+  let : Small.{v} S := small_of_secondCountable_t0 S
   let X := Shrink.{v} S
   let e : X ≃ S := (equivShrink S).symm
-  letI : TopologicalSpace X := TopologicalSpace.induced e inferInstance
+  let : TopologicalSpace X := TopologicalSpace.induced e inferInstance
   let h : X ≃ₜ S := e.toHomeomorphOfIsInducing (Topology.IsInducing.induced e)
-  letI := transportedLevelChartedSpace M E F f c hc h
-  letI := transportedLevel_isManifold M E F f c hc h
+  let := transportedLevelChartedSpace M E F f c hc h
+  let := transportedLevel_isManifold M E F f c hc h
   let Q : ConfigurationManifold.{v} := {
     dim := M.dim - k
     Carrier := X

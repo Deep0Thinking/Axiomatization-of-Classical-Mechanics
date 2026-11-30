@@ -1,11 +1,15 @@
-import AOCM.Energy.FirstIntegral
-import AOCM.Models.Cartesian
-import AOCM.Reference.Changes
+module
+
+public import AOCM.Energy.FirstIntegral
+public import AOCM.Models.Cartesian
+public import AOCM.Reference.Changes
 
 /-!
 # Flat reference motion and Cartesian changes of description
 -/
 
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

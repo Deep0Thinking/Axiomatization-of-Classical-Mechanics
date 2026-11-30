@@ -1,5 +1,7 @@
-import Mathlib.Analysis.Calculus.FDeriv.CompCLM
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+module
+
+public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Alternating derivatives of pulled-back one-forms
@@ -7,6 +9,8 @@ import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 `alternatingDerivative_pullback` cancels the symmetric second derivative in
 the pullback rule. This normed-space lemma does not require a mechanical model.
 -/
+
+@[expose] public section
 
 noncomputable section
 

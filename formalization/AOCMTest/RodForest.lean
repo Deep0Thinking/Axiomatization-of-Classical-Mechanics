@@ -1,4 +1,6 @@
-import AOCM.Models.RodForest.Geometry
+module
+
+public import AOCM.Models.RodForest.Geometry
 
 /-!
 # A branched, collinear rod forest
@@ -7,6 +9,8 @@ The two children of the root lie on opposite sides; one child has its own
 child. This is not a chain. All rods are collinear, but the five combined
 constraints remain independent and define a seven-dimensional manifold.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

@@ -1,4 +1,6 @@
-import AOCM.Particles.Basic
+module
+
+public import AOCM.Particles.Basic
 
 /-!
 # Momentum representatives for the particle mass metric
@@ -9,7 +11,10 @@ positive mass. The induced kinetic energy on covectors is therefore the sum
 of the usual squared-momentum terms.
 -/
 
+@[expose] public section
+
 noncomputable section
+set_option backward.isDefEq.respectTransparency false
 
 namespace AOCM.Particles
 
@@ -18,8 +23,9 @@ theorem massMetric_flat (N d : ℕ) (m : Fin N → ℝ) (hm : ∀ i, 0 < m i)
     (q : ConfigurationSpace N d) (v : (Configuration N d).Velocity q) :
     (massMetric N d m hm).flat q v =
       forceCovector (fun i => m i • component N d i v) := by
-  ext w
-  rw [MassMetric.flat_apply, massMetric_apply]
+  apply ContinuousLinearMap.ext
+  intro w
+  erw [MassMetric.flat_apply, massMetric_apply]
   erw [forceCovector_apply]
   simp only [real_inner_smul_left]
 
@@ -29,7 +35,7 @@ theorem massMetric_sharp_forceCovector (N d : ℕ) (m : Fin N → ℝ)
     (massMetric N d m hm).sharp q (forceCovector p) =
       assemble N d (fun i => (m i)⁻¹ • p i) := by
   apply (massMetric N d m hm).flat_injective q
-  rw [MassMetric.flat_sharp, massMetric_flat]
+  erw [MassMetric.flat_sharp, massMetric_flat]
   congr 1
   funext i
   rw [component_assemble, smul_smul, mul_inv_cancel₀ (ne_of_gt (hm i)), one_smul]

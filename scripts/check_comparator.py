@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay AOCM exports with pinned Comparator (explicitly trusted, unsandboxed sources)."""
+"""Replay the AOCM library with its toolchain Comparator (trusted local sources)."""
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -7,23 +7,25 @@ import argparse
 import hashlib
 import json
 import os
-import shlex
 import signal
 import subprocess
 import sys
 import tempfile
-import uuid
 
 from check_formalization import source_hashes
 
 ROOT = Path(__file__).resolve().parents[1]
 LEAN = ROOT / "formalization"
-PINS = {
-    "comparator": "1b82ba006811f7e25d53858252372e4d85fd3921",
-    "lean4export": "3de59f10bc4b4a0f2de698597aeb1246caa0df0a",
-    "Lean4Checker": "b7398199245524275543dec6113229c9bb4902e5",
-}
-TOOLCHAIN = "leanprover/lean4:v4.32.0-rc1"
+PINS = {"lean": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc"}
+TOOLCHAIN = "leanprover/lean4:v4.35.0"
+# The primitive constants that Comparator compares in addition to the claims.
+PRIMITIVES = [
+    "Nat.add", "Nat.sub", "Nat.mul", "Nat.pow", "Nat.gcd", "Nat.div", "Nat.mod",
+    "Nat.beq", "Nat.ble", "Nat.land", "Nat.lor", "Nat.xor", "Nat.shiftLeft",
+    "Nat.shiftRight", "String.ofList", "Char.ofNat", "List", "eagerReduce", "Nat",
+    "String", "String.mk", "Char", "optParam", "autoParam", "semiOutParam",
+    "outParam", "Quot", "Quot.mk", "Quot.lift", "Quot.ind",
+]
 AXIOMS = ["propext", "Quot.sound", "Classical.choice"]
 
 
@@ -40,27 +42,15 @@ def json_digest(value):
     return digest(json.dumps(value, sort_keys=True, separators=(",", ":")).encode())
 
 
-def git(directory, *args):
-    return subprocess.check_output(["git", "-C", str(directory), *args], text=True).strip()
-
-
-def verify_tools(directory):
-    paths = {"comparator": directory,
-             "lean4export": directory / ".lake/packages/lean4export",
-             "Lean4Checker": directory / ".lake/packages/Lean4Checker"}
-    for name, path in paths.items():
-        require(git(path, "rev-parse", "HEAD") == PINS[name], f"Wrong {name} revision")
-        require(not git(path, "status", "--porcelain", "--untracked-files=no"),
-                f"Tracked {name} sources have changed")
-    require((directory / "lean-toolchain").read_text().strip() == TOOLCHAIN,
-            "Comparator toolchain differs from the expected pin")
-    manifest = json.loads((directory / "lake-manifest.json").read_text())
-    for name in ("lean4export", "Lean4Checker"):
-        package = next(p for p in manifest["packages"] if p["name"] == name)
-        require(package["rev"] == PINS[name], f"Wrong manifest pin for {name}")
-    binaries = {"comparator": directory / ".lake/build/bin/comparator",
-                "lean4export": paths["lean4export"] / ".lake/build/bin/lean4export",
-                "landrunShim": directory / "scripts/fake-landrun.sh"}
+def verify_tools():
+    """Resolve every checker from the pinned compiler, never from a project dependency."""
+    prefix = Path(subprocess.check_output(
+        ["elan", "run", TOOLCHAIN, "lean", "--print-prefix"], text=True).strip())
+    revision = subprocess.check_output(
+        ["elan", "run", TOOLCHAIN, "lean", "--githash"], text=True).strip()
+    require(revision == PINS["lean"], "Unexpected Lean compiler revision")
+    binaries = {name: prefix / "bin" / name
+                for name in ("lake", "lean", "leanexport", "leanchecker")}
     for name, path in binaries.items():
         require(path.is_file() and os.access(path, os.X_OK), f"Missing executable {name}: {path}")
     return binaries, {name: digest(path.read_bytes()) for name, path in binaries.items()}
@@ -87,14 +77,21 @@ def checked_sources():
     return before, audit
 
 
-INVENTORY_LEAN = r'''import AOCM
-import Lean
+INVENTORY_LEAN = r'''module
+import all AOCM
+meta import Lean
 open Lean Elab Command in
 run_cmd do
-  let env ← getEnv
+  let env ← liftIO <| importModules #[{ module := `AOCM }] {}
+    (level := .private)
   let mut entries : Array (String × String × String × Bool) := #[]
   for (name, info) in env.constants.toList do
-    if name.toString.startsWith "AOCM." then
+    let owned := match env.getModuleIdxFor? name with
+      | some index =>
+        let source := env.header.moduleNames[index.toNat]!
+        source == `AOCM || source.toString.startsWith "AOCM."
+      | none => false
+    if owned then
       let kind := match info with
         | .thmInfo _ => "theorem"
         | .defnInfo _ => "definition"
@@ -179,7 +176,8 @@ def require_success(output):
 
 class ExportInventory:
     """Read the pinned NDJSON format without retaining exported expressions."""
-    def __init__(self):
+    def __init__(self, project_names=()):
+        self.project_names = set(project_names)
         self.names = {0: ""}
         self.declarations = set()
         self.aocm = set()
@@ -205,34 +203,21 @@ class ExportInventory:
             for declaration in declarations:
                 name = self.names[declaration["name"]]
                 self.declarations.add(declaration["name"])
-                if name.startswith("AOCM."):
+                if (name in self.project_names or name.startswith("AOCM.")
+                        or name.startswith("_private.AOCM.")):
                     self.aocm.add(name)
 
 
-def export_wrapper(args):
-    """Forward the original exporter bytes; record only hashes and declaration names."""
-    require(len(args) >= 3, "Invalid internal exporter invocation")
-    executable, record_directory, *arguments = args
-    inventory, hasher = ExportInventory(), hashlib.sha256()
-    process = subprocess.Popen([executable, *arguments], stdout=subprocess.PIPE)
-    try:
-        for line in process.stdout:
+def inspect_export(path, project_names=()):
+    """Account for the exact export replayed by Comparator, without retaining expressions."""
+    inventory, hasher = ExportInventory(project_names), hashlib.sha256()
+    with path.open("rb") as stream:
+        for line in stream:
             hasher.update(line)
             inventory.accept(json.loads(line))
-            sys.stdout.buffer.write(line)
-        sys.stdout.buffer.flush()
-        require(process.wait() == 0, "lean4export failed")
-    except BaseException:
-        if process.poll() is None:
-            process.kill()
-        process.wait()
-        raise
     require(inventory.metadata is not None, "Exporter metadata is missing")
-    record = {"arguments": arguments, "sha256": hasher.hexdigest(),
-              "declarations": len(inventory.declarations),
-              "aocmDeclarations": sorted(inventory.aocm), "metadata": inventory.metadata}
-    target = Path(record_directory) / (uuid.uuid4().hex + ".json")
-    target.write_text(json.dumps(record, indent=2) + "\n")
+    return {"sha256": hasher.hexdigest(), "declarations": len(inventory.declarations),
+            "aocmDeclarations": sorted(inventory.aocm), "metadata": inventory.metadata}
 
 
 def check_record():
@@ -285,10 +270,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check-record", action="store_true",
                         help="Check saved result freshness without executing Lean or Comparator")
-    parser.add_argument("--comparator-dir", type=Path,
-                        help="Checkout of the pinned Comparator with its binaries already built")
     parser.add_argument("--trusted-local", action="store_true",
-                        help="Acknowledge trusted local sources; upstream development shim provides no sandbox")
+                        help="Acknowledge reviewed local sources; this macOS-compatible run disables process isolation")
     parser.add_argument("--batch-size", type=int, default=200,
                         help="Maximum theorem/definition targets per replay (default: 200)")
     parser.add_argument("--timeout", type=int, default=3600,
@@ -297,27 +280,24 @@ def main():
     if args.check_record:
         check_record()
         return
-    if args.comparator_dir is None:
-        parser.error("--comparator-dir is required for a fresh run")
     if not args.trusted_local:
         parser.error("--trusted-local is required: this workflow executes reviewed sources without isolation")
     if args.batch_size <= 0 or args.timeout <= 0:
         parser.error("--batch-size and --timeout must be positive")
-    directory = args.comparator_dir.resolve()
-    binaries, binary_hashes = verify_tools(directory)
+    binaries, binary_hashes = verify_tools()
     before, audit = checked_sources()
     script_hash = digest(Path(__file__).read_bytes())
     work_parent = ROOT / "tmp/comparator-review"
     work_parent.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix="run-", dir=work_parent))
     environment = os.environ.copy()
-    run_logged(["lake", "build", "AOCM"], LEAN, environment,
+    run_logged([str(binaries["lake"]), "build", "AOCM"], LEAN, environment,
                work / "build.log", args.timeout)
     inventory_path = work / "inventory.json"
     inventory_source = work / "Inventory.lean"
     inventory_source.write_text(INVENTORY_LEAN)
     environment["AOCM_COMPARATOR_INVENTORY"] = str(inventory_path)
-    run_logged(["lake", "env", "lean", str(inventory_source)], LEAN, environment,
+    run_logged([str(binaries["lake"]), "env", str(binaries["lean"]), str(inventory_source)], LEAN, environment,
                work / "inventory.log", args.timeout)
     inventory = json.loads(inventory_path.read_text())
     targets = select_targets(inventory, audit["declarations"])
@@ -327,42 +307,45 @@ def main():
     for index, batch in enumerate(batches, 1):
         batch_dir = work / f"batch-{index:03d}"
         batch_dir.mkdir()
-        exports = batch_dir / "exports"
-        exports.mkdir()
-        wrapper = batch_dir / "export-wrapper"
-        wrapper.write_text("#!/bin/sh\nexec " + shlex.join([
-            sys.executable, str(Path(__file__).resolve()), "--export-wrapper",
-            str(binaries["lean4export"]), str(exports)]) + ' "$@"\n')
-        wrapper.chmod(0o755)
         config = {"challenge_module": "AOCM", "solution_module": "AOCM",
                   "theorem_names": [r["name"] for r in batch if r["kind"] == "theorem"],
                   "definition_names": [r["name"] for r in batch if r["kind"] == "definition"],
-                  "permitted_axioms": AXIOMS, "enable_nanoda": False}
+                  "permitted_axioms": AXIOMS}
         config_path = batch_dir / "config.json"
         config_path.write_text(json.dumps(config, indent=2) + "\n")
-        environment["COMPARATOR_LANDRUN"] = str(binaries["landrunShim"])
-        environment["COMPARATOR_LEAN4EXPORT"] = str(wrapper)
+        export_path = batch_dir / "library.ndjson"
+        export_targets = list(dict.fromkeys(PRIMITIVES + AXIOMS + [r["name"] for r in batch]))
         print(f"Comparator batch {index}/{len(batches)}: {len(batch)} targets", flush=True)
+        with export_path.open("wb") as output, (batch_dir / "export.log").open("wb") as errors:
+            process = subprocess.Popen(
+                [str(binaries["lake"]), "env", str(binaries["leanexport"]), "AOCM", "--", *export_targets],
+                cwd=LEAN, env=environment, stdout=output, stderr=errors, start_new_session=True)
+            try:
+                result = process.wait(timeout=args.timeout)
+            except subprocess.TimeoutExpired:
+                os.killpg(process.pid, signal.SIGKILL)
+                process.wait()
+                raise ValueError(f"Export timed out; inspect {batch_dir / 'export.log'}")
+        require(result == 0, f"Export failed; inspect {batch_dir / 'export.log'}")
+        exported = inspect_export(export_path, names)
         log = batch_dir / "comparator.log"
-        output = run_logged(["lake", "env", str(binaries["comparator"]), str(config_path)],
-                            LEAN, environment, log, args.timeout)
+        output = run_logged([str(binaries["lake"]), "comparator", "--config", str(config_path),
+                             "--challenge-from-export", str(export_path),
+                             "--solution-from-export", str(export_path),
+                             "--inadvisably-no-sandbox"], LEAN, environment, log, args.timeout)
         require_success(output)
-        exported = [json.loads(p.read_text()) for p in exports.glob("*.json")]
-        require(len(exported) == 2, "Expected one challenge export and one solution export")
-        require(exported[0] == exported[1], "Same-module exports differ; sources may have changed")
-        exported = exported[0]
         expected = {r["name"] for r in batch}
         canonical_names = canonical_export_names(exported["aocmDeclarations"], names)
         require(expected <= canonical_names, "An explicit target was not exported")
-        require(exported["arguments"][0] == "AOCM", "Unexpected export module")
         all_exported.update(canonical_names)
         records.append({"targets": len(batch), "configSHA256": digest(config_path.read_bytes()),
                         "logSHA256": digest(log.read_bytes()), "exportSHA256": exported["sha256"],
                         "exportedDeclarations": exported["declarations"],
                         "exportedAOCMDeclarations": len(canonical_names),
                         "exportMetadata": exported["metadata"]})
+        export_path.unlink()  # The hash and exact inventory remain in the reviewed record.
     require(source_hashes() == before, "Lean sources changed during Comparator validation")
-    require(verify_tools(directory)[1] == binary_hashes, "Comparator tools changed during validation")
+    require(verify_tools()[1] == binary_hashes, "Comparator tools changed during validation")
     require(digest(Path(__file__).read_bytes()) == script_hash, "Validator changed during validation")
     require(checked_sources()[0] == before, "Lean audit changed during validation")
     known = set(audit["declarations"])
@@ -394,9 +377,6 @@ def main():
 
 if __name__ == "__main__":
     try:
-        if len(sys.argv) > 1 and sys.argv[1] == "--export-wrapper":
-            export_wrapper(sys.argv[2:])
-        else:
-            main()
+        main()
     except (ValueError, OSError, subprocess.SubprocessError, KeyError, json.JSONDecodeError) as error:
         raise SystemExit(f"Comparator validation failed: {error}")

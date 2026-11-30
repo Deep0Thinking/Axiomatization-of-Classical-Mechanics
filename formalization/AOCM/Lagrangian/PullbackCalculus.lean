@@ -1,5 +1,7 @@
-import AOCM.Coordinates.TangentLift
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+module
+
+public import AOCM.Coordinates.TangentLift
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Pullback of the Euler–Lagrange residual
@@ -8,6 +10,8 @@ A local scalar pullback identity and the corresponding momentum identity
 imply the residual identity. No invertibility of the configuration map
 is required; the second-derivative terms cancel by Hessian symmetry.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped ContDiff Topology

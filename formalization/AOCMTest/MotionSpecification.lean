@@ -1,5 +1,7 @@
-import AOCM.Examples.RealizationObstruction
-import AOCM.Models.Realization
+module
+
+public import AOCM.Examples.RealizationObstruction
+public import AOCM.Models.Realization
 
 /-!
 # Native-law and faithful-realization contract tests
@@ -8,6 +10,8 @@ These checks keep singular specifications available without a regularity proof,
 retain C¹ constrained forces, and exercise actual reconstruction, fixed-domain
 uniqueness, local-potential correspondence and the branch-specific state map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

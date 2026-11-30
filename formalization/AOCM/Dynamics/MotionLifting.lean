@@ -1,5 +1,7 @@
-import AOCM.Dynamics.CurveRegularity
-import AOCM.Kinematics.TimeInterval
+module
+
+public import AOCM.Dynamics.CurveRegularity
+public import AOCM.Kinematics.TimeInterval
 
 /-!
 # Integral curves and configuration histories
@@ -8,6 +10,8 @@ Configuration–evolution motion correspondence. A normalized state integral cur
 exactly one configuration motion. All regularity and derivative conditions
 refer to the actual admitted manifold and the original open time interval.
 -/
+
+@[expose] public section
 
 noncomputable section
 

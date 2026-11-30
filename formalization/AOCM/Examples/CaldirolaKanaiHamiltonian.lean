@@ -1,6 +1,8 @@
-import AOCM.Examples.CaldirolaKanaiLagrangian
-import AOCM.Examples.CartesianPhase
-import AOCM.Hamiltonian.Legendre
+module
+
+public import AOCM.Examples.CaldirolaKanaiLagrangian
+public import AOCM.Examples.CartesianPhase
+public import AOCM.Hamiltonian.Legendre
 
 /-!
 # The Caldirola–Kanai Hamiltonian and global Legendre inverse
@@ -10,6 +12,8 @@ Legendre map. Its intrinsic motion predicate is equivalent to the two scalar
 Hamilton equations. The momentum formula yields a smooth global inverse of
 the full time-dependent Legendre map, proving hyperregularity.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -1,5 +1,7 @@
-import AOCM.Force.Acceleration
-import AOCM.Kinematics.ScalarDerivative
+module
+
+public import AOCM.Force.Acceleration
+public import AOCM.Kinematics.ScalarDerivative
 
 /-!
 # The connection applied to a rate of change of state
@@ -7,6 +9,8 @@ import AOCM.Kinematics.ScalarDerivative
 Differentiate the recorded velocity covariantly in an arbitrary tangent
 direction of D. The finite expansion rule derives its coordinate expression.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -24,7 +28,7 @@ variable {Q : ConfigurationManifold} {D : EvolutionDomain Q}
   (b : Module.Basis ι ℝ Q.ModelSpace)
 
 def coefficient (i : ι) (z : D.Point) : ℝ :=
-  e.localFrame_coeff Q.model b i (D.configuration z) (W z)
+  e.localFrameCoeff Q.model b i (D.configuration z) (W z)
 
 theorem coefficient_smul (f : D.Point → ℝ) (i : ι) :
     coefficient (f • W) e b i = f * coefficient W e b i := by
@@ -40,7 +44,7 @@ theorem coefficient_sum {κ : Type} (s : Finset κ)
 theorem frame_sum [Fintype ι] (z : D.Point) (hz : D.configuration z ∈ e.baseSet) :
     W z = ∑ i, coefficient W e b i z • e.localFrame b i (D.configuration z) := by
   simpa only [coefficient, FiberBundle.extend_apply_self] using
-    (e.eq_sum_localFrame_coeff_smul (I := Q.model) (b := b)
+    (e.eq_sum_localFrameCoeff_smul (I := Q.model) (b := b)
       (s := FiberBundle.extend Q.ModelSpace (W z)) hz)
 
 end StateVector
@@ -65,7 +69,7 @@ theorem localStateDerivative_congr
   intro i _
   have hc : StateVector.coefficient W e b i =ᶠ[𝓝 z] StateVector.coefficient V e b i := by
     filter_upwards [h] with y hy
-    exact congrArg (e.localFrame_coeff Q.model b i (D.configuration y)) hy
+    exact congrArg (e.localFrameCoeff Q.model b i (D.configuration y)) hy
   rw [hc.eq_of_nhds, D.scalarRate_congr w hc]
 
 theorem localStateDerivative_sum {κ : Type} (s : Finset κ)

@@ -1,7 +1,9 @@
-import AOCM.Energy.Balance
-import AOCM.Geometry.Connection.KoszulRegularity
-import AOCM.Lagrangian.Basic
-import AOCM.Reference.Changes
+module
+
+public import AOCM.Energy.Balance
+public import AOCM.Geometry.Connection.KoszulRegularity
+public import AOCM.Lagrangian.Basic
+public import AOCM.Reference.Changes
 
 /-!
 # Natural Lagrangian data and regularity
@@ -10,6 +12,8 @@ Smooth potentials, conservative forces, the Levi–Civita connection, and the
 natural Lagrangian's momentum and invertible velocity Hessian. Correspondence
 with Newtonian dynamics is proved after its coordinate differential identities.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -151,7 +155,7 @@ theorem curve_hasDerivAt {f : ℝ → Q.Carrier} {t : ℝ}
       (1, mfderiv 𝓘(ℝ, ℝ) Q.model f t (1 : ℝ)) at hchain
   convert! (hU.comp t hp).differentiableAt.hasDerivAt using 1
   change _ = fderiv ℝ (fun s => U (s, f s)) t (1 : ℝ)
-  rw [← mfderiv_eq_fderiv]
+  rw [mfderiv_eq_fderiv] at hchain
   apply Eq.trans _ hchain.symm
   change mfderiv (𝓘(ℝ, ℝ).prod Q.model) 𝓘(ℝ, ℝ) U (t, f t) (1, 0) +
     mfderiv (𝓘(ℝ, ℝ).prod Q.model) 𝓘(ℝ, ℝ) U (t, f t)
@@ -188,8 +192,8 @@ def naturalLagrangian (U : SmoothPotential Q) (D : EvolutionDomain Q) : Lagrangi
 /-- The differential of the kinetic quadratic form is index lowering by the mass metric. -/
 theorem kineticFiber_hasFDerivAt (q : Q.Carrier) (v : Q.Velocity q) :
     HasFDerivAt (fun w : Q.Velocity q => (1 / 2 : ℝ) * g.form q w w) (g.flat q v) v := by
-  letI : NormedAddCommGroup (Q.Velocity q) := inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity q) := inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
+  let : NormedAddCommGroup (Q.Velocity q) := inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
+  let : NormedSpace ℝ (Q.Velocity q) := inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   have h := ((g.form q).hasFDerivAt_of_bilinear (hasFDerivAt_id v)
     (hasFDerivAt_id v)).const_mul (1 / 2 : ℝ)
   convert! h using 1
@@ -204,14 +208,14 @@ theorem natural_fiber_eventually_eq (U : SmoothPotential Q) (D : EvolutionDomain
       (fun v => (1 / 2 : ℝ) * g.form (D.configuration z) v v - U (D.time z, D.configuration z)) := by
   filter_upwards [D.eventually_state_mem z] with v hv
   unfold Lagrangian.fiberFunction Lagrangian.extend
-  rw [dif_pos hv]
+  rw [dite_eq_left hv]
   rfl
 
 theorem natural_momentum (U : SmoothPotential Q) (D : EvolutionDomain Q) (z : D.Point) :
     (g.naturalLagrangian U D).momentum z = g.flat (D.configuration z) (D.velocity z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   unfold Lagrangian.momentum
   rw [(g.natural_fiber_eventually_eq U D z).fderiv_eq]
@@ -220,9 +224,9 @@ theorem natural_momentum (U : SmoothPotential Q) (D : EvolutionDomain Q) (z : D.
 
 theorem natural_velocityHessian (U : SmoothPotential Q) (D : EvolutionDomain Q) (z : D.Point) :
     (g.naturalLagrangian U D).velocityHessian z = g.form (D.configuration z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   unfold Lagrangian.velocityHessian
   rw [(g.natural_fiber_eventually_eq U D z).fderiv.fderiv_eq]

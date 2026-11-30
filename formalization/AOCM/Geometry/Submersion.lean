@@ -1,5 +1,7 @@
-import AOCM.Geometry.LocalDiffeomorph
-import Mathlib.Analysis.Calculus.Implicit
+module
+
+public import AOCM.Geometry.LocalDiffeomorph
+public import Mathlib.Analysis.Calculus.Implicit
 
 /-!
 # Submersion normal forms and zero slices
@@ -8,6 +10,8 @@ An actual smooth local inverse supplies the submersion normal form.
 Its zero slice carries a genuine open partial homeomorphism, with both
 continuity and inverse identities proved on the actual chart domains.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -35,7 +39,7 @@ def levelSliceInverse (u : E) : {x // f x = 0} := by
 
 theorem levelSliceInverse_val {u : E} (hu : (u, (0 : F)) ∈ e.target) :
     (levelSliceInverse e f he q₀ u).val = e.symm (u, 0) := by
-  simp only [levelSliceInverse, dif_pos hu]
+  simp only [levelSliceInverse, dite_eq_left hu]
 
 /-- A normal chart restricts to an actual chart on its zero-level subtype. -/
 def levelSliceChart : OpenPartialHomeomorph {x // f x = 0} E where
@@ -111,22 +115,45 @@ theorem exists_normal_partial {f : V → F} {s : Set V} (hs : IsOpen s)
   have hstrict : HasStrictFDerivAt f A a :=
     ((hf a ha).contDiffAt (hs.mem_nhds ha)).hasStrictFDerivAt (by simp)
   let hc := A.ker_closedComplemented_of_finiteDimensional_range
-  let D := hstrict.implicitFunctionDataOfComplemented f A htop hc
+  let D : ImplicitFunctionData ℝ V F A.ker := {
+    leftFun := f
+    leftDeriv := A
+    rightFun := fun x => Classical.choose hc (x - a)
+    rightDeriv := Classical.choose hc
+    pt := a
+    hasStrictFDerivAt_leftFun := hstrict
+    hasStrictFDerivAt_rightFun :=
+      (Classical.choose hc).hasStrictFDerivAt.comp a ((hasStrictFDerivAt_id a).sub_const a)
+    range_leftDeriv := htop
+    range_rightDeriv := LinearMap.range_eq_of_proj (Classical.choose_spec hc)
+    isCompl_ker := LinearMap.isCompl_of_proj (Classical.choose_spec hc) }
   let H := L ∘ D.prodFun
   have hproj : ContDiff ℝ ∞ D.rightFun :=
     (Classical.choose hc).contDiff.comp (contDiff_id.sub contDiff_const)
-  have hH : ContDiffOn ℝ ∞ H s :=
-    L.contDiff.comp_contDiffOn (hf.prodMk hproj.contDiffOn)
+  have hprod : D.prodFun = fun x => (f x, D.rightFun x) :=
+    funext D.prodFun_apply
+  have hH : ContDiffOn ℝ ∞ H s := by
+    rw [show H = L ∘ (fun x => (f x, D.rightFun x)) from congrArg (L ∘ ·) hprod]
+    exact L.contDiff.comp_contDiffOn (hf.prodMk hproj.contDiffOn)
   have hder := L.hasFDerivAt.comp a D.hasStrictFDerivAt.hasFDerivAt
   have hbij : Function.Bijective (fderiv ℝ H a) := by
     rw [hder.fderiv]
     exact L.bijective.comp
       (A.equivProdOfSurjectiveOfIsCompl D.rightDeriv D.range_leftDeriv
         D.range_rightDeriv D.isCompl_ker).bijective
-  obtain ⟨p, hp, heq⟩ := localDiffeomorph_of_bijective_fderiv_at hs hH ha hbij
+  have hlocal := localDiffeomorph_of_bijective_fderiv_at hs hH ha hbij
+  let p := hlocal.localInverse.symm
+  have hp : a ∈ p.source := hlocal.localInverse_mem_target
+  have heq : Set.EqOn H p p.source := by
+    intro x hx
+    have h := hlocal.localInverse_right_inv (p.toPartialEquiv.map_source hx)
+    change H (p.invFun (p x)) = p x at h
+    rwa [p.left_inv' hx] at h
   refine ⟨p, hp, ?_⟩
   intro x hx
   rw [← heq hx]
+  dsimp only [H, Function.comp_apply]
+  rw [ImplicitFunctionData.prodFun_apply]
   rfl
 end NormalForm
 

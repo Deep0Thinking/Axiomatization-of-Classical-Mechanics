@@ -1,10 +1,14 @@
-import AOCM.Geometry.ScalarDifferential
-import AOCM.Kinematics.FullDomain
-import AOCM.Lagrangian.Natural
+module
+
+public import AOCM.Geometry.ScalarDifferential
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Lagrangian.Natural
 
 /-!
 # Prescribed gravity
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff NNReal

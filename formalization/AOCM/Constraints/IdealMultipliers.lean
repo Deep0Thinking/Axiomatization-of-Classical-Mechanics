@@ -1,5 +1,7 @@
-import AOCM.Constraints.Tangent
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import AOCM.Constraints.Tangent
+public import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Unique multipliers for ideal reaction covectors
@@ -7,6 +9,8 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 The annihilator of the constraint tangent space is the image of the dual
 constraint differential. Its component covectors give unique coefficients.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

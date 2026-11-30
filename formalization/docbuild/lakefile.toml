@@ -9,7 +9,7 @@ path = ".."
 [[require]]
 name = "doc-gen4"
 git = "https://github.com/leanprover/doc-gen4"
-rev = "5f906957bf710c7e7be21f2bd8340ae019cfd36a"
+rev = "0e1ffe2e4ba5ecfdfaf15c65b8d3805dbb7134ae"
 
 [[lean_exe]]
 name = "aocm-export"

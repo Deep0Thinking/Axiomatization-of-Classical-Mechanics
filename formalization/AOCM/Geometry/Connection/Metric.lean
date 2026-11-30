@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Basic
-import AOCM.Geometry.MassMetric
+module
+
+public import AOCM.Geometry.Connection.Basic
+public import AOCM.Geometry.MassMetric
 
 /-!
 # Metric-compatible reference connections
@@ -8,6 +10,8 @@ Compatibility is defined using the actual derivative of the metric pairing.
 Subtracting two compatibility equations makes their difference skew-adjoint;
 torsion-freeness makes it symmetric. Nondegeneracy then forces it to vanish.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

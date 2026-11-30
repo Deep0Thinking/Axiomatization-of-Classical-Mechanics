@@ -1,8 +1,12 @@
-import AOCM.Particles.Identification
+module
+
+public import AOCM.Particles.Identification
 
 /-!
 # Concrete particle identification, damping and moving-origin examples
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -329,9 +333,7 @@ def orderedTripleDomain : EvolutionDomain (Configuration 3 1) where
         (component 3 1 i).continuous).comp hq
     exact (isOpen_lt (hp 0) (hp 1)).inter (isOpen_lt (hp 1) (hp 2))⟩
   nonempty := ⟨(Configuration 3 1).state 0 (assemble 3 1 ![line 0, line 1, line 2]) 0, by
-    norm_num [ConfigurationManifold.state]
-    change (1 : ℝ) < 2
-    norm_num⟩
+    norm_num [ConfigurationManifold.state]⟩
 
 /-- A reciprocal three-edge cycle whose resultant vanishes at every particle. -/
 def cyclePair (i j : Fin 3) : Space 1 :=

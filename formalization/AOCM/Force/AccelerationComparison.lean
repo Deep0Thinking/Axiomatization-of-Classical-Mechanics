@@ -1,4 +1,6 @@
-import AOCM.Force.ConnectorCoordinates
+module
+
+public import AOCM.Force.ConnectorCoordinates
 
 /-!
 # Change of connection for a second-order law
@@ -7,6 +9,8 @@ import AOCM.Force.ConnectorCoordinates
 accelerations through the connection-difference tensor. It needs neither a
 force reconstruction nor a force-identification hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

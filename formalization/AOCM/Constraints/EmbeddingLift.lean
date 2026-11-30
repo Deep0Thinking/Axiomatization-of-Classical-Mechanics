@@ -1,4 +1,6 @@
-import AOCM.Constraints.EmbeddingTangent
+module
+
+public import AOCM.Constraints.EmbeddingTangent
 
 /-!
 # Smooth lifting into an embedded configuration manifold
@@ -7,6 +9,8 @@ A smooth ambient map valued in the embedded image has a smooth intrinsic lift.
 Local retractions and embedding injectivity establish smoothness of the chosen
 preimages without presupposing their continuity.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

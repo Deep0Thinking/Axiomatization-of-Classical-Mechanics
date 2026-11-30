@@ -1,8 +1,10 @@
-import AOCM.Constraints.HolonomicBasic
-import AOCM.Geometry.OpenSubsetDerivative
-import AOCM.Kinematics.OpenConfiguration
-import AOCM.Lagrangian.MetricHessianCoordinates
-import AOCM.Lagrangian.NaturalDomain
+module
+
+public import AOCM.Constraints.HolonomicBasic
+public import AOCM.Geometry.OpenSubsetDerivative
+public import AOCM.Kinematics.OpenConfiguration
+public import AOCM.Lagrangian.MetricHessianCoordinates
+public import AOCM.Lagrangian.NaturalDomain
 
 /-!
 # Criticality and second derivatives on admitted configurations
@@ -11,6 +13,8 @@ At a fixed time, an open potential domain defines an open configuration
 manifold. The potential is a smooth scalar there. Local minimum tests concern
 this admitted manifold, and do not assume smoothness at excluded collisions.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

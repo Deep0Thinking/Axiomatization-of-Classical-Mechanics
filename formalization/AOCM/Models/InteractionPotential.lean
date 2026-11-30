@@ -1,6 +1,8 @@
-import AOCM.Geometry.InteractionCalculus
-import AOCM.Lagrangian.PotentialForces
-import AOCM.Models.Cartesian
+module
+
+public import AOCM.Geometry.InteractionCalculus
+public import AOCM.Lagrangian.PotentialForces
+public import AOCM.Models.Cartesian
 
 /-!
 # Reusable Cartesian potential constructors
@@ -9,6 +11,8 @@ Construct domain potentials from time-independent formulas and assemble springs
 and inverse-distance interactions without extending them smoothly through their
 singularities. A common domain is supplied together with its coverage proofs.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -43,6 +47,7 @@ theorem potentialOfConfiguration_differential (f : Space n → ℝ)
       with r hr
     exact (potentialOfConfiguration B f hf).extend_at ⟨(t, r), hr⟩
   erw [he.mfderiv_eq (I := (configuration n).model) (I' := 𝓘(ℝ, ℝ)), mfderiv_eq_fderiv]
+  rfl
 
 /-- A time-independent formula has zero explicit time derivative on its open domain. -/
 theorem potentialOfConfiguration_timeDerivative (f : Space n → ℝ)

@@ -1,7 +1,9 @@
-import AOCM.Hamiltonian.NaturalDomain
-import AOCM.Models.InteractionPotential
-import AOCM.Models.ParticleComponents
-import AOCM.Particles.MassMetricDual
+module
+
+public import AOCM.Hamiltonian.NaturalDomain
+public import AOCM.Models.InteractionPotential
+public import AOCM.Models.ParticleComponents
+public import AOCM.Particles.MassMetricDual
 
 /-!
 # Two-body gravity on a collision-free domain
@@ -11,6 +13,8 @@ dimensions. Only the admitted time–configuration domain excludes collisions.
 The inverse-distance potential is smooth wherever the two positions
 differ, without requiring a smooth extension through collision.
 -/
+
+@[expose] public section
 
 noncomputable section
 

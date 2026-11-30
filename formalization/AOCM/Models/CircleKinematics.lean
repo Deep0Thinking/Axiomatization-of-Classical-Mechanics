@@ -1,6 +1,8 @@
-import AOCM.Coordinates.Motion
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import AOCM.Coordinates.Motion
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 /-!
 # Planar circle kinematics for arbitrary angular histories
@@ -10,6 +12,8 @@ derivatives. Composition with any C² angular history gives its actual velocity,
 speed and acceleration on the original open time interval. No angular chart or
 choice of a global lift is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

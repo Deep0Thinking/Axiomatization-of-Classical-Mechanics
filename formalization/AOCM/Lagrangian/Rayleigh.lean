@@ -1,5 +1,7 @@
-import AOCM.Energy.ForceComposition
-import AOCM.Lagrangian.Basic
+module
+
+public import AOCM.Energy.ForceComposition
+public import AOCM.Lagrangian.Basic
 
 /-!
 # Rayleigh dissipation potentials and their force laws
@@ -9,6 +11,8 @@ C¹ force minus its actual velocity-fiber differential. Nonnegativity alone
 is not a dissipation theorem; power requires a separate derivative condition.
 The quadratic specialization is developed separately.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -51,9 +55,9 @@ theorem fiberFunction_contDiffAt (z : D.Point) :
     letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
       inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
     ContDiffAt ℝ 2 (R.fiberFunction (D.time z) (D.configuration z)) (D.velocity z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   let q := D.configuration z
   have hv : ContMDiff 𝓘(ℝ, Q.Velocity q) Q.model.tangent 2
@@ -119,9 +123,9 @@ theorem fiberDerivative_inTrivialization
     fderiv ℝ (fun w : Q.ModelSpace => R.fiberFunction (D.time z) (D.configuration z)
       (e.symmL ℝ (D.configuration z) w)) (e z.val.2).2 =
         (R.fiberDerivative z).comp (e.symmL ℝ (D.configuration z)) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   have hv : e.symmL ℝ (D.configuration z) (e z.val.2).2 = D.velocity z := by
     change e.symmL ℝ z.val.2.proj (e z.val.2).2 = z.val.2.snd
@@ -160,6 +164,7 @@ theorem fiberDerivative_regular : ContMDiff Q.evolutionModel Q.cotangentModel 1
   change (Bundle.Trivial.trivialization Q.Carrier ℝ).continuousLinearMapAt ℝ
     (D.configuration z) ∘L (R.fiberDerivative z).comp (e.symmL ℝ (D.configuration z)) = _
   rw [Bundle.Trivial.continuousLinearMapAt_trivialization, ContinuousLinearMap.id_comp]
+  rfl
 
 /-- Rayleigh's force is the negative velocity-fiber derivative. -/
 def force : GeneralizedForceLaw D where

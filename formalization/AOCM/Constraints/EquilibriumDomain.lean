@@ -1,6 +1,8 @@
-import AOCM.Constraints.Equilibrium
-import AOCM.Energy.PotentialDomain
-import AOCM.Kinematics.RestHistory
+module
+
+public import AOCM.Constraints.Equilibrium
+public import AOCM.Energy.PotentialDomain
+public import AOCM.Kinematics.RestHistory
 
 /-!
 # Equilibrium on admitted time intervals
@@ -9,6 +11,8 @@ Rest on an interval is distinct from equilibrium for all real times. Admission
 is explicit. A single-time force test requires constancy of the rest force;
 it does not require velocity-dependent damping to be absent away from rest.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

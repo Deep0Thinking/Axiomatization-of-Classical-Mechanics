@@ -1,6 +1,8 @@
-import AOCM.Constraints.Forced
-import AOCM.Examples.QuadraticDragPendulum
-import AOCM.Hamiltonian.ForcedNatural
+module
+
+public import AOCM.Constraints.Forced
+public import AOCM.Examples.QuadraticDragPendulum
+public import AOCM.Hamiltonian.ForcedNatural
 
 /-!
 # Forced variational mechanics with genuinely C¹ quadratic drag
@@ -10,6 +12,8 @@ kinetic-minus-gravity Lagrangian and C¹ drag covector give the same ideal
 motions and cubic energy loss as the force model. No C² force hypothesis is
 introduced by the variational or Legendre correspondence.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

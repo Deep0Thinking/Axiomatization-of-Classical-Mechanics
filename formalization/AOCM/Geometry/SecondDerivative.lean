@@ -1,7 +1,9 @@
-import Mathlib.Analysis.Calculus.ContDiff.Comp
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Analysis.Calculus.DerivativeTest
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Comp
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Calculus.DerivativeTest
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-!
 # Second derivatives and local minimum tests
@@ -10,6 +12,8 @@ The critical-point chain rule and finite-dimensional strict minimum test
 use actual Fréchet derivatives. Positivity persists locally by compactness of
 the unit sphere; restriction to lines gives the necessary semidefinite test.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped ContDiff Topology

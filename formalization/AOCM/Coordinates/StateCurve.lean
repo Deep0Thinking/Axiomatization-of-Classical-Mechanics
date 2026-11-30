@@ -1,4 +1,6 @@
-import AOCM.Coordinates.Dynamics
+module
+
+public import AOCM.Coordinates.Dynamics
 
 /-!
 # Reconstruction of configuration histories from state curves
@@ -9,6 +11,8 @@ the projection gains C² regularity. With the original physical time retained,
 its complete state lift is then exactly the given curve.
 The argument is local in configuration charts and uses no force or formulation.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval
@@ -56,7 +60,11 @@ theorem stateCurve_configuration_contMDiff_two
     have hreg := ((I.contMDiffAt_extend_iff f u).mpr hfu).contDiffAt
     have hd : deriv (I.extend f) s = V s := by
       change fderiv ℝ (I.extend f) (u:ℝ) (1:ℝ) = _
-      rw [← mfderiv_eq_fderiv, I.mfderiv_extend f u hfu]
+      have hnorm : mfderiv 𝓘(ℝ, ℝ) 𝓘(ℝ, Q.ModelSpace) (I.extend f) (u : ℝ) =
+          fderiv ℝ (I.extend f) (u : ℝ) := by
+        rw [mfderiv_eq_fderiv]
+        rfl
+      rw [← hnorm, I.mfderiv_extend f u hfu]
       exact (hv φ u hus).trans (by simp only [V,show s = (u:ℝ) from rfl,I.extend_apply])
     exact hd ▸ hreg.differentiableAt_one.hasDerivAt
   have hf2 : ContDiffAt ℝ 2 (I.extend f) t := by

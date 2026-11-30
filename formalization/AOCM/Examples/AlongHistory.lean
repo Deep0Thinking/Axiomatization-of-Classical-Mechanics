@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Acceleration
-import AOCM.Kinematics.FullDomain
+module
+
+public import AOCM.Geometry.Connection.Acceleration
+public import AOCM.Kinematics.FullDomain
 
 /-!
 # A changing field along a stationary configuration history
@@ -7,6 +9,8 @@ import AOCM.Kinematics.FullDomain
 The family W(t) = t v has covariant derivative v, even though the history's
 velocity is zero. This checks a case not covered by ambient-field restriction.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -39,25 +43,25 @@ theorem scaledStationaryField_along (conn : ReferenceConnection Q) (v : Q.Veloci
   have hq : q ∈ e.baseSet := mem_baseSet_trivializationAt _ _ _
   have hc (i : Fin Q.dim) :
       HistoryField.coefficient (scaledStationaryField Q I q v).toFun e b i =
-        (Subtype.val : I.Point → ℝ) * (fun _ => e.localFrame_coeff Q.model b i q v) := by
+        (Subtype.val : I.Point → ℝ) * (fun _ => e.localFrameCoeff Q.model b i q v) := by
     funext s
-    change e.localFrame_coeff Q.model b i q (s.val • v) = _
+    change e.localFrameCoeff Q.model b i q (s.val • v) = _
     exact map_smul _ _ _
   have hd (i : Fin Q.dim) : TimeInterval.scalarDeriv
       (HistoryField.coefficient (scaledStationaryField Q I q v).toFun e b i) t =
-        e.localFrame_coeff Q.model b i q v := by
+        e.localFrameCoeff Q.model b i q v := by
     rw [hc i, TimeInterval.scalarDeriv_mul (I.hasMFDerivAt_val t).mdifferentiableAt
       mdifferentiableAt_const]
     unfold TimeInterval.scalarDeriv
     rw [(I.hasMFDerivAt_val t).mfderiv, mfderiv_const]
-    change t.val * 0 + 1 * e.localFrame_coeff Q.model b i q v = _
+    change t.val * 0 + 1 * e.localFrameCoeff Q.model b i q v = _
     ring
   rw [conn.along_eq_local e b _ t hq]
   unfold ReferenceConnection.localAlong
   simp only [stationaryHistory_velocity, map_zero, smul_zero, zero_add, hd]
-  change (∑ i : Fin Q.dim, e.localFrame_coeff Q.model b i q v • e.localFrame b i q) = v
+  change (∑ i : Fin Q.dim, e.localFrameCoeff Q.model b i q v • e.localFrame b i q) = v
   simpa only [FiberBundle.extend_apply_self] using
-    (e.eq_sum_localFrame_coeff_smul (I := Q.model) (b := b)
+    (e.eq_sum_localFrameCoeff_smul (I := Q.model) (b := b)
       (s := FiberBundle.extend Q.ModelSpace v) hq).symm
 
 end AOCM.Examples

@@ -1,11 +1,15 @@
-import AOCM.Constraints.Multipliers
-import AOCM.Models.ConstrainedPendulum
-import AOCM.Models.Pendulum
-import AOCM.Models.SphericalConstraint
+module
+
+public import AOCM.Constraints.Multipliers
+public import AOCM.Models.ConstrainedPendulum
+public import AOCM.Models.Pendulum
+public import AOCM.Models.SphericalConstraint
 
 /-!
 # Spherical reactions and constrained pendulum equilibria
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

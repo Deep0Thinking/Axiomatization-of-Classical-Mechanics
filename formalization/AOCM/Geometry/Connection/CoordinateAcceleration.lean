@@ -1,6 +1,8 @@
-import AOCM.Coordinates.Motion
-import AOCM.Geometry.Connection.CoordinateFrame
-import AOCM.Geometry.Connection.Expansion
+module
+
+public import AOCM.Coordinates.Motion
+public import AOCM.Geometry.Connection.CoordinateFrame
+public import AOCM.Geometry.Connection.Expansion
 
 /-!
 # Covariant acceleration in configuration coordinates
@@ -8,6 +10,8 @@ import AOCM.Geometry.Connection.Expansion
 The covariant-acceleration coordinate formula uses the actual derivatives of the coordinate history and the
 connection coefficients of the chosen smooth configuration chart.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

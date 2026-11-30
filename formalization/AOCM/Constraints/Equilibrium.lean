@@ -1,6 +1,8 @@
-import AOCM.Constraints.Holonomic
-import AOCM.Kinematics.FullDomain
-import AOCM.Lagrangian.MetricHessian
+module
+
+public import AOCM.Constraints.Holonomic
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Lagrangian.MetricHessian
 
 /-!
 # Intrinsic equilibrium and virtual work
@@ -10,6 +12,8 @@ constant ideal motion by zero virtual work. For an autonomous conservative
 force, equilibrium is exactly criticality of the pulled-back potential.
 No global equation description of the constraint is needed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

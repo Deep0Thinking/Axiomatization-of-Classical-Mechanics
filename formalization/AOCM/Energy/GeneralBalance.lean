@@ -1,6 +1,8 @@
-import AOCM.Energy.Balance
-import AOCM.Force.AccelerationComparison
-import AOCM.Geometry.Connection.MetricDerivative
+module
+
+public import AOCM.Energy.Balance
+public import AOCM.Force.AccelerationComparison
+public import AOCM.Geometry.Connection.MetricDerivative
 
 /-!
 # Kinetic balance without metric compatibility
@@ -11,6 +13,8 @@ the original force law proves the paper's general kinetic-balance proposition
 (`prop:general-kinetic-balance`), pointwise
 and along motions, without restricting the admitted domain or adding hypotheses.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

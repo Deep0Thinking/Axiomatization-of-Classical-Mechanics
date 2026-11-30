@@ -1,4 +1,6 @@
-import AOCM.Evolution.LocalMotion
+module
+
+public import AOCM.Evolution.LocalMotion
 
 /-!
 # Maximal evolution motions
@@ -8,6 +10,8 @@ specified state, on any state manifold. Overlap uniqueness makes their state val
 the chosen representative. Local agreement then supplies the differential
 equation on the union.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -138,6 +142,7 @@ theorem integralCurveOn :
   apply HasMFDerivAt.hasMFDerivWithinAt
   convert! hc using 1
   rw [he.eq_of_nhds]
+  rfl
 
 theorem state_time (t : (interval E z₀).Point) :
     E.domain.time (state E z₀ t) = t.val := by

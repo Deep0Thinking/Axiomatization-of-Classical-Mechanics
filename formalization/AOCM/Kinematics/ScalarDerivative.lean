@@ -1,8 +1,10 @@
-import AOCM.Kinematics.History
-import AOCM.Kinematics.TimeInterval
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import Mathlib.Tactic.NormNum
+module
+
+public import AOCM.Kinematics.History
+public import AOCM.Kinematics.TimeInterval
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Scalar differentiation on time intervals and admitted states
@@ -10,6 +12,8 @@ import Mathlib.Tactic.NormNum
 These are ordinary manifold differentials and their product and sum rules.
 They require neither a reference connection nor a Newtonian model.
 -/
+
+@[expose] public section
 
 noncomputable section
 

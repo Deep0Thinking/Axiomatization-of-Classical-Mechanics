@@ -1,5 +1,7 @@
-import AOCM.Lagrangian.CoordinateCovariance
-import AOCM.Models.Cartesian
+module
+
+public import AOCM.Lagrangian.CoordinateCovariance
+public import AOCM.Models.Cartesian
 
 /-!
 # Cartesian scalar Lagrangians
@@ -8,6 +10,8 @@ Smooth Cartesian formulas define actual Lagrangians on the full admitted state
 domain. The induced identity chart recovers the supplied formula; the actual
 momentum and Hessian reduce to its ordinary velocity-fiber derivatives.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -50,7 +54,7 @@ theorem lagrangian_fiberFunction (f : Coordinates.State (Space n) → ℝ) (hf :
     (lagrangian f hf).fiberFunction t q = fun v => f (t,(q,v)) := by
   funext v
   unfold Lagrangian.fiberFunction Lagrangian.extend
-  rw [dif_pos (show (configuration n).state t q v ∈ (domain n).openSet from Set.mem_univ _)]
+  rw [dite_eq_left (show (configuration n).state t q v ∈ (domain n).openSet from Set.mem_univ _)]
   change f ((chart n).stateChart (domain n) ⟨(configuration n).state t q v, _⟩) = _
   rw [stateChart_apply]
   rfl

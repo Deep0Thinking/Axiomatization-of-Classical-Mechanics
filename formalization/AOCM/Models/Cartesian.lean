@@ -1,6 +1,8 @@
-import AOCM.Coordinates.Construction
-import AOCM.Kinematics.FullDomain
-import AOCM.Models.Euclidean
+module
+
+public import AOCM.Coordinates.Construction
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Models.Euclidean
 
 /-!
 # Cartesian mechanical models
@@ -9,6 +11,8 @@ Euclidean configuration spaces are a special case of the manifold foundation.
 Every C¹ coordinate acceleration on the full state space supplies a bundled
 mechanical model, with the expected configuration equation.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

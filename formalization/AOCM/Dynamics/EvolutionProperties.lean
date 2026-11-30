@@ -1,5 +1,7 @@
-import AOCM.Dynamics.EvolutionResults
-import AOCM.Evolution.Continuation
+module
+
+public import AOCM.Dynamics.EvolutionResults
+public import AOCM.Evolution.Continuation
 
 /-!
 # Evolution properties under the configuration-state correspondence
@@ -8,6 +10,8 @@ The state lift preserves and reflects initial states, extension, maximality,
 and completeness. The second-order results therefore describe the same maximal
 evolution as the generic state-manifold theory.
 -/
+
+@[expose] public section
 
 noncomputable section
 

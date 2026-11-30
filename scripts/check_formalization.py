@@ -44,6 +44,8 @@ def validate_admissions(audit, registry, baseline):
     assert len(registered) == len(entries), "Duplicate deferred-proof entry"
     assert direct == registered, f"Admission registry mismatch: {direct ^ registered}"
     assert direct <= dependent <= set(audit["declarations"])
+    assert bool(direct) == bool(dependent), (
+        "Admission dependencies without a visible registered proof hole; inspect imported proof bodies")
     assert not dependent.intersection(baseline["declarations"]), "Previously checked declarations now depend on an admission"
     assert set(baseline["declarations"]) <= set(audit["declarations"]), "Previously checked declarations were removed"
     for entry in entries:

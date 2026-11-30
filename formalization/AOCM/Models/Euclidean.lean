@@ -1,9 +1,13 @@
-import AOCM.Kinematics.Configuration
+module
+
+public import AOCM.Kinematics.Configuration
 
 /-!
 # Euclidean configuration manifolds
 -/
 
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,10 +1,14 @@
-import AOCM.Lagrangian.Basic
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+module
+
+public import AOCM.Lagrangian.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Symmetry of the velocity Hessian
 -/
 
+
+@[expose] public section
 
 noncomputable section
 
@@ -17,12 +21,10 @@ namespace AOCM
 theorem Lagrangian.velocityHessian_symmetric {Q : ConfigurationManifold} {D : EvolutionDomain Q}
     (L : Lagrangian D) (z : D.Point) (u v : Q.Velocity (D.configuration z)) :
     L.velocityHessian z u v = L.velocityHessian z v u := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
-  exact ((L.fiberFunction_contDiffAt z).isSymmSndFDerivAt (by
-    norm_num
-    exact WithTop.coe_le_coe.mpr le_top)).eq u v
+  exact ((L.fiberFunction_contDiffAt z).isSymmSndFDerivAt (by norm_num)).eq u v
 
 end AOCM

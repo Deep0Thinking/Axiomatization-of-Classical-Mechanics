@@ -1,5 +1,7 @@
-import AOCM.Force.Correspondence
-import AOCM.Kinematics.StateDerivative
+module
+
+public import AOCM.Force.Correspondence
+public import AOCM.Kinematics.StateDerivative
 
 /-!
 # Newton's equation in covariant form
@@ -7,6 +9,8 @@ import AOCM.Kinematics.StateDerivative
 The equivalence uses the actual derivative of each admissible state history.
 It does not assume that the history is already a motion in the reverse direction.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -34,10 +38,10 @@ theorem coefficient_contMDiffAt {ι : Type} (e : TangentTrivialization Q) [MemTr
   apply ((l.toContinuousLinearMap.contMDiff (n := 1)).contMDiffAt.comp z hc.2).congr_of_eventuallyEq
   filter_upwards [D.configuration_smooth.continuous.continuousAt.preimage_mem_nhds
     (e.open_baseSet.mem_nhds hz)] with y hy
-  change e.localFrame_coeff Q.model b i (D.configuration y) (W y) =
+  change e.localFrameCoeff Q.model b i (D.configuration y) (W y) =
     b.repr (e (⟨D.configuration y, W y⟩ : Q.KinematicState)).2 i
   simpa only [FiberBundle.extend_apply_self] using
-    (e.localFrame_coeff_eq_coeff (I := Q.model) (b := b)
+    (e.localFrameCoeff_eq_coeff (I := Q.model) (b := b)
       (s := FiberBundle.extend Q.ModelSpace (W y)) (i := i) hy)
 
 end StateVector

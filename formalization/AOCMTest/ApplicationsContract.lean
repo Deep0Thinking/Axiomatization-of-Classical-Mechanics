@@ -1,5 +1,7 @@
-import AOCM.Examples.CartChain.ForestModel
-import AOCM.Models.RodForest.Cartesian
+module
+
+public import AOCM.Examples.CartChain.ForestModel
+public import AOCM.Models.RodForest.Cartesian
 
 /-!
 # Cartesian and mechanical contracts for the assembled applications
@@ -8,6 +10,8 @@ The tests start from the physical specifications. They require the actual
 Cartesian derivatives, the stated cart potential and the prescribed drive and
 drag coefficients, without an assumed force formula or energy identity.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

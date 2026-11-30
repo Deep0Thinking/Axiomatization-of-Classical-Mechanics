@@ -1,9 +1,13 @@
-import AOCM.Coordinates.Basic
+module
+
+public import AOCM.Coordinates.Basic
 
 /-!
 # Free motion and oscillator coordinate examples
 -/
 
+
+@[expose] public section
 
 noncomputable section
 

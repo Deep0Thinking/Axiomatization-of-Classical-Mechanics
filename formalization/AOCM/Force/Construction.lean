@@ -1,5 +1,7 @@
-import AOCM.Coordinates.LocalLaw
-import AOCM.Force.ConnectorCoordinates
+module
+
+public import AOCM.Coordinates.LocalLaw
+public import AOCM.Force.ConnectorCoordinates
 
 /-!
 # Constructing a law from prescribed covariant acceleration
@@ -7,6 +9,8 @@ import AOCM.Force.ConnectorCoordinates
 Subtract the connection term in each chart, pull back the local second-order
 field, and prove overlap agreement using the intrinsic connection operator.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

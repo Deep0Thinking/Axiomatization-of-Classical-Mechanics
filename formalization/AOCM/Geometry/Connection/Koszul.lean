@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Metric
-import Mathlib.Geometry.Manifold.VectorBundle.Tensoriality
+module
+
+public import AOCM.Geometry.Connection.Metric
+public import Mathlib.Geometry.Manifold.VectorBundle.Tensoriality
 
 /-!
 # The intrinsic Koszul covariant derivative
@@ -10,6 +12,8 @@ Leibniz rule proved from the metric differential and Lie-bracket identities.
 Its torsion vanishes and it satisfies the metric product rule. Smoothness is
 proved separately in KoszulRegularity; no connection is assumed in this construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -203,7 +207,7 @@ theorem koszulDerivativeValue_pairing (X Y Z : VectorField Q) (q : Q.Carrier)
     (hZ : MDifferentiableAt Q.model Q.model.tangent (fun r => (⟨r, Z r⟩ : Q.KinematicState)) q) :
     g.form q (g.koszulDerivativeValue Y q (X q)) (Z q) = g.koszul X Y Z q := by
   classical
-  rw [koszulDerivativeValue, dif_pos hY]
+  rw [koszulDerivativeValue, dite_eq_left hY]
   exact g.koszulCovariantAt_pairing X Y Z q hX hY hZ
 
 /-- The Koszul formula defines an actual covariant derivative. -/

@@ -1,5 +1,7 @@
-import AOCM.Dynamics.EvolutionModel
-import AOCM.Force.NewtonEquation
+module
+
+public import AOCM.Dynamics.EvolutionModel
+public import AOCM.Force.NewtonEquation
 
 /-!
 # Evolution derived from a Newtonian model
@@ -8,6 +10,8 @@ A Newtonian model supplies the configuration geometry, admitted domain, mass
 metric, reference connection and force law. Newton's equation derives its
 evolution field and proves the second-order property on the tangent state space.
 -/
+
+@[expose] public section
 
 noncomputable section
 

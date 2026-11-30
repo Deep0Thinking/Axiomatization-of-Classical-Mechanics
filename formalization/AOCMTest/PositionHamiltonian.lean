@@ -1,4 +1,6 @@
-import AOCM.Examples.PositionHamiltonian
+module
+
+public import AOCM.Examples.PositionHamiltonian
 
 /-!
 # Position-Hamiltonian contracts
@@ -7,6 +9,8 @@ The singular momentum Hessian is compatible with a complete, uniquely evolving
 Hamiltonian model. These contracts use the intrinsic cotangent construction and
 its common evolution interface, rather than a separate coordinate ODE.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import AOCM.Evolution.UniformLocalEvolution
+module
+
+public import AOCM.Evolution.UniformLocalEvolution
 
 /-!
 # Completeness and escape from compact subsets
@@ -7,6 +9,8 @@ Completeness and compact escape (`def:completeness`, `prop:continuation`). Compa
 manifold D. Both finite time directions are treated; no compactness of the
 projection onto part of the state alone is substituted for compactness of the state.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -48,7 +52,7 @@ theorem uniform_time_on_compact [E.field.HasUniformLocalExistence] (γ : E.Motio
     have hh := (isMIntegralCurveOn_comp_sub (dt := t.val)).mpr hη
     convert! hh using 1
     ext s
-    simp only [J, mem_Ioo, mem_setOf_eq]
+    simp only [J, mem_Ioo, mem_ofPred_eq]
     constructor <;> intro h <;> constructor <;> linarith [h.1, h.2]
   have hclock : ∀ s ∈ J.openSet, E.domain.time ((η ∘ (· - t.val)) s) = s := by
     intro s hs

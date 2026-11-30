@@ -1,5 +1,7 @@
-import AOCM.Energy.PotentialDomain
-import AOCM.Examples.CartChain.Geometry
+module
+
+public import AOCM.Energy.PotentialDomain
+public import AOCM.Examples.CartChain.Geometry
 
 /-!
 # Parameters and collision-free states of the cart–pendulum model
@@ -8,6 +10,8 @@ The configuration is the complete regular level. Only the admitted open domain
 excludes particle collisions. Every tangent velocity is admitted above an allowed
 configuration; ambient velocities are obtained through the actual embedding.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

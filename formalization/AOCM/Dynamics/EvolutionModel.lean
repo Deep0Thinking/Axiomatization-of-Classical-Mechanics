@@ -1,6 +1,8 @@
-import AOCM.Dynamics.MotionLifting
-import AOCM.Dynamics.StateSpace
-import AOCM.Evolution.Basic
+module
+
+public import AOCM.Dynamics.MotionLifting
+public import AOCM.Dynamics.StateSpace
+public import AOCM.Evolution.Basic
 
 /-!
 # Configuration motions of a common evolution model
@@ -10,6 +12,8 @@ configuration histories from state motions. `MechanicalModel` occurs only in
 compatibility bridges; the public interface takes shared evolution data and
 an explicit second-order proof.
 -/
+
+@[expose] public section
 
 noncomputable section
 

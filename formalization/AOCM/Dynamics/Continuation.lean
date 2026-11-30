@@ -1,4 +1,6 @@
-import AOCM.Dynamics.UniformLocalEvolution
+module
+
+public import AOCM.Dynamics.UniformLocalEvolution
 
 /-!
 # Completeness and continuation for configuration motions
@@ -9,6 +11,8 @@ results are in `AOCM.Evolution.Continuation`. Compactness is taken in the admitt
 state manifold D. Both finite time directions are treated; no compactness of the
 configuration projection alone is substituted for compactness of the state.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -50,7 +54,7 @@ theorem uniform_time_on_compact (γ : Motion M I) (hmax : γ.IsMaximal)
     have hh := (isMIntegralCurveOn_comp_sub (dt := t.val)).mpr hη
     convert! hh using 1
     ext s
-    simp only [J, mem_Ioo, mem_setOf_eq]
+    simp only [J, mem_Ioo, mem_ofPred_eq]
     constructor <;> intro h <;> constructor <;> linarith [h.1, h.2]
   have hclock : ∀ s ∈ J.openSet, M.domain.time ((η ∘ (· - t.val)) s) = s := by
     intro s hs

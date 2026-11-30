@@ -1,10 +1,14 @@
-import AOCM.Examples.CaldirolaKanaiHamiltonian
-import AOCM.Examples.VariationalRegular
-import AOCM.Examples.VariationalSingular
+module
+
+public import AOCM.Examples.CaldirolaKanaiHamiltonian
+public import AOCM.Examples.VariationalRegular
+public import AOCM.Examples.VariationalSingular
 
 /-!
 # Explicit Lagrangian and Hamiltonian examples from the manuscript
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

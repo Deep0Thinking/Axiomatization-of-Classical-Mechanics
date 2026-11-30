@@ -1,19 +1,23 @@
-import AOCM.Constraints.Holonomic
-import AOCM.Coordinates.StateCurve
-import AOCM.Dynamics.Continuation
-import AOCM.Kinematics.FullDomain
-import AOCM.Models.Cartesian
-import AOCM.Models.Circle
-import AOCM.Models.CircleKinematics
-import AOCM.Models.SphereEmbedding
-import AOCM.Particles.Basic
-import AOCM.Reference.AccelerationComparison
-import AOCM.Reference.MetricScaling
-import Mathlib.Geometry.Manifold.Algebra.Structures
+module
+
+public import AOCM.Constraints.Holonomic
+public import AOCM.Coordinates.StateCurve
+public import AOCM.Dynamics.Continuation
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Models.Cartesian
+public import AOCM.Models.Circle
+public import AOCM.Models.CircleKinematics
+public import AOCM.Models.SphereEmbedding
+public import AOCM.Particles.Basic
+public import AOCM.Reference.AccelerationComparison
+public import AOCM.Reference.MetricScaling
+public import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!
 # The circle, its tangent states and the simple pendulum
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -52,15 +56,15 @@ def ambientVelocity (q : configuration.Carrier) (v : configuration.Velocity q) :
 /-- Circle tangent representation: actual tangent vectors are represented exactly by perpendicular ambient vectors. -/
 theorem tangent_representation (q : configuration.Carrier) (w : Plane) :
     (∃ v : configuration.Velocity q, ambientVelocity q v = w) ↔ inner ℝ (position q) w = 0 := by
-  letI : Fact (Module.finrank ℝ Plane = 1 + 1) := ⟨by simp [Plane]⟩
-  change w ∈ (mfderiv (𝓡 1) 𝓘(ℝ, Plane) (Subtype.val : UnitCircle → Plane) q).range ↔ _
-  rw [range_mfderiv_coe_sphere]
+  let : Fact (Module.finrank ℝ Plane = 1 + 1) := ⟨by simp [Plane]⟩
+  change w ∈ (mvfderiv (𝓡 1) (Subtype.val : UnitCircle → Plane) q).range ↔ _
+  rw [range_mvfderiv_subtypeVal]
   exact Submodule.mem_orthogonal_singleton_iff_inner_right
 
 theorem tangent_representation_injective (q : configuration.Carrier) :
     Function.Injective (ambientVelocity q) := by
-  letI : Fact (Module.finrank ℝ Plane = 1 + 1) := ⟨by simp [Plane]⟩
-  exact mfderiv_coe_sphere_injective (n := 1) q
+  let : Fact (Module.finrank ℝ Plane = 1 + 1) := ⟨by simp [Plane]⟩
+  convert! injective_mvfderiv_subtypeVal_sphere (n := 1) q
 
 /-- Circle state representation: the full tangent bundle corresponds to tagged pairs with the two constraints. -/
 theorem state_representation :
@@ -263,7 +267,7 @@ theorem compact_state_container (a b R : ℝ) :
     ∃ K : Set domain.Point, IsCompact K ∧ ∀ z : domain.Point,
       a ≤ domain.time z → domain.time z ≤ b →
       ‖ambientVelocity (domain.configuration z) (domain.velocity z)‖ ≤ R → z ∈ K := by
-  letI : CompactSpace configuration.Carrier :=
+  let : CompactSpace configuration.Carrier :=
     isCompact_iff_compactSpace.mp (isCompact_sphere (0 : Plane) 1)
   let f : ℝ × (configuration.Carrier × Plane) → domain.Point :=
     fun p => ⟨(p.1, ⟨p.2.1, projection p.2.1 p.2.2⟩), Set.mem_univ _⟩

@@ -1,4 +1,6 @@
-import AOCM.Examples.LowRegularity
+module
+
+public import AOCM.Examples.LowRegularity
 
 /-!
 # Deterministic evolution with a discontinuous field
@@ -8,6 +10,8 @@ through every initial state and unique classical motions. Its field and its
 initial-state evolution map are discontinuous. Existence and uniqueness alone
 therefore do not impose ambient continuity or continuous dependence.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -225,7 +229,7 @@ theorem field_not_isContinuous : ¬ field.IsContinuous := by
 /-- C¹ field regularity is impossible as well. -/
 theorem field_not_isC1 : ¬ field.IsC1 := by
   intro h
-  letI := h
+  let := h
   exact field_not_isContinuous inferInstance
 
 /-- Even at time one, the evolution need not depend continuously on its initial state. -/

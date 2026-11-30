@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Metric
-import AOCM.Reference.Changes
+module
+
+public import AOCM.Geometry.Connection.Metric
+public import AOCM.Reference.Changes
 
 /-!
 # Metric compatibility under constant scaling
@@ -8,6 +10,8 @@ A connection compatible with a mass metric remains compatible when the metric
 is multiplied by a positive constant. The proof differentiates the actual
 metric pairing, without changing or identifying the connection structures.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

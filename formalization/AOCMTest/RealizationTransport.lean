@@ -1,6 +1,10 @@
-import AOCM.Models.RealizationTransport
+module
+
+public import AOCM.Models.RealizationTransport
 
 /-! Contracts for native restriction, initial states and maximality. -/
+
+@[expose] public section
 
 namespace AOCMTest.RealizationTransport
 

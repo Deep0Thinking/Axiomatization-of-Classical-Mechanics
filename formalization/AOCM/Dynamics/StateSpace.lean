@@ -1,6 +1,8 @@
-import AOCM.Kinematics.BundleTopology
-import AOCM.Kinematics.Configuration
-import AOCM.Kinematics.StateManifold
+module
+
+public import AOCM.Kinematics.BundleTopology
+public import AOCM.Kinematics.Configuration
+public import AOCM.Kinematics.StateManifold
 
 /-!
 # Tangent bundles as state manifolds
@@ -9,6 +11,8 @@ The tangent-state adapter retains the existing carrier, topology, and bundle
 charts. It supplies the common state manifold while keeping the chosen
 configuration geometry available for the second-order hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 

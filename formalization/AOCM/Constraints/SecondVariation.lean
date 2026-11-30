@@ -1,7 +1,9 @@
-import AOCM.Constraints.Equations
-import AOCM.Constraints.Equilibrium
-import AOCM.Lagrangian.MetricHessianCoordinates
-import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+module
+
+public import AOCM.Constraints.Equations
+public import AOCM.Constraints.Equilibrium
+public import AOCM.Lagrangian.MetricHessianCoordinates
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # Constrained second variation and local minimum tests
@@ -11,6 +13,8 @@ critical. Its pullback equals the original constrained potential, so the
 critical-point Hessian chain rule gives the stated second variation.
 The original strict sufficient and semidefinite necessary tests are retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

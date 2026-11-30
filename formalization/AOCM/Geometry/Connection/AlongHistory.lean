@@ -1,4 +1,6 @@
-import AOCM.Geometry.Connection.HistoryField
+module
+
+public import AOCM.Geometry.Connection.HistoryField
 
 /-!
 # Covariant differentiation along a history
@@ -6,6 +8,8 @@ import AOCM.Geometry.Connection.HistoryField
 The local formula is constructed from the supplied connection. Its agreement
 on overlapping frames is proved before defining the intrinsic operation.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -50,7 +54,7 @@ theorem localAlong_congr (W Z : HistoryField γ) (t : I.Point)
   intro i _
   have hc : HistoryField.coefficient W e b i =ᶠ[𝓝 t] HistoryField.coefficient Z e b i := by
     filter_upwards [h] with s hs
-    exact congrArg (e.localFrame_coeff Q.model b i (γ s)) hs
+    exact congrArg (e.localFrameCoeff Q.model b i (γ s)) hs
   rw [hc.eq_of_nhds, TimeInterval.scalarDeriv_congr hc]
 
 theorem localAlong_sum {κ : Type*} (s : Finset κ) (W : κ → HistoryField γ) (t : I.Point)

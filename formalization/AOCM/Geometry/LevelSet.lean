@@ -1,7 +1,9 @@
-import AOCM.Coordinates.StateChart
-import AOCM.Geometry.Submersion
-import Mathlib.Data.Countable.Small
-import Mathlib.Geometry.Manifold.SmoothEmbedding
+module
+
+public import AOCM.Coordinates.StateChart
+public import AOCM.Geometry.Submersion
+public import Mathlib.Basic.Countable.Small
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # Smooth regular-level atlases and inclusion
@@ -11,6 +13,8 @@ smooth atlas and an actual immersion normal form for inclusion. Countable
 separation permits transport to an equivalent carrier in any type universe.
 No configuration manifold or embedding of the level set is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -90,7 +94,7 @@ theorem level_isManifold (c : {x // f x = 0} → LevelNormalChart M E F f)
     (hsource : ∀ q, q.val ∈ (c q).chart.source) :
     @IsManifold ℝ _ E _ _ E _ 𝓘(ℝ, E) ∞ {x // f x = 0} _
       (levelChartedSpace M E F f c hsource) := by
-  letI := levelChartedSpace M E F f c hsource
+  let := levelChartedSpace M E F f c hsource
   apply isManifold_of_contDiffOn
   rintro e e' ⟨q, rfl⟩ ⟨r, rfl⟩
   simpa only [modelWithCornersSelf_coe, modelWithCornersSelf_coe_symm,
@@ -158,7 +162,11 @@ theorem exists_levelNormalChart (M : ConfigurationManifold) (k : ℕ) (hkm : k �
   have hd : fderiv ℝ g a = (mfderiv M.model 𝓘(ℝ, F) f q).comp
       (mfderiv 𝓘(ℝ, M.ModelSpace) M.model φ.chart.symm a) := by
     change fderiv ℝ (f ∘ φ.chart.symm) a = _
-    rw [← mfderiv_eq_fderiv, mfderiv_comp a
+    have hnorm : mfderiv 𝓘(ℝ, M.ModelSpace) 𝓘(ℝ, F) (f ∘ φ.chart.symm) a =
+        fderiv ℝ (f ∘ φ.chart.symm) a := by
+      rw [mfderiv_eq_fderiv]
+      rfl
+    rw [← hnorm, mfderiv_comp a
       (f.contMDiff.mdifferentiable (by simp) _) (hφi.mdifferentiableAt (by simp)),
       φ.chart.left_inv hq]
   have hsurj : Function.Surjective (fderiv ℝ g a) := by
@@ -209,7 +217,7 @@ variable (M : ConfigurationManifold) (E F : Type)
 theorem transportedLevel_isManifold :
     @IsManifold ℝ _ E _ _ E _ 𝓘(ℝ, E) ∞ X _
       (transportedLevelChartedSpace M E F f c hsource h) := by
-  letI := transportedLevelChartedSpace M E F f c hsource h
+  let := transportedLevelChartedSpace M E F f c hsource h
   apply isManifold_of_contDiffOn
   rintro e e' ⟨q, rfl⟩ ⟨r, rfl⟩
   simpa only [modelWithCornersSelf_coe, modelWithCornersSelf_coe_symm,
@@ -227,10 +235,10 @@ theorem level_inclusion_embedding (M : ConfigurationManifold) (E F : Type)
     letI := transportedLevelChartedSpace M E F f c hsource h
     Manifold.IsSmoothEmbedding 𝓘(ℝ, E) M.model ∞
       (fun x : X => (h x).val) := by
-  letI := transportedLevelChartedSpace M E F f c hsource h
-  letI := transportedLevel_isManifold M E F f c hsource h
+  let := transportedLevelChartedSpace M E F f c hsource h
+  let := transportedLevel_isManifold M E F f c hsource h
   refine ⟨?_, Topology.IsEmbedding.subtypeVal.comp h.isEmbedding⟩
-  refine ⟨F, inferInstance, inferInstance, ?_⟩
+  apply Manifold.IsImmersionOfComplement.isImmersion (F := F)
   intro q
   let d := ((c (h q)).slice (h q)).lift_openEmbedding h.symm.isOpenEmbedding
   let e := (c (h q)).chart.trans L.toHomeomorph.toOpenPartialHomeomorph

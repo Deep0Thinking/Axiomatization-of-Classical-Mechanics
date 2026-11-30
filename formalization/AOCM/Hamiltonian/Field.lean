@@ -1,5 +1,7 @@
-import AOCM.Geometry.OpenSubsetDerivative
-import AOCM.Hamiltonian.Canonical
+module
+
+public import AOCM.Geometry.OpenSubsetDerivative
+public import AOCM.Hamiltonian.Canonical
 
 /-!
 # Hamiltonian vector fields on open phase domains
@@ -8,6 +10,8 @@ import AOCM.Hamiltonian.Canonical
 a smooth scalar function and the canonical two-form. `Canonical.field_smooth`
 proves its regularity, including on an empty open domain.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

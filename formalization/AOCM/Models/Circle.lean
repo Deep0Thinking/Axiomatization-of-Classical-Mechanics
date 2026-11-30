@@ -1,10 +1,14 @@
-import AOCM.Kinematics.Configuration
-import Mathlib.Geometry.Manifold.Instances.Sphere
+module
+
+public import AOCM.Kinematics.Configuration
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The circle as a configuration manifold
 -/
 
+
+@[expose] public section
 
 noncomputable section
 
