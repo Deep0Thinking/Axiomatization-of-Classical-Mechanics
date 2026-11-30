@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "scope": "Named theorem proofs only; no holes in definitions or theorem statements. Every transitive dependent must be labeled.",
+  "obligations": []
+}
