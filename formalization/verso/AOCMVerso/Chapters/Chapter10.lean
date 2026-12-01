@@ -31,7 +31,7 @@ with its standard smooth cotangent-bundle structure
 ([Lee 2013](/references/#cite-lee2013smooth), Chapter 11).
 
 :::aocm_links
-[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.ConfigurationManifold.PhaseSpace"}[`ConfigurationManifold.PhaseSpace`]
+[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.ConfigurationManifold.PhaseSpace"}[`ConfigurationManifold.PhaseSpace`]
 :::
 ::::
 
@@ -44,7 +44,7 @@ $$`\rho_Q:\mathcal P_Q\to Q,\qquad\rho_Q((q,p_q)):=q.`
 
 
 :::aocm_links
-[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.ConfigurationManifold.phaseProjection"}[`ConfigurationManifold.phaseProjection`]
+[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.ConfigurationManifold.phaseProjection"}[`ConfigurationManifold.phaseProjection`]
 :::
 ::::
 
@@ -63,7 +63,7 @@ Write $`(x,p)=\varphi_{\mathrm{cot}}(\zeta)` for the
 _induced cotangent coordinates_ of $`\zeta\in\rho_Q^{-1}(U)`.
 
 :::aocm_links
-[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.ConfigurationChart.cotangentChart"}[`ConfigurationChart.cotangentChart`] · {bpref "lean:AOCM.ConfigurationChart.cotangentChart_spec"}[`ConfigurationChart.cotangentChart_spec`]
+[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.ConfigurationChart.cotangentChart"}[`ConfigurationChart.cotangentChart`] · {bpref "lean:AOCM.ConfigurationChart.cotangentChart_spec"}[`ConfigurationChart.cotangentChart_spec`]
 :::
 ::::
 
@@ -87,7 +87,7 @@ W_\zeta\in T_\zeta\mathcal P_Q.`
 
 
 :::aocm_links
-[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.Canonical.liouville"}[`Canonical.liouville`]
+[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Canonical.liouville"}[`Canonical.liouville`]
 :::
 ::::
 
@@ -101,7 +101,7 @@ $$`\omega_Q:=-d\theta_Q.`
 
 
 :::aocm_links
-[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.Canonical.form"}[`Canonical.form`] · {bpref "lean:AOCM.Canonical.form_chart_independent"}[`Canonical.form_chart_independent`]
+[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Canonical.form"}[`Canonical.form`] · {bpref "lean:AOCM.Canonical.form_chart_independent"}[`Canonical.form_chart_independent`]
 :::
 ::::
 
@@ -117,7 +117,7 @@ $$`\omega_Q|_{\rho_Q^{-1}(U)}=\sum_{i=1}^n dx^i\wedge dp_i.`
 
 
 :::aocm_links
-[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.Canonical.coordinate_form"}[`Canonical.coordinate_form`] · {bpref "lean:AOCM.Canonical.formInChart_apply"}[`Canonical.formInChart_apply`]
+[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Canonical.coordinate_form"}[`Canonical.coordinate_form`] · {bpref "lean:AOCM.Canonical.formInChart_apply"}[`Canonical.formInChart_apply`]
 :::
 ::::
 
@@ -132,7 +132,7 @@ For every configuration manifold $`Q`, the canonical two-form
 $`\omega_Q` is symplectic on $`\mathcal P_Q`.
 
 :::aocm_links
-[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.Canonical.closed"}[`Canonical.closed`] · {bpref "lean:AOCM.Canonical.nondegenerate"}[`Canonical.nondegenerate`] · {bpref "lean:AOCM.Canonical.alternating"}[`Canonical.alternating`] · {bpref "lean:AOCM.Canonical.form_smooth"}[`Canonical.form_smooth`] · {bpref "lean:AOCM.Canonical.form_regular"}[`Canonical.form_regular`]
+[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Canonical.closed"}[`Canonical.closed`] · {bpref "lean:AOCM.Canonical.nondegenerate"}[`Canonical.nondegenerate`] · {bpref "lean:AOCM.Canonical.alternating"}[`Canonical.alternating`] · {bpref "lean:AOCM.Canonical.form_smooth"}[`Canonical.form_smooth`] · {bpref "lean:AOCM.Canonical.form_regular"}[`Canonical.form_regular`]
 :::
 ::::
 
@@ -166,7 +166,7 @@ A _smooth Hamiltonian on $`\Omega`_ is a function
 $`H\in C^\infty(\Omega,\mathbb R)`.
 
 :::aocm_links
-[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.Hamiltonian"}[`Hamiltonian`] · {bpref "lean:AOCM.PhaseDomain"}[`PhaseDomain`]
+[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Hamiltonian"}[`Hamiltonian`] · {bpref "lean:AOCM.PhaseDomain"}[`PhaseDomain`]
 :::
 ::::
 
@@ -184,7 +184,7 @@ $$`\operatorname{Adm}_{\Omega}^{\mathrm{ph}}(I):=
 
 
 :::aocm_links
-[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.Hamiltonian.AdmissibleHistory"}[`Hamiltonian.AdmissibleHistory`]
+[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Hamiltonian.AdmissibleHistory"}[`Hamiltonian.AdmissibleHistory`]
 :::
 ::::
 
@@ -201,7 +201,7 @@ $$`\eta_\sigma:I\to\Omega,\qquad\eta_\sigma(t):=(t,\sigma(t)).`
 
 
 :::aocm_links
-[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.CotangentHamiltonianModel.liftHistory"}[`CotangentHamiltonianModel.liftHistory`]
+[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.CotangentHamiltonianModel.liftHistory"}[`CotangentHamiltonianModel.liftHistory`]
 :::
 ::::
 
@@ -228,7 +228,7 @@ $$`\forall t\in I\ \forall w\in T_{\sigma(t)}\mathcal P_Q,\qquad
 
 
 :::aocm_links
-[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.HamiltonianPrinciple"}[`HamiltonianPrinciple`]
+[Paper, p. 65](/../output/pdf/aocm.pdf#page=65) · {bpref "lean:AOCM.HamiltonianPrinciple"}[`HamiltonianPrinciple`]
 :::
 ::::
 
@@ -247,7 +247,7 @@ $$`\begin{aligned}
 Its principle is the Hamiltonian principle.
 
 :::aocm_links
-[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.CotangentHamiltonianModel"}[`CotangentHamiltonianModel`] · {bpref "lean:AOCM.CotangentHamiltonianModel.IsMotion"}[`CotangentHamiltonianModel.IsMotion`]
+[Paper, p. 65](/../output/pdf/aocm.pdf#page=65) · {bpref "lean:AOCM.CotangentHamiltonianModel"}[`CotangentHamiltonianModel`] · {bpref "lean:AOCM.CotangentHamiltonianModel.IsMotion"}[`CotangentHamiltonianModel.IsMotion`]
 :::
 ::::
 
@@ -266,7 +266,7 @@ $$`\operatorname{Mot}_{\mathcal M_H}(I):=
 
 
 :::aocm_links
-[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.CotangentHamiltonianModel.IsMotion"}[`CotangentHamiltonianModel.IsMotion`] · {bpref "lean:AOCM.CotangentHamiltonianModel.Motion"}[`CotangentHamiltonianModel.Motion`] · {bpref "lean:AOCM.Hamiltonian.SatisfiesSymplecticEquation"}[`Hamiltonian.SatisfiesSymplecticEquation`]
+[Paper, p. 65](/../output/pdf/aocm.pdf#page=65) · {bpref "lean:AOCM.CotangentHamiltonianModel.IsMotion"}[`CotangentHamiltonianModel.IsMotion`] · {bpref "lean:AOCM.CotangentHamiltonianModel.Motion"}[`CotangentHamiltonianModel.Motion`] · {bpref "lean:AOCM.Hamiltonian.SatisfiesSymplecticEquation"}[`Hamiltonian.SatisfiesSymplecticEquation`]
 :::
 ::::
 
@@ -324,7 +324,7 @@ $$`X_h(\zeta):=\bigl((\omega_Q|_O)_\zeta^\flat\bigr)^{-1}(dh_\zeta)
 
 
 :::aocm_links
-[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Canonical.field"}[`Canonical.field`] · {bpref "lean:AOCM.Canonical.field_characterization"}[`Canonical.field_characterization`] · {bpref "lean:AOCM.Canonical.field_unique"}[`Canonical.field_unique`] · {bpref "lean:AOCM.Canonical.field_smooth"}[`Canonical.field_smooth`] · {bpref "lean:AOCM.Hamiltonian.field"}[`Hamiltonian.field`] · {bpref "lean:AOCM.Canonical.sharp_smooth"}[`Canonical.sharp_smooth`] · {bpref "lean:AOCM.Canonical.differential_smooth"}[`Canonical.differential_smooth`]
+[Paper, p. 66](/../output/pdf/aocm.pdf#page=66) · {bpref "lean:AOCM.Canonical.field"}[`Canonical.field`] · {bpref "lean:AOCM.Canonical.field_characterization"}[`Canonical.field_characterization`] · {bpref "lean:AOCM.Canonical.field_unique"}[`Canonical.field_unique`] · {bpref "lean:AOCM.Canonical.field_smooth"}[`Canonical.field_smooth`] · {bpref "lean:AOCM.Hamiltonian.field"}[`Hamiltonian.field`] · {bpref "lean:AOCM.Canonical.sharp_smooth"}[`Canonical.sharp_smooth`] · {bpref "lean:AOCM.Canonical.differential_smooth"}[`Canonical.differential_smooth`]
 :::
 ::::
 
@@ -357,7 +357,7 @@ $$`\sigma\in\operatorname{Mot}_{\mathcal M_H}(I)
 
 
 :::aocm_links
-[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Hamiltonian.isMotion_iff_symplecticEquation"}[`Hamiltonian.isMotion_iff_symplecticEquation`] · {bpref "lean:AOCM.Hamiltonian.eq_field_iff_symplecticEquation"}[`Hamiltonian.eq_field_iff_symplecticEquation`]
+[Paper, p. 66](/../output/pdf/aocm.pdf#page=66) · {bpref "lean:AOCM.Hamiltonian.isMotion_iff_symplecticEquation"}[`Hamiltonian.isMotion_iff_symplecticEquation`] · {bpref "lean:AOCM.Hamiltonian.eq_field_iff_symplecticEquation"}[`Hamiltonian.eq_field_iff_symplecticEquation`]
 :::
 ::::
 
@@ -385,7 +385,7 @@ $$`\widehat X_H((t,\zeta))
 
 
 :::aocm_links
-[Paper, p. 64](/../output/pdf/aocm.pdf#page=64) · {bpref "lean:AOCM.Hamiltonian.evolutionField"}[`Hamiltonian.evolutionField`]
+[Paper, p. 66](/../output/pdf/aocm.pdf#page=66) · {bpref "lean:AOCM.Hamiltonian.evolutionField"}[`Hamiltonian.evolutionField`]
 :::
 ::::
 
@@ -404,7 +404,7 @@ $$`T_z\operatorname{pr}_2[\Gamma(z)]=X_{H_t}(\zeta)
 
 
 :::aocm_links
-[Paper, p. 65](/../output/pdf/aocm.pdf#page=65) · {bpref "lean:AOCM.Hamiltonian.liftedField_smooth"}[`Hamiltonian.liftedField_smooth`] · {bpref "lean:AOCM.Hamiltonian.evolutionField_time_component"}[`Hamiltonian.evolutionField_time_component`] · {bpref "lean:AOCM.Hamiltonian.evolutionField_phase_component"}[`Hamiltonian.evolutionField_phase_component`] · {bpref "lean:AOCM.Hamiltonian.eq_evolutionField_of_phase_component"}[`Hamiltonian.eq_evolutionField_of_phase_component`] · {bpref "lean:AOCM.Hamiltonian.existsUnique_evolutionField"}[`Hamiltonian.existsUnique_evolutionField`]
+[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.Hamiltonian.liftedField_smooth"}[`Hamiltonian.liftedField_smooth`] · {bpref "lean:AOCM.Hamiltonian.evolutionField_time_component"}[`Hamiltonian.evolutionField_time_component`] · {bpref "lean:AOCM.Hamiltonian.evolutionField_phase_component"}[`Hamiltonian.evolutionField_phase_component`] · {bpref "lean:AOCM.Hamiltonian.eq_evolutionField_of_phase_component"}[`Hamiltonian.eq_evolutionField_of_phase_component`] · {bpref "lean:AOCM.Hamiltonian.existsUnique_evolutionField"}[`Hamiltonian.existsUnique_evolutionField`]
 :::
 ::::
 
@@ -450,7 +450,7 @@ $$`\mathscr E=(\mathcal P_Q,\Omega,\Gamma)\text{ is an evolution model},
 
 
 :::aocm_links
-[Paper, p. 65](/../output/pdf/aocm.pdf#page=65) · {bpref "lean:AOCM.CotangentHamiltonianModel.toEvolutionModel_motion_iff"}[`CotangentHamiltonianModel.toEvolutionModel_motion_iff`] · {bpref "lean:AOCM.CotangentHamiltonianModel.realizes"}[`CotangentHamiltonianModel.realizes`] · {bpref "lean:AOCM.CotangentHamiltonianModel.realizesModel"}[`CotangentHamiltonianModel.realizesModel`] · {bpref "lean:AOCM.CotangentHamiltonianModel.realization_unique"}[`CotangentHamiltonianModel.realization_unique`] · {bpref "lean:AOCM.CotangentHamiltonianModel.existsUnique_realization"}[`CotangentHamiltonianModel.existsUnique_realization`]
+[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.CotangentHamiltonianModel.toEvolutionModel_motion_iff"}[`CotangentHamiltonianModel.toEvolutionModel_motion_iff`] · {bpref "lean:AOCM.CotangentHamiltonianModel.realizes"}[`CotangentHamiltonianModel.realizes`] · {bpref "lean:AOCM.CotangentHamiltonianModel.realizesModel"}[`CotangentHamiltonianModel.realizesModel`] · {bpref "lean:AOCM.CotangentHamiltonianModel.realization_unique"}[`CotangentHamiltonianModel.realization_unique`] · {bpref "lean:AOCM.CotangentHamiltonianModel.existsUnique_realization"}[`CotangentHamiltonianModel.existsUnique_realization`]
 :::
 ::::
 
@@ -487,7 +487,7 @@ $$`\mathscr E_{\mathcal M_H}:=(\mathcal P_Q,\Omega,\widehat X_{H}).`
 
 
 :::aocm_links
-[Paper, p. 65](/../output/pdf/aocm.pdf#page=65) · {bpref "lean:AOCM.CotangentHamiltonianModel.toEvolutionModel"}[`CotangentHamiltonianModel.toEvolutionModel`] · {bpref "lean:AOCM.CotangentHamiltonianModel.toEvolutionModel_field"}[`CotangentHamiltonianModel.toEvolutionModel_field`]
+[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.CotangentHamiltonianModel.toEvolutionModel"}[`CotangentHamiltonianModel.toEvolutionModel`] · {bpref "lean:AOCM.CotangentHamiltonianModel.toEvolutionModel_field"}[`CotangentHamiltonianModel.toEvolutionModel_field`]
 :::
 ::::
 
@@ -505,7 +505,7 @@ $$`\operatorname{Mot}_{\mathcal M_H}(I)
 with inverse $`\eta\mapsto\operatorname{pr}_2\circ\eta`.
 
 :::aocm_links
-[Paper, p. 65](/../output/pdf/aocm.pdf#page=65) · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_bijective"}[`CotangentHamiltonianModel.motionEquiv_bijective`] · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_curve"}[`CotangentHamiltonianModel.motionEquiv_curve`]
+[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_bijective"}[`CotangentHamiltonianModel.motionEquiv_bijective`] · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_curve"}[`CotangentHamiltonianModel.motionEquiv_curve`]
 :::
 ::::
 
@@ -532,7 +532,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 66](/../output/pdf/aocm.pdf#page=66) · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_isMaximal_iff"}[`CotangentHamiltonianModel.motionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_extends_iff"}[`CotangentHamiltonianModel.motionEquiv_extends_iff`] · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_restrict"}[`CotangentHamiltonianModel.motionEquiv_restrict`]
+[Paper, p. 68](/../output/pdf/aocm.pdf#page=68) · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_isMaximal_iff"}[`CotangentHamiltonianModel.motionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_extends_iff"}[`CotangentHamiltonianModel.motionEquiv_extends_iff`] · {bpref "lean:AOCM.CotangentHamiltonianModel.motionEquiv_restrict"}[`CotangentHamiltonianModel.motionEquiv_restrict`]
 :::
 ::::
 
@@ -578,7 +578,7 @@ $$`\dot\xi^i(t)=\frac{\partial H_\varphi}{\partial p_i}
 
 
 :::aocm_links
-[Paper, p. 66](/../output/pdf/aocm.pdf#page=66) · {bpref "lean:AOCM.Hamiltonian.motion_iff_coordinates"}[`Hamiltonian.motion_iff_coordinates`] · {bpref "lean:AOCM.Canonical.eq_sharp_iff_coordinates"}[`Canonical.eq_sharp_iff_coordinates`] · {bpref "lean:AOCM.Hamiltonian.phaseDifferential_chart"}[`Hamiltonian.phaseDifferential_chart`] · {bpref "lean:AOCM.Hamiltonian.field_iff_coordinates"}[`Hamiltonian.field_iff_coordinates`]
+[Paper, p. 68](/../output/pdf/aocm.pdf#page=68) · {bpref "lean:AOCM.Hamiltonian.motion_iff_coordinates"}[`Hamiltonian.motion_iff_coordinates`] · {bpref "lean:AOCM.Canonical.eq_sharp_iff_coordinates"}[`Canonical.eq_sharp_iff_coordinates`] · {bpref "lean:AOCM.Hamiltonian.phaseDifferential_chart"}[`Hamiltonian.phaseDifferential_chart`] · {bpref "lean:AOCM.Hamiltonian.field_iff_coordinates"}[`Hamiltonian.field_iff_coordinates`]
 :::
 ::::
 
@@ -610,7 +610,7 @@ $`\dot\xi=0` cannot recover momentum. Thus this Hamiltonian
 construction requires no invertibility of that rule.
 
 :::aocm_links
-[Paper, p. 66](/../output/pdf/aocm.pdf#page=66) · {bpref "lean:AOCM.PositionHamiltonian.hamiltonian_apply"}[`PositionHamiltonian.hamiltonian_apply`] · {bpref "lean:AOCM.PositionHamiltonian.field_coordinates"}[`PositionHamiltonian.field_coordinates`] · {bpref "lean:AOCM.PositionHamiltonian.history_isMotion"}[`PositionHamiltonian.history_isMotion`] · {bpref "lean:AOCM.PositionHamiltonian.motion_coordinates"}[`PositionHamiltonian.motion_coordinates`] · {bpref "lean:AOCM.PositionHamiltonian.motion_momentum_coordinate"}[`PositionHamiltonian.motion_momentum_coordinate`] · {bpref "lean:AOCM.PositionHamiltonian.existsUnique_global_motion"}[`PositionHamiltonian.existsUnique_global_motion`] · {bpref "lean:AOCM.PositionHamiltonian.complete"}[`PositionHamiltonian.complete`] · {bpref "lean:AOCM.PositionHamiltonian.momentum_hessian_zero"}[`PositionHamiltonian.momentum_hessian_zero`] · {bpref "lean:AOCM.PositionHamiltonian.velocityRule_not_injective"}[`PositionHamiltonian.velocityRule_not_injective`]
+[Paper, p. 68](/../output/pdf/aocm.pdf#page=68) · {bpref "lean:AOCM.PositionHamiltonian.hamiltonian_apply"}[`PositionHamiltonian.hamiltonian_apply`] · {bpref "lean:AOCM.PositionHamiltonian.field_coordinates"}[`PositionHamiltonian.field_coordinates`] · {bpref "lean:AOCM.PositionHamiltonian.history_isMotion"}[`PositionHamiltonian.history_isMotion`] · {bpref "lean:AOCM.PositionHamiltonian.motion_coordinates"}[`PositionHamiltonian.motion_coordinates`] · {bpref "lean:AOCM.PositionHamiltonian.motion_momentum_coordinate"}[`PositionHamiltonian.motion_momentum_coordinate`] · {bpref "lean:AOCM.PositionHamiltonian.existsUnique_global_motion"}[`PositionHamiltonian.existsUnique_global_motion`] · {bpref "lean:AOCM.PositionHamiltonian.complete"}[`PositionHamiltonian.complete`] · {bpref "lean:AOCM.PositionHamiltonian.momentum_hessian_zero"}[`PositionHamiltonian.momentum_hessian_zero`] · {bpref "lean:AOCM.PositionHamiltonian.velocityRule_not_injective"}[`PositionHamiltonian.velocityRule_not_injective`]
 :::
 ::::
 
@@ -632,7 +632,7 @@ $$`\mathbb F L:D\to\mathbb R\times\mathcal P_Q,\qquad
 
 
 :::aocm_links
-[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.Lagrangian.legendre"}[`Lagrangian.legendre`]
+[Paper, p. 69](/../output/pdf/aocm.pdf#page=69) · {bpref "lean:AOCM.Lagrangian.legendre"}[`Lagrangian.legendre`]
 :::
 ::::
 
@@ -648,7 +648,7 @@ $$`L\text{ is regular}
 
 
 :::aocm_links
-[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.Lagrangian.regular_iff_localLegendre"}[`Lagrangian.regular_iff_localLegendre`] · {bpref "lean:AOCM.Lagrangian.momentum_coordinate"}[`Lagrangian.momentum_coordinate`] · {bpref "lean:AOCM.Lagrangian.velocityHessian_coordinate"}[`Lagrangian.velocityHessian_coordinate`] · {bpref "lean:AOCM.Lagrangian.legendreCoordinates_bijective_iff"}[`Lagrangian.legendreCoordinates_bijective_iff`] · {bpref "lean:AOCM.Lagrangian.legendre_in_coordinates"}[`Lagrangian.legendre_in_coordinates`] · {bpref "lean:AOCM.localDiffeomorph_of_bijective_fderiv"}[`localDiffeomorph_of_bijective_fderiv`] · {bpref "lean:AOCM.localDiffeomorphAt_chart_iff"}[`localDiffeomorphAt_chart_iff`]
+[Paper, p. 69](/../output/pdf/aocm.pdf#page=69) · {bpref "lean:AOCM.Lagrangian.regular_iff_localLegendre"}[`Lagrangian.regular_iff_localLegendre`] · {bpref "lean:AOCM.Lagrangian.momentum_coordinate"}[`Lagrangian.momentum_coordinate`] · {bpref "lean:AOCM.Lagrangian.velocityHessian_coordinate"}[`Lagrangian.velocityHessian_coordinate`] · {bpref "lean:AOCM.Lagrangian.legendreCoordinates_bijective_iff"}[`Lagrangian.legendreCoordinates_bijective_iff`] · {bpref "lean:AOCM.Lagrangian.legendre_in_coordinates"}[`Lagrangian.legendre_in_coordinates`] · {bpref "lean:AOCM.localDiffeomorph_of_bijective_fderiv"}[`localDiffeomorph_of_bijective_fderiv`] · {bpref "lean:AOCM.localDiffeomorphAt_chart_iff"}[`localDiffeomorphAt_chart_iff`]
 :::
 ::::
 
@@ -681,7 +681,7 @@ $$`\mathbb F L:\mathbb R\times TQ\longrightarrow\mathbb R\times T^*Q
 
 
 :::aocm_links
-[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.Lagrangian.IsHyperregular"}[`Lagrangian.IsHyperregular`]
+[Paper, p. 69](/../output/pdf/aocm.pdf#page=69) · {bpref "lean:AOCM.Lagrangian.IsHyperregular"}[`Lagrangian.IsHyperregular`]
 :::
 ::::
 
@@ -701,7 +701,7 @@ The Legendre map is therefore neither injective nor surjective, so
 $`L` is not hyperregular.
 
 :::aocm_links
-[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.VariationalExamples.regular_not_hyperregular"}[`VariationalExamples.regular_not_hyperregular`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_det"}[`VariationalExamples.expCosLagrangian_det`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_regular"}[`VariationalExamples.expCosLagrangian_regular`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_momentum_ne_zero"}[`VariationalExamples.expCosLagrangian_momentum_ne_zero`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_periodic"}[`VariationalExamples.expCosLagrangian_periodic`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_not_injective"}[`VariationalExamples.expCosLagrangian_not_injective`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_not_hyperregular"}[`VariationalExamples.expCosLagrangian_not_hyperregular`]
+[Paper, p. 69](/../output/pdf/aocm.pdf#page=69) · {bpref "lean:AOCM.VariationalExamples.regular_not_hyperregular"}[`VariationalExamples.regular_not_hyperregular`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_det"}[`VariationalExamples.expCosLagrangian_det`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_regular"}[`VariationalExamples.expCosLagrangian_regular`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_momentum_ne_zero"}[`VariationalExamples.expCosLagrangian_momentum_ne_zero`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_periodic"}[`VariationalExamples.expCosLagrangian_periodic`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_not_injective"}[`VariationalExamples.expCosLagrangian_not_injective`] · {bpref "lean:AOCM.VariationalExamples.expCosLagrangian_not_hyperregular"}[`VariationalExamples.expCosLagrangian_not_hyperregular`]
 :::
 ::::
 
@@ -719,7 +719,7 @@ $$`H_{L,V}:\Omega\to\mathbb R,\qquad H_{L,V}:=(E_L|_V)\circ\Phi^{-1}.`
 
 
 :::aocm_links
-[Paper, p. 67](/../output/pdf/aocm.pdf#page=67) · {bpref "lean:AOCM.Lagrangian.Branch.hamiltonian"}[`Lagrangian.Branch.hamiltonian`]
+[Paper, p. 69](/../output/pdf/aocm.pdf#page=69) · {bpref "lean:AOCM.Lagrangian.Branch.hamiltonian"}[`Lagrangian.Branch.hamiltonian`]
 :::
 ::::
 
@@ -755,7 +755,7 @@ $$`\operatorname{Mot}_{\mathcal M_{L,V}}(I)
 is a bijection with inverse $`\sigma\mapsto\rho_Q\circ\sigma`.
 
 :::aocm_links
-[Paper, p. 68](/../output/pdf/aocm.pdf#page=68) · {bpref "lean:AOCM.Lagrangian.Branch.stationary_iff_hamiltonian"}[`Lagrangian.Branch.stationary_iff_hamiltonian`] · {bpref "lean:AOCM.Lagrangian.Branch.reconstruct_unique"}[`Lagrangian.Branch.reconstruct_unique`] · {bpref "lean:AOCM.Lagrangian.Branch.history_bijection"}[`Lagrangian.Branch.history_bijection`] · {bpref "lean:AOCM.Lagrangian.Branch.nativeMotionEquiv_phaseLift"}[`Lagrangian.Branch.nativeMotionEquiv_phaseLift`] · {bpref "lean:AOCM.Lagrangian.Branch.nativeMotionEquiv_state"}[`Lagrangian.Branch.nativeMotionEquiv_state`]
+[Paper, p. 70](/../output/pdf/aocm.pdf#page=70) · {bpref "lean:AOCM.Lagrangian.Branch.stationary_iff_hamiltonian"}[`Lagrangian.Branch.stationary_iff_hamiltonian`] · {bpref "lean:AOCM.Lagrangian.Branch.reconstruct_unique"}[`Lagrangian.Branch.reconstruct_unique`] · {bpref "lean:AOCM.Lagrangian.Branch.history_bijection"}[`Lagrangian.Branch.history_bijection`] · {bpref "lean:AOCM.Lagrangian.Branch.nativeMotionEquiv_phaseLift"}[`Lagrangian.Branch.nativeMotionEquiv_phaseLift`] · {bpref "lean:AOCM.Lagrangian.Branch.nativeMotionEquiv_state"}[`Lagrangian.Branch.nativeMotionEquiv_state`]
 :::
 ::::
 
@@ -812,7 +812,7 @@ $$`T_z\Phi[\Gamma_{L|_V}(z)]
 
 
 :::aocm_links
-[Paper, p. 68](/../output/pdf/aocm.pdf#page=68) · {bpref "lean:AOCM.Lagrangian.Branch.evolutionField_conjugacy"}[`Lagrangian.Branch.evolutionField_conjugacy`]
+[Paper, p. 70](/../output/pdf/aocm.pdf#page=70) · {bpref "lean:AOCM.Lagrangian.Branch.evolutionField_conjugacy"}[`Lagrangian.Branch.evolutionField_conjugacy`]
 :::
 ::::
 
@@ -850,7 +850,7 @@ $$`\begin{aligned}
 where $`J\subseteq\mathbb R` ranges over nonempty open intervals.
 
 :::aocm_links
-[Paper, p. 69](/../output/pdf/aocm.pdf#page=69) · {bpref "lean:AOCM.Lagrangian.Branch.modelMotionEquiv_isMaximal_iff"}[`Lagrangian.Branch.modelMotionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.Lagrangian.Branch.modelMotionEquiv_extends_iff"}[`Lagrangian.Branch.modelMotionEquiv_extends_iff`] · {bpref "lean:AOCM.Lagrangian.Branch.modelMotionEquiv_restrict"}[`Lagrangian.Branch.modelMotionEquiv_restrict`]
+[Paper, p. 71](/../output/pdf/aocm.pdf#page=71) · {bpref "lean:AOCM.Lagrangian.Branch.modelMotionEquiv_isMaximal_iff"}[`Lagrangian.Branch.modelMotionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.Lagrangian.Branch.modelMotionEquiv_extends_iff"}[`Lagrangian.Branch.modelMotionEquiv_extends_iff`] · {bpref "lean:AOCM.Lagrangian.Branch.modelMotionEquiv_restrict"}[`Lagrangian.Branch.modelMotionEquiv_restrict`]
 :::
 ::::
 
@@ -913,7 +913,7 @@ $$`\operatorname{Mot}_{\mathcal M_F}(I)=\operatorname{Mot}_{\mathcal M_L}(I),
 The latter inverse is $`\sigma\mapsto\rho_Q\circ\sigma`.
 
 :::aocm_links
-[Paper, p. 69](/../output/pdf/aocm.pdf#page=69) · {bpref "lean:AOCM.MassMetric.naturalHamiltonianOn_apply"}[`MassMetric.naturalHamiltonianOn_apply`] · {bpref "lean:AOCM.MassMetric.three_formulationsOn"}[`MassMetric.three_formulationsOn`] · {bpref "lean:AOCM.MassMetric.natural_reconstructOn"}[`MassMetric.natural_reconstructOn`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_restrictedLagrangian"}[`MassMetric.naturalBranchOn_restrictedLagrangian`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_hamiltonian"}[`MassMetric.naturalBranchOn_hamiltonian`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_phaseLift"}[`MassMetric.naturalBranchOn_phaseLift`] · {bpref "lean:AOCM.Lagrangian.Branch.history_bijection"}[`Lagrangian.Branch.history_bijection`]
+[Paper, p. 71](/../output/pdf/aocm.pdf#page=71) · {bpref "lean:AOCM.MassMetric.naturalHamiltonianOn_apply"}[`MassMetric.naturalHamiltonianOn_apply`] · {bpref "lean:AOCM.MassMetric.three_formulationsOn"}[`MassMetric.three_formulationsOn`] · {bpref "lean:AOCM.MassMetric.natural_reconstructOn"}[`MassMetric.natural_reconstructOn`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_restrictedLagrangian"}[`MassMetric.naturalBranchOn_restrictedLagrangian`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_hamiltonian"}[`MassMetric.naturalBranchOn_hamiltonian`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_phaseLift"}[`MassMetric.naturalBranchOn_phaseLift`] · {bpref "lean:AOCM.Lagrangian.Branch.history_bijection"}[`Lagrangian.Branch.history_bijection`]
 :::
 ::::
 
@@ -949,7 +949,7 @@ $$`H\circ\mathbb F L=E_{L}=E.`
 
 
 :::aocm_links
-[Paper, p. 70](/../output/pdf/aocm.pdf#page=70) · {bpref "lean:AOCM.MassMetric.naturalHamiltonianOn_legendre_energy"}[`MassMetric.naturalHamiltonianOn_legendre_energy`] · {bpref "lean:AOCM.MassMetric.naturalOn_energy"}[`MassMetric.naturalOn_energy`]
+[Paper, p. 72](/../output/pdf/aocm.pdf#page=72) · {bpref "lean:AOCM.MassMetric.naturalHamiltonianOn_legendre_energy"}[`MassMetric.naturalHamiltonianOn_legendre_energy`] · {bpref "lean:AOCM.MassMetric.naturalOn_energy"}[`MassMetric.naturalOn_energy`]
 :::
 ::::
 
@@ -985,7 +985,7 @@ This is Kanai's classical Hamiltonian with $`\alpha=\beta` and
 $`\omega^2=k/m` ([Kanai 1948](/references/#cite-kanai1948), pp. 440–441).
 
 :::aocm_links
-[Paper, p. 70](/../output/pdf/aocm.pdf#page=70) · {bpref "lean:AOCM.VariationalExamples.caldirola_kanai"}[`VariationalExamples.caldirola_kanai`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_apply"}[`VariationalExamples.CaldirolaKanai.hamiltonian_apply`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_legendre_energy"}[`VariationalExamples.CaldirolaKanai.hamiltonian_legendre_energy`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_motion"}[`VariationalExamples.CaldirolaKanai.hamiltonian_motion`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.inverseState_legendre"}[`VariationalExamples.CaldirolaKanai.inverseState_legendre`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.legendre_inverseState"}[`VariationalExamples.CaldirolaKanai.legendre_inverseState`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hyperregular"}[`VariationalExamples.CaldirolaKanai.hyperregular`]
+[Paper, p. 72](/../output/pdf/aocm.pdf#page=72) · {bpref "lean:AOCM.VariationalExamples.caldirola_kanai"}[`VariationalExamples.caldirola_kanai`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_apply"}[`VariationalExamples.CaldirolaKanai.hamiltonian_apply`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_legendre_energy"}[`VariationalExamples.CaldirolaKanai.hamiltonian_legendre_energy`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hamiltonian_motion"}[`VariationalExamples.CaldirolaKanai.hamiltonian_motion`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.inverseState_legendre"}[`VariationalExamples.CaldirolaKanai.inverseState_legendre`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.legendre_inverseState"}[`VariationalExamples.CaldirolaKanai.legendre_inverseState`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hyperregular"}[`VariationalExamples.CaldirolaKanai.hyperregular`]
 :::
 ::::
 
@@ -1008,7 +1008,7 @@ $$`\{f,h\}:O\to\mathbb R,\qquad
 
 
 :::aocm_links
-[Paper, p. 70](/../output/pdf/aocm.pdf#page=70) · {bpref "lean:AOCM.Canonical.bracket"}[`Canonical.bracket`] · {bpref "lean:AOCM.Canonical.bracket_regular"}[`Canonical.bracket_regular`]
+[Paper, p. 72](/../output/pdf/aocm.pdf#page=72) · {bpref "lean:AOCM.Canonical.bracket"}[`Canonical.bracket`] · {bpref "lean:AOCM.Canonical.bracket_regular"}[`Canonical.bracket_regular`]
 :::
 ::::
 
@@ -1026,7 +1026,7 @@ $$`\{fg,h\}=f\{g,h\}+g\{f,h\},\qquad
 Here $`f,g,h\in C^\infty(O,\mathbb R)` are arbitrary.
 
 :::aocm_links
-[Paper, p. 71](/../output/pdf/aocm.pdf#page=71) · {bpref "lean:AOCM.Canonical.bracket_algebra"}[`Canonical.bracket_algebra`] · {bpref "lean:AOCM.Canonical.bracket_jacobi"}[`Canonical.bracket_jacobi`] · {bpref "lean:AOCM.Canonical.bracket_coordinates"}[`Canonical.bracket_coordinates`] · {bpref "lean:AOCM.Canonical.field_add"}[`Canonical.field_add`] · {bpref "lean:AOCM.Canonical.field_smul"}[`Canonical.field_smul`] · {bpref "lean:AOCM.Canonical.bracketValue_antisymm"}[`Canonical.bracketValue_antisymm`] · {bpref "lean:AOCM.Canonical.observableInChart_fderiv"}[`Canonical.observableInChart_fderiv`] · {bpref "lean:AOCM.Canonical.bracket_inChart"}[`Canonical.bracket_inChart`] · {bpref "lean:AOCM.Canonical.field_coordinates"}[`Canonical.field_coordinates`] · {bpref "lean:AOCM.constantBracket_jacobi"}[`constantBracket_jacobi`] · {bpref "lean:AOCM.ConfigurationManifold.phasePoissonMap_skew"}[`ConfigurationManifold.phasePoissonMap_skew`] · {bpref "lean:AOCM.Canonical.observableInChart_contDiffAt"}[`Canonical.observableInChart_contDiffAt`] · {bpref "lean:AOCM.Canonical.bracket_constantInChart"}[`Canonical.bracket_constantInChart`] · {bpref "lean:AOCM.Canonical.observableInChart_bracket_eventuallyEq"}[`Canonical.observableInChart_bracket_eventuallyEq`]
+[Paper, p. 73](/../output/pdf/aocm.pdf#page=73) · {bpref "lean:AOCM.Canonical.bracket_algebra"}[`Canonical.bracket_algebra`] · {bpref "lean:AOCM.Canonical.bracket_jacobi"}[`Canonical.bracket_jacobi`] · {bpref "lean:AOCM.Canonical.bracket_coordinates"}[`Canonical.bracket_coordinates`] · {bpref "lean:AOCM.Canonical.field_add"}[`Canonical.field_add`] · {bpref "lean:AOCM.Canonical.field_smul"}[`Canonical.field_smul`] · {bpref "lean:AOCM.Canonical.bracketValue_antisymm"}[`Canonical.bracketValue_antisymm`] · {bpref "lean:AOCM.Canonical.observableInChart_fderiv"}[`Canonical.observableInChart_fderiv`] · {bpref "lean:AOCM.Canonical.bracket_inChart"}[`Canonical.bracket_inChart`] · {bpref "lean:AOCM.Canonical.field_coordinates"}[`Canonical.field_coordinates`] · {bpref "lean:AOCM.constantBracket_jacobi"}[`constantBracket_jacobi`] · {bpref "lean:AOCM.ConfigurationManifold.phasePoissonMap_skew"}[`ConfigurationManifold.phasePoissonMap_skew`] · {bpref "lean:AOCM.Canonical.observableInChart_contDiffAt"}[`Canonical.observableInChart_contDiffAt`] · {bpref "lean:AOCM.Canonical.bracket_constantInChart"}[`Canonical.bracket_constantInChart`] · {bpref "lean:AOCM.Canonical.observableInChart_bracket_eventuallyEq"}[`Canonical.observableInChart_bracket_eventuallyEq`]
 :::
 ::::
 
@@ -1062,7 +1062,7 @@ $$`\frac{d}{dt}A((t,\sigma(t)))
 
 
 :::aocm_links
-[Paper, p. 71](/../output/pdf/aocm.pdf#page=71) · {bpref "lean:AOCM.Hamiltonian.observable_evolution"}[`Hamiltonian.observable_evolution`] · {bpref "lean:AOCM.Hamiltonian.phaseDifferential_apply"}[`Hamiltonian.phaseDifferential_apply`] · {bpref "lean:AOCM.Hamiltonian.timeDerivative_eq_mfderiv"}[`Hamiltonian.timeDerivative_eq_mfderiv`]
+[Paper, p. 73](/../output/pdf/aocm.pdf#page=73) · {bpref "lean:AOCM.Hamiltonian.observable_evolution"}[`Hamiltonian.observable_evolution`] · {bpref "lean:AOCM.Hamiltonian.phaseDifferential_apply"}[`Hamiltonian.phaseDifferential_apply`] · {bpref "lean:AOCM.Hamiltonian.timeDerivative_eq_mfderiv"}[`Hamiltonian.timeDerivative_eq_mfderiv`]
 :::
 ::::
 
@@ -1084,7 +1084,7 @@ $$`\frac{d}{dt}H((t,\sigma(t)))
 
 
 :::aocm_links
-[Paper, p. 71](/../output/pdf/aocm.pdf#page=71) · {bpref "lean:AOCM.Hamiltonian.energy_balance"}[`Hamiltonian.energy_balance`]
+[Paper, p. 73](/../output/pdf/aocm.pdf#page=73) · {bpref "lean:AOCM.Hamiltonian.energy_balance"}[`Hamiltonian.energy_balance`]
 :::
 ::::
 
@@ -1105,7 +1105,7 @@ H((s,\sigma(s)))=H((t,\sigma(t))).`
 
 
 :::aocm_links
-[Paper, p. 71](/../output/pdf/aocm.pdf#page=71) · {bpref "lean:AOCM.Hamiltonian.energy_constant"}[`Hamiltonian.energy_constant`]
+[Paper, p. 73](/../output/pdf/aocm.pdf#page=73) · {bpref "lean:AOCM.Hamiltonian.energy_constant"}[`Hamiltonian.energy_constant`]
 :::
 ::::
 
@@ -1145,7 +1145,7 @@ $$`\Psi^*(\omega_Q|_{O'})=\omega_Q|_O.`
 
 
 :::aocm_links
-[Paper, p. 72](/../output/pdf/aocm.pdf#page=72) · {bpref "lean:AOCM.CanonicalTransformation"}[`CanonicalTransformation`]
+[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.CanonicalTransformation"}[`CanonicalTransformation`]
 :::
 ::::
 
@@ -1177,7 +1177,7 @@ $$`\operatorname{Mot}_{\mathcal M_H}(I)
 with inverse $`\sigma'\mapsto\Psi^{-1}\circ\sigma'`.
 
 :::aocm_links
-[Paper, p. 72](/../output/pdf/aocm.pdf#page=72) · {bpref "lean:AOCM.CanonicalTransformation.covariance"}[`CanonicalTransformation.covariance`] · {bpref "lean:AOCM.CanonicalTransformation.transformed_covariance"}[`CanonicalTransformation.transformed_covariance`] · {bpref "lean:AOCM.CanonicalTransformation.extend_mfderiv"}[`CanonicalTransformation.extend_mfderiv`] · {bpref "lean:AOCM.CanonicalTransformation.mapState_contMDiff"}[`CanonicalTransformation.mapState_contMDiff`] · {bpref "lean:AOCM.CanonicalTransformation.phaseDifferential_mapState"}[`CanonicalTransformation.phaseDifferential_mapState`] · {bpref "lean:AOCM.CanonicalTransformation.field_mapState"}[`CanonicalTransformation.field_mapState`] · {bpref "lean:AOCM.CanonicalTransformation.mapHistory_isMotion"}[`CanonicalTransformation.mapHistory_isMotion`] · {bpref "lean:AOCM.CanonicalTransformation.transformed_regular"}[`CanonicalTransformation.transformed_regular`]
+[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.CanonicalTransformation.covariance"}[`CanonicalTransformation.covariance`] · {bpref "lean:AOCM.CanonicalTransformation.transformed_covariance"}[`CanonicalTransformation.transformed_covariance`] · {bpref "lean:AOCM.CanonicalTransformation.extend_mfderiv"}[`CanonicalTransformation.extend_mfderiv`] · {bpref "lean:AOCM.CanonicalTransformation.mapState_contMDiff"}[`CanonicalTransformation.mapState_contMDiff`] · {bpref "lean:AOCM.CanonicalTransformation.phaseDifferential_mapState"}[`CanonicalTransformation.phaseDifferential_mapState`] · {bpref "lean:AOCM.CanonicalTransformation.field_mapState"}[`CanonicalTransformation.field_mapState`] · {bpref "lean:AOCM.CanonicalTransformation.mapHistory_isMotion"}[`CanonicalTransformation.mapHistory_isMotion`] · {bpref "lean:AOCM.CanonicalTransformation.transformed_regular"}[`CanonicalTransformation.transformed_regular`]
 :::
 ::::
 
@@ -1218,7 +1218,7 @@ Proposition [9.28](/chapter-9/#paper-9-28) when $`\chi` is time independent;
 see ([Marsden and Ratiu 1999](/references/#cite-marsden1999introduction), Section 6.6).
 
 :::aocm_links
-[Paper, p. 72](/../output/pdf/aocm.pdf#page=72) · {bpref "lean:AOCM.MomentumShift.inverse_shift"}[`MomentumShift.inverse_shift`] · {bpref "lean:AOCM.MomentumShift.shift_inverse"}[`MomentumShift.shift_inverse`] · {bpref "lean:AOCM.MomentumShift.canonical"}[`MomentumShift.canonical`] · {bpref "lean:AOCM.MomentumShift.shift_contMDiff"}[`MomentumShift.shift_contMDiff`] · {bpref "lean:AOCM.MomentumShift.inverse_eq_shift_neg"}[`MomentumShift.inverse_eq_shift_neg`] · {bpref "lean:AOCM.MomentumShift.liouville_shift"}[`MomentumShift.liouville_shift`] · {bpref "lean:AOCM.MomentumShift.shiftInChart_fderiv"}[`MomentumShift.shiftInChart_fderiv`] · {bpref "lean:AOCM.MomentumShift.shift_derivative_inChart"}[`MomentumShift.shift_derivative_inChart`] · {bpref "lean:AOCM.MomentumShift.form_shift"}[`MomentumShift.form_shift`]
+[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.MomentumShift.inverse_shift"}[`MomentumShift.inverse_shift`] · {bpref "lean:AOCM.MomentumShift.shift_inverse"}[`MomentumShift.shift_inverse`] · {bpref "lean:AOCM.MomentumShift.canonical"}[`MomentumShift.canonical`] · {bpref "lean:AOCM.MomentumShift.shift_contMDiff"}[`MomentumShift.shift_contMDiff`] · {bpref "lean:AOCM.MomentumShift.inverse_eq_shift_neg"}[`MomentumShift.inverse_eq_shift_neg`] · {bpref "lean:AOCM.MomentumShift.liouville_shift"}[`MomentumShift.liouville_shift`] · {bpref "lean:AOCM.MomentumShift.shiftInChart_fderiv"}[`MomentumShift.shiftInChart_fderiv`] · {bpref "lean:AOCM.MomentumShift.shift_derivative_inChart"}[`MomentumShift.shift_derivative_inChart`] · {bpref "lean:AOCM.MomentumShift.form_shift"}[`MomentumShift.form_shift`]
 :::
 ::::
 
@@ -1261,7 +1261,7 @@ $$`\forall\zeta\in O,\qquad
 Write $`\Phi_{t,s}(\zeta):=\Phi((t,\zeta))`.
 
 :::aocm_links
-[Paper, p. 73](/../output/pdf/aocm.pdf#page=73) · {bpref "lean:AOCM.Hamiltonian.LocalEvolution"}[`Hamiltonian.LocalEvolution`]
+[Paper, p. 75](/../output/pdf/aocm.pdf#page=75) · {bpref "lean:AOCM.Hamiltonian.LocalEvolution"}[`Hamiltonian.LocalEvolution`]
 :::
 ::::
 
@@ -1282,7 +1282,7 @@ $$`\Phi_{t,s}^*\omega_Q=\omega_Q|_O\qquad(t\in J).`
 
 
 :::aocm_links
-[Paper, p. 73](/../output/pdf/aocm.pdf#page=73) · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.symplectic"}[`Hamiltonian.LocalEvolution.symplectic`] · {bpref "lean:AOCM.alternating_pullback_rate_zero"}[`alternating_pullback_rate_zero`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.inParameters_time"}[`Hamiltonian.LocalEvolution.inParameters_time`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.hamiltonian_pairing"}[`Hamiltonian.LocalEvolution.hamiltonian_pairing`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.inChart_pairing_rate_zero"}[`Hamiltonian.LocalEvolution.inChart_pairing_rate_zero`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.pullback_initial"}[`Hamiltonian.LocalEvolution.pullback_initial`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.pullback_regular_rate"}[`Hamiltonian.LocalEvolution.pullback_regular_rate`]
+[Paper, p. 75](/../output/pdf/aocm.pdf#page=75) · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.symplectic"}[`Hamiltonian.LocalEvolution.symplectic`] · {bpref "lean:AOCM.alternating_pullback_rate_zero"}[`alternating_pullback_rate_zero`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.inParameters_time"}[`Hamiltonian.LocalEvolution.inParameters_time`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.hamiltonian_pairing"}[`Hamiltonian.LocalEvolution.hamiltonian_pairing`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.inChart_pairing_rate_zero"}[`Hamiltonian.LocalEvolution.inChart_pairing_rate_zero`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.pullback_initial"}[`Hamiltonian.LocalEvolution.pullback_initial`] · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.pullback_regular_rate"}[`Hamiltonian.LocalEvolution.pullback_regular_rate`]
 :::
 ::::
 
@@ -1318,7 +1318,7 @@ $$`\Phi_{t,s}^*\mu_Q=\mu_Q|_O\qquad(t\in J).`
 For $`n=0`, the convention is $`\omega_Q^{\wedge0}=1`.
 
 :::aocm_links
-[Paper, p. 73](/../output/pdf/aocm.pdf#page=73) · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.liouville"}[`Hamiltonian.LocalEvolution.liouville`]
+[Paper, p. 75](/../output/pdf/aocm.pdf#page=75) · {bpref "lean:AOCM.Hamiltonian.LocalEvolution.liouville"}[`Hamiltonian.LocalEvolution.liouville`]
 :::
 ::::
 
@@ -1357,7 +1357,7 @@ $`X_{H_t}=X|_{\Omega_t}` for every $`t`, with the fixed
 canonical form $`\omega_\mathbb R=dx\wedge dp`.
 
 :::aocm_links
-[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.DampingObstruction.no_hamiltonian"}[`DampingObstruction.no_hamiltonian`] · {bpref "lean:AOCM.DampingObstruction.required_partials"}[`DampingObstruction.required_partials`] · {bpref "lean:AOCM.Cartesian.cotangentChart_apply"}[`Cartesian.cotangentChart_apply`] · {bpref "lean:AOCM.Cartesian.cotangentChart_symm_apply"}[`Cartesian.cotangentChart_symm_apply`]
+[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.DampingObstruction.no_hamiltonian"}[`DampingObstruction.no_hamiltonian`] · {bpref "lean:AOCM.DampingObstruction.required_partials"}[`DampingObstruction.required_partials`] · {bpref "lean:AOCM.Cartesian.cotangentChart_apply"}[`Cartesian.cotangentChart_apply`] · {bpref "lean:AOCM.Cartesian.cotangentChart_symm_apply"}[`Cartesian.cotangentChart_symm_apply`]
 :::
 ::::
 

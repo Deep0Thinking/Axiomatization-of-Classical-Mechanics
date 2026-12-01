@@ -496,3 +496,159 @@ of $`(t,(q,v_q))` cannot recur. Its strict-loss hypothesis excludes
 undamped directions and need not hold for a driven oscillator, whose
 drive can replace the lost energy ([Feynman et al. 1963](/references/#cite-feynman1963force), §23–2).
 :::
+
+# Finite-interval work
+%%%
+number := false
+htmlSplit := .never
+%%%
+
+::::aocm_block "Definition" "6.14" "Work of a power observable" "paper-6-14"
+Let $`\mathscr E=(S,D,\Gamma)` be an evolution model,
+$`P\in C^0(D,\mathbb R)`, $`I\subseteq\mathbb R` a nonempty open interval,
+and $`\eta\in\operatorname{Mot}_{\mathscr E}(I)`.
+For $`a,b\in I` with $`a<b`, the _work of $`P` along
+$`\eta` on $`[a,b]`_ is
+
+
+$$`\mathcal W_P[\eta;a,b]:=\int_a^b P(\eta(t))\,dt.`
+
+
+
+:::aocm_links
+[Paper, p. 38](/../output/pdf/aocm.pdf#page=38) · {bpref "lean:AOCM.EvolutionModel.work"}[`EvolutionModel.work`]
+:::
+::::
+
+::::aocm_block "Theorem" "6.15" "Work–energy balance (integral form)" "paper-6-15"
+Let $`\mathscr E=(S,D,\Gamma)` be an evolution model,
+$`H\in C^1(D,\mathbb R)`, and
+$`P_{\mathrm{in}},P_{\mathrm{out}},\delta\in C^0(D,\mathbb R)`. Assume
+
+
+$$`\Gamma H=P_{\mathrm{in}}-P_{\mathrm{out}}-\delta.`
+
+
+For every nonempty open interval $`I\subseteq\mathbb R`,
+$`\eta\in\operatorname{Mot}_{\mathscr E}(I)`, and
+$`a,b\in I` with $`a<b`,
+
+
+$$`\mathcal W_{P_{\mathrm{out}}}[\eta;a,b]
+ =\mathcal W_{P_{\mathrm{in}}}[\eta;a,b]
+  +H(\eta(a))-H(\eta(b))-\mathcal W_\delta[\eta;a,b].`
+
+
+
+:::aocm_links
+[Paper, p. 38](/../output/pdf/aocm.pdf#page=38) · {bpref "lean:AOCM.EvolutionModel.work_balance"}[`EvolutionModel.work_balance`]
+:::
+::::
+
+:::aocm_proof
+The chain rule gives
+$`(H\circ\eta)'=(P_{\mathrm{in}}-P_{\mathrm{out}}-\delta)\circ\eta`.
+Integrate on $`[a,b]`, apply the fundamental theorem of calculus,
+and rearrange.
+:::
+
+::::aocm_block "Proposition" "6.16" "Passive cyclic work bound" "paper-6-16"
+Let $`\mathscr E=(S,D,\Gamma)` be an evolution model,
+$`H\in C^1(D,\mathbb R)`, and
+$`P_{\mathrm{in}},P_{\mathrm{out}},\delta\in C^0(D,\mathbb R)` satisfy
+
+
+$$`\Gamma H=P_{\mathrm{in}}-P_{\mathrm{out}}-\delta,
+\qquad \delta\geq0.`
+
+
+For every nonempty open interval $`I\subseteq\mathbb R`,
+$`\eta\in\operatorname{Mot}_{\mathscr E}(I)`, and
+$`a,b\in I` with $`a<b`,
+
+
+$$`H(\eta(a))=H(\eta(b))
+\quad\Longrightarrow\quad
+\mathcal W_{P_{\mathrm{out}}}[\eta;a,b]
+ \leq\mathcal W_{P_{\mathrm{in}}}[\eta;a,b].`
+
+
+
+:::aocm_links
+[Paper, p. 39](/../output/pdf/aocm.pdf#page=39) · {bpref "lean:AOCM.EvolutionModel.work_le_input_of_energy_eq"}[`EvolutionModel.work_le_input_of_energy_eq`]
+:::
+::::
+
+:::aocm_proof
+Apply Theorem [6.15](/chapter-6/#paper-6-15) and
+$`\int_a^b\delta(\eta(t))\,dt\geq0`.
+:::
+
+:::aocm_block "Remark" "" "" ""
+Input and output are signed power contributions to the displayed balance.
+The cycle condition restores the specified stored energy; return of position
+alone need not restore kinetic energy. Omitting a drive, a varying potential,
+or another energy store may invalidate the balance. The bound requires
+neither an energy lower bound nor motion for all time, and is not a
+thermodynamic second-law statement.
+:::
+
+::::aocm_block "Proposition" "6.17" "Mechanical work balance" "paper-6-17"
+Let $`\mathcal M_F=(Q,D,g,\nabla,F)` be a Newtonian model with
+$`\nabla g=0`, and let $`(U,F_{\mathrm r})` be a potential
+decomposition of $`F` on an open $`B\subseteq\mathbb R\times Q`.
+Let $`E:D\to\mathbb R` be its mechanical energy and
+$`F_{\mathrm{in}},F_{\mathrm{out}},F_{\mathrm d}
+\in\operatorname{Force}^1(D)` satisfy
+
+
+$$`F_{\mathrm r}=F_{\mathrm{in}}-F_{\mathrm{out}}+F_{\mathrm d}.`
+
+
+For $`z=(t,(q,v_q))\in D`, put
+
+
+$$`\begin{aligned}
+P_{\mathrm{in}}(z)&:=F_{\mathrm{in}}(z)[v_q],&
+P_{\mathrm{out}}(z)&:=F_{\mathrm{out}}(z)[v_q],\\
+P_U(z)&:=\partial_tU((t,q)),&
+\delta(z)&:=-F_{\mathrm d}(z)[v_q].
+\end{aligned}`
+
+
+For every nonempty open interval $`I\subseteq\mathbb R`,
+$`\gamma\in\operatorname{Mot}_{\mathcal M_F}(I)`, and
+$`a,b\in I` with $`a<b`,
+
+
+$$`\begin{aligned}
+\mathcal W_{P_{\mathrm{out}}}[\ell_\gamma;a,b]
+={}&\mathcal W_{P_{\mathrm{in}}}[\ell_\gamma;a,b]
+   +\mathcal W_{P_U}[\ell_\gamma;a,b]\\
+ &+E(\ell_\gamma(a))-E(\ell_\gamma(b))
+   -\mathcal W_\delta[\ell_\gamma;a,b].
+\end{aligned}`
+
+
+
+:::aocm_links
+[Paper, p. 39](/../output/pdf/aocm.pdf#page=39) · {bpref "lean:AOCM.PotentialDecompositionOn.work_balance"}[`PotentialDecompositionOn.work_balance`] · {bpref "lean:AOCM.DomainPotential.timeDerivative_contMDiff"}[`DomainPotential.timeDerivative_contMDiff`]
+:::
+::::
+
+:::aocm_proof
+The potential and force regularity make the four power functions continuous.
+Proposition [6.10](/chapter-6/#paper-6-10) and the force decomposition give
+$`\Gamma_{g,\nabla,F}E=P_U+P_{\mathrm{in}}-P_{\mathrm{out}}-\delta`.
+Proposition [4.18](/chapter-4/#paper-4-18) makes
+$`\ell_\gamma` an evolution motion. Apply
+Theorem [6.15](/chapter-6/#paper-6-15) and linearity of the integral.
+:::
+
+:::aocm_block "Remark" "" "" ""
+The actual output force is $`-F_{\mathrm{out}}`. Thus positive
+$`P_{\mathrm{out}}` removes energy from the modeled system.
+If $`F_{\mathrm d}(z)[v_q]\leq0`, the preceding proposition supplies
+the passive bound with total input power $`P_U+P_{\mathrm{in}}`.
+The term $`P_U` accounts for the explicit time variation of the chosen potential.
+:::

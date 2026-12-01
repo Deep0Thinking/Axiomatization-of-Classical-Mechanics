@@ -14,6 +14,7 @@ public import AOCMTest.ForcedMechanics
 public import AOCMTest.Hamiltonian
 public import AOCMTest.HamiltonianEvolution
 public import AOCMTest.LowRegularity
+public import AOCMTest.MechanicalWork
 public import AOCMTest.ModelConstruction
 public import AOCMTest.MotionSpecification
 public import AOCMTest.ParticleEvolution
@@ -23,6 +24,8 @@ public import AOCMTest.RealizationTransport
 public import AOCMTest.RodForest
 public import AOCMTest.RodForestMechanics
 public import AOCMTest.Smoke
+public import AOCMTest.Work
+public import AOCMTest.WorkContracts
 
 /-!
 # Public-interface tests

@@ -14,7 +14,7 @@ records permitted imports.
 | `Coordinates` | Charts, transport and history reconstruction. |
 | `Geometry` | Cotangent geometry, metrics, connections and calculus. |
 | `Force`, `Reference` | Newtonian construction, reference changes and identification. |
-| `Energy` | Work, kinetic energy, balances and dissipation. |
+| `Energy` | Force work, kinetic energy, integrated balances and dissipation. |
 | `Lagrangian` | Variations, Euler–Lagrange equations and natural systems. |
 | `Hamiltonian` | Cotangent dynamics, Legendre maps and correspondences. |
 | `Constraints` | Holonomic models, ideal reactions, multipliers and equilibria. |
@@ -61,6 +61,9 @@ A local Legendre branch retains its domain restrictions.
 - `Dynamics/MaximalMotion` uses no force, energy, connection or application.
 - `Energy/FirstIntegral` needs no metric; balance results add their stated
   metric, connection and force assumptions.
+- `Kinematics/ScalarIntegral` supplies finite-interval calculus;
+  `Evolution/Work` uses it on general state motions. `Energy/Work` derives
+  mechanical accounting from the supplied potential and force decomposition.
 - `Lagrangian/Basic` defines the variational problem independently. First
   variation and the fundamental lemma precede Euler–Lagrange construction.
 - The Hamiltonian core has no force or Lagrangian dependency. Legendre and

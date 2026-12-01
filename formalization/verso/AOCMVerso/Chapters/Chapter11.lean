@@ -26,7 +26,7 @@ $`i:Q\hookrightarrow M` is called a _time-independent holonomic
 constraint_.
 
 :::aocm_links
-[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.HolonomicConstraint"}[`HolonomicConstraint`]
+[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.HolonomicConstraint"}[`HolonomicConstraint`]
 :::
 ::::
 
@@ -35,7 +35,7 @@ For a configuration manifold $`Q`, its number of
 _configuration degrees of freedom_ is $`\dim Q`.
 
 :::aocm_links
-[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.ConfigurationManifold"}[`ConfigurationManifold`]
+[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.ConfigurationManifold"}[`ConfigurationManifold`]
 :::
 ::::
 
@@ -51,7 +51,7 @@ $$`\widehat i:\mathcal E_Q\to\mathcal E_M,\qquad
 
 
 :::aocm_links
-[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.HolonomicConstraint.stateMap"}[`HolonomicConstraint.stateMap`]
+[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.HolonomicConstraint.stateMap"}[`HolonomicConstraint.stateMap`]
 :::
 ::::
 
@@ -62,7 +62,7 @@ _allowed virtual displacement at $`q`_; its ambient representative
 is $`T_qi[w_q]\in T_{i(q)}M`.
 
 :::aocm_links
-[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.HolonomicConstraint.VirtualDisplacement"}[`HolonomicConstraint.VirtualDisplacement`]
+[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.HolonomicConstraint.VirtualDisplacement"}[`HolonomicConstraint.VirtualDisplacement`]
 :::
 ::::
 
@@ -79,7 +79,7 @@ $$`\mathcal W_{i,q,\alpha}:T_qQ\to\mathbb R,\qquad
 
 
 :::aocm_links
-[Paper, p. 74](/../output/pdf/aocm.pdf#page=74) · {bpref "lean:AOCM.HolonomicConstraint.virtualWork"}[`HolonomicConstraint.virtualWork`]
+[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.HolonomicConstraint.virtualWork"}[`HolonomicConstraint.virtualWork`]
 :::
 ::::
 
@@ -94,7 +94,7 @@ $$`\mathcal R_{i,q}:=
 
 
 :::aocm_links
-[Paper, p. 75](/../output/pdf/aocm.pdf#page=75) · {bpref "lean:AOCM.HolonomicConstraint.IsIdealReaction"}[`HolonomicConstraint.IsIdealReaction`] · {bpref "lean:AOCM.HolonomicConstraint.reactionSpace"}[`HolonomicConstraint.reactionSpace`]
+[Paper, p. 77](/../output/pdf/aocm.pdf#page=77) · {bpref "lean:AOCM.HolonomicConstraint.IsIdealReaction"}[`HolonomicConstraint.IsIdealReaction`] · {bpref "lean:AOCM.HolonomicConstraint.reactionSpace"}[`HolonomicConstraint.reactionSpace`]
 :::
 ::::
 
@@ -146,7 +146,7 @@ h_{\beta(t)}^\flat[A_{\nabla^h,\beta}(t)]
 
 
 :::aocm_links
-[Paper, p. 75](/../output/pdf/aocm.pdf#page=75) · {bpref "lean:AOCM.HolonomicNewtonianPrinciple"}[`HolonomicNewtonianPrinciple`]
+[Paper, p. 77](/../output/pdf/aocm.pdf#page=77) · {bpref "lean:AOCM.HolonomicNewtonianPrinciple"}[`HolonomicNewtonianPrinciple`]
 :::
 ::::
 
@@ -169,7 +169,7 @@ $$`\begin{aligned}
 Its principle is the holonomic Newtonian principle.
 
 :::aocm_links
-[Paper, p. 75](/../output/pdf/aocm.pdf#page=75) · {bpref "lean:AOCM.HolonomicNewtonianModel"}[`HolonomicNewtonianModel`] · {bpref "lean:AOCM.HolonomicNewtonianModel.IsMotion"}[`HolonomicNewtonianModel.IsMotion`]
+[Paper, p. 77](/../output/pdf/aocm.pdf#page=77) · {bpref "lean:AOCM.HolonomicNewtonianModel"}[`HolonomicNewtonianModel`] · {bpref "lean:AOCM.HolonomicNewtonianModel.IsMotion"}[`HolonomicNewtonianModel.IsMotion`]
 :::
 ::::
 
@@ -192,7 +192,7 @@ h_{i(\gamma(t))}^\flat[A_{\nabla^h,i\circ\gamma}(t)]
 
 
 :::aocm_links
-[Paper, p. 75](/../output/pdf/aocm.pdf#page=75) · {bpref "lean:AOCM.HolonomicNewtonianModel.IsMotion"}[`HolonomicNewtonianModel.IsMotion`] · {bpref "lean:AOCM.HolonomicNewtonianModel.Motion"}[`HolonomicNewtonianModel.Motion`] · {bpref "lean:AOCM.HolonomicNewtonianModel.IsIdealMotion"}[`HolonomicNewtonianModel.IsIdealMotion`]
+[Paper, p. 77](/../output/pdf/aocm.pdf#page=77) · {bpref "lean:AOCM.HolonomicNewtonianModel.IsMotion"}[`HolonomicNewtonianModel.IsMotion`] · {bpref "lean:AOCM.HolonomicNewtonianModel.Motion"}[`HolonomicNewtonianModel.Motion`] · {bpref "lean:AOCM.HolonomicNewtonianModel.IsIdealMotion"}[`HolonomicNewtonianModel.IsIdealMotion`]
 :::
 ::::
 
@@ -244,7 +244,7 @@ F_Q(z)[w_q]:=\widetilde F(z)[T_qi[w_q]].`
 
 
 :::aocm_links
-[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.HolonomicNewtonianModel.inducedForce"}[`HolonomicNewtonianModel.inducedForce`] · {bpref "lean:AOCM.HolonomicNewtonianModel.inducedForce_regular"}[`HolonomicNewtonianModel.inducedForce_regular`] · {bpref "lean:AOCM.HolonomicConstraint.exists_inducedMetric"}[`HolonomicConstraint.exists_inducedMetric`] · {bpref "lean:AOCM.HolonomicConstraint.differential_injective"}[`HolonomicConstraint.differential_injective`] · {bpref "lean:AOCM.HolonomicConstraint.pullbackForm_regular"}[`HolonomicConstraint.pullbackForm_regular`] · {bpref "lean:AOCM.HolonomicConstraint.inducedMetric_apply"}[`HolonomicConstraint.inducedMetric_apply`]
+[Paper, p. 78](/../output/pdf/aocm.pdf#page=78) · {bpref "lean:AOCM.HolonomicNewtonianModel.inducedForce"}[`HolonomicNewtonianModel.inducedForce`] · {bpref "lean:AOCM.HolonomicNewtonianModel.inducedForce_regular"}[`HolonomicNewtonianModel.inducedForce_regular`] · {bpref "lean:AOCM.HolonomicConstraint.exists_inducedMetric"}[`HolonomicConstraint.exists_inducedMetric`] · {bpref "lean:AOCM.HolonomicConstraint.differential_injective"}[`HolonomicConstraint.differential_injective`] · {bpref "lean:AOCM.HolonomicConstraint.pullbackForm_regular"}[`HolonomicConstraint.pullbackForm_regular`] · {bpref "lean:AOCM.HolonomicConstraint.inducedMetric_apply"}[`HolonomicConstraint.inducedMetric_apply`]
 :::
 ::::
 
@@ -270,7 +270,7 @@ $$`\mathcal M_{F,\mathcal M_C}:=(Q,D,i^*h,\nabla^{i^*h},F_Q).`
 
 
 :::aocm_links
-[Paper, p. 76](/../output/pdf/aocm.pdf#page=76) · {bpref "lean:AOCM.HolonomicNewtonianModel.toNewtonianModel"}[`HolonomicNewtonianModel.toNewtonianModel`]
+[Paper, p. 78](/../output/pdf/aocm.pdf#page=78) · {bpref "lean:AOCM.HolonomicNewtonianModel.toNewtonianModel"}[`HolonomicNewtonianModel.toNewtonianModel`]
 :::
 ::::
 
@@ -298,7 +298,7 @@ $$`h_{\beta(t)}\bigl(A_{\nabla^h,\beta}(t),T_{\gamma(t)}i[w]\bigr)
 
 
 :::aocm_links
-[Paper, p. 77](/../output/pdf/aocm.pdf#page=77) · {bpref "lean:AOCM.HolonomicConstraint.induced_acceleration"}[`HolonomicConstraint.induced_acceleration`] · {bpref "lean:AOCM.Coordinates.residual_tangentLift"}[`Coordinates.residual_tangentLift`] · {bpref "lean:AOCM.MassMetric.natural_residual_tangent"}[`MassMetric.natural_residual_tangent`] · {bpref "lean:AOCM.MassMetric.kinetic_residual_tangent"}[`MassMetric.kinetic_residual_tangent`] · {bpref "lean:AOCM.HolonomicConstraint.kineticLagrangian_pullback"}[`HolonomicConstraint.kineticLagrangian_pullback`] · {bpref "lean:AOCM.HolonomicConstraint.induced_connector"}[`HolonomicConstraint.induced_connector`] · {bpref "lean:AOCM.HolonomicConstraint.mapHistory_velocity"}[`HolonomicConstraint.mapHistory_velocity`]
+[Paper, p. 79](/../output/pdf/aocm.pdf#page=79) · {bpref "lean:AOCM.HolonomicConstraint.induced_acceleration"}[`HolonomicConstraint.induced_acceleration`] · {bpref "lean:AOCM.Coordinates.residual_tangentLift"}[`Coordinates.residual_tangentLift`] · {bpref "lean:AOCM.MassMetric.natural_residual_tangent"}[`MassMetric.natural_residual_tangent`] · {bpref "lean:AOCM.MassMetric.kinetic_residual_tangent"}[`MassMetric.kinetic_residual_tangent`] · {bpref "lean:AOCM.HolonomicConstraint.kineticLagrangian_pullback"}[`HolonomicConstraint.kineticLagrangian_pullback`] · {bpref "lean:AOCM.HolonomicConstraint.induced_connector"}[`HolonomicConstraint.induced_connector`] · {bpref "lean:AOCM.HolonomicConstraint.mapHistory_velocity"}[`HolonomicConstraint.mapHistory_velocity`]
 :::
 ::::
 
@@ -340,7 +340,7 @@ $$`\begin{array}{ll}
 
 
 :::aocm_links
-[Paper, p. 77](/../output/pdf/aocm.pdf#page=77) · {bpref "lean:AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic"}[`HolonomicNewtonianModel.ideal_iff_intrinsic`]
+[Paper, p. 79](/../output/pdf/aocm.pdf#page=79) · {bpref "lean:AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic"}[`HolonomicNewtonianModel.ideal_iff_intrinsic`]
 :::
 ::::
 
@@ -373,7 +373,7 @@ $$`\rho(t)=h_{\beta(t)}^\flat[A_{\nabla^h,\beta}(t)]
 
 
 :::aocm_links
-[Paper, p. 77](/../output/pdf/aocm.pdf#page=77) · {bpref "lean:AOCM.HolonomicNewtonianModel.reaction_unique"}[`HolonomicNewtonianModel.reaction_unique`]
+[Paper, p. 79](/../output/pdf/aocm.pdf#page=79) · {bpref "lean:AOCM.HolonomicNewtonianModel.reaction_unique"}[`HolonomicNewtonianModel.reaction_unique`]
 :::
 ::::
 
@@ -405,7 +405,7 @@ $$`\mathscr E=(TQ,D,\Gamma)\text{ is an evolution model},
 
 
 :::aocm_links
-[Paper, p. 78](/../output/pdf/aocm.pdf#page=78) · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel_motion_iff"}[`HolonomicNewtonianModel.toEvolutionModel_motion_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.realizes"}[`HolonomicNewtonianModel.realizes`] · {bpref "lean:AOCM.HolonomicNewtonianModel.realizesModel"}[`HolonomicNewtonianModel.realizesModel`] · {bpref "lean:AOCM.HolonomicNewtonianModel.realization_unique"}[`HolonomicNewtonianModel.realization_unique`] · {bpref "lean:AOCM.HolonomicNewtonianModel.existsUnique_realization"}[`HolonomicNewtonianModel.existsUnique_realization`]
+[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel_motion_iff"}[`HolonomicNewtonianModel.toEvolutionModel_motion_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.realizes"}[`HolonomicNewtonianModel.realizes`] · {bpref "lean:AOCM.HolonomicNewtonianModel.realizesModel"}[`HolonomicNewtonianModel.realizesModel`] · {bpref "lean:AOCM.HolonomicNewtonianModel.realization_unique"}[`HolonomicNewtonianModel.realization_unique`] · {bpref "lean:AOCM.HolonomicNewtonianModel.existsUnique_realization"}[`HolonomicNewtonianModel.existsUnique_realization`]
 :::
 ::::
 
@@ -431,7 +431,7 @@ $$`\mathscr E_{\mathcal M_C}:=(TQ,D,\Gamma_{i^*h,\nabla^{i^*h},F_Q}).`
 
 
 :::aocm_links
-[Paper, p. 78](/../output/pdf/aocm.pdf#page=78) · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel"}[`HolonomicNewtonianModel.toEvolutionModel`] · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel_isSecondOrder"}[`HolonomicNewtonianModel.toEvolutionModel_isSecondOrder`] · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel_field"}[`HolonomicNewtonianModel.toEvolutionModel_field`]
+[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel"}[`HolonomicNewtonianModel.toEvolutionModel`] · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel_isSecondOrder"}[`HolonomicNewtonianModel.toEvolutionModel_isSecondOrder`] · {bpref "lean:AOCM.HolonomicNewtonianModel.toEvolutionModel_field"}[`HolonomicNewtonianModel.toEvolutionModel_field`]
 :::
 ::::
 
@@ -448,7 +448,7 @@ $$`\operatorname{Mot}_{\mathcal M_C}(I)
 with inverse $`\eta\mapsto\pi_D\circ\eta`.
 
 :::aocm_links
-[Paper, p. 78](/../output/pdf/aocm.pdf#page=78) · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_bijective"}[`HolonomicNewtonianModel.motionEquiv_bijective`] · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_curve"}[`HolonomicNewtonianModel.motionEquiv_curve`]
+[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_bijective"}[`HolonomicNewtonianModel.motionEquiv_bijective`] · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_curve"}[`HolonomicNewtonianModel.motionEquiv_curve`]
 :::
 ::::
 
@@ -475,7 +475,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 78](/../output/pdf/aocm.pdf#page=78) · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_isMaximal_iff"}[`HolonomicNewtonianModel.motionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_extends_iff"}[`HolonomicNewtonianModel.motionEquiv_extends_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_restrict"}[`HolonomicNewtonianModel.motionEquiv_restrict`]
+[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_isMaximal_iff"}[`HolonomicNewtonianModel.motionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_extends_iff"}[`HolonomicNewtonianModel.motionEquiv_extends_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.motionEquiv_restrict"}[`HolonomicNewtonianModel.motionEquiv_restrict`]
 :::
 ::::
 
@@ -501,7 +501,7 @@ $$`J\subseteq I,\qquad \widetilde\gamma=\gamma|_J.`
 
 
 :::aocm_links
-[Paper, p. 78](/../output/pdf/aocm.pdf#page=78) · {bpref "lean:AOCM.HolonomicNewtonianModel.maximal_ideal_extending_all"}[`HolonomicNewtonianModel.maximal_ideal_extending_all`] · {bpref "lean:AOCM.HolonomicNewtonianModel.unique_maximal_ideal_motion"}[`HolonomicNewtonianModel.unique_maximal_ideal_motion`]
+[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.HolonomicNewtonianModel.maximal_ideal_extending_all"}[`HolonomicNewtonianModel.maximal_ideal_extending_all`] · {bpref "lean:AOCM.HolonomicNewtonianModel.unique_maximal_ideal_motion"}[`HolonomicNewtonianModel.unique_maximal_ideal_motion`]
 :::
 ::::
 
@@ -534,7 +534,7 @@ $$`\operatorname{Mot}_{\mathcal M_C}(I)
 
 
 :::aocm_links
-[Paper, p. 79](/../output/pdf/aocm.pdf#page=79) · {bpref "lean:AOCM.HolonomicNewtonianModel.natural_reduction"}[`HolonomicNewtonianModel.natural_reduction`] · {bpref "lean:AOCM.HolonomicNewtonianModel.pullPotential_differential"}[`HolonomicNewtonianModel.pullPotential_differential`]
+[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.HolonomicNewtonianModel.natural_reduction"}[`HolonomicNewtonianModel.natural_reduction`] · {bpref "lean:AOCM.HolonomicNewtonianModel.pullPotential_differential"}[`HolonomicNewtonianModel.pullPotential_differential`]
 :::
 ::::
 
@@ -573,7 +573,7 @@ $$`\dim Q=\dim M-k.`
 
 
 :::aocm_links
-[Paper, p. 79](/../output/pdf/aocm.pdf#page=79) · {bpref "lean:AOCM.regular_constraint_manifold"}[`regular_constraint_manifold`] · {bpref "lean:AOCM.exists_regular_level_embedding"}[`exists_regular_level_embedding`] · {bpref "lean:AOCM.exists_levelNormalChart"}[`exists_levelNormalChart`] · {bpref "lean:AOCM.level_inclusion_embedding"}[`level_inclusion_embedding`]
+[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.regular_constraint_manifold"}[`regular_constraint_manifold`] · {bpref "lean:AOCM.exists_regular_level_embedding"}[`exists_regular_level_embedding`] · {bpref "lean:AOCM.exists_levelNormalChart"}[`exists_levelNormalChart`] · {bpref "lean:AOCM.level_inclusion_embedding"}[`level_inclusion_embedding`]
 :::
 ::::
 
@@ -595,7 +595,7 @@ $$`T_qi(T_qQ)=\ker df_{i(q)}\qquad(q\in Q).`
 
 
 :::aocm_links
-[Paper, p. 79](/../output/pdf/aocm.pdf#page=79) · {bpref "lean:AOCM.ConstraintEquations.tangent_eq_kernel"}[`ConstraintEquations.tangent_eq_kernel`]
+[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.ConstraintEquations.tangent_eq_kernel"}[`ConstraintEquations.tangent_eq_kernel`]
 :::
 ::::
 
@@ -618,7 +618,7 @@ $$`\dim O=2(\dim M-k).`
 
 
 :::aocm_links
-[Paper, p. 79](/../output/pdf/aocm.pdf#page=79) · {bpref "lean:AOCM.ConstraintEquations.dimension_and_tangent"}[`ConstraintEquations.dimension_and_tangent`]
+[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.ConstraintEquations.dimension_and_tangent"}[`ConstraintEquations.dimension_and_tangent`]
 :::
 ::::
 
@@ -658,7 +658,7 @@ $$`\rho\in\mathcal R_{i,q}
 
 
 :::aocm_links
-[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.ConstraintEquations.ideal_iff_multipliers"}[`ConstraintEquations.ideal_iff_multipliers`]
+[Paper, p. 82](/../output/pdf/aocm.pdf#page=82) · {bpref "lean:AOCM.ConstraintEquations.ideal_iff_multipliers"}[`ConstraintEquations.ideal_iff_multipliers`]
 :::
 ::::
 
@@ -686,7 +686,7 @@ G_{\alpha\beta}(q):=
 
 
 :::aocm_links
-[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.ConstraintEquations.gram"}[`ConstraintEquations.gram`]
+[Paper, p. 82](/../output/pdf/aocm.pdf#page=82) · {bpref "lean:AOCM.ConstraintEquations.gram"}[`ConstraintEquations.gram`]
 :::
 ::::
 
@@ -705,7 +705,7 @@ c^{\mathsf T}G(q)c>0.`
 
 
 :::aocm_links
-[Paper, p. 80](/../output/pdf/aocm.pdf#page=80) · {bpref "lean:AOCM.ConstraintEquations.gram_positive"}[`ConstraintEquations.gram_positive`]
+[Paper, p. 82](/../output/pdf/aocm.pdf#page=82) · {bpref "lean:AOCM.ConstraintEquations.gram_positive"}[`ConstraintEquations.gram_positive`]
 :::
 ::::
 
@@ -748,7 +748,7 @@ $$`b_\alpha((t,(q,v_q))):=
 
 
 :::aocm_links
-[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.HolonomicNewtonianModel.multiplierRHS"}[`HolonomicNewtonianModel.multiplierRHS`]
+[Paper, p. 83](/../output/pdf/aocm.pdf#page=83) · {bpref "lean:AOCM.HolonomicNewtonianModel.multiplierRHS"}[`HolonomicNewtonianModel.multiplierRHS`]
 :::
 ::::
 
@@ -769,7 +769,7 @@ where $`G` is the constraint Gram matrix and $`b` the constraint
 acceleration residual.
 
 :::aocm_links
-[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.HolonomicNewtonianModel.multipliers"}[`HolonomicNewtonianModel.multipliers`]
+[Paper, p. 83](/../output/pdf/aocm.pdf#page=83) · {bpref "lean:AOCM.HolonomicNewtonianModel.multipliers"}[`HolonomicNewtonianModel.multipliers`]
 :::
 ::::
 
@@ -794,7 +794,7 @@ $$`R(z):=\sum_{\alpha=1}^k\lambda_\alpha(z)\,df^\alpha_{i(q)}
 where $`\lambda:D\to\mathbb R^k` is the constraint multiplier field.
 
 :::aocm_links
-[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionState"}[`HolonomicNewtonianModel.reactionState`]
+[Paper, p. 83](/../output/pdf/aocm.pdf#page=83) · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionState"}[`HolonomicNewtonianModel.reactionState`]
 :::
 ::::
 
@@ -812,7 +812,7 @@ $$`\bigl[z\mapsto(i(\pi_D(z)),R(z))\bigr]\in C^1(D,T^*M).`
 
 
 :::aocm_links
-[Paper, p. 81](/../output/pdf/aocm.pdf#page=81) · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionState_regular"}[`HolonomicNewtonianModel.reactionState_regular`]
+[Paper, p. 83](/../output/pdf/aocm.pdf#page=83) · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionState_regular"}[`HolonomicNewtonianModel.reactionState_regular`]
 :::
 ::::
 
@@ -842,7 +842,7 @@ h_{\beta(t)}^\flat[A_{\nabla^h,\beta}(t)]
 
 
 :::aocm_links
-[Paper, p. 82](/../output/pdf/aocm.pdf#page=82) · {bpref "lean:AOCM.HolonomicNewtonianModel.multiplier_reconstruction"}[`HolonomicNewtonianModel.multiplier_reconstruction`] · {bpref "lean:AOCM.HolonomicNewtonianModel.constraint_acceleration"}[`HolonomicNewtonianModel.constraint_acceleration`] · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionState_ideal"}[`HolonomicNewtonianModel.reactionState_ideal`] · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionValue_eq_state_of_ideal"}[`HolonomicNewtonianModel.reactionValue_eq_state_of_ideal`]
+[Paper, p. 84](/../output/pdf/aocm.pdf#page=84) · {bpref "lean:AOCM.HolonomicNewtonianModel.multiplier_reconstruction"}[`HolonomicNewtonianModel.multiplier_reconstruction`] · {bpref "lean:AOCM.HolonomicNewtonianModel.constraint_acceleration"}[`HolonomicNewtonianModel.constraint_acceleration`] · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionState_ideal"}[`HolonomicNewtonianModel.reactionState_ideal`] · {bpref "lean:AOCM.HolonomicNewtonianModel.reactionValue_eq_state_of_ideal"}[`HolonomicNewtonianModel.reactionValue_eq_state_of_ideal`]
 :::
 ::::
 
@@ -899,7 +899,7 @@ For every nonzero $`u`, the displayed covector is nonzero and annihilates
 $`T_qi(T_qQ)=x^\perp`. Thus an ideal reaction need not vanish.
 
 :::aocm_links
-[Paper, p. 82](/../output/pdf/aocm.pdf#page=82) · {bpref "lean:AOCM.HolonomicExamples.sphere_reaction"}[`HolonomicExamples.sphere_reaction`] · {bpref "lean:AOCM.Cartesian.scalarMassMetric_acceleration"}[`Cartesian.scalarMassMetric_acceleration`] · {bpref "lean:AOCM.SphericalConstraint.exists_constraint"}[`SphericalConstraint.exists_constraint`] · {bpref "lean:AOCM.SphericalConstraint.scalar_hessian"}[`SphericalConstraint.scalar_hessian`] · {bpref "lean:AOCM.SphericalConstraint.unforced_ideal_iff_ambient"}[`SphericalConstraint.unforced_ideal_iff_ambient`] · {bpref "lean:AOCM.HolonomicExamples.unforced_ideal_iff_free"}[`HolonomicExamples.unforced_ideal_iff_free`]
+[Paper, p. 84](/../output/pdf/aocm.pdf#page=84) · {bpref "lean:AOCM.HolonomicExamples.sphere_reaction"}[`HolonomicExamples.sphere_reaction`] · {bpref "lean:AOCM.Cartesian.scalarMassMetric_acceleration"}[`Cartesian.scalarMassMetric_acceleration`] · {bpref "lean:AOCM.SphericalConstraint.exists_constraint"}[`SphericalConstraint.exists_constraint`] · {bpref "lean:AOCM.SphericalConstraint.scalar_hessian"}[`SphericalConstraint.scalar_hessian`] · {bpref "lean:AOCM.SphericalConstraint.unforced_ideal_iff_ambient"}[`SphericalConstraint.unforced_ideal_iff_ambient`] · {bpref "lean:AOCM.HolonomicExamples.unforced_ideal_iff_free"}[`HolonomicExamples.unforced_ideal_iff_free`]
 :::
 ::::
 
@@ -920,7 +920,7 @@ $$`[t\mapsto q_0]\in\operatorname{Mot}_{\mathcal M_C}(\mathbb R).`
 
 
 :::aocm_links
-[Paper, p. 82](/../output/pdf/aocm.pdf#page=82) · {bpref "lean:AOCM.HolonomicNewtonianModel.IsEquilibrium"}[`HolonomicNewtonianModel.IsEquilibrium`]
+[Paper, p. 84](/../output/pdf/aocm.pdf#page=84) · {bpref "lean:AOCM.HolonomicNewtonianModel.IsEquilibrium"}[`HolonomicNewtonianModel.IsEquilibrium`]
 :::
 ::::
 
@@ -937,7 +937,7 @@ $$`\forall w\in T_{q_0}Q,\qquad
 Here $`0_{q_0}` is the zero tangent vector at $`q_0`.
 
 :::aocm_links
-[Paper, p. 83](/../output/pdf/aocm.pdf#page=83) · {bpref "lean:AOCM.HolonomicNewtonianModel.equilibrium_iff_virtualWork"}[`HolonomicNewtonianModel.equilibrium_iff_virtualWork`] · {bpref "lean:AOCM.HolonomicNewtonianModel.constant_ideal_iff"}[`HolonomicNewtonianModel.constant_ideal_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.constant_appliedAlong"}[`HolonomicNewtonianModel.constant_appliedAlong`] · {bpref "lean:AOCM.ReferenceConnection.acceleration_eq_zero_of_constant"}[`ReferenceConnection.acceleration_eq_zero_of_constant`]
+[Paper, p. 85](/../output/pdf/aocm.pdf#page=85) · {bpref "lean:AOCM.HolonomicNewtonianModel.equilibrium_iff_virtualWork"}[`HolonomicNewtonianModel.equilibrium_iff_virtualWork`] · {bpref "lean:AOCM.HolonomicNewtonianModel.constant_ideal_iff"}[`HolonomicNewtonianModel.constant_ideal_iff`] · {bpref "lean:AOCM.HolonomicNewtonianModel.constant_appliedAlong"}[`HolonomicNewtonianModel.constant_appliedAlong`] · {bpref "lean:AOCM.ReferenceConnection.acceleration_eq_zero_of_constant"}[`ReferenceConnection.acceleration_eq_zero_of_constant`]
 :::
 ::::
 
@@ -971,7 +971,7 @@ $$`q_0\text{ is a constrained equilibrium}
 
 
 :::aocm_links
-[Paper, p. 83](/../output/pdf/aocm.pdf#page=83) · {bpref "lean:AOCM.HolonomicNewtonianModel.equilibrium_iff_critical"}[`HolonomicNewtonianModel.equilibrium_iff_critical`] · {bpref "lean:AOCM.HolonomicNewtonianModel.pullScalar_differential"}[`HolonomicNewtonianModel.pullScalar_differential`]
+[Paper, p. 85](/../output/pdf/aocm.pdf#page=85) · {bpref "lean:AOCM.HolonomicNewtonianModel.equilibrium_iff_critical"}[`HolonomicNewtonianModel.equilibrium_iff_critical`] · {bpref "lean:AOCM.HolonomicNewtonianModel.pullScalar_differential"}[`HolonomicNewtonianModel.pullScalar_differential`]
 :::
 ::::
 
@@ -1004,7 +1004,7 @@ $$`q_0\text{ is a constrained equilibrium}
 
 
 :::aocm_links
-[Paper, p. 83](/../output/pdf/aocm.pdf#page=83) · {bpref "lean:AOCM.HolonomicNewtonianModel.equilibrium_iff_multipliers"}[`HolonomicNewtonianModel.equilibrium_iff_multipliers`]
+[Paper, p. 85](/../output/pdf/aocm.pdf#page=85) · {bpref "lean:AOCM.HolonomicNewtonianModel.equilibrium_iff_multipliers"}[`HolonomicNewtonianModel.equilibrium_iff_multipliers`]
 :::
 ::::
 
@@ -1043,7 +1043,7 @@ $$`\operatorname{Hess}_gU|_{q_0}(u,w)
 
 
 :::aocm_links
-[Paper, p. 84](/../output/pdf/aocm.pdf#page=84) · {bpref "lean:AOCM.HolonomicNewtonianModel.second_variation"}[`HolonomicNewtonianModel.second_variation`] · {bpref "lean:AOCM.HolonomicNewtonianModel.augmentedPotential_pullback"}[`HolonomicNewtonianModel.augmentedPotential_pullback`] · {bpref "lean:AOCM.HolonomicNewtonianModel.augmentedPotential_critical"}[`HolonomicNewtonianModel.augmentedPotential_critical`] · {bpref "lean:AOCM.MassMetric.hessian_pullback_of_critical"}[`MassMetric.hessian_pullback_of_critical`]
+[Paper, p. 86](/../output/pdf/aocm.pdf#page=86) · {bpref "lean:AOCM.HolonomicNewtonianModel.second_variation"}[`HolonomicNewtonianModel.second_variation`] · {bpref "lean:AOCM.HolonomicNewtonianModel.augmentedPotential_pullback"}[`HolonomicNewtonianModel.augmentedPotential_pullback`] · {bpref "lean:AOCM.HolonomicNewtonianModel.augmentedPotential_critical"}[`HolonomicNewtonianModel.augmentedPotential_critical`] · {bpref "lean:AOCM.MassMetric.hessian_pullback_of_critical"}[`MassMetric.hessian_pullback_of_critical`]
 :::
 ::::
 
@@ -1070,7 +1070,7 @@ $$`\left.
 
 
 :::aocm_links
-[Paper, p. 84](/../output/pdf/aocm.pdf#page=84) · {bpref "lean:AOCM.MassMetric.hessian_minimum_test"}[`MassMetric.hessian_minimum_test`]
+[Paper, p. 86](/../output/pdf/aocm.pdf#page=86) · {bpref "lean:AOCM.MassMetric.hessian_minimum_test"}[`MassMetric.hessian_minimum_test`]
 :::
 ::::
 
@@ -1091,7 +1091,7 @@ $$`q_0\text{ is a local minimum of }U
 
 
 :::aocm_links
-[Paper, p. 84](/../output/pdf/aocm.pdf#page=84) · {bpref "lean:AOCM.MassMetric.hessian_minimum_test"}[`MassMetric.hessian_minimum_test`]
+[Paper, p. 86](/../output/pdf/aocm.pdf#page=86) · {bpref "lean:AOCM.MassMetric.hessian_minimum_test"}[`MassMetric.hessian_minimum_test`]
 :::
 ::::
 

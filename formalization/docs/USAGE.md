@@ -232,6 +232,27 @@ for forced variational mechanics, and
 [López-Gordón, §10](https://arxiv.org/html/2107.03780) for Rayleigh dissipation.
 The latter's resistance covector has the opposite sign to the applied force here.
 
+## Finite-interval work
+
+`Evolution.Work` integrates power along an actual motion on any state manifold.
+For continuous powers and C¹ stored energy, `EvolutionModel.work_balance`
+integrates `ΓH = Pin − Pout − δ`. `work_le_input_add_energy_drop` retains
+the available stored energy; `work_le_input_of_energy_eq` gives `Wout ≤ Win`
+when endpoint energies agree and `δ ≥ 0`. Endpoints belong to the motion's
+admitted interval; global existence is not required.
+
+`Energy.Work` derives the mechanical identity from a potential decomposition
+and a metric-compatible reference connection. The residual-force split is
+`Fin − Fout + Fd`: the actual load is `−Fout`, and passivity requires
+`Fd.power ≤ 0`. `parameterWork` includes the explicit time derivative of the
+potential. Omitting this input or replacing energy return with position return
+would change the theorem's hypotheses.
+
+`Models.RodForest.Work` applies the identity to the supplied ambient drive and
+actual viscous loss. Its `work_balance` and `work_le_input_of_energy_eq`
+include parameter work; `reaction_work_zero` verifies that fixed ideal supports
+contribute no work along admitted velocities.
+
 ## Applications
 
 | System | Entry points |
@@ -240,7 +261,7 @@ The latter's resistance covector has the opposite sign to the applied force here
 | Quadratic-drag pendulum | `Examples.QuadraticDragPendulum`, `QuadraticDragVariational`, `QuadraticDragObstruction` |
 | Prescribed gravitational field | `Models.Gravity` |
 | Two-body gravity | `Examples.TwoBodyGravity` |
-| Rail-supported rod forests | `Models.RodForest.Model`, `Dynamics`, `Energy`, `Correspondence`, `Cartesian` |
+| Rail-supported rod forests | `Models.RodForest.Model`, `Dynamics`, `Energy`, `Work`, `Correspondence`, `Cartesian` |
 | Cart–pendulum specialization | `Examples.CartChain.ForestModel`, `Reduction`, `Forced` |
 
 `RodForest.Geometry r e` supplies `r > 0` carts on parallel rails and
@@ -276,6 +297,7 @@ From `formalization/`, build the relevant interface contracts:
 lake build AOCMTest.ModelConstruction AOCMTest.ConstrainedDomains
 lake build AOCMTest.ConstraintRegularity AOCMTest.ForcedMechanics AOCMTest.Dissipation
 lake build AOCMTest.CartChain AOCMTest.RodForest AOCMTest.RodForestMechanics
+lake build AOCMTest.Work AOCMTest.WorkContracts AOCMTest.MechanicalWork
 ```
 
 These test construction, domain admission, constraint rank, reactions, balances

@@ -40,7 +40,7 @@ F(z)[w_q]&:=\sum_{i=1}^N\langle f_i(z),w_i\rangle,
 is called a _Newtonian particle model_.
 
 :::aocm_links
-[Paper, p. 38](/../output/pdf/aocm.pdf#page=38) · {bpref "lean:AOCM.Particles.Model"}[`Particles.Model`] · {bpref "lean:AOCM.Particles.Model.toNewtonianModel"}[`Particles.Model.toNewtonianModel`] · {bpref "lean:AOCM.Particles.Model.toEvolutionModel"}[`Particles.Model.toEvolutionModel`] · {bpref "lean:AOCM.Particles.Model.Motion"}[`Particles.Model.Motion`]
+[Paper, p. 40](/../output/pdf/aocm.pdf#page=40) · {bpref "lean:AOCM.Particles.Model"}[`Particles.Model`] · {bpref "lean:AOCM.Particles.Model.toNewtonianModel"}[`Particles.Model.toNewtonianModel`] · {bpref "lean:AOCM.Particles.Model.toEvolutionModel"}[`Particles.Model.toEvolutionModel`] · {bpref "lean:AOCM.Particles.Model.Motion"}[`Particles.Model.Motion`]
 :::
 ::::
 
@@ -67,7 +67,7 @@ $$`m_i\ddot\gamma_i(t)=f_i\bigl((t,(\gamma(t),\dot\gamma(t)))\bigr),
 
 
 :::aocm_links
-[Paper, p. 39](/../output/pdf/aocm.pdf#page=39) · {bpref "lean:AOCM.Particles.Model.newton_second_law"}[`Particles.Model.newton_second_law`] · {bpref "lean:AOCM.Particles.Model.realizesModel"}[`Particles.Model.realizesModel`]
+[Paper, p. 40](/../output/pdf/aocm.pdf#page=40) · {bpref "lean:AOCM.Particles.Model.newton_second_law"}[`Particles.Model.newton_second_law`] · {bpref "lean:AOCM.Particles.Model.realizesModel"}[`Particles.Model.realizesModel`]
 :::
 ::::
 
@@ -99,7 +99,7 @@ f_i(z)=f_i^{\mathrm{ext}}(z)+\sum_{j\neq i}f_{ij}(z).`
 
 
 :::aocm_links
-[Paper, p. 39](/../output/pdf/aocm.pdf#page=39) · {bpref "lean:AOCM.Particles.Interaction"}[`Particles.Interaction`]
+[Paper, p. 40](/../output/pdf/aocm.pdf#page=40) · {bpref "lean:AOCM.Particles.Interaction"}[`Particles.Interaction`]
 :::
 ::::
 
@@ -134,7 +134,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 39](/../output/pdf/aocm.pdf#page=39) · {bpref "lean:AOCM.Particles.Interaction.Reciprocal"}[`Particles.Interaction.Reciprocal`]
+[Paper, p. 41](/../output/pdf/aocm.pdf#page=41) · {bpref "lean:AOCM.Particles.Interaction.Reciprocal"}[`Particles.Interaction.Reciprocal`]
 :::
 ::::
 
@@ -169,7 +169,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 40](/../output/pdf/aocm.pdf#page=40) · {bpref "lean:AOCM.Particles.Interaction.Central"}[`Particles.Interaction.Central`]
+[Paper, p. 41](/../output/pdf/aocm.pdf#page=41) · {bpref "lean:AOCM.Particles.Interaction.Central"}[`Particles.Interaction.Central`]
 :::
 ::::
 
@@ -202,7 +202,7 @@ p_{\mathrm{tot}}\bigl((t,(q,v_q))\bigr):=\sum_{i=1}^N m_i v_i.`
 
 
 :::aocm_links
-[Paper, p. 40](/../output/pdf/aocm.pdf#page=40) · {bpref "lean:AOCM.Particles.Model.linearMomentum"}[`Particles.Model.linearMomentum`]
+[Paper, p. 41](/../output/pdf/aocm.pdf#page=41) · {bpref "lean:AOCM.Particles.Model.linearMomentum"}[`Particles.Model.linearMomentum`]
 :::
 ::::
 
@@ -221,7 +221,7 @@ $$`\frac{d}{dt}(p_{\mathrm{tot}}\circ\ell_\gamma)(t)
 
 
 :::aocm_links
-[Paper, p. 40](/../output/pdf/aocm.pdf#page=40) · {bpref "lean:AOCM.Particles.Model.linearMomentum_balance"}[`Particles.Model.linearMomentum_balance`]
+[Paper, p. 42](/../output/pdf/aocm.pdf#page=42) · {bpref "lean:AOCM.Particles.Model.linearMomentum_balance"}[`Particles.Model.linearMomentum_balance`]
 :::
 ::::
 
@@ -261,7 +261,7 @@ the function
 $`p_{\mathrm{tot}}\circ\ell_\gamma` is constant on $`I`.
 
 :::aocm_links
-[Paper, p. 41](/../output/pdf/aocm.pdf#page=41) · {bpref "lean:AOCM.Particles.Model.linearMomentum_conserved"}[`Particles.Model.linearMomentum_conserved`]
+[Paper, p. 42](/../output/pdf/aocm.pdf#page=42) · {bpref "lean:AOCM.Particles.Model.linearMomentum_conserved"}[`Particles.Model.linearMomentum_conserved`]
 :::
 ::::
 
@@ -282,7 +282,7 @@ c(q):=\frac{\sum_i m_iq_i}{\sum_i m_i}.`
 
 
 :::aocm_links
-[Paper, p. 41](/../output/pdf/aocm.pdf#page=41) · {bpref "lean:AOCM.Particles.Model.centerOfMass"}[`Particles.Model.centerOfMass`] · {bpref "lean:AOCM.Particles.Model.totalMass_positive"}[`Particles.Model.totalMass_positive`]
+[Paper, p. 42](/../output/pdf/aocm.pdf#page=42) · {bpref "lean:AOCM.Particles.Model.centerOfMass"}[`Particles.Model.centerOfMass`] · {bpref "lean:AOCM.Particles.Model.totalMass_positive"}[`Particles.Model.totalMass_positive`]
 :::
 ::::
 
@@ -301,7 +301,7 @@ $$`\left(\sum_i m_i\right)\frac{d^2}{dt^2}(c\circ\gamma)(t)
 
 
 :::aocm_links
-[Paper, p. 41](/../output/pdf/aocm.pdf#page=41) · {bpref "lean:AOCM.Particles.Model.centerOfMass_balance"}[`Particles.Model.centerOfMass_balance`]
+[Paper, p. 42](/../output/pdf/aocm.pdf#page=42) · {bpref "lean:AOCM.Particles.Model.centerOfMass_balance"}[`Particles.Model.centerOfMass_balance`]
 :::
 ::::
 
@@ -339,7 +339,7 @@ L_{\mathrm{tot}}\bigl((t,(q,v_q))\bigr):=\sum_i q_i\wedge(m_i v_i).`
 
 
 :::aocm_links
-[Paper, p. 41](/../output/pdf/aocm.pdf#page=41) · {bpref "lean:AOCM.Particles.Model.angularMomentum"}[`Particles.Model.angularMomentum`]
+[Paper, p. 43](/../output/pdf/aocm.pdf#page=43) · {bpref "lean:AOCM.Particles.Model.angularMomentum"}[`Particles.Model.angularMomentum`]
 :::
 ::::
 
@@ -364,7 +364,7 @@ $$`\frac{d}{dt}(L_{\mathrm{tot}}\circ\ell_\gamma)(t)
 
 
 :::aocm_links
-[Paper, p. 42](/../output/pdf/aocm.pdf#page=42) · {bpref "lean:AOCM.Particles.Model.angularMomentum_balance"}[`Particles.Model.angularMomentum_balance`]
+[Paper, p. 43](/../output/pdf/aocm.pdf#page=43) · {bpref "lean:AOCM.Particles.Model.angularMomentum_balance"}[`Particles.Model.angularMomentum_balance`]
 :::
 ::::
 
@@ -408,7 +408,7 @@ $`\gamma\in\operatorname{Mot}_{\mathcal M_F}(I)`,
 $`L_{\mathrm{tot}}\circ\ell_\gamma` is constant on $`I`.
 
 :::aocm_links
-[Paper, p. 42](/../output/pdf/aocm.pdf#page=42) · {bpref "lean:AOCM.Particles.Model.angularMomentum_conserved"}[`Particles.Model.angularMomentum_conserved`]
+[Paper, p. 43](/../output/pdf/aocm.pdf#page=43) · {bpref "lean:AOCM.Particles.Model.angularMomentum_conserved"}[`Particles.Model.angularMomentum_conserved`]
 :::
 ::::
 
@@ -438,7 +438,7 @@ L_{m,\gamma;b}(t):=
 
 
 :::aocm_links
-[Paper, p. 42](/../output/pdf/aocm.pdf#page=42) · {bpref "lean:AOCM.Particles.angularMomentumAbout"}[`Particles.angularMomentumAbout`]
+[Paper, p. 44](/../output/pdf/aocm.pdf#page=44) · {bpref "lean:AOCM.Particles.angularMomentumAbout"}[`Particles.angularMomentumAbout`]
 :::
 ::::
 
@@ -471,7 +471,7 @@ $$`\frac{d}{dt}L_{m,\gamma;b}(t)
 
 
 :::aocm_links
-[Paper, p. 43](/../output/pdf/aocm.pdf#page=43) · {bpref "lean:AOCM.Particles.Model.angularMomentumAbout_balance"}[`Particles.Model.angularMomentumAbout_balance`]
+[Paper, p. 44](/../output/pdf/aocm.pdf#page=44) · {bpref "lean:AOCM.Particles.Model.angularMomentumAbout_balance"}[`Particles.Model.angularMomentumAbout_balance`]
 :::
 ::::
 
@@ -517,7 +517,7 @@ $$`\frac{d}{dt}L_{m,\gamma;b}(t)
 
 
 :::aocm_links
-[Paper, p. 43](/../output/pdf/aocm.pdf#page=43) · {bpref "lean:AOCM.Particles.Model.angularMomentumAbout_center_balance"}[`Particles.Model.angularMomentumAbout_center_balance`]
+[Paper, p. 44](/../output/pdf/aocm.pdf#page=44) · {bpref "lean:AOCM.Particles.Model.angularMomentumAbout_center_balance"}[`Particles.Model.angularMomentumAbout_center_balance`]
 :::
 ::::
 
@@ -557,7 +557,7 @@ Thus uniform motion of the reference point alone does not remove
 the correction for the angular momentum defined above.
 
 :::aocm_links
-[Paper, p. 43](/../output/pdf/aocm.pdf#page=43) · {bpref "lean:AOCM.Particles.Examples.moving_origin"}[`Particles.Examples.moving_origin`]
+[Paper, p. 45](/../output/pdf/aocm.pdf#page=45) · {bpref "lean:AOCM.Particles.Examples.moving_origin"}[`Particles.Examples.moving_origin`]
 :::
 ::::
 
@@ -580,7 +580,7 @@ V_{\mathrm{cm}}\bigl((t,(q,v_q))\bigr)
 
 
 :::aocm_links
-[Paper, p. 44](/../output/pdf/aocm.pdf#page=44) · {bpref "lean:AOCM.Particles.Model.centerVelocity"}[`Particles.Model.centerVelocity`]
+[Paper, p. 45](/../output/pdf/aocm.pdf#page=45) · {bpref "lean:AOCM.Particles.Model.centerVelocity"}[`Particles.Model.centerVelocity`]
 :::
 ::::
 
@@ -597,7 +597,7 @@ K_{\mathrm{cm}}(z):=\frac12\left(\sum_i m_i\right)
 
 
 :::aocm_links
-[Paper, p. 44](/../output/pdf/aocm.pdf#page=44) · {bpref "lean:AOCM.Particles.Model.centerKineticEnergy"}[`Particles.Model.centerKineticEnergy`]
+[Paper, p. 45](/../output/pdf/aocm.pdf#page=45) · {bpref "lean:AOCM.Particles.Model.centerKineticEnergy"}[`Particles.Model.centerKineticEnergy`]
 :::
 ::::
 
@@ -615,7 +615,7 @@ K_{\mathrm{rel}}(z):=\frac12\sum_i m_i
 
 
 :::aocm_links
-[Paper, p. 44](/../output/pdf/aocm.pdf#page=44) · {bpref "lean:AOCM.Particles.Model.relativeKineticEnergy"}[`Particles.Model.relativeKineticEnergy`]
+[Paper, p. 45](/../output/pdf/aocm.pdf#page=45) · {bpref "lean:AOCM.Particles.Model.relativeKineticEnergy"}[`Particles.Model.relativeKineticEnergy`]
 :::
 ::::
 
@@ -638,7 +638,7 @@ $$`K_g=K_{\mathrm{cm}}+K_{\mathrm{rel}}\qquad\text{on }D.`
 
 
 :::aocm_links
-[Paper, p. 44](/../output/pdf/aocm.pdf#page=44) · {bpref "lean:AOCM.Particles.Model.konig"}[`Particles.Model.konig`]
+[Paper, p. 46](/../output/pdf/aocm.pdf#page=46) · {bpref "lean:AOCM.Particles.Model.konig"}[`Particles.Model.konig`]
 :::
 ::::
 
@@ -685,7 +685,7 @@ V_{\mathrm{cm}}(\ell_\gamma(t))\right\rangle.`
 
 
 :::aocm_links
-[Paper, p. 45](/../output/pdf/aocm.pdf#page=45) · {bpref "lean:AOCM.Particles.Model.centerKineticEnergy_balance"}[`Particles.Model.centerKineticEnergy_balance`]
+[Paper, p. 46](/../output/pdf/aocm.pdf#page=46) · {bpref "lean:AOCM.Particles.Model.centerKineticEnergy_balance"}[`Particles.Model.centerKineticEnergy_balance`]
 :::
 ::::
 
@@ -722,7 +722,7 @@ $$`\begin{aligned}
 
 
 :::aocm_links
-[Paper, p. 45](/../output/pdf/aocm.pdf#page=45) · {bpref "lean:AOCM.Particles.Model.relativeKineticEnergy_balance"}[`Particles.Model.relativeKineticEnergy_balance`]
+[Paper, p. 47](/../output/pdf/aocm.pdf#page=47) · {bpref "lean:AOCM.Particles.Model.relativeKineticEnergy_balance"}[`Particles.Model.relativeKineticEnergy_balance`]
 :::
 ::::
 
@@ -781,7 +781,7 @@ $$`\begin{aligned}
 Thus momentum conservation permits relative kinetic-energy loss.
 
 :::aocm_links
-[Paper, p. 46](/../output/pdf/aocm.pdf#page=46) · {bpref "lean:AOCM.Particles.Examples.internal_damping"}[`Particles.Examples.internal_damping`]
+[Paper, p. 47](/../output/pdf/aocm.pdf#page=47) · {bpref "lean:AOCM.Particles.Examples.internal_damping"}[`Particles.Examples.internal_damping`]
 :::
 ::::
 
@@ -808,7 +808,7 @@ $$`\forall s,t\in I,\qquad
 
 
 :::aocm_links
-[Paper, p. 46](/../output/pdf/aocm.pdf#page=46) · {bpref "lean:AOCM.Particles.Model.centerOfMass_affine"}[`Particles.Model.centerOfMass_affine`]
+[Paper, p. 48](/../output/pdf/aocm.pdf#page=48) · {bpref "lean:AOCM.Particles.Model.centerOfMass_affine"}[`Particles.Model.centerOfMass_affine`]
 :::
 ::::
 

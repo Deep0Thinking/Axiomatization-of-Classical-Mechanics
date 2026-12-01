@@ -968,6 +968,39 @@
       "note": "The energy factors through the actual tangent state; a positive-period kinematic history on all real times is constant. No autonomous-law or completeness premise is introduced."
     },
     {
+      "title": "Work of a power observable",
+      "status": "definition",
+      "declarations": [
+        "AOCM.EvolutionModel.work"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Work--energy balance (integral form)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.work_balance"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Passive cyclic work bound",
+      "status": "proved",
+      "declarations": [
+        "AOCM.EvolutionModel.work_le_input_of_energy_eq"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Mechanical work balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.PotentialDecompositionOn.work_balance",
+        "AOCM.DomainPotential.timeDerivative_contMDiff"
+      ],
+      "note": ""
+    },
+    {
       "title": "Newtonian particle model",
       "status": "definition",
       "declarations": [
@@ -2865,6 +2898,23 @@
         "AOCM.RodForest.MechanicalData.reaction_power_zero"
       ],
       "note": "The energy derivative is the explicit potential time derivative plus drive power minus viscous losses; ideal reactions contribute zero power."
+    },
+    {
+      "title": "Rod-forest work balance",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.work_balance",
+        "AOCM.RodForest.MechanicalData.parameterWork_eq_ambient"
+      ],
+      "note": ""
+    },
+    {
+      "title": "Rod-forest passive cyclic work bound",
+      "status": "proved",
+      "declarations": [
+        "AOCM.RodForest.MechanicalData.net_work_le_parameter_of_energy_eq"
+      ],
+      "note": ""
     },
     {
       "title": "Rod-forest rest criterion",

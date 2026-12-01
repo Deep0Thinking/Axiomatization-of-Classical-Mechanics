@@ -209,3 +209,33 @@ Paper: [Theorem 6.12 (Strict dissipation: energy-return obstruction)](/chapter-6
 
 Paper: [Theorem 6.13 (No nonconstant periodic motion under strict dissipation)](/chapter-6/#paper-6-13).
 :::
+
+:::definition "lean:AOCM.EvolutionModel.work" (lean := "AOCM.EvolutionModel.work") (autoDeps := true) (parent := "section-6")
+`AOCM.EvolutionModel.work`
+
+Paper: [Definition 6.14 (Work of a power observable)](/chapter-6/#paper-6-14).
+:::
+
+:::theorem "lean:AOCM.EvolutionModel.work_balance" (lean := "AOCM.EvolutionModel.work_balance") (autoDeps := true) (parent := "section-6")
+`AOCM.EvolutionModel.work_balance`
+
+Paper: [Theorem 6.15 (Work–energy balance (integral form))](/chapter-6/#paper-6-15).
+:::
+
+:::theorem "lean:AOCM.EvolutionModel.work_le_input_of_energy_eq" (lean := "AOCM.EvolutionModel.work_le_input_of_energy_eq") (autoDeps := true) (parent := "section-6")
+`AOCM.EvolutionModel.work_le_input_of_energy_eq`
+
+Paper: [Proposition 6.16 (Passive cyclic work bound)](/chapter-6/#paper-6-16).
+:::
+
+:::theorem "lean:AOCM.PotentialDecompositionOn.work_balance" (lean := "AOCM.PotentialDecompositionOn.work_balance") (autoDeps := true) (parent := "section-6")
+`AOCM.PotentialDecompositionOn.work_balance`
+
+Paper: [Proposition 6.17 (Mechanical work balance)](/chapter-6/#paper-6-17).
+:::
+
+:::theorem "lean:AOCM.DomainPotential.timeDerivative_contMDiff" (lean := "AOCM.DomainPotential.timeDerivative_contMDiff") (autoDeps := true) (parent := "section-6")
+`AOCM.DomainPotential.timeDerivative_contMDiff`
+
+Paper: [Proposition 6.17 (Mechanical work balance)](/chapter-6/#paper-6-17).
+:::

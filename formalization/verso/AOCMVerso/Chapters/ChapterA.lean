@@ -47,7 +47,7 @@ $$`a_\psi\bigl((t,(f(x),Df_xu))\bigr)
 
 
 :::aocm_links
-[Paper, p. 104](/../output/pdf/aocm.pdf#page=104) · {bpref "lean:AOCM.ConfigurationChart.acceleration_transform"}[`ConfigurationChart.acceleration_transform`] · {bpref "lean:AOCM.ConfigurationChart.transition_state"}[`ConfigurationChart.transition_state`] · {bpref "lean:AOCM.Coordinates.transition_fderiv"}[`Coordinates.transition_fderiv`] · {bpref "lean:AOCM.ConfigurationChart.stateDerivative_change"}[`ConfigurationChart.stateDerivative_change`]
+[Paper, p. 107](/../output/pdf/aocm.pdf#page=107) · {bpref "lean:AOCM.ConfigurationChart.acceleration_transform"}[`ConfigurationChart.acceleration_transform`] · {bpref "lean:AOCM.ConfigurationChart.transition_state"}[`ConfigurationChart.transition_state`] · {bpref "lean:AOCM.Coordinates.transition_fderiv"}[`Coordinates.transition_fderiv`] · {bpref "lean:AOCM.ConfigurationChart.stateDerivative_change"}[`ConfigurationChart.stateDerivative_change`]
 :::
 ::::
 
@@ -88,7 +88,7 @@ $`\Gamma\in\operatorname{SODE}^1(D)` whose acceleration map in each
 such chart $`\varphi` is the prescribed $`a_\varphi`.
 
 :::aocm_links
-[Paper, p. 104](/../output/pdf/aocm.pdf#page=104) · {bpref "lean:AOCM.CoordinateLawCover.existsUnique_law"}[`CoordinateLawCover.existsUnique_law`] · {bpref "lean:AOCM.CoordinateLawCover.law_acceleration"}[`CoordinateLawCover.law_acceleration`] · {bpref "lean:AOCM.CoordinateLawCover.compatible_iff_existsUnique_law"}[`CoordinateLawCover.compatible_iff_existsUnique_law`] · {bpref "lean:AOCM.CoordinateLawCover.ofLaw_reconstruct"}[`CoordinateLawCover.ofLaw_reconstruct`]
+[Paper, p. 107](/../output/pdf/aocm.pdf#page=107) · {bpref "lean:AOCM.CoordinateLawCover.existsUnique_law"}[`CoordinateLawCover.existsUnique_law`] · {bpref "lean:AOCM.CoordinateLawCover.law_acceleration"}[`CoordinateLawCover.law_acceleration`] · {bpref "lean:AOCM.CoordinateLawCover.compatible_iff_existsUnique_law"}[`CoordinateLawCover.compatible_iff_existsUnique_law`] · {bpref "lean:AOCM.CoordinateLawCover.ofLaw_reconstruct"}[`CoordinateLawCover.ofLaw_reconstruct`]
 :::
 ::::
 
@@ -126,7 +126,7 @@ $$`\widehat A_\varphi^k\bigl((t,(x,u))\bigr)
 
 
 :::aocm_links
-[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_components"}[`ReferenceConnection.lawAcceleration_components`] · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_coordinate_components"}[`ReferenceConnection.lawAcceleration_coordinate_components`] · {bpref "lean:AOCM.ReferenceConnection.localLawAcceleration_overlap"}[`ReferenceConnection.localLawAcceleration_overlap`]
+[Paper, p. 108](/../output/pdf/aocm.pdf#page=108) · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_components"}[`ReferenceConnection.lawAcceleration_components`] · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_coordinate_components"}[`ReferenceConnection.lawAcceleration_coordinate_components`] · {bpref "lean:AOCM.ReferenceConnection.localLawAcceleration_overlap"}[`ReferenceConnection.localLawAcceleration_overlap`]
 :::
 ::::
 
@@ -150,7 +150,7 @@ $$`\bigl[z\mapsto(\pi_D(z),A_\nabla^\Gamma(z))\bigr]\in C^1(D,TQ).`
 
 
 :::aocm_links
-[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_contMDiff"}[`ReferenceConnection.lawAcceleration_contMDiff`]
+[Paper, p. 108](/../output/pdf/aocm.pdf#page=108) · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_contMDiff"}[`ReferenceConnection.lawAcceleration_contMDiff`]
 :::
 ::::
 
@@ -172,7 +172,7 @@ $$`A_\nabla^\Gamma(\ell_\gamma(t))=A_{\nabla,\gamma}(t)\qquad(t\in I).`
 
 
 :::aocm_links
-[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_on_motion"}[`ReferenceConnection.lawAcceleration_on_motion`] · {bpref "lean:AOCM.ConfigurationChart.motion_acceleration_eq_local"}[`ConfigurationChart.motion_acceleration_eq_local`]
+[Paper, p. 108](/../output/pdf/aocm.pdf#page=108) · {bpref "lean:AOCM.ReferenceConnection.lawAcceleration_on_motion"}[`ReferenceConnection.lawAcceleration_on_motion`] · {bpref "lean:AOCM.ConfigurationChart.motion_acceleration_eq_local"}[`ConfigurationChart.motion_acceleration_eq_local`]
 :::
 ::::
 
@@ -204,7 +204,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.EvolutionField.HasUniformLocalExistence"}[`EvolutionField.HasUniformLocalExistence`] · {bpref "lean:AOCM.EvolutionField.hasLocalExistence_of_uniform"}[`EvolutionField.hasLocalExistence_of_uniform`]
+[Paper, p. 108](/../output/pdf/aocm.pdf#page=108) · {bpref "lean:AOCM.EvolutionField.HasUniformLocalExistence"}[`EvolutionField.HasUniformLocalExistence`] · {bpref "lean:AOCM.EvolutionField.hasLocalExistence_of_uniform"}[`EvolutionField.hasLocalExistence_of_uniform`]
 :::
 ::::
 
@@ -219,7 +219,7 @@ An evolution model $`\mathscr E=(S,D,\Gamma)` with
 $`\Gamma\in\mathfrak X^1(D)` has uniform local existence.
 
 :::aocm_links
-[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.exists_uniform_coordinate_curves"}[`exists_uniform_coordinate_curves`] · {bpref "lean:AOCM.exists_uniform_manifold_curves"}[`exists_uniform_manifold_curves`] · {bpref "lean:AOCM.exists_uniform_curves_on_compact"}[`exists_uniform_curves_on_compact`]
+[Paper, p. 108](/../output/pdf/aocm.pdf#page=108) · {bpref "lean:AOCM.exists_uniform_coordinate_curves"}[`exists_uniform_coordinate_curves`] · {bpref "lean:AOCM.exists_uniform_manifold_curves"}[`exists_uniform_manifold_curves`] · {bpref "lean:AOCM.exists_uniform_curves_on_compact"}[`exists_uniform_curves_on_compact`]
 :::
 ::::
 
@@ -246,7 +246,7 @@ $$`\exists\delta>0\ \forall t\in I,\qquad
 
 
 :::aocm_links
-[Paper, p. 106](/../output/pdf/aocm.pdf#page=106) · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_at_upper_bound"}[`EvolutionModel.Motion.escapes_compact_at_upper_bound`] · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_at_lower_bound"}[`EvolutionModel.Motion.escapes_compact_at_lower_bound`] · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_near_sup"}[`EvolutionModel.Motion.escapes_compact_near_sup`] · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_near_inf"}[`EvolutionModel.Motion.escapes_compact_near_inf`]
+[Paper, p. 109](/../output/pdf/aocm.pdf#page=109) · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_at_upper_bound"}[`EvolutionModel.Motion.escapes_compact_at_upper_bound`] · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_at_lower_bound"}[`EvolutionModel.Motion.escapes_compact_at_lower_bound`] · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_near_sup"}[`EvolutionModel.Motion.escapes_compact_near_sup`] · {bpref "lean:AOCM.EvolutionModel.Motion.escapes_compact_near_inf"}[`EvolutionModel.Motion.escapes_compact_near_inf`]
 :::
 ::::
 
@@ -293,7 +293,7 @@ $$`(\Gamma K_g)(z)
 
 
 :::aocm_links
-[Paper, p. 106](/../output/pdf/aocm.pdf#page=106) · {bpref "lean:AOCM.NewtonianModel.general_kinetic_balance"}[`NewtonianModel.general_kinetic_balance`] · {bpref "lean:AOCM.ReferenceConnection.metricDerivative_product_rule"}[`ReferenceConnection.metricDerivative_product_rule`] · {bpref "lean:AOCM.ReferenceConnection.metricDerivative_eq_extend"}[`ReferenceConnection.metricDerivative_eq_extend`] · {bpref "lean:AOCM.ReferenceConnection.metricDerivative_eq_zero_iff"}[`ReferenceConnection.metricDerivative_eq_zero_iff`] · {bpref "lean:AOCM.MassMetric.general_kinetic_rate"}[`MassMetric.general_kinetic_rate`] · {bpref "lean:AOCM.MassMetric.general_work_energy_on_motion"}[`MassMetric.general_work_energy_on_motion`]
+[Paper, p. 109](/../output/pdf/aocm.pdf#page=109) · {bpref "lean:AOCM.NewtonianModel.general_kinetic_balance"}[`NewtonianModel.general_kinetic_balance`] · {bpref "lean:AOCM.ReferenceConnection.metricDerivative_product_rule"}[`ReferenceConnection.metricDerivative_product_rule`] · {bpref "lean:AOCM.ReferenceConnection.metricDerivative_eq_extend"}[`ReferenceConnection.metricDerivative_eq_extend`] · {bpref "lean:AOCM.ReferenceConnection.metricDerivative_eq_zero_iff"}[`ReferenceConnection.metricDerivative_eq_zero_iff`] · {bpref "lean:AOCM.MassMetric.general_kinetic_rate"}[`MassMetric.general_kinetic_rate`] · {bpref "lean:AOCM.MassMetric.general_work_energy_on_motion"}[`MassMetric.general_work_energy_on_motion`]
 :::
 ::::
 
