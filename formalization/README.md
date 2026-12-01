@@ -96,4 +96,5 @@ Challenge. The [metadata](formalization.yaml) identifies the submitted scope and
 review limitations. See the [preparation checks](../docs/BUILDING.md#palomar-preparation).
 The [source snapshot](https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics/tree/palomar-correspondence-v0.1)
 includes the local Lean, NanoDa and con-ron verification records.
-It has not been registered with Palomar.
+Its [official preflight](https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics/actions/runs/46546248372)
+passed, and the snapshot has been submitted to Palomar. It is not yet registered.
