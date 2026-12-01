@@ -1,6 +1,8 @@
-import AOCM.Hamiltonian.Forced
-import AOCM.Hamiltonian.LegendreCorrespondence
-import AOCM.Lagrangian.Forced
+module
+
+public import AOCM.Hamiltonian.Forced
+public import AOCM.Hamiltonian.LegendreCorrespondence
+public import AOCM.Lagrangian.Forced
 
 /-!
 # Forced Legendre correspondence on a regular branch
@@ -10,6 +12,8 @@ The force changes the momentum equation, while the first Hamilton equation
 still recovers the recorded configuration velocity. No conservative or
 symplectic-flow claim is made for this externally forced system.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

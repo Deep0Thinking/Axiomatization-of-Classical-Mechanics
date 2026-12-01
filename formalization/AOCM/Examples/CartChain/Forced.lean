@@ -1,8 +1,10 @@
-import AOCM.Constraints.Forced
-import AOCM.Constraints.Rayleigh
-import AOCM.Examples.CartChain.Energy
-import AOCM.Hamiltonian.ForcedNatural
-import AOCM.Models.ParticleDissipation
+module
+
+public import AOCM.Constraints.Forced
+public import AOCM.Constraints.Rayleigh
+public import AOCM.Examples.CartChain.Energy
+public import AOCM.Hamiltonian.ForcedNatural
+public import AOCM.Models.ParticleDissipation
 
 /-!
 # Forced formulations of the driven, damped cart–pendulum chain
@@ -13,6 +15,8 @@ restricted potential give equivalent forced variational and Hamiltonian
 descriptions. The Rayleigh potential reproduces the existing viscous loss;
 the drive remains an independent external force.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

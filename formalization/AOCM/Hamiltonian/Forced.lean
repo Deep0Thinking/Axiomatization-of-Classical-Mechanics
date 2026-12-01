@@ -1,4 +1,6 @@
-import AOCM.Hamiltonian.Motion
+module
+
+public import AOCM.Hamiltonian.Motion
 
 /-!
 # Hamilton equations with an external force
@@ -10,6 +12,8 @@ field is the canonical sharp of `dH - work`, giving `q̇ = ∂H/∂p` and
 the force family; existence is not asserted here. Legendre transport supplies
 the force family from an independently specified C¹ configuration-state law.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

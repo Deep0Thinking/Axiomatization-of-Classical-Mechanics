@@ -18,6 +18,8 @@ def aocmConfig : RenderConfig := {
   </nav>}}]
 }
 
+-- Compile the complete manuscript declaration catalogue within a bounded budget.
+set_option maxHeartbeats 2000000 in
 def main (args : List String) : IO UInt32 :=
   Informal.PreviewManifest.blueprintMainWithPreviewData
     (%doc AOCMVerso.Blueprint) args

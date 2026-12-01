@@ -1,5 +1,7 @@
-import AOCM.Constraints.SecondVariationDomain
-import AOCM.Examples.CartChain.Reduction
+module
+
+public import AOCM.Constraints.SecondVariationDomain
+public import AOCM.Examples.CartChain.Reduction
 
 /-!
 # Contracts for open-domain holonomic mechanics
@@ -8,6 +10,8 @@ These tests keep admission, time dependence and dissipative rest behavior
 explicit. In particular, equilibrium on a bounded time interval must not
 be confused with the original all-real-time equilibrium definition.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

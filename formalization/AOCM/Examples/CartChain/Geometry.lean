@@ -1,5 +1,7 @@
-import AOCM.Constraints.Construction
-import AOCM.Models.ParticleComponents
+module
+
+public import AOCM.Constraints.Construction
+public import AOCM.Models.ParticleComponents
 
 /-!
 # Geometry of two carts and a spatial three-link chain
@@ -8,6 +10,8 @@ Seven regular equations define the eight-dimensional configuration manifold.
 The right inverse proves rank even at collinear links. A hanging configuration
 provides a collision-free witness when rail separation and rod lengths are positive.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

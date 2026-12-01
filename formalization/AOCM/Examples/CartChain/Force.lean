@@ -1,6 +1,8 @@
-import AOCM.Constraints.EvolutionModel
-import AOCM.Examples.CartChain.Potential
-import AOCM.Particles.AppliedForces
+module
+
+public import AOCM.Constraints.EvolutionModel
+public import AOCM.Examples.CartChain.Potential
+public import AOCM.Particles.AppliedForces
 
 /-!
 # Applied forces and the complete cart–pendulum model
@@ -10,6 +12,8 @@ Linear drag and the horizontal periodic drive are independent applied forces.
 The concrete holonomic model constructs an evolution model and proves
 its second-order property on the specified configuration manifold.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

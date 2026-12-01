@@ -1,6 +1,9 @@
-import Mathlib.Analysis.Calculus.Deriv.Inv
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-!
 # Derivatives of elementary mechanical interactions
@@ -9,6 +12,8 @@ The displacement map is any continuous linear map. Inverse-distance potentials
 and springs with nonzero rest length are used only where that displacement is
 nonzero. No regularity through a collision is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped ContDiff

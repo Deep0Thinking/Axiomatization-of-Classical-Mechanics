@@ -1,6 +1,8 @@
-import AOCM.Hamiltonian.ForcedReconstruction
-import AOCM.Hamiltonian.NaturalDomain
-import AOCM.Lagrangian.ForcedNatural
+module
+
+public import AOCM.Hamiltonian.ForcedReconstruction
+public import AOCM.Hamiltonian.NaturalDomain
+public import AOCM.Lagrangian.ForcedNatural
 
 /-!
 # Forced natural mechanics in Lagrangian and Hamiltonian variables
@@ -9,6 +11,8 @@ The natural metric branch covers every velocity and momentum fiber over the
 declared open base domain. External force is transported at the inverse
 Legendre state; no assumption that it is conservative is imposed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

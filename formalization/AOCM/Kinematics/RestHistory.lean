@@ -1,4 +1,6 @@
-import AOCM.Kinematics.FullDomain
+module
+
+public import AOCM.Kinematics.FullDomain
 
 /-!
 # Rest histories on admitted domains
@@ -6,6 +8,8 @@ import AOCM.Kinematics.FullDomain
 A zero velocity is a tangent vector, but the corresponding state need not
 belong to the evolution domain. These constructors require that membership.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

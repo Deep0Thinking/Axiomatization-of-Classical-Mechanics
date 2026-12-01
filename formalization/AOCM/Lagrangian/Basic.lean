@@ -1,8 +1,10 @@
-import AOCM.Coordinates.Dynamics
-import AOCM.Geometry.Connection.CoordinateFrame
-import AOCM.Geometry.MassMetric
-import AOCM.Kinematics.ScalarDerivative
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+module
+
+public import AOCM.Coordinates.Dynamics
+public import AOCM.Geometry.Connection.CoordinateFrame
+public import AOCM.Geometry.MassMetric
+public import AOCM.Kinematics.ScalarDerivative
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Lagrangians, fiber derivatives, action and fixed-endpoint variations
@@ -12,6 +14,8 @@ functions in derivatives and integrals. All asserted derivatives and variations
 are evaluated inside the original domain. Stationarity is defined variationally,
 not by the Euler–Lagrange equation that is subsequently related to it.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -54,9 +58,9 @@ theorem fiberFunction_contDiffAt (z : D.Point) :
     letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
       inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
     ContDiffAt ℝ ∞ (L.fiberFunction (D.time z) (D.configuration z)) (D.velocity z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   let q := D.configuration z
   have hv : ContMDiff 𝓘(ℝ, Q.Velocity q) Q.model.tangent ∞
@@ -120,9 +124,9 @@ theorem momentum_inTrivialization
     fderiv ℝ (fun w : Q.ModelSpace => L.fiberFunction (D.time z) (D.configuration z)
       (e.symmL ℝ (D.configuration z) w)) (e z.val.2).2 =
         (L.momentum z).comp (e.symmL ℝ (D.configuration z)) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   have hv : e.symmL ℝ (D.configuration z) (e z.val.2).2 = D.velocity z := by
     change e.symmL ℝ z.val.2.proj (e z.val.2).2 = z.val.2.snd
@@ -161,6 +165,7 @@ theorem momentum_smooth : ContMDiff Q.evolutionModel Q.cotangentModel ∞
   change (Bundle.Trivial.trivialization Q.Carrier ℝ).continuousLinearMapAt ℝ
     (D.configuration z) ∘L (L.momentum z).comp (e.symmL ℝ (D.configuration z)) = _
   rw [Bundle.Trivial.continuousLinearMapAt_trivialization, ContinuousLinearMap.id_comp]
+  rfl
 
 /-- The second velocity-fiber derivative, as a bilinear map. -/
 def velocityHessian (z : D.Point) :

@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "AOCM.Palomar.natural_correspondence",
+    "AOCM.Palomar.natural_reconstruction"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

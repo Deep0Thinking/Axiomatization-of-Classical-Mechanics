@@ -1,26 +1,28 @@
-import AOCMTest.ApplicationsContract
-import AOCMTest.CartChain
-import AOCMTest.CenterOfMass
-import AOCMTest.ConstrainedDomains
-import AOCMTest.ConstraintRegularity
-import AOCMTest.Contracts
-import AOCMTest.DiscontinuousEvolution
-import AOCMTest.Dissipation
-import AOCMTest.Evolution
-import AOCMTest.EvolutionModels
-import AOCMTest.ForcedMechanics
-import AOCMTest.Hamiltonian
-import AOCMTest.HamiltonianEvolution
-import AOCMTest.LowRegularity
-import AOCMTest.ModelConstruction
-import AOCMTest.MotionSpecification
-import AOCMTest.ParticleEvolution
-import AOCMTest.PositionHamiltonian
-import AOCMTest.PotentialDomains
-import AOCMTest.RealizationTransport
-import AOCMTest.RodForest
-import AOCMTest.RodForestMechanics
-import AOCMTest.Smoke
+module
+
+public import AOCMTest.ApplicationsContract
+public import AOCMTest.CartChain
+public import AOCMTest.CenterOfMass
+public import AOCMTest.ConstrainedDomains
+public import AOCMTest.ConstraintRegularity
+public import AOCMTest.Contracts
+public import AOCMTest.DiscontinuousEvolution
+public import AOCMTest.Dissipation
+public import AOCMTest.Evolution
+public import AOCMTest.EvolutionModels
+public import AOCMTest.ForcedMechanics
+public import AOCMTest.Hamiltonian
+public import AOCMTest.HamiltonianEvolution
+public import AOCMTest.LowRegularity
+public import AOCMTest.ModelConstruction
+public import AOCMTest.MotionSpecification
+public import AOCMTest.ParticleEvolution
+public import AOCMTest.PositionHamiltonian
+public import AOCMTest.PotentialDomains
+public import AOCMTest.RealizationTransport
+public import AOCMTest.RodForest
+public import AOCMTest.RodForestMechanics
+public import AOCMTest.Smoke
 
 /-!
 # Public-interface tests

@@ -1,5 +1,7 @@
-import AOCM.Energy.PotentialDomain
-import AOCM.Lagrangian.Natural
+module
+
+public import AOCM.Energy.PotentialDomain
+public import AOCM.Lagrangian.Natural
 
 /-!
 # Natural mechanics with potentials on an open base domain
@@ -8,6 +10,8 @@ The Newtonian–Lagrangian correspondence uses derivatives only at admitted
 states. No extension of a singular potential across an excluded configuration
 is assumed. The global-potential API remains available unchanged.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -134,14 +138,14 @@ theorem naturalOn_fiber_eventually_eq (U : SmoothPotentialOn B) (hD : B.Covers D
       (fun v => (1 / 2 : ℝ) * g.form (D.configuration z) v v - U.extend (D.time z, D.configuration z)) := by
   filter_upwards [D.eventually_state_mem z] with v hv
   unfold Lagrangian.fiberFunction Lagrangian.extend
-  rw [dif_pos hv]
+  rw [dite_eq_left hv]
   rfl
 
 theorem naturalOn_momentum (U : SmoothPotentialOn B) (hD : B.Covers D) (z : D.Point) :
     (g.naturalLagrangianOn U hD).momentum z = g.flat (D.configuration z) (D.velocity z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   unfold Lagrangian.momentum
   rw [(g.naturalOn_fiber_eventually_eq U hD z).fderiv_eq]
@@ -150,9 +154,9 @@ theorem naturalOn_momentum (U : SmoothPotentialOn B) (hD : B.Covers D) (z : D.Po
 
 theorem naturalOn_velocityHessian (U : SmoothPotentialOn B) (hD : B.Covers D) (z : D.Point) :
     (g.naturalLagrangianOn U hD).velocityHessian z = g.form (D.configuration z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   unfold Lagrangian.velocityHessian
   rw [(g.naturalOn_fiber_eventually_eq U hD z).fderiv.fderiv_eq]

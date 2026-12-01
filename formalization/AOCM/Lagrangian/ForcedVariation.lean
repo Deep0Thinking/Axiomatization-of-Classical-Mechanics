@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.ForcedWork
+module
+
+public import AOCM.Lagrangian.ForcedWork
 
 /-!
 # The forced Euler–Lagrange equations imply the Lagrange–d'Alembert principle
@@ -7,6 +9,8 @@ The external-work term is included in the derivative of the intrinsic
 momentum–variation pairing. Fixed endpoints and the fundamental theorem of
 calculus then give the original action variation plus external work.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

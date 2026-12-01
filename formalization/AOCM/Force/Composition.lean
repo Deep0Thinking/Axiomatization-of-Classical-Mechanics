@@ -1,4 +1,6 @@
-import AOCM.Force.Basic
+module
+
+public import AOCM.Force.Basic
 
 /-!
 # Addition and finite assembly of force laws
@@ -6,6 +8,8 @@ import AOCM.Force.Basic
 Forces are added in the cotangent fiber over the same configuration. The
 regularity lemma retains the supplied differentiability order, including ∞.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

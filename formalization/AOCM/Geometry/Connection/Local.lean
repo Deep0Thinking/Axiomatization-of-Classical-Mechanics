@@ -1,6 +1,9 @@
-import AOCM.Geometry.Connection.Basic
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Geometry.Manifold.BumpFunction
+module
+
+public import AOCM.Geometry.Connection.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Geometry.Manifold.BumpFunction
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Local smoothness of the supplied connection
@@ -8,6 +11,8 @@ import Mathlib.Geometry.Manifold.BumpFunction
 Smoothness of a connection is given on globally smooth fields in mathlib.
 Smooth cutoffs and locality recover the corresponding statement on open sets.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -29,7 +34,9 @@ theorem exists_smooth_field_agree_near (Y : VectorField Q) (s : Set Q.Carrier)
   refine ⟨(f : Q.Carrier → ℝ) • Y,
     f.contMDiff.contMDiffOn.smul_section_of_tsupport hs hf hY, ?_⟩
   filter_upwards [f.eventuallyEq_one] with x hx
-  simp [hx]
+  change f x • Y x = Y x
+  rw [hx]
+  exact one_smul ℝ (Y x)
 
 namespace ReferenceConnection
 

@@ -1,7 +1,9 @@
-import AOCM.Constraints.EquilibriumDomain
-import AOCM.Constraints.NaturalDomain
-import AOCM.Constraints.SecondVariationDomain
-import AOCM.Examples.CartChain.Energy
+module
+
+public import AOCM.Constraints.EquilibriumDomain
+public import AOCM.Constraints.NaturalDomain
+public import AOCM.Constraints.SecondVariationDomain
+public import AOCM.Examples.CartChain.Energy
 
 /-!
 # Open-domain reduction and equilibria of the cart–pendulum model
@@ -11,6 +13,8 @@ driving and drag absent, ideal motion is stationary action. With driving absent
 but arbitrary nonnegative drag, equilibria are exactly constrained critical
 points. No particular equilibrium, collision avoidance or stability is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

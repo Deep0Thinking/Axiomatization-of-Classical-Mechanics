@@ -1,9 +1,13 @@
-import AOCM.Kinematics.History
+module
+
+public import AOCM.Kinematics.History
 
 /-!
 # Full evolution domains and constant histories
 -/
 
+
+@[expose] public section
 
 noncomputable section
 

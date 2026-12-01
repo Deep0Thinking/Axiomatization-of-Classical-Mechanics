@@ -1,7 +1,9 @@
-import AOCM.Dynamics.LocalMotion
-import AOCM.Evolution.FirstIntegral
-import AOCM.Kinematics.ScalarDerivative
-import AOCM.Kinematics.StateDerivative
+module
+
+public import AOCM.Dynamics.LocalMotion
+public import AOCM.Evolution.FirstIntegral
+public import AOCM.Kinematics.ScalarDerivative
+public import AOCM.Kinematics.StateDerivative
 
 /-!
 # First integrals for second-order evolution
@@ -11,6 +13,8 @@ and characterization in `AOCM.Evolution.FirstIntegral`. The compatibility lemmas
 below identify their observable rates and first-integral predicates.
 -/
 
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

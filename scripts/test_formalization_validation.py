@@ -7,7 +7,15 @@ from unittest.mock import patch
 import build_formalization_status as status
 import unittest
 
-from check_formalization import compare_saved_reports
+from check_formalization import compare_saved_reports, validate_admissions
+
+
+class AdmissionVisibilityTests(unittest.TestCase):
+    def test_hidden_imported_admission_cannot_be_reported_as_a_clean_library(self):
+        audit = {"directAdmissions": [], "admissionDependent": ["AOCM.result"],
+                 "declarations": ["AOCM.result"], "axioms": ["sorryAx"]}
+        with self.assertRaisesRegex(AssertionError, "without a visible"):
+            validate_admissions(audit, {"obligations": []}, {"declarations": []})
 
 
 class ReportComparisonTests(unittest.TestCase):

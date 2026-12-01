@@ -1,5 +1,7 @@
-import AOCM.Examples.CartChain.Geometry
-import AOCM.Models.RodForest.Geometry
+module
+
+public import AOCM.Examples.CartChain.Geometry
+public import AOCM.Models.RodForest.Geometry
 
 /-!
 # The cart–pendulum geometry as a rod forest
@@ -8,6 +10,8 @@ The two roots are the carts, and the three child edges are 0–2, 2–3 and 3–
 The generic forest equations are exactly the original seven equations, in the
 same order. Existing manifolds and declarations are retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

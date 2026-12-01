@@ -1,7 +1,9 @@
-import AOCM.Examples.CartChain.Force
-import AOCM.Examples.CartChain.Forest
-import AOCM.Models.RodForest.Energy
-import AOCM.Models.RodForest.Model
+module
+
+public import AOCM.Examples.CartChain.Force
+public import AOCM.Examples.CartChain.Forest
+public import AOCM.Models.RodForest.Energy
+public import AOCM.Models.RodForest.Model
 
 /-!
 # The cart–pendulum mechanical specification as a rod forest
@@ -10,6 +12,8 @@ The original masses, singular potential, drag, drive and collision exclusions
 are supplied unchanged to the reusable constructor. Its ambient applied force
 agrees exactly with the force in the existing application.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

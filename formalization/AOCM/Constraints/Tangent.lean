@@ -1,6 +1,8 @@
-import AOCM.Constraints.EmbeddingTangent
-import AOCM.Constraints.Equations
-import Mathlib.Analysis.Calculus.Implicit
+module
+
+public import AOCM.Constraints.EmbeddingTangent
+public import AOCM.Constraints.Equations
+public import Mathlib.Analysis.Calculus.Implicit
 
 /-!
 # Tangent kernels of regular constraint equations
@@ -9,6 +11,8 @@ The normed-space implicit function theorem parametrizes local level sets.
 Together with the embedding retraction, it proves the actual tangent-kernel
 identity and the original dimension statement.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix
@@ -50,7 +54,11 @@ theorem kernel_le_tangent (q : Q.Carrier) :
   have hA : A = (mfderiv M.model 𝓘(ℝ, EuclideanSpace ℝ (Fin k)) f.function (i.toFun q)).comp
       (mfderiv 𝓘(ℝ, M.ModelSpace) M.model φ.chart.symm a) := by
     change fderiv ℝ (f.function ∘ φ.chart.symm) a = _
-    rw [← mfderiv_eq_fderiv, mfderiv_comp a
+    have hnorm : mfderiv 𝓘(ℝ, M.ModelSpace) 𝓘(ℝ, EuclideanSpace ℝ (Fin k))
+        (f.function ∘ φ.chart.symm) a = fderiv ℝ (f.function ∘ φ.chart.symm) a := by
+      rw [mfderiv_eq_fderiv]
+      rfl
+    rw [← hnorm, mfderiv_comp a
       (f.function.contMDiff.mdifferentiable (by simp) _) (hφi.mdifferentiableAt (by simp))]
     rw [φ.chart.left_inv hq]
   have hsurj : Function.Surjective A := by

@@ -1,13 +1,15 @@
-import AOCM.Constraints.EvolutionModel
-import AOCM.Evolution.MotionSpecification
-import AOCM.Force.NewtonianModel
-import AOCM.Hamiltonian.EvolutionModel
-import AOCM.Hamiltonian.LegendreCorrespondence
-import AOCM.Hamiltonian.SymplecticMotion
-import AOCM.Lagrangian.Model
-import AOCM.Lagrangian.Natural
-import AOCM.Lagrangian.NaturalDomain
-import AOCM.Particles.EvolutionModel
+module
+
+public import AOCM.Constraints.EvolutionModel
+public import AOCM.Evolution.MotionSpecification
+public import AOCM.Force.NewtonianModel
+public import AOCM.Hamiltonian.EvolutionModel
+public import AOCM.Hamiltonian.LegendreCorrespondence
+public import AOCM.Hamiltonian.SymplecticMotion
+public import AOCM.Lagrangian.Model
+public import AOCM.Lagrangian.Natural
+public import AOCM.Lagrangian.NaturalDomain
+public import AOCM.Particles.EvolutionModel
 
 /-!
 # Realizations and correspondence of mechanical models
@@ -19,6 +21,8 @@ Lagrangian systems share a field under their stated metric/potential hypotheses.
 The Legendre correspondence instead uses a supplied inverse branch between
 different state domains. Forced laws are not silently substituted for these laws.
 -/
+
+@[expose] public section
 
 noncomputable section
 

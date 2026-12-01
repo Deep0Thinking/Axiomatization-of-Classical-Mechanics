@@ -1,6 +1,8 @@
-import AOCM.Coordinates.StateChart
-import AOCM.Geometry.LinearMapRegularity
-import AOCM.Geometry.MassMetric
+module
+
+public import AOCM.Coordinates.StateChart
+public import AOCM.Geometry.LinearMapRegularity
+public import AOCM.Geometry.MassMetric
 
 /-!
 # Phase spaces and induced cotangent charts
@@ -9,6 +11,8 @@ import AOCM.Geometry.MassMetric
 `ConfigurationChart.cotangentChart` has the covector reconstruction as its
 inverse; both directions are smooth on their chart domains.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

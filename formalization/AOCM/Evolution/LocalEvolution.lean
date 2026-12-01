@@ -1,7 +1,9 @@
-import AOCM.Evolution.Basic
-import AOCM.Evolution.CurveRegularity
-import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
-import Mathlib.Topology.Connected.Clopen
+module
+
+public import AOCM.Evolution.Basic
+public import AOCM.Evolution.CurveRegularity
+public import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+public import Mathlib.Topology.Connected.Clopen
 
 /-!
 # Local existence, uniqueness, and the clock identity
@@ -9,6 +11,8 @@ import Mathlib.Topology.Connected.Clopen
 These results depend on the common evolution field, not on a configuration
 projection, a force law, or a Hamiltonian model.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -33,7 +37,7 @@ theorem locallyWellPosed_of_contMDiff (Γ : EvolutionField U)
     (hΓ : ContMDiff S.extendedModel S.extendedModel.tangent 1
       (fun z => (⟨z, Γ.toFun z⟩ : TangentBundle S.extendedModel U.Point))) :
     Γ.LocallyWellPosed := by
-  letI : Γ.IsC1 := ⟨hΓ⟩
+  let : Γ.IsC1 := ⟨hΓ⟩
   infer_instance
 
 /-- Local existence may be supplied without differentiability of the field. -/
@@ -66,11 +70,11 @@ theorem integralCurve_unique_interval (X : EvolutionField U) [X.HasLocalUniquene
     (hrη : ∀ t ∈ I.openSet, ContMDiffAt 𝓘(ℝ, ℝ) S.extendedModel 1 η t)
     (hrξ : ∀ t ∈ I.openSet, ContMDiffAt 𝓘(ℝ, ℝ) S.extendedModel 1 ξ t) :
     Set.EqOn η ξ I.openSet := by
-  letI : PreconnectedSpace I.Point :=
+  let : PreconnectedSpace I.Point :=
     isPreconnected_iff_preconnectedSpace.mp I.ordConnected.isPreconnected
   have hc : IsClosed {t : I.Point | η t = ξ t} :=
-    isClosed_eq (continuousOn_iff_continuous_restrict.mp hη.continuousOn)
-      (continuousOn_iff_continuous_restrict.mp hξ.continuousOn)
+    isClosed_eq (continuousOn_iff_continuous_domRestrict.mp hη.continuousOn)
+      (continuousOn_iff_continuous_domRestrict.mp hξ.continuousOn)
   have ho : IsOpen {t : I.Point | η t = ξ t} := by
     rw [isOpen_iff_mem_nhds]
     intro t ht

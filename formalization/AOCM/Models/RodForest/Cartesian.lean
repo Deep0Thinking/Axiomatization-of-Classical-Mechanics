@@ -1,6 +1,8 @@
-import AOCM.Models.RodForest.Dynamics
-import AOCM.Particles.CartesianMetric
-import Mathlib.Analysis.InnerProductSpace.Adjoint
+module
+
+public import AOCM.Models.RodForest.Dynamics
+public import AOCM.Particles.CartesianMetric
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Cartesian reaction formulas for rod forests
@@ -9,6 +11,8 @@ The Jacobian, its Euclidean adjoint, and the diagonal inverse mass operator
 identify the intrinsic multiplier construction with the Cartesian formulas.
 Rail and rod constraint curvature is calculated from the supplied equations.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Matrix
@@ -32,6 +36,7 @@ def jacobian (x : E r e) : E r e →L[ℝ] CSpace r e :=
 theorem jacobian_eq_fderiv (x : E r e) :
     P.jacobian x = fderiv ℝ P.geometry.equations x := by
   rw [jacobian, mfderiv_eq_fderiv]
+  rfl
 
 /-- Euclidean vector representing the applied force covector. -/
 def appliedVector (z : P.domain.Point) : E r e :=

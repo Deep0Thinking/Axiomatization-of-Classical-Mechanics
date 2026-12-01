@@ -1,6 +1,8 @@
-import AOCM.Kinematics.StateManifold
-import AOCM.Kinematics.TimeInterval
-import Mathlib.Geometry.Manifold.IntegralCurve.Basic
+module
+
+public import AOCM.Kinematics.StateManifold
+public import AOCM.Kinematics.TimeInterval
+public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 
 /-!
 # Evolution with a normalized clock
@@ -11,6 +13,8 @@ bundles the state geometry, domain, and field with local existence and uniquenes
 of classical C¹ motions. Ambient continuity is an optional additional property.
 `EvolutionModel.Motion` records a solution at its actual physical time.
 -/
+
+@[expose] public section
 
 noncomputable section
 

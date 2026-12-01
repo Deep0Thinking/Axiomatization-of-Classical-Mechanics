@@ -1,4 +1,6 @@
-import AOCM.Kinematics.Configuration
+module
+
+public import AOCM.Kinematics.Configuration
 
 /-!
 # Open time intervals and the integral-curve API
@@ -7,6 +9,8 @@ Paper histories have an interval subtype as domain. Mathlib's integral-curve
 API uses real functions whose values outside the interval are irrelevant.
 These adapters prove that the two representations have the same derivatives.
 -/
+
+@[expose] public section
 
 noncomputable section
 

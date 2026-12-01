@@ -1,5 +1,7 @@
-import AOCM.Lagrangian.Coordinates
-import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+module
+
+public import AOCM.Lagrangian.Coordinates
+public import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 
 /-!
 # First variation of the original action
@@ -9,6 +11,8 @@ Compactness of the time segment justifies differentiation under the integral.
 Local chart formulas and vanishing endpoint variation vectors are derived from
 the original data. The full Euler–Lagrange criterion remains a separate proof.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

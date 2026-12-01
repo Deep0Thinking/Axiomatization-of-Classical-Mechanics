@@ -1,9 +1,13 @@
-import AOCM.Kinematics.Configuration
+module
+
+public import AOCM.Kinematics.Configuration
 
 /-!
 # Configuration histories, velocities and admissibility
 Configuration histories, their derivatives, and admitted time–state lifts.
 -/
+
+@[expose] public section
 
 noncomputable section
 

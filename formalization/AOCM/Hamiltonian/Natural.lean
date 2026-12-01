@@ -1,10 +1,14 @@
-import AOCM.Hamiltonian.LegendreCorrespondence
-import AOCM.Lagrangian.Natural
+module
+
+public import AOCM.Hamiltonian.LegendreCorrespondence
+public import AOCM.Lagrangian.Natural
 
 /-!
 # Natural Hamiltonians and Newtonian correspondence
 -/
 
+
+@[expose] public section
 
 noncomputable section
 

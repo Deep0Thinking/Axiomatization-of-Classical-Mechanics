@@ -1,5 +1,7 @@
-import AOCM.Hamiltonian.Basic
-import AOCM.Models.CartesianLagrangian
+module
+
+public import AOCM.Hamiltonian.Basic
+public import AOCM.Models.CartesianLagrangian
 
 /-!
 # Shared notation for the manuscript's variational examples
@@ -7,6 +9,8 @@ import AOCM.Models.CartesianLagrangian
 The original coordinate observations are retained unchanged. Linear coordinate
 evaluations support the derivative calculations in the separate examples.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

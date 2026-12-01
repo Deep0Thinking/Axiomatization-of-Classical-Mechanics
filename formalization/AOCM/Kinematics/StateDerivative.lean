@@ -1,5 +1,7 @@
-import AOCM.Kinematics.History
-import AOCM.Kinematics.TimeInterval
+module
+
+public import AOCM.Kinematics.History
+public import AOCM.Kinematics.TimeInterval
 
 /-!
 # Tangent vectors of state histories
@@ -7,6 +9,8 @@ import AOCM.Kinematics.TimeInterval
 Differentiating a lifted history gives its time and configuration components.
 These identities precede any choice of force, metric or connection.
 -/
+
+@[expose] public section
 
 noncomputable section
 

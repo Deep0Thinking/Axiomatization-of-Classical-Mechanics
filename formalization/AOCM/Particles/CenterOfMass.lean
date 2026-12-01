@@ -1,4 +1,6 @@
-import AOCM.Particles.Balance
+module
+
+public import AOCM.Particles.Balance
 
 /-!
 # Uniform center-of-mass motion
@@ -8,6 +10,8 @@ center of mass when the external resultant vanishes. Particle masses are fixed
 and positive as part of `Model`; no centrality or energy-conservation
 assumption is needed. The conclusions hold on the given motion interval.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

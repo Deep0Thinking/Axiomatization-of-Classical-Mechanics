@@ -1,5 +1,9 @@
-import AOCM
-import Lean.Util.CollectAxioms
+module
+
+import all AOCM
+import Lean.ImportingFlag
+meta import Lean.Elab.Command
+meta import Lean.Util.CollectAxioms
 
 /-!
 # Trust audit
@@ -10,7 +14,13 @@ direct and transitive proof admissions for the external validation script.
 
 open Lean Elab Command in
 run_cmd do
-  let env ← getEnv
+  -- `import all` on an umbrella does not expose its transitive imports' private
+  -- bodies. Load the same complete environment used by the native exporter.
+  -- This single-threaded inspection loads the same pinned native modules that
+  -- are already in use. Retain their regions while the extension state is live.
+  liftIO (unsafe enableInitializersExecution)
+  let env ← liftIO <| importModules #[{ module := `AOCM }] {}
+    (leakEnv := true) (loadExts := true) (level := .private)
   let mut count : Nat := 0
   let mut used : Array Name := #[]
   let mut names : Array String := #[]
@@ -18,7 +28,12 @@ run_cmd do
   let mut dependent : Array String := #[]
   let allowed : Array Name := #[``propext, ``Classical.choice, ``Quot.sound, ``sorryAx]
   for (name, info) in env.constants.toList do
-    if name.toString.startsWith "AOCM." then
+    let owned := match env.getModuleIdxFor? name with
+      | some index =>
+        let source := env.header.moduleNames[index.toNat]!
+        source == `AOCM || source.toString.startsWith "AOCM."
+      | none => false
+    if owned then
       count := count + 1
       names := names.push name.toString
       if info.type.hasSorry then
@@ -30,7 +45,7 @@ run_cmd do
           match info with
           | .thmInfo _ => direct := direct.push name.toString
           | _ => throwError "Direct admissions must be named theorem obligations: {name}"
-      let axioms ← collectAxioms name
+      let axioms ← withEnv env <| collectAxioms name
       if axioms.contains ``sorryAx then dependent := dependent.push name.toString
       for ax in axioms do
         unless allowed.contains ax do

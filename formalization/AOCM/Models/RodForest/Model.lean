@@ -1,8 +1,10 @@
-import AOCM.Constraints.EvolutionModel
-import AOCM.Constraints.PotentialDomain
-import AOCM.Models.RodForest.Geometry
-import AOCM.Models.RodForest.Interactions
-import AOCM.Particles.AppliedForces
+module
+
+public import AOCM.Constraints.EvolutionModel
+public import AOCM.Constraints.PotentialDomain
+public import AOCM.Models.RodForest.Geometry
+public import AOCM.Models.RodForest.Interactions
+public import AOCM.Particles.AppliedForces
 
 /-!
 # Mechanical systems assembled on rail-supported rod forests
@@ -12,6 +14,8 @@ domain, potential, viscous coefficients and an independently specified C¹
 drive. A compatible position proves nonemptiness. No evolution field, force
 decomposition, regular constraint certificate or reaction is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

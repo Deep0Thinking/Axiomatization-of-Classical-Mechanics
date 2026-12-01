@@ -1,6 +1,8 @@
-import AOCM.Coordinates.Basic
-import AOCM.Kinematics.TimeInterval
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+module
+
+public import AOCM.Coordinates.Basic
+public import AOCM.Kinematics.TimeInterval
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 /-!
 # Coordinate histories on open time intervals
@@ -9,6 +11,8 @@ The physical history has domain I. Auxiliary total extensions are used only
 to apply the real-derivative API, and their derivatives are identified with
 the intrinsic derivatives on I before stating the coordinate formulas.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

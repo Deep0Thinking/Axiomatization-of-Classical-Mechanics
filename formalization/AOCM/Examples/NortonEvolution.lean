@@ -1,4 +1,6 @@
-import AOCM.Examples.LowRegularity
+module
+
+public import AOCM.Examples.LowRegularity
 
 /-!
 # Norton evolution fails the deterministic-model axiom
@@ -9,6 +11,8 @@ The existing delayed solutions give actual global motions of the raw field.
 Their separation arbitrarily near the initial time disproves local uniqueness,
 so this field cannot be the law of a deterministic evolution model.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -81,7 +85,7 @@ theorem delayedState_isMIntegralCurve (T : ℝ) :
 /-- Every delayed scalar solution yields a global normalized evolution motion. -/
 def delayedMotion (T : ℝ) : evolutionField.Motion TimeInterval.all :=
   EvolutionField.Motion.ofIntegralCurveOn (admittedPoint (delayedState T))
-    (fun t _ => (admit_hasMFDerivAt (delayedState_hasDerivAt T t)).hasMFDerivWithinAt)
+    (fun t _ => by exact (admit_hasMFDerivAt (delayedState_hasDerivAt T t)).hasMFDerivWithinAt)
     (fun _ _ => rfl)
     (fun t _ => integralCurve_contMDiffAt_one evolutionField.continuous
       ((delayedState_isMIntegralCurve T).isMIntegralCurveAt t))
@@ -98,11 +102,11 @@ theorem restState_hasDerivAt (t : ℝ) :
 /-- Rest is also an actual global motion of the same raw field. -/
 def restMotion : evolutionField.Motion TimeInterval.all :=
   EvolutionField.Motion.ofIntegralCurveOn (admittedPoint restState)
-    (fun t _ => (admit_hasMFDerivAt (restState_hasDerivAt t)).hasMFDerivWithinAt)
+    (fun t _ => by exact (admit_hasMFDerivAt (restState_hasDerivAt t)).hasMFDerivWithinAt)
     (fun _ _ => rfl)
     (fun t _ => integralCurve_contMDiffAt_one evolutionField.continuous
       ((show IsMIntegralCurve (admittedPoint restState) evolutionField.toFun from
-        fun s => admit_hasMFDerivAt (restState_hasDerivAt s)).isMIntegralCurveAt t))
+        by exact fun s => admit_hasMFDerivAt (restState_hasDerivAt s)).isMIntegralCurveAt t))
 
 /-- All nonnegative waiting times have the same zero position and velocity at time zero. -/
 theorem delayedState_initial (T : ℝ) (hT : 0 ≤ T) :
@@ -141,7 +145,7 @@ theorem delayedState_not_eventuallyEq :
 /-- Norton's continuous raw field fails the classical local-uniqueness axiom. -/
 theorem evolutionField_not_hasLocalUniqueness : ¬ evolutionField.HasLocalUniqueness := by
   intro h
-  letI := h
+  let := h
   apply delayedState_not_eventuallyEq
   exact evolutionField.local_integralCurve_unique
     ((delayedState_isMIntegralCurve 0).isMIntegralCurveAt 0)
@@ -163,7 +167,7 @@ theorem no_model_with_evolutionField :
 /-- In particular, this continuous field does not satisfy the C¹ sufficient criterion. -/
 theorem evolutionField_not_isC1 : ¬ evolutionField.IsC1 := by
   intro h
-  letI := h
+  let := h
   exact evolutionField_not_hasLocalUniqueness inferInstance
 
 end AOCM.Norton

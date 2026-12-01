@@ -1,4 +1,6 @@
-import AOCM.Hamiltonian.Motion
+module
+
+public import AOCM.Hamiltonian.Motion
 
 /-!
 # Hamiltonian interface checks
@@ -7,6 +9,8 @@ Exercise the focused import without the library umbrella, forces, Lagrangians
 or application models. These checks preserve generic configuration universes,
 open phase domains and the actual tangent-fiber equation.
 -/
+
+@[expose] public section
 
 open scoped Manifold ContDiff
 open AOCM

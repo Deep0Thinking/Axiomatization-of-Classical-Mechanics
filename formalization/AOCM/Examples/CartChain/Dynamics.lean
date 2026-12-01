@@ -1,5 +1,7 @@
-import AOCM.Constraints.MultiplierReconstruction
-import AOCM.Examples.CartChain.Energy
+module
+
+public import AOCM.Constraints.MultiplierReconstruction
+public import AOCM.Examples.CartChain.Energy
 
 /-!
 # Motions, compatible initial data and reactions of the cart–pendulum model
@@ -9,6 +11,8 @@ multiplier coefficients are determined by the inverse Gram matrix. Their work
 formula distinguishes the four rail support components and the three axial rod
 forces, including the sign convention for tension.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

@@ -1,5 +1,7 @@
-import AOCM.Coordinates.Construction
-import Mathlib.Analysis.Calculus.FDeriv.CompCLM
+module
+
+public import AOCM.Coordinates.Construction
+public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-!
 # Acceleration under a change of configuration coordinates
@@ -7,6 +9,8 @@ import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 The second derivative is the derivative of the Fréchet derivative, evaluated
 twice on the velocity. All formulas use actual derivatives of the chart transition.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -80,7 +84,11 @@ theorem transition_velocity (q : Q.Carrier) (v : Q.Velocity q)
     (hφd.mdifferentiableAt_symm (φ.chart.map_source hφ))
   rw [φ.chart.left_inv hφ] at hc
   have hi := congrArg (fun L => L v) (hφd.symm_comp_deriv hφ)
-  rw [← mfderiv_eq_fderiv]
+  have hnorm : mfderiv 𝓘(ℝ, Q.ModelSpace) 𝓘(ℝ, Q.ModelSpace)
+      (φ.transition ψ) (φ.chart q) = fderiv ℝ (φ.transition ψ) (φ.chart q) := by
+    rw [mfderiv_eq_fderiv]
+    rfl
+  rw [← hnorm]
   change mfderiv 𝓘(ℝ, Q.ModelSpace) 𝓘(ℝ, Q.ModelSpace) (ψ.chart ∘ φ.chart.symm)
     (φ.chart q) (mfderiv Q.model 𝓘(ℝ, Q.ModelSpace) φ.chart q v) = _
   rw [hc]

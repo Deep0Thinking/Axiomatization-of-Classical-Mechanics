@@ -1,4 +1,6 @@
-import AOCM.Evolution.LocalMotion
+module
+
+public import AOCM.Evolution.LocalMotion
 
 /-!
 # Identifying an evolution field from all its motions
@@ -8,6 +10,8 @@ when they admit the same normalized trajectories on every time interval.
 Local existence for one field tests the fields at every admitted state;
 uniqueness of solutions is not required.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import AOCM.Examples.DiscontinuousEvolution
+module
+
+public import AOCM.Examples.DiscontinuousEvolution
 
 /-!
 # The deterministic model has no hidden ambient-continuity requirement
@@ -7,6 +9,8 @@ The explicit discontinuous field produces a certified model with unique global
 classical motions. Both the field and its dependence on initial states fail
 continuity, while each individual trajectory is smooth in time.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

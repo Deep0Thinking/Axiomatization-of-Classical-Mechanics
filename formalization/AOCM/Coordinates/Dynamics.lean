@@ -1,11 +1,15 @@
-import AOCM.Coordinates.StateChart
-import AOCM.Dynamics.Basic
+module
+
+public import AOCM.Coordinates.StateChart
+public import AOCM.Dynamics.Basic
 
 /-!
 # Coordinate transport of the evolution law
 
 The coordinate field uses the derivative of the actual induced chart.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

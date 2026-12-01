@@ -1,5 +1,7 @@
-import AOCM.Constraints.Construction
-import AOCM.Models.ParticleComponents
+module
+
+public import AOCM.Constraints.Construction
+public import AOCM.Models.ParticleComponents
 
 /-!
 # Rail-supported forests of rigid rods
@@ -9,6 +11,8 @@ parent and one positive-length rod. The ordering records a finite rooted
 forest and permits a recursive right inverse of the combined derivative.
 No rank hypothesis is supplied by the caller.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

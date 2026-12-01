@@ -1,5 +1,7 @@
-import AOCM.Kinematics.Configuration
-import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+module
+
+public import AOCM.Kinematics.Configuration
+public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 
 /-!
 # Regularity of finite-dimensional linear-map families
@@ -7,6 +9,8 @@ import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 The evaluation criterion is shared by cotangent geometry and connection
 regularity. It requires no mechanical law or choice of formulation.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -29,7 +33,7 @@ theorem contMDiffAt_clm_of_apply
   let e₁ := ContinuousLinearEquiv.ofFinrankEq hd
   let e₂ := (e₁.arrowCongr (1 : F ≃L[ℝ] F)).trans (ContinuousLinearEquiv.piRing (Fin d))
   have h : ContMDiffAt I 𝓘(ℝ, Fin d → F) n (fun y => e₂ (f y)) x :=
-    contMDiffAt_pi_space.mpr (fun _ => hf _)
+    contMDiffAt_pi_module_iff.mpr (fun _ => hf _)
   have h' := (e₂.symm.toContinuousLinearMap.contMDiff (n := n) _).comp x h
   change ContMDiffAt I 𝓘(ℝ, E →L[ℝ] F) n (fun y => e₂.symm (e₂ (f y))) x at h'
   simpa only [e₂.symm_apply_apply] using h'

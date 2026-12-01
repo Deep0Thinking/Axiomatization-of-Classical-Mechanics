@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Basic
-import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
+module
+
+public import AOCM.Geometry.Connection.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Local-frame formulas for the supplied connection
@@ -8,6 +10,8 @@ These are prerequisites for covariant differentiation along histories.
 They derive the connection's local expression from its existing Koszul rules;
 no independent coefficient field is substituted for the connection.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -46,7 +50,7 @@ variable {ι : Type*} [Fintype ι]
 
 /-- The scalar coefficient of Y in the frame supplied by e and b. -/
 def frameCoefficient (Y : VectorField Q) (i : ι) (q : Q.Carrier) : ℝ :=
-  e.localFrame_coeff Q.model b i q (Y q)
+  e.localFrameCoeff Q.model b i q (Y q)
 
 omit conn [Fintype ι] in
 theorem frameCoefficient_mdifferentiableAt (Y : VectorField Q) (q : Q.Carrier)
@@ -54,7 +58,7 @@ theorem frameCoefficient_mdifferentiableAt (Y : VectorField Q) (q : Q.Carrier)
     (hY : MDifferentiableAt Q.model Q.model.tangent
       (fun x => (⟨x, Y x⟩ : Q.KinematicState)) q) (i : ι) :
     MDifferentiableAt Q.model 𝓘(ℝ, ℝ) (frameCoefficient e b Y i) q :=
-  mdifferentiableAt_localFrame_coeff b hq hY i
+  mdifferentiableAt_localFrameCoeff b hq hY i
 
 set_option backward.isDefEq.respectTransparency false in
 /-- The local connection formula follows from finite linearity, Leibniz and locality. -/
@@ -103,7 +107,7 @@ theorem cov_eq_of_frame_firstJet (Y Z : VectorField Q) (q : Q.Carrier) (hq : q �
   apply Finset.sum_congr rfl
   intro i _
   have hv : frameCoefficient e b Y i q = frameCoefficient e b Z i q :=
-    congrArg (e.localFrame_coeff Q.model b i q) hvalue
+    congrArg (e.localFrameCoeff Q.model b i q) hvalue
   rw [hv, hderiv i]
 
 end ReferenceConnection

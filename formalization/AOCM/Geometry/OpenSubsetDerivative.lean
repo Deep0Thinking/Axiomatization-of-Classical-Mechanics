@@ -1,4 +1,6 @@
-import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
+module
+
+public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-!
 # Derivative of an open-subset inclusion
@@ -7,6 +9,8 @@ import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 inclusion with the identity in the inherited charts. No configuration space
 or mechanical law is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

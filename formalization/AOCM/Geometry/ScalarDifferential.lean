@@ -1,4 +1,6 @@
-import AOCM.Geometry.MassMetric
+module
+
+public import AOCM.Geometry.MassMetric
 
 /-!
 # Finite-order scalar differentials
@@ -6,6 +8,8 @@ import AOCM.Geometry.MassMetric
 The differential of a Cⁿ⁺¹ scalar function is a Cⁿ section of the cotangent
 bundle. The regularity order is finite; smoothness is not required.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -42,9 +42,8 @@ lake exe vbp check
 ```
 
 The output is `_out/site/html-multi/`. Two workers limit memory use.
-The package pins Lean 4.32.0-rc1 and Verso Blueprint
-`ae77d94f674f90ef7ca2303fdbeed2aba5e8f859`, before upstream's 4.32.0 release
-bump. Upstream linter and missing-field-docstring warnings are distinct from
+The package pins Lean 4.35.0 and the matching Verso Blueprint revision
+`d3f20dc2ffd44fc3e9c2f043091869d7a17aa2b8`. Upstream linter and missing-field-docstring warnings are distinct from
 the mathematical library's validation.
 
 Commit reviewed mathematical sources before exporting: declaration links

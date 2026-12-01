@@ -1,4 +1,6 @@
-import AOCM.Geometry.Connection.Acceleration
+module
+
+public import AOCM.Geometry.Connection.Acceleration
 
 /-!
 # Covariant differentiation of a local finite expansion
@@ -6,6 +8,8 @@ import AOCM.Geometry.Connection.Acceleration
 The ambient fields need not belong to the chosen tangent-bundle atlas.
 This permits coordinate frames from arbitrary smooth configuration charts.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

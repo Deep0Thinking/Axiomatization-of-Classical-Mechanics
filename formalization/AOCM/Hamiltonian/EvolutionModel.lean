@@ -1,8 +1,10 @@
-import AOCM.Evolution.LocalEvolution
-import AOCM.Evolution.MotionSpecification
-import AOCM.Hamiltonian.Motion
-import AOCM.Hamiltonian.StateSpace
-import AOCM.Hamiltonian.SymplecticMotion
+module
+
+public import AOCM.Evolution.LocalEvolution
+public import AOCM.Evolution.MotionSpecification
+public import AOCM.Hamiltonian.Motion
+public import AOCM.Hamiltonian.StateSpace
+public import AOCM.Hamiltonian.SymplecticMotion
 
 /-!
 # Cotangent Hamiltonian models of evolution
@@ -11,6 +13,8 @@ A smooth time-dependent Hamiltonian determines a clock-normalized evolution
 field on its admitted phase domain. Its normalized integral curves are exactly
 the existing Hamiltonian motions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import AOCM.Coordinates.Motion
+module
+
+public import AOCM.Coordinates.Motion
 
 /-!
 # Mechanical models from coordinate accelerations
@@ -6,6 +8,8 @@ import AOCM.Coordinates.Motion
 On an admitted domain contained in a single configuration chart, pull a C¹
 coordinate acceleration back to an actual second-order field on D.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

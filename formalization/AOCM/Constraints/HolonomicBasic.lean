@@ -1,5 +1,7 @@
-import AOCM.Lagrangian.NaturalBasic
-import Mathlib.Geometry.Manifold.SmoothEmbedding
+module
+
+public import AOCM.Lagrangian.NaturalBasic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # Holonomic embeddings and induced mechanical data
@@ -8,6 +10,8 @@ A genuine smooth embedding induces an injective tangent map and a smooth positiv
 mass metric. Applied virtual work retains the supplied force regularity. These
 constructions precede the acceleration projection and ideal-motion theorems.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

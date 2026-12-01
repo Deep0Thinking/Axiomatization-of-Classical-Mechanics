@@ -1,5 +1,7 @@
-import AOCM.Force.Basic
-import AOCM.Lagrangian.Conservation
+module
+
+public import AOCM.Force.Basic
+public import AOCM.Lagrangian.Conservation
 
 /-!
 # Forced Euler–Lagrange equations
@@ -9,6 +11,8 @@ on coordinate tangent vectors enters the momentum equation with a plus sign.
 No regular velocity Hessian, conservative potential, or motion is assumed in
 this definition. The zero-force specialization is the existing equation.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -1,8 +1,12 @@
-import AOCM.Hamiltonian.Observables
+module
+
+public import AOCM.Hamiltonian.Observables
 
 /-!
 # Coordinate Poisson algebra, transformed Hamiltonians and canonical counterexamples
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -262,7 +266,7 @@ theorem observableInChart_bracket_eventuallyEq (f g : Observable O) (φ : Config
   have hi : φ.cotangentChart ζ.val = z := φ.cotangentChart.right_inv hz
   rw [hi] at hb
   change (if h : φ.cotangentChart.symm z ∈ O then (bracket O f g) ⟨φ.cotangentChart.symm z, h⟩ else 0) = _
-  rw [dif_pos (show φ.cotangentChart.symm z ∈ O from hO')]
+  rw [dite_eq_left (show φ.cotangentChart.symm z ∈ O from hO')]
   exact hb
 
 /-- Jacobi is an identity for the constructed bracket, not a structure field. -/

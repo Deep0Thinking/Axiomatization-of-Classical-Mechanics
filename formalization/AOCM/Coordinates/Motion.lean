@@ -1,6 +1,8 @@
-import AOCM.Coordinates.Dynamics
-import AOCM.Kinematics.StateDerivative
-import Mathlib.Geometry.Manifold.Algebra.LieGroup
+module
+
+public import AOCM.Coordinates.Dynamics
+public import AOCM.Kinematics.StateDerivative
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # The coordinate equation of motion
@@ -9,6 +11,8 @@ The equivalence uses the derivative of the induced state chart, with its
 injectivity proved in `AOCM.Coordinates.StateChart`. No separate coordinate motion predicate
 is substituted for the manuscript's manifold motion predicate.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

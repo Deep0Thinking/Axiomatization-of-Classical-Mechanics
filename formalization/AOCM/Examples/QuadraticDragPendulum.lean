@@ -1,8 +1,11 @@
-import AOCM.Constraints.Construction
-import AOCM.Constraints.Holonomic
-import AOCM.Models.Pendulum
-import AOCM.Models.QuadraticDrag
-import AOCM.Particles.AppliedForces
+module
+
+public import AOCM.Constraints.Construction
+public import AOCM.Constraints.Holonomic
+public import AOCM.Models.Pendulum
+public import AOCM.Models.QuadraticDrag
+public import AOCM.Particles.AppliedForces
+public import Mathlib.Analysis.Calculus.ContDiff.WithLp
 
 /-!
 # A constrained pendulum with quadratic angular drag
@@ -17,6 +20,8 @@ This benchmark establishes construction, ideal-motion correspondence, reaction
 reconstruction and energy balance. It does not assert global existence,
 stability or convergence.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

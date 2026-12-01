@@ -1,5 +1,7 @@
-import AOCM.Coordinates.History
-import Mathlib.Geometry.Manifold.MFDeriv.Tangent
+module
+
+public import AOCM.Coordinates.History
+public import Mathlib.Geometry.Manifold.MFDeriv.Tangent
 
 /-!
 # Induced state charts
@@ -7,6 +9,8 @@ import Mathlib.Geometry.Manifold.MFDeriv.Tangent
 The tangent lift of a smooth configuration chart is constructed together with
 its inverse. Regularity and inverse identities are proved, not assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

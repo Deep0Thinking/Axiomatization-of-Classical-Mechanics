@@ -1,5 +1,7 @@
-import AOCM.Evolution.FirstIntegral
-import AOCM.Kinematics.ScalarMonotonicity
+module
+
+public import AOCM.Evolution.FirstIntegral
+public import AOCM.Kinematics.ScalarMonotonicity
 
 /-!
 # Dissipation along general evolution motions
@@ -9,6 +11,8 @@ continuous nonnegative loss balance, equal endpoint energies force zero loss
 throughout the intervening segment. Neither a tangent-state interpretation nor
 a lower bound on the energy is required. Zero loss alone does not imply rest.
 -/
+
+@[expose] public section
 
 noncomputable section
 

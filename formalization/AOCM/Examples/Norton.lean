@@ -1,18 +1,22 @@
-import Mathlib.Analysis.Calculus.ContDiff.Basic
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Pow
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
 # Norton delayed solutions
 -/
 
+
+@[expose] public section
 
 noncomputable section
 set_option backward.isDefEq.respectTransparency false
@@ -151,7 +155,7 @@ theorem distinct_delays {S T : ℝ} (h : S < T) : delayed S ≠ delayed T := by
   have hv := congrFun he T
   have hpos : 0 < (T-S)^4/144 := div_pos (pow_pos (sub_pos.mpr h) _) (by norm_num)
   have hn : ¬ T ≤ S := not_le.mpr h
-  simp only [delayed, hn, if_false, le_refl, if_true] at hv
+  simp only [delayed, hn, ite_false, le_refl, ite_true] at hv
   linarith
 
 /-- Norton nonuniqueness: the delays zero and one differ on every open neighborhood of zero. -/
@@ -163,7 +167,7 @@ theorem exists_delayed_ne_of_isOpen (I : Set ℝ) (hI : IsOpen I) (h0 : 0 ∈ I)
   · simpa only [Metric.mem_ball, Real.dist_eq, sub_zero, abs_of_pos ht] using
       (lt_min_iff.mp htb).1
   · have ht1 : t ≤ 1 := (lt_min_iff.mp htb).2.le
-    simp only [delayed, not_le.mpr ht, if_false, sub_zero, ht1, if_true]
+    simp only [delayed, not_le.mpr ht, ite_false, sub_zero, ht1, ite_true]
     exact ne_of_gt (div_pos (pow_pos ht 4) (by norm_num))
 
 /-- Norton nonuniqueness: two distinct global C² solutions share the same initial data. -/

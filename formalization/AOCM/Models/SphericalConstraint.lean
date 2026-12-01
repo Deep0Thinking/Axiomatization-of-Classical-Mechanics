@@ -1,7 +1,9 @@
-import AOCM.Constraints.Equations
-import AOCM.Constraints.RegularLevel
-import AOCM.Lagrangian.MetricHessian
-import AOCM.Models.EuclideanMetric
+module
+
+public import AOCM.Constraints.Equations
+public import AOCM.Constraints.RegularLevel
+public import AOCM.Lagrangian.MetricHessian
+public import AOCM.Models.EuclideanMetric
 
 /-!
 # Positive-radius spheres as regular holonomic constraints
@@ -10,6 +12,8 @@ The configuration manifold is constructed from the actual regular level set.
 The constraint differential, metric Hessian and Gram matrix are computed from
 the original definitions, rather than supplied as additional assumptions.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

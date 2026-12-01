@@ -1,6 +1,8 @@
-import AOCM.Evolution.CurveRegularity
-import AOCM.Evolution.LocalEvolution
-import Mathlib.Topology.Connected.Clopen
+module
+
+public import AOCM.Evolution.CurveRegularity
+public import AOCM.Evolution.LocalEvolution
+public import Mathlib.Topology.Connected.Clopen
 
 /-!
 # Motions of an evolution model
@@ -10,6 +12,8 @@ Motions with the same initial state agree throughout their common interval.
 These conclusions use the clock condition and the local existence and uniqueness
 certificates carried by every model. C¹ field regularity is one sufficient source of both.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -156,7 +160,7 @@ theorem hasLocalExistence_iff (Γ : EvolutionField U) :
       ∃ (I : TimeInterval) (η : Γ.Motion I) (t : I.Point), η.curve t = z₀ := by
   constructor
   · intro h
-    letI := h
+    let := h
     exact Γ.exists_motion_through
   · intro h
     refine ⟨fun s₀ z₀ => ?_⟩
@@ -183,7 +187,7 @@ theorem hasLocalUniqueness_iff (Γ : EvolutionField U) :
         I.extend η.curve =ᶠ[nhds t.val] J.extend ξ.curve := by
   constructor
   · intro h I J η ξ t s he
-    letI := h
+    let := h
     have hts : t.val = s.val := by rw [← η.time_eq t, ← ξ.time_eq s, he]
     apply Γ.local_integralCurve_unique (η.extend_isMIntegralCurveAt t)
       (hts.symm ▸ ξ.extend_isMIntegralCurveAt s)

@@ -1,5 +1,7 @@
-import AOCM.Coordinates.Transformation
-import AOCM.Lagrangian.CoordinateDynamics
+module
+
+public import AOCM.Coordinates.Transformation
+public import AOCM.Lagrangian.CoordinateDynamics
 
 /-!
 # Covariance of the Euler–Lagrange equations
@@ -9,6 +11,8 @@ differentiated on actual chart overlaps. Symmetry of the chart transition's
 second derivative cancels the extra terms. The residual is a covector, so the
 local regular-Lagrangian fields agree as intrinsic tangent vectors.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

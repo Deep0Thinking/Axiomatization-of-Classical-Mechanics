@@ -1,4 +1,6 @@
-import AOCM
+module
+
+public import AOCM
 
 /-!
 # Public-interface smoke checks
@@ -6,6 +8,8 @@ import AOCM
 These examples exercise manifold, universe, motion and force interfaces.
 The separate `AOCMChecks` target audits the whole library's trust dependencies.
 -/
+
+@[expose] public section
 
 open scoped Manifold ContDiff Topology
 open AOCM

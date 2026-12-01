@@ -1,9 +1,11 @@
-import AOCM.Constraints.EvolutionModel
-import AOCM.Dynamics.EvolutionResults
-import AOCM.Examples.CaldirolaKanaiLagrangian
-import AOCM.Examples.QuadraticDragPendulum
-import AOCM.Examples.VariationalRegular
-import AOCM.Lagrangian.Model
+module
+
+public import AOCM.Constraints.EvolutionModel
+public import AOCM.Dynamics.EvolutionResults
+public import AOCM.Examples.CaldirolaKanaiLagrangian
+public import AOCM.Examples.QuadraticDragPendulum
+public import AOCM.Examples.VariationalRegular
+public import AOCM.Lagrangian.Model
 
 /-!
 # Independent contracts for models and common evolution
@@ -14,6 +16,8 @@ that the adapters retain their motion and energy laws. Regularity of a
 Lagrangian is sufficient; hyperregularity and smooth applied forces are not
 added to the existing hypotheses.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import AOCM.Hamiltonian.Motion
+module
+
+public import AOCM.Hamiltonian.Motion
 
 /-!
 # Hamiltonian core: public entry point

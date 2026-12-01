@@ -1,5 +1,7 @@
-import AOCM.Energy.Dissipation
-import AOCM.Examples.QuadraticDragPendulum
+module
+
+public import AOCM.Energy.Dissipation
+public import AOCM.Examples.QuadraticDragPendulum
 
 /-!
 # Energy-return obstruction for a pendulum with quadratic drag
@@ -8,6 +10,8 @@ The angular covector detects every nonzero tangent velocity of the actual unit
 circle. Positive drag therefore dissipates energy strictly away from rest,
 without choosing a global angular lift or imposing C² regularity on the drag.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

@@ -1,6 +1,8 @@
-import AOCM.Evolution.Lipschitz
-import AOCM.Examples.LowRegularity
-import AOCM.Examples.NortonEvolution
+module
+
+public import AOCM.Evolution.Lipschitz
+public import AOCM.Examples.LowRegularity
+public import AOCM.Examples.NortonEvolution
 
 /-!
 # Direct deterministic evolution accepts a non-Lipschitz example
@@ -9,6 +11,8 @@ The generic existence and uniqueness interface applies to this field despite
 its proved failure of C¹ and local Lipschitz regularity. Global motions also
 retain the original normalized physical time.
 -/
+
+@[expose] public section
 
 noncomputable section
 

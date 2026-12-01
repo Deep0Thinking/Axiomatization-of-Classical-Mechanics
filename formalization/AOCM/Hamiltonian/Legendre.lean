@@ -1,12 +1,16 @@
-import AOCM.Hamiltonian.Basic
-import AOCM.Hamiltonian.LegendreCoordinates
-import AOCM.Kinematics.FullDomain
-import AOCM.Lagrangian.Basic
-import Mathlib.Geometry.Manifold.LocalDiffeomorph
+module
+
+public import AOCM.Hamiltonian.Basic
+public import AOCM.Hamiltonian.LegendreCoordinates
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Lagrangian.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Time-preserving Legendre branches and correspondence of histories
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

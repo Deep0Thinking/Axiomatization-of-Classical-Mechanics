@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.Restriction
-import AOCM.Kinematics.ScalarDerivative
+module
+
+public import AOCM.Geometry.Connection.Restriction
+public import AOCM.Kinematics.ScalarDerivative
 
 /-!
 # Tangent fields and scalar differentiation along histories
@@ -7,6 +9,8 @@ import AOCM.Kinematics.ScalarDerivative
 Fields have their values in the tangent fiber at the current configuration.
 Regularity is measured in the actual tangent bundle, independently of any frame.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -33,12 +37,12 @@ def IsC1 : Prop :=
 
 /-- Components of a field along a history in a local tangent frame. -/
 def coefficient (i : ι) (t : I.Point) : ℝ :=
-  e.localFrame_coeff Q.model b i (γ t) (W t)
+  e.localFrameCoeff Q.model b i (γ t) (W t)
 
 theorem coefficient_eq (i : ι) (t : I.Point) (ht : γ t ∈ e.baseSet) :
     coefficient W e b i t = b.repr (e (⟨γ t, W t⟩ : Q.KinematicState)).2 i := by
   simpa only [coefficient, FiberBundle.extend_apply_self] using
-    (e.localFrame_coeff_eq_coeff (I := Q.model) (b := b)
+    (e.localFrameCoeff_eq_coeff (I := Q.model) (b := b)
       (s := FiberBundle.extend Q.ModelSpace (W t)) (i := i) ht)
 
 theorem coefficient_contMDiffAt (i : ι) (t : I.Point) (ht : γ t ∈ e.baseSet)
@@ -60,7 +64,7 @@ theorem coefficient_contMDiffAt (i : ι) (t : I.Point) (ht : γ t ∈ e.baseSet)
 theorem frame_sum [Fintype ι] (t : I.Point) (ht : γ t ∈ e.baseSet) :
     W t = ∑ i, coefficient W e b i t • e.localFrame b i (γ t) := by
   simpa only [coefficient, FiberBundle.extend_apply_self] using
-    (e.eq_sum_localFrame_coeff_smul (I := Q.model) (b := b)
+    (e.eq_sum_localFrameCoeff_smul (I := Q.model) (b := b)
       (s := FiberBundle.extend Q.ModelSpace (W t)) ht)
 
 end HistoryField

@@ -1,4 +1,6 @@
-import AOCM.Kinematics.Configuration
+module
+
+public import AOCM.Kinematics.Configuration
 
 /-!
 # Admitted open configuration manifolds
@@ -6,6 +8,8 @@ import AOCM.Kinematics.Configuration
 Nonempty open sets inherit the configuration manifold structure. This lets
 local mechanical quantities remain defined on their actual domains.
 -/
+
+@[expose] public section
 
 noncomputable section
 

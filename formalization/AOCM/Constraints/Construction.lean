@@ -1,6 +1,8 @@
-import AOCM.Constraints.RegularLevel
-import AOCM.Constraints.Tangent
-import AOCM.Energy.PotentialDomain
+module
+
+public import AOCM.Constraints.RegularLevel
+public import AOCM.Constraints.Tangent
+public import AOCM.Energy.PotentialDomain
 
 /-!
 # Assembling holonomic models from ambient data
@@ -10,6 +12,8 @@ structures. Rank is required for the combined equation map, and an admitted
 initial state requires both the position and velocity constraints. No claim
 that individually regular constraints remain independent is made.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

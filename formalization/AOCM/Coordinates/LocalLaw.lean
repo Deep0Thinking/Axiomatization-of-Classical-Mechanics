@@ -1,4 +1,6 @@
-import AOCM.Coordinates.Transformation
+module
+
+public import AOCM.Coordinates.Transformation
 
 /-!
 # Local fields from coordinate-domain accelerations
@@ -6,6 +8,8 @@ import AOCM.Coordinates.Transformation
 An acceleration is supplied only on its actual coordinate image. A total
 representative is used internally; no regularity outside that image is needed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

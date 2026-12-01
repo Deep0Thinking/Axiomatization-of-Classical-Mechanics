@@ -1,6 +1,8 @@
-import AOCM.Force.AccelerationComparison
-import AOCM.Force.Reconstruction
-import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+module
+
+public import AOCM.Force.AccelerationComparison
+public import AOCM.Force.Reconstruction
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Reference changes, scaling and identification
@@ -10,6 +12,8 @@ frame. Its force-compensation and scaling consequences preserve the entire law.
 Velocity independence on open admitted velocity fibers then identifies the
 connection and force for a fixed mass metric.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

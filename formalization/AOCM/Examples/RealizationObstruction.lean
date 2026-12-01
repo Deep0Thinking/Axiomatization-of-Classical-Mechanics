@@ -1,5 +1,7 @@
-import AOCM.Examples.VariationalSingular
-import AOCM.Models.Realization
+module
+
+public import AOCM.Examples.VariationalSingular
+public import AOCM.Models.Realization
 
 /-!
 # A singular native law without a faithful full-domain evolution realization
@@ -10,6 +12,8 @@ existence through those states contradicts faithful reconstruction of every
 state motion. The claim keeps the original domain and actual history lift;
 it does not exclude reduced-domain or other descriptions of the example.
 -/
+
+@[expose] public section
 
 noncomputable section
 

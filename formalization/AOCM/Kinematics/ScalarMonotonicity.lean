@@ -1,5 +1,7 @@
-import AOCM.Kinematics.ScalarDerivative
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
+module
+
+public import AOCM.Kinematics.ScalarDerivative
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 /-!
 # Monotonicity and vanishing loss on time intervals
@@ -8,6 +10,8 @@ A nonpositive scalar derivative gives monotonicity. Equal endpoint values of
 an observable whose derivative is minus a continuous nonnegative loss force
 that loss to vanish on the intervening segment. No state space is involved.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -61,8 +65,8 @@ theorem dissipation_zero_on_Icc_of_energy_eq (E δ : I.Point → ℝ)
   have hsub : Set.Icc s.val t.val ⊆ (I.openSet : Set ℝ) :=
     I.ordConnected.out s.property t.property
   have hc : ContinuousOn (I.extend δ) (I.openSet : Set ℝ) := by
-    rw [continuousOn_iff_continuous_restrict]
-    simpa only [Set.restrict_def, I.extend_apply] using hδ
+    rw [continuousOn_iff_continuous_domRestrict]
+    simpa only [Set.domRestrict_def, I.extend_apply] using hδ
   intro u hsu hut
   have hcont : ContinuousWithinAt (I.extend δ) (Set.Ioo s.val t.val) u.val :=
     ((hc u.val u.property).continuousAt (I.openSet.isOpen.mem_nhds u.property)).continuousWithinAt

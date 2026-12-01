@@ -1,7 +1,9 @@
-import AOCM.Coordinates.StateChart
-import AOCM.Geometry.Connection.Local
-import Mathlib.Geometry.Manifold.VectorField.LieBracket
-import Mathlib.Geometry.Manifold.VectorField.Pullback
+module
+
+public import AOCM.Coordinates.StateChart
+public import AOCM.Geometry.Connection.Local
+public import Mathlib.Geometry.Manifold.VectorField.LieBracket
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # Coordinate frames of arbitrary smooth configuration charts
@@ -9,6 +11,8 @@ import Mathlib.Geometry.Manifold.VectorField.Pullback
 The coordinate vectors are pulled back by the actual derivative of the chart.
 Invertibility and regularity are proved on its source, not assumed as extra data.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -109,14 +113,14 @@ theorem connectionCoefficient_smooth (conn : ReferenceConnection Q) (i j k : Fin
 theorem coordinateVector_lieBracket (i j : Fin Q.dim) (q : Q.Carrier)
     (hq : q ∈ φ.chart.source) :
     _root_.VectorField.mlieBracket Q.model (φ.coordinateVector i) (φ.coordinateVector j) q = 0 := by
-  letI : IsManifold Q.model (minSmoothness ℝ 2) Q.Carrier := by
+  let : IsManifold Q.model (minSmoothness ℝ 2) Q.Carrier := by
     simpa using (inferInstance : IsManifold Q.model 2 Q.Carrier)
-  letI : IsManifold 𝓘(ℝ, Q.ModelSpace) (minSmoothness ℝ 2) Q.ModelSpace := by
+  let : IsManifold 𝓘(ℝ, Q.ModelSpace) (minSmoothness ℝ 2) Q.ModelSpace := by
     simpa using (inferInstance : IsManifold 𝓘(ℝ, Q.ModelSpace) 2 Q.ModelSpace)
   have hφ := (φ.smooth q hq).contMDiffAt (φ.chart.open_source.mem_nhds hq)
   have hi := (modelConstantField_smooth Q (EuclideanSpace.basisFun (Fin Q.dim) ℝ i)).mdifferentiable (by simp) (φ.chart q)
   have hj := (modelConstantField_smooth Q (EuclideanSpace.basisFun (Fin Q.dim) ℝ j)).mdifferentiable (by simp) (φ.chart q)
-  have h := _root_.VectorField.mpullback_mlieBracket hi hj hφ (by simpa using (show (2 : ℕ∞ω) ≤ ∞ from WithTop.coe_le_coe.mpr le_top))
+  have h := _root_.VectorField.mpullback_mlieBracket hi hj hφ (by simp)
   change _ = _root_.VectorField.mlieBracket Q.model (φ.coordinateVector i) (φ.coordinateVector j) q at h
   rw [← h]
   have hz : _root_.VectorField.mlieBracket Q.model

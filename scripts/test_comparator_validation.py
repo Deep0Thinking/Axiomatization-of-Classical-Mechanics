@@ -86,6 +86,22 @@ class ExportTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "absent"):
             comparator.canonical_export_names(["AOCM.unknown"], {"AOCM.a": "AOCM.a"})
 
+    def test_source_owned_private_and_global_names_are_counted(self):
+        owned = {"_private.AOCM.Test.0.helper", "GlobalMechanicalHelper"}
+        inventory = comparator.ExportInventory(owned)
+        for index, name in enumerate(sorted(owned) + ["Mathlib.helper"], 1):
+            inventory.accept({"in": index, "str": {"pre": 0, "str": name}})
+            inventory.accept({"def": {"name": index}})
+        self.assertEqual(inventory.aocm, owned)
+        self.assertEqual(len(inventory.declarations), 3)
+
+    def test_unknown_private_aocm_export_cannot_disappear(self):
+        inventory = comparator.ExportInventory()
+        inventory.accept({"in": 1, "str": {"pre": 0, "str": "_private.AOCM.Test.0.helper"}})
+        inventory.accept({"thm": {"name": 1}})
+        with self.assertRaisesRegex(ValueError, "absent"):
+            comparator.canonical_export_names(inventory.aocm, {})
+
     def test_unknown_name_reference_fails(self):
         with self.assertRaises(KeyError):
             comparator.ExportInventory().accept({"thm": {"name": 99}})

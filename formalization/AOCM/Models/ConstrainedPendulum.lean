@@ -1,6 +1,8 @@
-import AOCM.Constraints.EmbeddingLift
-import AOCM.Models.CircleKinematics
-import AOCM.Models.SphericalConstraint
+module
+
+public import AOCM.Constraints.EmbeddingLift
+public import AOCM.Models.CircleKinematics
+public import AOCM.Models.SphericalConstraint
 
 /-!
 # Potential extrema and angular coordinates of the constrained pendulum
@@ -9,6 +11,8 @@ The actual ambient potential is smooth with nonzero vertical derivative for
 positive parameters. Circle geometry gives strict height extrema, while the
 embedding lift supplies a smooth angular map into the constructed manifold.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

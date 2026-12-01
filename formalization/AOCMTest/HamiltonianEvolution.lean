@@ -1,5 +1,7 @@
-import AOCM.Evolution.MaximalMotion
-import AOCM.Hamiltonian.EvolutionModel
+module
+
+public import AOCM.Evolution.MaximalMotion
+public import AOCM.Hamiltonian.EvolutionModel
 
 /-!
 # Hamiltonian evolution contracts
@@ -9,6 +11,8 @@ and provides maximal phase motions through admitted states. It applies to a
 genuinely time-dependent Hamiltonian without assuming conservation of its value,
 a Legendre correspondence, or a second-order interpretation.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -126,6 +130,7 @@ example (Q : ConfigurationManifold) (I : TimeInterval) (ζ : Q.PhaseSpace) :
     rfl
   change mfderiv 𝓘(ℝ, ℝ) Q.cotangentModel (fun _ : I.Point => ζ) t (1 : ℝ) =
     Canonical.sharp Q ζ ((clockHamiltonian Q).phaseDifferential ⟨(t.val, ζ), Set.mem_univ _⟩)
-  simp only [mfderiv_const, hd, map_zero, zero_apply]
+  simp only [mfderiv_const, hd, map_zero]
+  rfl
 
 end AOCMTest.HamiltonianEvolution

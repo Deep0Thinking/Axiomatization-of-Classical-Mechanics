@@ -1,6 +1,8 @@
-import Mathlib.Geometry.Manifold.Algebra.LieGroup
-import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # Smooth finite matrix inversion
@@ -9,6 +11,8 @@ Smoothness follows from the determinant and adjugate polynomials and
 reciprocal of a nonzero determinant. The base is an arbitrary charted space
 and the differentiability order is arbitrary.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

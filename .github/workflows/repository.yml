@@ -36,6 +36,7 @@ jobs:
         run: |
           python3 scripts/test_formalization_validation.py
           python3 scripts/test_comparator_validation.py
+          python3 scripts/test_palomar_validation.py
           python3 scripts/test_paper_validation.py
           python3 scripts/test_public_boundary.py
 
@@ -61,6 +62,9 @@ jobs:
         run: python3 scripts/check_formalization.py --check --timeout 3600
       - name: Check Comparator record freshness
         run: python3 scripts/check_comparator.py --check-record
+      - name: Build independent submission statements and proofs
+        working-directory: formalization
+        run: lake build Palomar.Challenge Palomar.Solution
 
   paper:
     runs-on: ubuntu-latest

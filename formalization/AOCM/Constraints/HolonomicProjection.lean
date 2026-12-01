@@ -1,6 +1,8 @@
-import AOCM.Constraints.HolonomicBasic
-import AOCM.Lagrangian.NaturalResidual
-import AOCM.Lagrangian.PullbackCalculus
+module
+
+public import AOCM.Constraints.HolonomicBasic
+public import AOCM.Lagrangian.NaturalResidual
+public import AOCM.Lagrangian.PullbackCalculus
 
 /-!
 # Ambient–intrinsic Levi–Civita acceleration
@@ -10,6 +12,8 @@ embedding. Their coordinate residuals identify the metric-lowered connectors,
 and differentiating an embedded C² history gives the original projection
 identity. The choice-defined induced metric is retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -55,7 +59,11 @@ theorem inCharts_velocity (φ : ConfigurationChart Q) (ψ : ConfigurationChart M
     (hφd.mdifferentiableAt_symm (φ.chart.map_source hφ))
   rw [φ.chart.left_inv hφ, mfderiv_comp q hψd hid] at hc
   have hi := congrArg (fun A => A v) (hφd.symm_comp_deriv hφ)
-  rw [← mfderiv_eq_fderiv]
+  have hnorm : mfderiv 𝓘(ℝ,Q.ModelSpace) 𝓘(ℝ,M.ModelSpace) (i.inCharts φ ψ)
+      (φ.chart q) = fderiv ℝ (i.inCharts φ ψ) (φ.chart q) := by
+    rw [mfderiv_eq_fderiv]
+    rfl
+  rw [← hnorm]
   change mfderiv 𝓘(ℝ,Q.ModelSpace) 𝓘(ℝ,M.ModelSpace) ((ψ.chart ∘ i.toFun) ∘ φ.chart.symm)
     (φ.chart q) (mfderiv Q.model 𝓘(ℝ,Q.ModelSpace) φ.chart q v) = _
   rw [hc]

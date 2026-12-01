@@ -1,6 +1,8 @@
-import AOCM.Examples.CartChain.Forced
-import AOCM.Examples.QuadraticDragVariational
-import AOCMTest.CartChain
+module
+
+public import AOCM.Examples.CartChain.Forced
+public import AOCM.Examples.QuadraticDragVariational
+public import AOCMTest.CartChain
 
 /-!
 # Independent contracts for forced variational mechanics
@@ -10,6 +12,8 @@ action variations, an open potential domain, reverse phase reconstruction,
 and nonzero damping and drive. They do not assume a motion correspondence or
 an energy identity as additional data.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Interval

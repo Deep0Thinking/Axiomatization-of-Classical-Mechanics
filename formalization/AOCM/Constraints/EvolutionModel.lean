@@ -1,5 +1,7 @@
-import AOCM.Constraints.Holonomic
-import AOCM.Force.NewtonianModel
+module
+
+public import AOCM.Constraints.Holonomic
+public import AOCM.Force.NewtonianModel
 
 /-!
 # Evolution derived from ideal holonomic constraints
@@ -9,6 +11,8 @@ induced intrinsic Newtonian model and its evolution field. The second-order
 property is inherited from the intrinsic Newton equation. The constructor retains
 the original force regularity threshold `1 ≤ n`, including C¹ applied forces.
 -/
+
+@[expose] public section
 
 noncomputable section
 

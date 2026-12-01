@@ -1,4 +1,6 @@
-import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+module
+
+public import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 
 /-!
 # Regularity of state integral curves
@@ -7,6 +9,8 @@ An integral curve of a continuous field is C¹; a C¹ field gives C² curves.
 Both regularity steps follow from the differential equation, not additional
 hypotheses on physical motions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

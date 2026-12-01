@@ -1,5 +1,7 @@
-import AOCM.Coordinates.Construction
-import AOCM.Lagrangian.EulerLagrange
+module
+
+public import AOCM.Coordinates.Construction
+public import AOCM.Lagrangian.EulerLagrange
 
 /-!
 # Local dynamics of a regular Lagrangian
@@ -9,6 +11,8 @@ one smooth acceleration solving the Euler–Lagrange equations. Its intrinsic
 pullback is second order and characterizes original stationary histories.
 No global coordinate extension or chart-independent gluing is assumed here.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

@@ -1,5 +1,7 @@
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 
 /-!
 # State manifolds
@@ -9,6 +11,8 @@ a configuration projection, velocity interpretation, or symplectic structure.
 The chart model is retained explicitly, so product and bundle state spaces do not
 require a change of coordinates to a chosen Euclidean model.
 -/
+
+@[expose] public section
 
 noncomputable section
 

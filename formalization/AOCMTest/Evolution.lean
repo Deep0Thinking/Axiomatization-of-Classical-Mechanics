@@ -1,9 +1,11 @@
-import AOCM.Evolution.Continuation
-import AOCM.Evolution.Dissipation
-import AOCM.Evolution.FirstIntegral
-import AOCM.Evolution.Identification
-import AOCM.Evolution.MotionSpecification
-import Mathlib.Geometry.Manifold.Algebra.LieGroup
+module
+
+public import AOCM.Evolution.Continuation
+public import AOCM.Evolution.Dissipation
+public import AOCM.Evolution.FirstIntegral
+public import AOCM.Evolution.Identification
+public import AOCM.Evolution.MotionSpecification
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Common evolution interface checks
@@ -15,6 +17,8 @@ identification of the law, and compact continuation on arbitrary state manifolds
 The scalar observable −x tests strict dissipation without a tangent-state
 interpretation; conservation of x − t also shows that zero loss need not mean rest.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -123,10 +127,10 @@ private theorem scalarCurve_derivative (a t : ℝ) :
 /-- The explicitly constructed motion exists at all real times. -/
 def scalarMotion (a : ℝ) : scalarModel.Motion TimeInterval.all :=
   EvolutionModel.Motion.ofIntegralCurveOn (scalarCurve a)
-    (fun t _ => (scalarCurve_derivative a t).hasMFDerivWithinAt) (fun _ _ => rfl)
+    (fun t _ => by exact (scalarCurve_derivative a t).hasMFDerivWithinAt) (fun _ _ => rfl)
     (fun t _ => integralCurve_contMDiffAt_one scalarTranslation.continuous
       (show IsMIntegralCurveAt (scalarCurve a) scalarTranslation.toFun t from
-        Filter.Eventually.of_forall (scalarCurve_derivative a)))
+        by exact Filter.Eventually.of_forall (scalarCurve_derivative a)))
 
 /-- Read the scalar state as a real number, keeping its abstract carrier out of arithmetic. -/
 def scalarValue (z : scalarDomain.Point) : ℝ := z.val.2
@@ -343,7 +347,7 @@ example {S : StateManifold} {D : StateDomain S} (Γ : EvolutionField D)
     (hrη : ContMDiffAt 𝓘(ℝ, ℝ) S.extendedModel 1 η s₀)
     (hrξ : ContMDiffAt 𝓘(ℝ, ℝ) S.extendedModel 1 ξ s₀) :
     η =ᶠ[nhds s₀] ξ := by
-  letI : Γ.HasLocalUniqueness := Γ.hasLocalUniqueness_iff.mpr h
+  let : Γ.HasLocalUniqueness := Γ.hasLocalUniqueness_iff.mpr h
   exact Γ.local_integralCurve_unique hη hξ he hrη hrξ
 
 -- The endpoint cutoff must lie in the actual motion interval, not merely below an upper bound.

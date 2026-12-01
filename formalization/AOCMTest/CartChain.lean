@@ -1,4 +1,6 @@
-import AOCM.Examples.CartChain.Dynamics
+module
+
+public import AOCM.Examples.CartChain.Dynamics
 
 /-!
 # Independent contracts for the constrained multibody application
@@ -8,6 +10,8 @@ not an assumed Newtonian model, existence witness or energy identity. The
 numeric parameter instance uses exact rationals matching the benchmark's stated
 nondimensional parameters; it does not certify its floating-point trajectories.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

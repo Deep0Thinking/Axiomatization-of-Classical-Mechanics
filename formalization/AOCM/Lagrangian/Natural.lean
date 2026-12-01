@@ -1,10 +1,14 @@
-import AOCM.Lagrangian.NaturalCoordinates
-import AOCM.Reference.Changes
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import AOCM.Lagrangian.NaturalCoordinates
+public import AOCM.Reference.Changes
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Natural Newtonian–Lagrangian correspondence and boundary terms
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -98,7 +102,7 @@ theorem action_addBoundary (χ : SmoothPotential Q) (hab : a ≤ b) {e : ℝ}
     convert! χ.curve_hasDerivAt
       ((V.slice_contMDiffAt he ht).mdifferentiableAt (by norm_num)) using 1
     unfold extend
-    rw [dif_pos (V.admitted e he t ht), dif_pos (V.admitted e he t ht)]
+    rw [dite_eq_left (V.admitted e he t ht), dite_eq_left (V.admitted e he t ht)]
     change L ⟨z t, _⟩ +
       (χ.toPotential.timeDerivative t (V.toFun (e, t)) +
         χ.toPotential.configurationDifferential t (V.toFun (e, t))
@@ -145,16 +149,16 @@ theorem boundary_fiber_eventually_eq (χ : SmoothPotential Q) (z : D.Point) :
           χ.toPotential.configurationDifferential (D.time z) (D.configuration z) v)) := by
   filter_upwards [D.eventually_state_mem z] with v hv
   unfold fiberFunction extend
-  rw [dif_pos hv, dif_pos hv]
+  rw [dite_eq_left hv, dite_eq_left hv]
   rfl
 
 /-- A boundary term shifts canonical momentum by its configuration differential. -/
 theorem boundary_momentum (χ : SmoothPotential Q) (z : D.Point) :
     (L.addBoundary χ).momentum z = L.momentum z +
       χ.toPotential.configurationDifferential (D.time z) (D.configuration z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   unfold momentum
   rw [(L.boundary_fiber_eventually_eq χ z).fderiv_eq]
@@ -167,9 +171,9 @@ theorem boundary_momentum (χ : SmoothPotential Q) (z : D.Point) :
 /-- A boundary term leaves the velocity Hessian unchanged. -/
 theorem boundary_velocityHessian (χ : SmoothPotential Q) (z : D.Point) :
     (L.addBoundary χ).velocityHessian z = L.velocityHessian z := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   have he : fderiv ℝ ((L.addBoundary χ).fiberFunction (D.time z) (D.configuration z))
       =ᶠ[nhds (D.velocity z)]

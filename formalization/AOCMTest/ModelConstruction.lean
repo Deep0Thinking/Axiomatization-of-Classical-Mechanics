@@ -1,5 +1,7 @@
-import AOCM.Examples.TwoBodyGravity
-import AOCM.Particles.AppliedForces
+module
+
+public import AOCM.Examples.TwoBodyGravity
+public import AOCM.Particles.AppliedForces
 
 /-!
 # Contracts for reusable model assembly
@@ -8,6 +10,8 @@ A separate three-particle planar system combines an inverse-distance interaction
 a central spring, a scalar spring, drag and a drive. It uses the public component
 constructors and the existing Newtonian model. No field or energy law is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

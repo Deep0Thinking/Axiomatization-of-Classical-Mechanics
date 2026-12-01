@@ -1,7 +1,9 @@
-import AOCM.Energy.Basic
-import AOCM.Energy.FirstIntegral
-import AOCM.Force.NewtonEquation
-import AOCM.Geometry.Connection.Metric
+module
+
+public import AOCM.Energy.Basic
+public import AOCM.Energy.FirstIntegral
+public import AOCM.Force.NewtonEquation
+public import AOCM.Geometry.Connection.Metric
 
 /-!
 # Metric compatibility, potentials and energy balance
@@ -10,6 +12,8 @@ All definitions use actual manifold derivatives. A local-frame product rule
 transfers metric compatibility to the admitted state domain and proves the
 kinetic-energy derivative identity and its energy-balance consequences.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

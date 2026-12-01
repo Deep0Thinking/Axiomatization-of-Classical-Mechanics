@@ -1,5 +1,7 @@
-import AOCM.Dynamics.Basic
-import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+module
+
+public import AOCM.Dynamics.Basic
+public import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 
 /-!
 # Local evolution under the second-order hypothesis
@@ -9,6 +11,8 @@ The general evolution theory is in `AOCM.Evolution.LocalEvolution` and
 `AOCM.Evolution.MaximalMotion`. Configuration reconstruction and maximal extension
 are supplied here by `MotionLifting`, `LocalMotion` and `MaximalMotion`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

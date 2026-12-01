@@ -1,11 +1,13 @@
-import AOCM.Constraints.Holonomic
-import AOCM.Dynamics.MaximalMotion
-import AOCM.Hamiltonian.LegendreCorrespondence
-import AOCM.Hamiltonian.NaturalDomain
-import AOCM.Lagrangian.Conservation
-import AOCM.Lagrangian.EulerLagrange
-import AOCM.Particles.Identification
-import AOCM.Reference.Changes
+module
+
+public import AOCM.Constraints.Holonomic
+public import AOCM.Dynamics.MaximalMotion
+public import AOCM.Hamiltonian.LegendreCorrespondence
+public import AOCM.Hamiltonian.NaturalDomain
+public import AOCM.Lagrangian.Conservation
+public import AOCM.Lagrangian.EulerLagrange
+public import AOCM.Particles.Identification
+public import AOCM.Reference.Changes
 
 /-!
 # Contracts for central manuscript statements
@@ -17,6 +19,8 @@ extension, and the constraint contract states the ambient equation explicitly.
 They supplement the name/admission baseline and the ordinary interface tests;
 they do not certify every mathematical definition or every paper–Lean association.
 -/
+
+@[expose] public section
 
 open scoped Manifold ContDiff
 open AOCM

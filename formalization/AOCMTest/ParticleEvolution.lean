@@ -1,5 +1,7 @@
-import AOCM.Particles.EvolutionModel
-import AOCM.Particles.Spring
+module
+
+public import AOCM.Particles.EvolutionModel
+public import AOCM.Particles.Spring
 
 /-!
 # Particle evolution contracts
@@ -9,6 +11,8 @@ satisfying the actual component Newton equations. The existing two-particle
 spring retains its separate mass coefficients and opposite forces through the
 common evolution interface.
 -/
+
+@[expose] public section
 
 noncomputable section
 

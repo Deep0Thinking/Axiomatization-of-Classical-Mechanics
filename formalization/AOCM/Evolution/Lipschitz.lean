@@ -1,4 +1,8 @@
-import AOCM.Evolution.UniformLocalEvolution
+module
+
+public import AOCM.Evolution.UniformLocalEvolution
+
+@[expose] public section
 
 /-
 The Picard data and chart-transfer proofs adapt mathlib's ODE and integral-curve

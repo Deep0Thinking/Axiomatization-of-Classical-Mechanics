@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.NaturalDomain
+module
+
+public import AOCM.Lagrangian.NaturalDomain
 
 /-!
 # Contracts for potentials on open time–configuration domains
@@ -7,6 +9,8 @@ These statements bind the domain, coverage, potential and physical hypotheses
 independently. They prevent the local-domain extension from silently requiring
 smoothness across excluded configurations or strengthening the balance premises.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

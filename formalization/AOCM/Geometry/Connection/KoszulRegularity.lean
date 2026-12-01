@@ -1,6 +1,9 @@
-import AOCM.Geometry.BundleRegularity
-import AOCM.Geometry.Connection.Koszul
-import AOCM.Geometry.MetricDuality
+module
+
+public import AOCM.Geometry.BundleRegularity
+public import AOCM.Geometry.Connection.Koszul
+public import AOCM.Geometry.MetricDuality
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Smoothness of the Koszul connection
@@ -10,6 +13,8 @@ sections from their local pairings. The Koszul expression is smooth on smooth
 local fields; smooth metric duality then proves that the constructed connection
 is a smooth torsion-free reference connection compatible with the original metric.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff
@@ -26,9 +31,9 @@ theorem koszul_contMDiffAt {X Y Z : VectorField Q} {q : Q.Carrier}
     (hY : ContMDiffAt Q.model Q.model.tangent ∞ (fun r => (⟨r, Y r⟩ : Q.KinematicState)) q)
     (hZ : ContMDiffAt Q.model Q.model.tangent ∞ (fun r => (⟨r, Z r⟩ : Q.KinematicState)) q) :
     ContMDiffAt Q.model 𝓘(ℝ, ℝ) ∞ (fun r => g.koszul X Y Z r) q := by
-  letI : IsManifold Q.model (minSmoothness ℝ 2) Q.Carrier := by
+  let : IsManifold Q.model (minSmoothness ℝ 2) Q.Carrier := by
     simpa using (inferInstance : IsManifold Q.model 2 Q.Carrier)
-  letI : IsManifold Q.model (∞ + 1) Q.Carrier := by simpa using Q.smooth
+  let : IsManifold Q.model (∞ + 1) Q.Carrier := by simpa using Q.smooth
   have h1 := scalarFieldRate_contMDiffAt (g.pairing_contMDiffAt hY hZ) hX
   have h2 := scalarFieldRate_contMDiffAt (g.pairing_contMDiffAt hX hZ) hY
   have h3 := scalarFieldRate_contMDiffAt (g.pairing_contMDiffAt hX hY) hZ

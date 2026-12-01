@@ -1,9 +1,13 @@
-import AOCM.Force.StateConnector
+module
+
+public import AOCM.Force.StateConnector
 
 /-!
 # Coordinate characterization of the state connection operator
 -/
 
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

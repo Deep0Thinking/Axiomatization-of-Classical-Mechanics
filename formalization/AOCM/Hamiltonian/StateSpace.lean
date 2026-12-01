@@ -1,6 +1,8 @@
-import AOCM.Hamiltonian.Cotangent
-import AOCM.Kinematics.BundleTopology
-import AOCM.Kinematics.StateManifold
+module
+
+public import AOCM.Hamiltonian.Cotangent
+public import AOCM.Kinematics.BundleTopology
+public import AOCM.Kinematics.StateManifold
 
 /-!
 # Cotangent bundles as state manifolds
@@ -9,6 +11,8 @@ The phase-state adapter retains the existing cotangent bundle and its charts.
 It supplies the finite-dimensional manifold structure used by first-order
 evolution, independently of any force or Lagrangian model.
 -/
+
+@[expose] public section
 
 noncomputable section
 

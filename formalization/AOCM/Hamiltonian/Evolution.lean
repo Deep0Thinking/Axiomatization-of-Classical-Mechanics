@@ -1,4 +1,6 @@
-import AOCM.Hamiltonian.Observables
+module
+
+public import AOCM.Hamiltonian.Observables
 
 /-!
 # Symplectic preservation by local Hamiltonian evolution
@@ -8,6 +10,8 @@ input and output charts reduce this to symmetric second derivatives; the
 initial identity and the connected time interval then give preservation.
 The supplied evolution may be time dependent and need not be complete.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -127,12 +131,20 @@ variable (Q : ConfigurationManifold)
 
 /-- The constant canonical alternating form on the cotangent chart model. -/
 def modelForm : Q.PhaseModelSpace →L[ℝ] Q.PhaseModelSpace →L[ℝ] ℝ :=
-  let B := ((ContinuousLinearMap.compL ℝ Q.PhaseModelSpace Q.ModelSpace ℝ).flip
-    (ContinuousLinearMap.fst ℝ Q.ModelSpace Q.CotangentModelSpace)).comp
-      (ContinuousLinearMap.snd ℝ Q.ModelSpace Q.CotangentModelSpace)
-  B.flip - B
+  let π : Q.PhaseModelSpace →L[ℝ] Q.ModelSpace := ContinuousLinearMap.fst ℝ _ _
+  let p : Q.PhaseModelSpace →L[ℝ] Q.CotangentModelSpace := ContinuousLinearMap.snd ℝ _ _
+  let B : Q.PhaseModelSpace →L[ℝ] Q.PhaseModelSpace →L[ℝ] ℝ :=
+    { toLinearMap :=
+        { toFun := fun z => (p z).comp π
+          map_add' := by intros; simp only [map_add, ContinuousLinearMap.add_comp]
+          map_smul' := by
+            intros; simp only [map_smul, RingHom.id_apply, ContinuousLinearMap.smul_comp] }
+      cont := p.continuous.clm_comp_const π }
+  negativeAlternation B (ContinuousLinearMap.id ℝ Q.PhaseModelSpace)
 
-theorem modelForm_apply (a b : Q.PhaseModelSpace) : modelForm Q a b = b.2 a.1 - a.2 b.1 := rfl
+theorem modelForm_apply (a b : Q.PhaseModelSpace) : modelForm Q a b = b.2 a.1 - a.2 b.1 := by
+  change -(a.2 b.1 - b.2 a.1) = b.2 a.1 - a.2 b.1
+  ring
 
 theorem modelForm_alternating (a b : Q.PhaseModelSpace) : modelForm Q a b = -modelForm Q b a := by
   simp only [modelForm_apply]
@@ -357,7 +369,9 @@ theorem pullback_regular_rate (ζ : O) (v w : TangentSpace Q.cotangentModel ζ) 
   have hg : ContDiffAt ℝ 1 g y₀ :=
     ((Canonical.modelForm Q).contDiff.contDiffAt.comp y₀ (hD.clm_apply contDiffAt_const)).clm_apply
       (hD.clm_apply contDiffAt_const)
-  have hgt : ContDiffAt ℝ 1 gtime t.val := hg.comp t.val (contDiffAt_id.prodMk contDiffAt_const)
+  have hgt : ContDiffAt ℝ 1 gtime t.val :=
+    ContDiffAt.comp (g := g) (f := fun τ : ℝ => (τ, x₀)) t.val hg
+      (contDiffAt_id.prodMk contDiffAt_const)
   have hinsert : HasFDerivAt (fun τ : ℝ => (τ, x₀))
       (ContinuousLinearMap.inl ℝ ℝ Q.PhaseModelSpace) t.val := by
     convert! (hasFDerivAt_id t.val).prodMk (hasFDerivAt_const x₀ t.val) using 1

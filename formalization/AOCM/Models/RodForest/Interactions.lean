@@ -1,5 +1,7 @@
-import AOCM.Models.InteractionPotential
-import AOCM.Models.ParticleComponents
+module
+
+public import AOCM.Models.InteractionPotential
+public import AOCM.Models.ParticleComponents
 
 /-!
 # Finite spring and gravitational interaction data
@@ -8,6 +10,8 @@ The interaction graphs may contain cycles. Only the specified spring and
 inverse-distance pairs are excluded from the admitted domain. The supplied
 position witnesses simultaneous compatibility with those exclusions.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

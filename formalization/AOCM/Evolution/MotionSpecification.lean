@@ -1,4 +1,6 @@
-import AOCM.Evolution.Identification
+module
+
+public import AOCM.Evolution.Identification
 
 /-!
 # Native motion laws and faithful evolution realizations
@@ -10,6 +12,8 @@ models and contains no evolution field. A realization proves both the native law
 of every state motion. Field uniqueness is relative to the same state manifold,
 domain and lift; no equivalence of arbitrary mechanical models is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -315,7 +319,7 @@ theorem RealizedBy.unique_model {P : MotionSpecification.{u,v} S D}
     {E F : EvolutionModel.{u}} (r : P.RealizedBy E) (s : P.RealizedBy F) : E = F := by
   obtain ⟨Γ, hE, hU, rfl, hr⟩ := r
   obtain ⟨Δ, hE', hU', rfl, hs⟩ := s
-  letI := hE
+  let := hE
   have hfield : Γ = Δ := hr.field_unique hs
   subst Δ
   rfl

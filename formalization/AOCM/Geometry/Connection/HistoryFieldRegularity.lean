@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.HistoryField
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
+module
+
+public import AOCM.Geometry.Connection.HistoryField
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 /-!
 # Continuity of fields along histories
@@ -7,6 +9,8 @@ import Mathlib.Analysis.Calculus.ContDiff.Deriv
 The topology is the actual tangent-bundle topology. Local trivializations
 are used only to prove continuity of fiberwise operations.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

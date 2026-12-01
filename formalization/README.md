@@ -84,3 +84,17 @@ The permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
 and paper map; the build also checks Comparator record freshness.
 Kernel checking verifies encoded statements;
 agreement with manuscript statements requires review.
+
+## Independent submission statements
+
+[`Palomar/Challenge.lean`](Palomar/Challenge.lean) independently states a
+Euclidean scalar-mass specialization of the Newtonian–Lagrangian–Hamiltonian
+correspondence. [`Palomar/Solution.lean`](Palomar/Solution.lean) connects those
+statements to this library. These modules are separate from the default library
+and admission-audit targets; deliberate statement holes occur only in the
+Challenge. The [metadata](formalization.yaml) identifies the submitted scope and
+review limitations. See the [preparation checks](../docs/BUILDING.md#palomar-preparation).
+The [source snapshot](https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics/tree/palomar-correspondence-v0.1)
+includes the local Lean, NanoDa and con-ron verification records.
+Its [official preflight](https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics/actions/runs/46546248372)
+passed, and the snapshot has been submitted to Palomar. It is not yet registered.

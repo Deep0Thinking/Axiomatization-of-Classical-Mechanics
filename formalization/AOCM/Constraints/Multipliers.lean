@@ -1,6 +1,8 @@
-import AOCM.Constraints.MultiplierReconstruction
-import AOCM.Constraints.RegularLevel
-import AOCM.Constraints.SecondVariation
+module
+
+public import AOCM.Constraints.MultiplierReconstruction
+public import AOCM.Constraints.RegularLevel
+public import AOCM.Constraints.SecondVariation
 
 /-!
 # Regular-level construction and multiplier equilibrium
@@ -10,6 +12,8 @@ identity prove the original regular-constraint theorem. The original
 multiplier equilibrium criterion follows from criticality and ideal reactions.
 Second variation and its local minimum tests follow their calculus prerequisites.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

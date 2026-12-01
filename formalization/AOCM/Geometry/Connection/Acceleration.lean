@@ -1,5 +1,7 @@
-import AOCM.Geometry.Connection.AlongHistory
-import AOCM.Geometry.Connection.HistoryFieldRegularity
+module
+
+public import AOCM.Geometry.Connection.AlongHistory
+public import AOCM.Geometry.Connection.HistoryFieldRegularity
 
 /-!
 # Covariant acceleration of configuration histories
@@ -7,6 +9,8 @@ import AOCM.Geometry.Connection.HistoryFieldRegularity
 Covariant acceleration and its continuity. The construction
 uses the supplied connection and the actual differentiated history velocity.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -117,12 +121,12 @@ theorem acceleration_components {ι : Type*} [Fintype ι]
     (e : TangentTrivialization Q) [MemTrivializationAtlas e]
     (b : Module.Basis ι ℝ Q.ModelSpace) (γ : ConfigurationHistory Q I) (k : ι) (t : I.Point)
     (ht : γ t ∈ e.baseSet) :
-    e.localFrame_coeff Q.model b k (γ t) (conn.acceleration γ t) =
+    e.localFrameCoeff Q.model b k (γ t) (conn.acceleration γ t) =
       TimeInterval.scalarDeriv (HistoryField.coefficient γ.velocity e b k) t +
         ∑ j, HistoryField.coefficient γ.velocity e b j t *
           ∑ i, HistoryField.coefficient γ.velocity e b i t * conn.coefficient e b i j k (γ t) := by
   classical
-  let l := e.localFrame_coeff Q.model b k (γ t)
+  let l := e.localFrameCoeff Q.model b k (γ t)
   have hd (j : ι) : l (conn.cov (e.localFrame b j) (γ t) (γ.velocity t)) =
       ∑ i, HistoryField.coefficient γ.velocity e b i t * conn.coefficient e b i j k (γ t) := by
     conv_lhs => rw [HistoryField.frame_sum γ.velocity e b t ht]

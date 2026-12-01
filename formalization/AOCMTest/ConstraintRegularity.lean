@@ -1,6 +1,8 @@
-import AOCM.Constraints.MultiplierReconstruction
-import AOCM.Constraints.NaturalDomain
-import AOCM.Examples.QuadraticDragPendulum
+module
+
+public import AOCM.Constraints.MultiplierReconstruction
+public import AOCM.Constraints.NaturalDomain
+public import AOCM.Examples.QuadraticDragPendulum
 
 /-!
 # Contracts for finite-regularity constrained mechanics
@@ -8,6 +10,8 @@ import AOCM.Examples.QuadraticDragPendulum
 The C¹ contracts cannot be discharged by silently reverting the model
 to smooth forces. Separate contracts retain the original smooth conclusions.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

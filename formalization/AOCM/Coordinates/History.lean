@@ -1,5 +1,7 @@
-import AOCM.Coordinates.IntervalHistory
-import AOCM.Kinematics.History
+module
+
+public import AOCM.Coordinates.IntervalHistory
+public import AOCM.Kinematics.History
 
 /-!
 # Configuration histories in coordinates
@@ -9,6 +11,8 @@ velocity and state lift. `StateChart`, `Dynamics` and `Motion` in `AOCM.Coordina
 use these results to complete the coordinate-field and coordinate-motion
 correspondences (`prop:coordinate-law`, `prop:coordinate-motion`).
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

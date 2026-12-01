@@ -1,4 +1,6 @@
-import AOCM.Hamiltonian.Field
+module
+
+public import AOCM.Hamiltonian.Field
 
 /-!
 # Time-dependent Hamiltonians and their motions
@@ -7,6 +9,8 @@ import AOCM.Hamiltonian.Field
 time-dependent phase states and tangent equation. The coordinate criteria
 identify this equation with Hamilton's equations on every covering chart.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

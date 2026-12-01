@@ -1,6 +1,8 @@
-import AOCM.Dynamics.MotionLifting
-import AOCM.Evolution.Identification
-import Mathlib.Topology.Connected.Clopen
+module
+
+public import AOCM.Dynamics.MotionLifting
+public import AOCM.Evolution.Identification
+public import Mathlib.Topology.Connected.Clopen
 
 /-!
 # Local existence and uniqueness of configuration motions
@@ -8,6 +10,8 @@ import Mathlib.Topology.Connected.Clopen
 These are the configuration-motion consequences of the state integral-curve
 theorems. Maximal extension is a separate step.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -25,11 +29,11 @@ theorem integralCurve_unique_interval (Γ : SecondOrderField D) (I : TimeInterva
     (h₁ : IsMIntegralCurveOn η₁ Γ.toFun I.openSet)
     (h₂ : IsMIntegralCurveOn η₂ Γ.toFun I.openSet) (h₀ : η₁ s₀ = η₂ s₀) :
     Set.EqOn η₁ η₂ I.openSet := by
-  letI : PreconnectedSpace I.Point :=
+  let : PreconnectedSpace I.Point :=
     isPreconnected_iff_preconnectedSpace.mp I.ordConnected.isPreconnected
   have hc : IsClosed {t : I.Point | η₁ t = η₂ t} :=
-    isClosed_eq (continuousOn_iff_continuous_restrict.mp h₁.continuousOn)
-      (continuousOn_iff_continuous_restrict.mp h₂.continuousOn)
+    isClosed_eq (continuousOn_iff_continuous_domRestrict.mp h₁.continuousOn)
+      (continuousOn_iff_continuous_domRestrict.mp h₂.continuousOn)
   have ho : IsOpen {t : I.Point | η₁ t = η₂ t} := by
     rw [isOpen_iff_mem_nhds]
     intro t ht

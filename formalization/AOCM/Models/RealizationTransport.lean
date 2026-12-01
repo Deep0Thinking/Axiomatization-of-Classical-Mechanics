@@ -1,5 +1,7 @@
-import AOCM.Evolution.RealizationTransport
-import AOCM.Models.Realization
+module
+
+public import AOCM.Evolution.RealizationTransport
+public import AOCM.Models.Realization
 
 /-!
 # Native extensions and mechanical correspondence
@@ -9,6 +11,8 @@ agreement of velocities. Thus the generic state-lift transport theorems apply
 to extensions of the original histories. For Hamiltonian histories, projection
 from the normalized time–phase lift gives the same result directly.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -265,9 +269,8 @@ theorem motionEquiv_isMaximal_iff (σ : P.Motion I) :
     (P.motionEquiv I σ).IsMaximal ↔
       ∀ (J : TimeInterval) (τ : P.Motion J),
         τ.val.Extends σ.val → J.openSet = I.openSet := by
-  change (EvolutionModel.Realizes.motionEquiv (E := P.toEvolutionModel)
-    (P := P.motionSpecification) P.realizes I σ).IsMaximal ↔ _
-  rw [EvolutionModel.Realizes.motionEquiv_isMaximal_iff]
+  refine (EvolutionModel.Realizes.motionEquiv_isMaximal_iff (E := P.toEvolutionModel)
+    (P := P.motionSpecification) P.realizes σ).trans ?_
   constructor
   · intro h J τ hτ
     exact h J τ ((P.motionSpecification_extends_iff τ σ).mpr hτ)

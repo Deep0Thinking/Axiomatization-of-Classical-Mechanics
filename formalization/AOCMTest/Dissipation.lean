@@ -1,4 +1,6 @@
-import AOCM.Examples.QuadraticDragObstruction
+module
+
+public import AOCM.Examples.QuadraticDragObstruction
 
 /-!
 # Contracts for energy-return obstructions
@@ -7,6 +9,8 @@ The pendulum tests retain the actual circle and tangent velocities. The undamped
 oscillator provides a nonconstant periodic motion with constant energy, showing
 why nonnegative loss alone cannot imply the strict-dissipation conclusion.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

@@ -1,6 +1,8 @@
-import AOCM.Dynamics.EvolutionModel
-import AOCM.Dynamics.MotionSpecification
-import AOCM.Lagrangian.Dynamics
+module
+
+public import AOCM.Dynamics.EvolutionModel
+public import AOCM.Dynamics.MotionSpecification
+public import AOCM.Lagrangian.Dynamics
 
 /-!
 # Lagrangian models and their derived evolution
@@ -11,6 +13,8 @@ evolution law. Under that hypothesis the Euler–Lagrange construction derives
 an evolution field and its second-order property. Its motions are
 exactly the stationary histories of the supplied Lagrangian.
 -/
+
+@[expose] public section
 
 noncomputable section
 

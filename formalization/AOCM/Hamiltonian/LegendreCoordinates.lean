@@ -1,6 +1,8 @@
-import AOCM.Geometry.LocalDiffeomorph
-import AOCM.Hamiltonian.Basic
-import AOCM.Lagrangian.Coordinates
+module
+
+public import AOCM.Geometry.LocalDiffeomorph
+public import AOCM.Hamiltonian.Basic
+public import AOCM.Lagrangian.Coordinates
 
 /-!
 # The coordinate derivative of the Legendre map
@@ -8,6 +10,8 @@ import AOCM.Lagrangian.Coordinates
 The derivative is triangular. Its vertical block is the actual velocity
 Hessian transported through the chart and its dual coordinate basis.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -1,4 +1,6 @@
-import AOCM.Models.RodForest.Model
+module
+
+public import AOCM.Models.RodForest.Model
 
 /-!
 # Energy and power of the assembled rod-forest system
@@ -7,6 +9,8 @@ The energy identity includes explicit time dependence of the supplied
 potential. Nonnegative viscous coefficients alone do not imply decreasing
 energy when the potential or drive supplies power.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

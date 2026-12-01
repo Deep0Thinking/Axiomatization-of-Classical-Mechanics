@@ -1,5 +1,9 @@
-import AOCM.Evolution.MaximalMotion
-import Mathlib.Analysis.ODE.ExistUnique
+module
+
+public import AOCM.Evolution.MaximalMotion
+public import Mathlib.Analysis.ODE.ExistUnique
+
+@[expose] public section
 
 /-
 The chart-conversion argument below adapts mathlib's manifold integral-curve

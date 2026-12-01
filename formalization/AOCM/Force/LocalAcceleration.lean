@@ -1,4 +1,6 @@
-import AOCM.Geometry.Connection.CoordinateAcceleration
+module
+
+public import AOCM.Geometry.Connection.CoordinateAcceleration
 
 /-!
 # Local acceleration of a law
@@ -7,6 +9,8 @@ The coordinate expression is evaluated at an admitted state. Its agreement
 with history acceleration is proved for every motion, using only a chart
 neighborhood of the evaluation point.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

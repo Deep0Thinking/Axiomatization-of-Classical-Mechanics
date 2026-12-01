@@ -1,6 +1,8 @@
-import AOCM.Geometry.Connection.Frames
-import AOCM.Geometry.LinearMapRegularity
-import AOCM.Geometry.MassMetric
+module
+
+public import AOCM.Geometry.Connection.Frames
+public import AOCM.Geometry.LinearMapRegularity
+public import AOCM.Geometry.MassMetric
 
 /-!
 # Smoothness criteria for intrinsic bundle fields
@@ -9,6 +11,8 @@ Finite-dimensional evaluation criteria recover smooth cotangent, endomorphism
 and bilinear fields from local pairings. The existing scalar-differential and
 field criteria are shared by the Koszul connection and holonomic pullbacks.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

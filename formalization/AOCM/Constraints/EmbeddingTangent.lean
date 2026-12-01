@@ -1,4 +1,6 @@
-import AOCM.Constraints.HolonomicBasic
+module
+
+public import AOCM.Constraints.HolonomicBasic
 
 /-!
 # Tangents to an embedded configuration manifold
@@ -6,6 +8,8 @@ import AOCM.Constraints.HolonomicBasic
 A smooth local retraction of the actual embedding identifies derivatives
 of maps locally valued in its image with embedded tangent vectors.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

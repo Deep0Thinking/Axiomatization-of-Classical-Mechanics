@@ -1,5 +1,7 @@
-import AOCM.Kinematics.FullDomain
-import AOCM.Lagrangian.NaturalCoordinates
+module
+
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Lagrangian.NaturalCoordinates
 
 /-!
 # Natural residuals on compatible state tangents
@@ -8,6 +10,8 @@ The metric-lowered connection connector equals the natural variational
 residual, with the potential differential added. The kinetic specialization
 uses the actual Levi–Civita connection on the full state domain.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

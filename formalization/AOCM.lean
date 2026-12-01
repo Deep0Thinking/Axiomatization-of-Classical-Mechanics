@@ -1,251 +1,253 @@
-import AOCM.Constraints.Construction
-import AOCM.Constraints.EmbeddingLift
-import AOCM.Constraints.EmbeddingTangent
-import AOCM.Constraints.Equations
-import AOCM.Constraints.Equilibrium
-import AOCM.Constraints.EquilibriumDomain
-import AOCM.Constraints.EvolutionModel
-import AOCM.Constraints.Forced
-import AOCM.Constraints.Holonomic
-import AOCM.Constraints.HolonomicBasic
-import AOCM.Constraints.HolonomicProjection
-import AOCM.Constraints.IdealMultipliers
-import AOCM.Constraints.MultiplierFields
-import AOCM.Constraints.MultiplierReconstruction
-import AOCM.Constraints.Multipliers
-import AOCM.Constraints.NaturalDomain
-import AOCM.Constraints.PotentialDomain
-import AOCM.Constraints.PotentialSlice
-import AOCM.Constraints.Rayleigh
-import AOCM.Constraints.RegularLevel
-import AOCM.Constraints.SecondVariation
-import AOCM.Constraints.SecondVariationDomain
-import AOCM.Constraints.Tangent
-import AOCM.Coordinates.Basic
-import AOCM.Coordinates.Construction
-import AOCM.Coordinates.Dynamics
-import AOCM.Coordinates.Gluing
-import AOCM.Coordinates.History
-import AOCM.Coordinates.IntervalHistory
-import AOCM.Coordinates.LocalLaw
-import AOCM.Coordinates.Motion
-import AOCM.Coordinates.StateChart
-import AOCM.Coordinates.StateCurve
-import AOCM.Coordinates.TangentLift
-import AOCM.Coordinates.Transformation
-import AOCM.Dynamics.Basic
-import AOCM.Dynamics.Continuation
-import AOCM.Dynamics.CurveRegularity
-import AOCM.Dynamics.EvolutionModel
-import AOCM.Dynamics.EvolutionProperties
-import AOCM.Dynamics.EvolutionResults
-import AOCM.Dynamics.LocalEvolution
-import AOCM.Dynamics.LocalMotion
-import AOCM.Dynamics.MaximalMotion
-import AOCM.Dynamics.MotionLifting
-import AOCM.Dynamics.MotionSpecification
-import AOCM.Dynamics.StateSpace
-import AOCM.Dynamics.UniformLocalEvolution
-import AOCM.Energy.Balance
-import AOCM.Energy.Basic
-import AOCM.Energy.Dissipation
-import AOCM.Energy.FirstIntegral
-import AOCM.Energy.ForceComposition
-import AOCM.Energy.GeneralBalance
-import AOCM.Energy.PotentialConstruction
-import AOCM.Energy.PotentialDomain
-import AOCM.Evolution.Basic
-import AOCM.Evolution.Continuation
-import AOCM.Evolution.CurveRegularity
-import AOCM.Evolution.Dissipation
-import AOCM.Evolution.FirstIntegral
-import AOCM.Evolution.Identification
-import AOCM.Evolution.Lipschitz
-import AOCM.Evolution.LocalEvolution
-import AOCM.Evolution.LocalMotion
-import AOCM.Evolution.MaximalMotion
-import AOCM.Evolution.MotionSpecification
-import AOCM.Evolution.RealizationTransport
-import AOCM.Evolution.UniformLocalEvolution
-import AOCM.Examples.AlongHistory
-import AOCM.Examples.Basic
-import AOCM.Examples.Blowup
-import AOCM.Examples.CaldirolaKanaiHamiltonian
-import AOCM.Examples.CaldirolaKanaiLagrangian
-import AOCM.Examples.CartChain.Domain
-import AOCM.Examples.CartChain.Dynamics
-import AOCM.Examples.CartChain.Energy
-import AOCM.Examples.CartChain.Force
-import AOCM.Examples.CartChain.Forced
-import AOCM.Examples.CartChain.Forest
-import AOCM.Examples.CartChain.ForestModel
-import AOCM.Examples.CartChain.Geometry
-import AOCM.Examples.CartChain.Potential
-import AOCM.Examples.CartChain.Reduction
-import AOCM.Examples.CartesianPhase
-import AOCM.Examples.DiscontinuousEvolution
-import AOCM.Examples.Hamiltonian
-import AOCM.Examples.Holonomic
-import AOCM.Examples.LowRegularity
-import AOCM.Examples.Norton
-import AOCM.Examples.NortonEvolution
-import AOCM.Examples.Particles
-import AOCM.Examples.PositionHamiltonian
-import AOCM.Examples.QuadraticDragObstruction
-import AOCM.Examples.QuadraticDragPendulum
-import AOCM.Examples.QuadraticDragVariational
-import AOCM.Examples.RealizationObstruction
-import AOCM.Examples.Reference
-import AOCM.Examples.TwoBodyGravity
-import AOCM.Examples.Variational
-import AOCM.Examples.VariationalBasic
-import AOCM.Examples.VariationalRegular
-import AOCM.Examples.VariationalSingular
-import AOCM.Force.Acceleration
-import AOCM.Force.AccelerationComparison
-import AOCM.Force.Associated
-import AOCM.Force.Basic
-import AOCM.Force.Composition
-import AOCM.Force.ConnectorCoordinates
-import AOCM.Force.Construction
-import AOCM.Force.Correspondence
-import AOCM.Force.EvolutionModel
-import AOCM.Force.HistoryOperations
-import AOCM.Force.IndexRaising
-import AOCM.Force.LocalAcceleration
-import AOCM.Force.NewtonEquation
-import AOCM.Force.NewtonianModel
-import AOCM.Force.Reconstruction
-import AOCM.Force.StateConnector
-import AOCM.Force.StateRegularity
-import AOCM.Geometry.BundleRegularity
-import AOCM.Geometry.Connection.Acceleration
-import AOCM.Geometry.Connection.AlongHistory
-import AOCM.Geometry.Connection.Basic
-import AOCM.Geometry.Connection.Coefficients
-import AOCM.Geometry.Connection.CoordinateAcceleration
-import AOCM.Geometry.Connection.CoordinateFrame
-import AOCM.Geometry.Connection.Expansion
-import AOCM.Geometry.Connection.Frames
-import AOCM.Geometry.Connection.HistoryField
-import AOCM.Geometry.Connection.HistoryFieldRegularity
-import AOCM.Geometry.Connection.Koszul
-import AOCM.Geometry.Connection.KoszulRegularity
-import AOCM.Geometry.Connection.Local
-import AOCM.Geometry.Connection.Metric
-import AOCM.Geometry.Connection.MetricDerivative
-import AOCM.Geometry.Connection.Restriction
-import AOCM.Geometry.DifferentialForms
-import AOCM.Geometry.InteractionCalculus
-import AOCM.Geometry.LevelSet
-import AOCM.Geometry.LinearMapRegularity
-import AOCM.Geometry.LocalDiffeomorph
-import AOCM.Geometry.MassMetric
-import AOCM.Geometry.MatrixRegularity
-import AOCM.Geometry.MetricDuality
-import AOCM.Geometry.OpenSubsetDerivative
-import AOCM.Geometry.ScalarDifferential
-import AOCM.Geometry.SecondDerivative
-import AOCM.Geometry.Submersion
-import AOCM.Hamiltonian.Basic
-import AOCM.Hamiltonian.Canonical
-import AOCM.Hamiltonian.Coordinates
-import AOCM.Hamiltonian.Cotangent
-import AOCM.Hamiltonian.Evolution
-import AOCM.Hamiltonian.EvolutionModel
-import AOCM.Hamiltonian.Field
-import AOCM.Hamiltonian.Forced
-import AOCM.Hamiltonian.ForcedLegendre
-import AOCM.Hamiltonian.ForcedNatural
-import AOCM.Hamiltonian.ForcedReconstruction
-import AOCM.Hamiltonian.Legendre
-import AOCM.Hamiltonian.LegendreCalculus
-import AOCM.Hamiltonian.LegendreCoordinates
-import AOCM.Hamiltonian.LegendreCorrespondence
-import AOCM.Hamiltonian.Motion
-import AOCM.Hamiltonian.Natural
-import AOCM.Hamiltonian.NaturalDomain
-import AOCM.Hamiltonian.Observables
-import AOCM.Hamiltonian.StateSpace
-import AOCM.Hamiltonian.SymplecticMotion
-import AOCM.Kinematics.BundleTopology
-import AOCM.Kinematics.Configuration
-import AOCM.Kinematics.FullDomain
-import AOCM.Kinematics.History
-import AOCM.Kinematics.HistoryRigidity
-import AOCM.Kinematics.OpenConfiguration
-import AOCM.Kinematics.RestHistory
-import AOCM.Kinematics.ScalarDerivative
-import AOCM.Kinematics.ScalarMonotonicity
-import AOCM.Kinematics.StateDerivative
-import AOCM.Kinematics.StateManifold
-import AOCM.Kinematics.TimeInterval
-import AOCM.Lagrangian.Basic
-import AOCM.Lagrangian.Conservation
-import AOCM.Lagrangian.CoordinateCovariance
-import AOCM.Lagrangian.CoordinateDynamics
-import AOCM.Lagrangian.Coordinates
-import AOCM.Lagrangian.Dynamics
-import AOCM.Lagrangian.EulerLagrange
-import AOCM.Lagrangian.FirstVariation
-import AOCM.Lagrangian.Forced
-import AOCM.Lagrangian.ForcedCriterion
-import AOCM.Lagrangian.ForcedNatural
-import AOCM.Lagrangian.ForcedVariation
-import AOCM.Lagrangian.ForcedWork
-import AOCM.Lagrangian.FundamentalLemma
-import AOCM.Lagrangian.Hessian
-import AOCM.Lagrangian.MetricHessian
-import AOCM.Lagrangian.MetricHessianCoordinates
-import AOCM.Lagrangian.Model
-import AOCM.Lagrangian.Natural
-import AOCM.Lagrangian.NaturalBasic
-import AOCM.Lagrangian.NaturalCoordinates
-import AOCM.Lagrangian.NaturalDomain
-import AOCM.Lagrangian.NaturalResidual
-import AOCM.Lagrangian.PotentialForces
-import AOCM.Lagrangian.PullbackCalculus
-import AOCM.Lagrangian.Rayleigh
-import AOCM.Lagrangian.RayleighQuadratic
-import AOCM.Lagrangian.TestVariation
-import AOCM.Models.Cartesian
-import AOCM.Models.CartesianConnection
-import AOCM.Models.CartesianLagrangian
-import AOCM.Models.CartesianReference
-import AOCM.Models.Circle
-import AOCM.Models.CircleKinematics
-import AOCM.Models.ConstrainedPendulum
-import AOCM.Models.Euclidean
-import AOCM.Models.EuclideanMetric
-import AOCM.Models.Gravity
-import AOCM.Models.InteractionPotential
-import AOCM.Models.ParticleComponents
-import AOCM.Models.ParticleDissipation
-import AOCM.Models.Pendulum
-import AOCM.Models.QuadraticDrag
-import AOCM.Models.Realization
-import AOCM.Models.RealizationTransport
-import AOCM.Models.RodForest.Cartesian
-import AOCM.Models.RodForest.Correspondence
-import AOCM.Models.RodForest.Dynamics
-import AOCM.Models.RodForest.Energy
-import AOCM.Models.RodForest.Geometry
-import AOCM.Models.RodForest.Interactions
-import AOCM.Models.RodForest.Model
-import AOCM.Models.SphereEmbedding
-import AOCM.Models.SphericalConstraint
-import AOCM.Particles.AppliedForces
-import AOCM.Particles.Balance
-import AOCM.Particles.Basic
-import AOCM.Particles.CartesianMetric
-import AOCM.Particles.CenterOfMass
-import AOCM.Particles.EvolutionModel
-import AOCM.Particles.Identification
-import AOCM.Particles.MassMetricDual
-import AOCM.Particles.Spring
-import AOCM.Reference.AccelerationComparison
-import AOCM.Reference.Changes
-import AOCM.Reference.MetricScaling
+module
+
+public import AOCM.Constraints.Construction
+public import AOCM.Constraints.EmbeddingLift
+public import AOCM.Constraints.EmbeddingTangent
+public import AOCM.Constraints.Equations
+public import AOCM.Constraints.Equilibrium
+public import AOCM.Constraints.EquilibriumDomain
+public import AOCM.Constraints.EvolutionModel
+public import AOCM.Constraints.Forced
+public import AOCM.Constraints.Holonomic
+public import AOCM.Constraints.HolonomicBasic
+public import AOCM.Constraints.HolonomicProjection
+public import AOCM.Constraints.IdealMultipliers
+public import AOCM.Constraints.MultiplierFields
+public import AOCM.Constraints.MultiplierReconstruction
+public import AOCM.Constraints.Multipliers
+public import AOCM.Constraints.NaturalDomain
+public import AOCM.Constraints.PotentialDomain
+public import AOCM.Constraints.PotentialSlice
+public import AOCM.Constraints.Rayleigh
+public import AOCM.Constraints.RegularLevel
+public import AOCM.Constraints.SecondVariation
+public import AOCM.Constraints.SecondVariationDomain
+public import AOCM.Constraints.Tangent
+public import AOCM.Coordinates.Basic
+public import AOCM.Coordinates.Construction
+public import AOCM.Coordinates.Dynamics
+public import AOCM.Coordinates.Gluing
+public import AOCM.Coordinates.History
+public import AOCM.Coordinates.IntervalHistory
+public import AOCM.Coordinates.LocalLaw
+public import AOCM.Coordinates.Motion
+public import AOCM.Coordinates.StateChart
+public import AOCM.Coordinates.StateCurve
+public import AOCM.Coordinates.TangentLift
+public import AOCM.Coordinates.Transformation
+public import AOCM.Dynamics.Basic
+public import AOCM.Dynamics.Continuation
+public import AOCM.Dynamics.CurveRegularity
+public import AOCM.Dynamics.EvolutionModel
+public import AOCM.Dynamics.EvolutionProperties
+public import AOCM.Dynamics.EvolutionResults
+public import AOCM.Dynamics.LocalEvolution
+public import AOCM.Dynamics.LocalMotion
+public import AOCM.Dynamics.MaximalMotion
+public import AOCM.Dynamics.MotionLifting
+public import AOCM.Dynamics.MotionSpecification
+public import AOCM.Dynamics.StateSpace
+public import AOCM.Dynamics.UniformLocalEvolution
+public import AOCM.Energy.Balance
+public import AOCM.Energy.Basic
+public import AOCM.Energy.Dissipation
+public import AOCM.Energy.FirstIntegral
+public import AOCM.Energy.ForceComposition
+public import AOCM.Energy.GeneralBalance
+public import AOCM.Energy.PotentialConstruction
+public import AOCM.Energy.PotentialDomain
+public import AOCM.Evolution.Basic
+public import AOCM.Evolution.Continuation
+public import AOCM.Evolution.CurveRegularity
+public import AOCM.Evolution.Dissipation
+public import AOCM.Evolution.FirstIntegral
+public import AOCM.Evolution.Identification
+public import AOCM.Evolution.Lipschitz
+public import AOCM.Evolution.LocalEvolution
+public import AOCM.Evolution.LocalMotion
+public import AOCM.Evolution.MaximalMotion
+public import AOCM.Evolution.MotionSpecification
+public import AOCM.Evolution.RealizationTransport
+public import AOCM.Evolution.UniformLocalEvolution
+public import AOCM.Examples.AlongHistory
+public import AOCM.Examples.Basic
+public import AOCM.Examples.Blowup
+public import AOCM.Examples.CaldirolaKanaiHamiltonian
+public import AOCM.Examples.CaldirolaKanaiLagrangian
+public import AOCM.Examples.CartChain.Domain
+public import AOCM.Examples.CartChain.Dynamics
+public import AOCM.Examples.CartChain.Energy
+public import AOCM.Examples.CartChain.Force
+public import AOCM.Examples.CartChain.Forced
+public import AOCM.Examples.CartChain.Forest
+public import AOCM.Examples.CartChain.ForestModel
+public import AOCM.Examples.CartChain.Geometry
+public import AOCM.Examples.CartChain.Potential
+public import AOCM.Examples.CartChain.Reduction
+public import AOCM.Examples.CartesianPhase
+public import AOCM.Examples.DiscontinuousEvolution
+public import AOCM.Examples.Hamiltonian
+public import AOCM.Examples.Holonomic
+public import AOCM.Examples.LowRegularity
+public import AOCM.Examples.Norton
+public import AOCM.Examples.NortonEvolution
+public import AOCM.Examples.Particles
+public import AOCM.Examples.PositionHamiltonian
+public import AOCM.Examples.QuadraticDragObstruction
+public import AOCM.Examples.QuadraticDragPendulum
+public import AOCM.Examples.QuadraticDragVariational
+public import AOCM.Examples.RealizationObstruction
+public import AOCM.Examples.Reference
+public import AOCM.Examples.TwoBodyGravity
+public import AOCM.Examples.Variational
+public import AOCM.Examples.VariationalBasic
+public import AOCM.Examples.VariationalRegular
+public import AOCM.Examples.VariationalSingular
+public import AOCM.Force.Acceleration
+public import AOCM.Force.AccelerationComparison
+public import AOCM.Force.Associated
+public import AOCM.Force.Basic
+public import AOCM.Force.Composition
+public import AOCM.Force.ConnectorCoordinates
+public import AOCM.Force.Construction
+public import AOCM.Force.Correspondence
+public import AOCM.Force.EvolutionModel
+public import AOCM.Force.HistoryOperations
+public import AOCM.Force.IndexRaising
+public import AOCM.Force.LocalAcceleration
+public import AOCM.Force.NewtonEquation
+public import AOCM.Force.NewtonianModel
+public import AOCM.Force.Reconstruction
+public import AOCM.Force.StateConnector
+public import AOCM.Force.StateRegularity
+public import AOCM.Geometry.BundleRegularity
+public import AOCM.Geometry.Connection.Acceleration
+public import AOCM.Geometry.Connection.AlongHistory
+public import AOCM.Geometry.Connection.Basic
+public import AOCM.Geometry.Connection.Coefficients
+public import AOCM.Geometry.Connection.CoordinateAcceleration
+public import AOCM.Geometry.Connection.CoordinateFrame
+public import AOCM.Geometry.Connection.Expansion
+public import AOCM.Geometry.Connection.Frames
+public import AOCM.Geometry.Connection.HistoryField
+public import AOCM.Geometry.Connection.HistoryFieldRegularity
+public import AOCM.Geometry.Connection.Koszul
+public import AOCM.Geometry.Connection.KoszulRegularity
+public import AOCM.Geometry.Connection.Local
+public import AOCM.Geometry.Connection.Metric
+public import AOCM.Geometry.Connection.MetricDerivative
+public import AOCM.Geometry.Connection.Restriction
+public import AOCM.Geometry.DifferentialForms
+public import AOCM.Geometry.InteractionCalculus
+public import AOCM.Geometry.LevelSet
+public import AOCM.Geometry.LinearMapRegularity
+public import AOCM.Geometry.LocalDiffeomorph
+public import AOCM.Geometry.MassMetric
+public import AOCM.Geometry.MatrixRegularity
+public import AOCM.Geometry.MetricDuality
+public import AOCM.Geometry.OpenSubsetDerivative
+public import AOCM.Geometry.ScalarDifferential
+public import AOCM.Geometry.SecondDerivative
+public import AOCM.Geometry.Submersion
+public import AOCM.Hamiltonian.Basic
+public import AOCM.Hamiltonian.Canonical
+public import AOCM.Hamiltonian.Coordinates
+public import AOCM.Hamiltonian.Cotangent
+public import AOCM.Hamiltonian.Evolution
+public import AOCM.Hamiltonian.EvolutionModel
+public import AOCM.Hamiltonian.Field
+public import AOCM.Hamiltonian.Forced
+public import AOCM.Hamiltonian.ForcedLegendre
+public import AOCM.Hamiltonian.ForcedNatural
+public import AOCM.Hamiltonian.ForcedReconstruction
+public import AOCM.Hamiltonian.Legendre
+public import AOCM.Hamiltonian.LegendreCalculus
+public import AOCM.Hamiltonian.LegendreCoordinates
+public import AOCM.Hamiltonian.LegendreCorrespondence
+public import AOCM.Hamiltonian.Motion
+public import AOCM.Hamiltonian.Natural
+public import AOCM.Hamiltonian.NaturalDomain
+public import AOCM.Hamiltonian.Observables
+public import AOCM.Hamiltonian.StateSpace
+public import AOCM.Hamiltonian.SymplecticMotion
+public import AOCM.Kinematics.BundleTopology
+public import AOCM.Kinematics.Configuration
+public import AOCM.Kinematics.FullDomain
+public import AOCM.Kinematics.History
+public import AOCM.Kinematics.HistoryRigidity
+public import AOCM.Kinematics.OpenConfiguration
+public import AOCM.Kinematics.RestHistory
+public import AOCM.Kinematics.ScalarDerivative
+public import AOCM.Kinematics.ScalarMonotonicity
+public import AOCM.Kinematics.StateDerivative
+public import AOCM.Kinematics.StateManifold
+public import AOCM.Kinematics.TimeInterval
+public import AOCM.Lagrangian.Basic
+public import AOCM.Lagrangian.Conservation
+public import AOCM.Lagrangian.CoordinateCovariance
+public import AOCM.Lagrangian.CoordinateDynamics
+public import AOCM.Lagrangian.Coordinates
+public import AOCM.Lagrangian.Dynamics
+public import AOCM.Lagrangian.EulerLagrange
+public import AOCM.Lagrangian.FirstVariation
+public import AOCM.Lagrangian.Forced
+public import AOCM.Lagrangian.ForcedCriterion
+public import AOCM.Lagrangian.ForcedNatural
+public import AOCM.Lagrangian.ForcedVariation
+public import AOCM.Lagrangian.ForcedWork
+public import AOCM.Lagrangian.FundamentalLemma
+public import AOCM.Lagrangian.Hessian
+public import AOCM.Lagrangian.MetricHessian
+public import AOCM.Lagrangian.MetricHessianCoordinates
+public import AOCM.Lagrangian.Model
+public import AOCM.Lagrangian.Natural
+public import AOCM.Lagrangian.NaturalBasic
+public import AOCM.Lagrangian.NaturalCoordinates
+public import AOCM.Lagrangian.NaturalDomain
+public import AOCM.Lagrangian.NaturalResidual
+public import AOCM.Lagrangian.PotentialForces
+public import AOCM.Lagrangian.PullbackCalculus
+public import AOCM.Lagrangian.Rayleigh
+public import AOCM.Lagrangian.RayleighQuadratic
+public import AOCM.Lagrangian.TestVariation
+public import AOCM.Models.Cartesian
+public import AOCM.Models.CartesianConnection
+public import AOCM.Models.CartesianLagrangian
+public import AOCM.Models.CartesianReference
+public import AOCM.Models.Circle
+public import AOCM.Models.CircleKinematics
+public import AOCM.Models.ConstrainedPendulum
+public import AOCM.Models.Euclidean
+public import AOCM.Models.EuclideanMetric
+public import AOCM.Models.Gravity
+public import AOCM.Models.InteractionPotential
+public import AOCM.Models.ParticleComponents
+public import AOCM.Models.ParticleDissipation
+public import AOCM.Models.Pendulum
+public import AOCM.Models.QuadraticDrag
+public import AOCM.Models.Realization
+public import AOCM.Models.RealizationTransport
+public import AOCM.Models.RodForest.Cartesian
+public import AOCM.Models.RodForest.Correspondence
+public import AOCM.Models.RodForest.Dynamics
+public import AOCM.Models.RodForest.Energy
+public import AOCM.Models.RodForest.Geometry
+public import AOCM.Models.RodForest.Interactions
+public import AOCM.Models.RodForest.Model
+public import AOCM.Models.SphereEmbedding
+public import AOCM.Models.SphericalConstraint
+public import AOCM.Particles.AppliedForces
+public import AOCM.Particles.Balance
+public import AOCM.Particles.Basic
+public import AOCM.Particles.CartesianMetric
+public import AOCM.Particles.CenterOfMass
+public import AOCM.Particles.EvolutionModel
+public import AOCM.Particles.Identification
+public import AOCM.Particles.MassMetricDual
+public import AOCM.Particles.Spring
+public import AOCM.Reference.AccelerationComparison
+public import AOCM.Reference.Changes
+public import AOCM.Reference.MetricScaling
 
 /-!
 # AOCM

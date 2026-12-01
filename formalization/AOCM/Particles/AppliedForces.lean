@@ -1,6 +1,8 @@
-import AOCM.Energy.ForceComposition
-import AOCM.Models.ParticleComponents
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import AOCM.Energy.ForceComposition
+public import AOCM.Models.ParticleComponents
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 /-!
 # Drag, prescribed drives and finite force assembly
@@ -10,6 +12,8 @@ particle configuration. Nonnegative damping coefficients are needed for the
 power inequality, not for smoothness. A prescribed drive has no implied
 reciprocal partner inside the modeled particle family.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

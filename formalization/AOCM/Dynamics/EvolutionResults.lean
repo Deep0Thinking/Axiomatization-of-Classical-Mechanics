@@ -1,5 +1,7 @@
-import AOCM.Dynamics.Continuation
-import AOCM.Dynamics.EvolutionModel
+module
+
+public import AOCM.Dynamics.Continuation
+public import AOCM.Dynamics.EvolutionModel
 
 /-!
 # Second-order results for the common evolution model
@@ -9,6 +11,8 @@ The former mechanical-model package is confined to compatibility implementations
 These are configuration-motion results; no second-order interpretation is inferred
 from an arbitrary state manifold.
 -/
+
+@[expose] public section
 
 noncomputable section
 

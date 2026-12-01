@@ -1,5 +1,7 @@
-import AOCM.Dynamics.MaximalMotion
-import AOCM.Evolution.UniformLocalEvolution
+module
+
+public import AOCM.Dynamics.MaximalMotion
+public import AOCM.Evolution.UniformLocalEvolution
 
 /-!
 # Compatibility imports for uniform local existence

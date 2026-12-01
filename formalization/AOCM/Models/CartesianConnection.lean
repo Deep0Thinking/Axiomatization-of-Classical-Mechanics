@@ -1,4 +1,6 @@
-import AOCM.Models.CartesianReference
+module
+
+public import AOCM.Models.CartesianReference
 
 /-!
 # Constant-coefficient Cartesian connections
@@ -7,6 +9,8 @@ A constant symmetric bilinear coefficient defines an actual smooth torsion-free
 connection. The acceleration along every C² history is its ordinary second
 derivative plus the coefficient evaluated twice on the velocity.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.Basic
+module
+
+public import AOCM.Lagrangian.Basic
 
 /-!
 # Coordinate momentum and the velocity Hessian
@@ -6,6 +8,8 @@ import AOCM.Lagrangian.Basic
 These identities differentiate the original fiber function on its admitted
 open neighborhood. No global extension regularity or invertibility is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
@@ -51,9 +55,9 @@ theorem momentum_coordinate (φ : ConfigurationChart Q) (z : D.Point)
     (hz : D.configuration z ∈ φ.chart.source) :
     L.momentum z = (L.coordinateMomentum φ (φ.stateChart D z)).comp
       (mfderiv Q.model 𝓘(ℝ, Q.ModelSpace) φ.chart (D.configuration z)) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   let A : Q.Velocity (D.configuration z) →L[ℝ] Q.ModelSpace := mfderiv Q.model 𝓘(ℝ, Q.ModelSpace) φ.chart (D.configuration z)
   let f : Q.Velocity (D.configuration z) → Coordinates.State Q.ModelSpace :=
@@ -97,9 +101,9 @@ theorem velocityHessian_coordinate (φ : ConfigurationChart Q) (z : D.Point)
       fderiv ℝ (L.coordinateMomentum φ) (φ.stateChart D z)
         (0, (0, mfderiv Q.model 𝓘(ℝ, Q.ModelSpace) φ.chart (D.configuration z) u))
         (mfderiv Q.model 𝓘(ℝ, Q.ModelSpace) φ.chart (D.configuration z) v) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   let A : Q.Velocity (D.configuration z) →L[ℝ] Q.ModelSpace := mfderiv Q.model 𝓘(ℝ, Q.ModelSpace) φ.chart (D.configuration z)
   let f : Q.Velocity (D.configuration z) → Coordinates.State Q.ModelSpace :=
@@ -157,9 +161,9 @@ theorem coordinateVelocityHessian_bijective_iff (φ : ConfigurationChart Q)
     (z : D.Point) (hz : D.configuration z ∈ φ.chart.source) :
     Function.Bijective (L.coordinateVelocityHessian φ (φ.stateChart D z)) ↔
       Function.Bijective (L.velocityHessian z) := by
-  letI : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
+  let : NormedAddCommGroup (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedAddCommGroup Q.ModelSpace)
-  letI : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
+  let : NormedSpace ℝ (Q.Velocity (D.configuration z)) :=
     inferInstanceAs (NormedSpace ℝ Q.ModelSpace)
   have he : φ.chart.MDifferentiable Q.model 𝓘(ℝ, Q.ModelSpace) :=
     ⟨φ.smooth.mdifferentiableOn (by simp), φ.smooth_symm.mdifferentiableOn (by simp)⟩

@@ -1,5 +1,7 @@
-import AOCM.Kinematics.Configuration
-import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+module
+
+public import AOCM.Kinematics.Configuration
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 
 /-!
 # Reference connections
@@ -7,6 +9,8 @@ import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 The reference connection uses mathlib's actual Koszul connection and torsion tensor.
 No metric compatibility or existence of a particular connection is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

@@ -1,11 +1,15 @@
-import AOCM.Energy.Basic
-import AOCM.Force.Composition
+module
+
+public import AOCM.Energy.Basic
+public import AOCM.Force.Composition
 
 /-!
 # Power of assembled force laws
 
 Addition takes place at the same state and in the same cotangent fiber.
 -/
+
+@[expose] public section
 
 noncomputable section
 

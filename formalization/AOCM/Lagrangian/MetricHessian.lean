@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.NaturalBasic
+module
+
+public import AOCM.Lagrangian.NaturalBasic
 
 /-!
 # Metric gradients and Hessians
@@ -6,6 +8,8 @@ import AOCM.Lagrangian.NaturalBasic
 The original metric Hessian uses the actual Levi–Civita derivative of the
 raised scalar differential. Its gradient and derivative are smooth fields.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

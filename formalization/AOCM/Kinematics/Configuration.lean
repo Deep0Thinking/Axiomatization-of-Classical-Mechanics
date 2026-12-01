@@ -1,6 +1,8 @@
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
-import Mathlib.Topology.Order.Real
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
+public import Mathlib.Topology.Order.Real
 
 /-!
 # Configuration manifolds and evolution domains
@@ -9,6 +11,8 @@ Configuration and tangent-state objects in the paper.
 `Q.Carrier` is an arbitrary manifold; `EuclideanSpace ℝ (Fin Q.dim)` is its chart model,
 not an assumption that configurations form a global vector space.
 -/
+
+@[expose] public section
 
 noncomputable section
 

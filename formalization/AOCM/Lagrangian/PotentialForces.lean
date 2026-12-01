@@ -1,6 +1,8 @@
-import AOCM.Energy.ForceComposition
-import AOCM.Energy.PotentialConstruction
-import AOCM.Lagrangian.NaturalDomain
+module
+
+public import AOCM.Energy.ForceComposition
+public import AOCM.Energy.PotentialConstruction
+public import AOCM.Lagrangian.NaturalDomain
 
 /-!
 # Constructing forces and energy balances from potential and residual data
@@ -9,6 +11,8 @@ The result is the existing Newtonian model, with its existing mechanical
 model. The variational correspondence is proved separately in
 `AOCM.Lagrangian.ForcedNatural`.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff

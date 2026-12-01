@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/99c678e569c7c4c0772db297c5ddd5e4c9b6322e/schema/v0.4.schema.json
+version: v0.4
+
+project:
+  name: "AOCM: Newtonian–Lagrangian–Hamiltonian correspondence"
+  description: >-
+    AOCM develops a mathematical framework for finite-dimensional classical
+    mechanics in Lean 4. Mechanical data and principles are specified separately,
+    and realization theorems relate the resulting motions to evolution models.
+    The proposed registration concerns the correspondence between Newtonian,
+    stationary-action and Hamiltonian descriptions on finite-dimensional
+    Euclidean space, with positive scalar mass and a smooth time-dependent
+    potential on the full time–state domain. The statements relate genuine
+    fixed-endpoint action stationarity to Newton's equation and canonical
+    Hamilton equations on nonempty open intervals, including reverse
+    reconstruction of configuration histories. This is a specialization of the manuscript's manifold results.
+    It concerns the statements selected by the accompanying Comparator
+    configuration, rather than verification of every result in the library.
+  authors: ["Louis (Yiyang) Liu"]
+  responsible_maintainers: ["Louis (Yiyang) Liu"]
+  license: Apache-2.0
+
+sources:
+  - title: "Hilbert's Sixth Problem: Axiomatization of Classical Mechanics"
+    authors: ["Louis (Yiyang) Liu"]
+    id: https://hexagonmath.org/2611.01453v1
+    type: paper
+    location: "Theorems 9.20, 10.27 and 10.30; labels thm:newton-lagrange, thm:legendre-correspondence and cor:three-formulations"
+    relationship: formalizes
+    license: CC-BY-4.0
+    author_endorsement: participated
+    note: >-
+      The repository contains the manuscript and its substantive formalization.
+      The correspondence is an established result of mechanics; this entry does
+      not claim its mathematical discovery. The independent statement specializes the manifold correspondence to
+      Euclidean configuration space and a constant scalar mass metric. Its
+      proofs compile without admissions. Local Comparator and independent-kernel
+      replay remain separate verification steps.
+  - title: "Introduction to Mechanics and Symmetry, second edition"
+    authors: ["Jerrold E. Marsden", "Tudor S. Ratiu"]
+    id: https://doi.org/10.1007/978-0-387-21792-5
+    type: book
+    location: "Sections 7.2–7.4 and 8.3–8.4"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Geometric mechanics and the distinction between regular and hyperregular Legendre transformations."
+
+related_formalizations:
+  - id: https://github.com/leanprover-community/physlib/tree/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c
+    relationship: independent
+    note: >-
+      The manuscript compares Physlib's Lagrangian and action-stationarity
+      developments and its oscillator correspondence with AOCM. AOCM is not a
+      port of that project. Its pinned source revision is cited in the paper's
+      historical context and related work.
+
+classification:
+  arxiv: [math-ph, math.DS]
+  msc2020: [70H03, 70H05, 68V20]
+
+status:
+  scope: >-
+    Preparation for a result-specific Palomar submission. The full AOCM library
+    also treats evolution, constraints, balance laws, identification and worked
+    mechanical systems. Those additional results are not certified by the
+    selected Comparator statements merely because the Solution imports AOCM.
+  main_results:
+    - declaration: AOCM.Palomar.natural_correspondence
+      file: Palomar/Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: Palomar/comparator.json
+    - declaration: AOCM.Palomar.natural_reconstruction
+      file: Palomar/Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: Palomar/comparator.json
+
+fidelity:
+  divergences: >-
+    The independent Challenge specializes the manuscript's manifold theorem to
+    finite-dimensional Euclidean configuration space, positive scalar mass and
+    a smooth time-dependent potential. It does not cover arbitrary mass metrics,
+    general configuration manifolds or singular Lagrangians. The correspondence
+    does not assert global-in-time existence of motion.
+
+alignment:
+  paper_map: paper-map.json
+  statements:
+    - source: "Theorem 10.30 (cor:three-formulations), Euclidean scalar-mass specialization"
+      lean: AOCM.Palomar.natural_correspondence
+      module: Palomar.Solution
+      status: proved
+    - source: "Theorem 10.30 (cor:three-formulations), reverse reconstruction in the same specialization"
+      lean: AOCM.Palomar.natural_reconstruction
+      module: Palomar.Solution
+      status: proved
+  verification: >-
+    Both Solution declarations compile in Lean 4.35.0 and depend only on the
+    three standard axioms listed above. This does not assert completion of
+    Comparator, NanoDa or Palomar's isolated verification and editorial review.
+
+review:
+  status: other
+  notes: >-
+    The author has checked and understood some parts, but not all, of the
+    contribution. AI-assisted reviews and Lean verification are separate from
+    human understanding. No independent expert peer review is claimed.
+    This metadata does not assert completion of Palomar's verification or
+    editorial review.
+
+automation:
+  methods:
+    - method: manual
+      tool_setup: "Human research direction, mathematical discussions, manuscript editing and partial review."
+    - method: agent
+      framework: "OpenAI ChatGPT and Codex"
+      tool_setup: >-
+        AI-assisted mathematical development, Lean implementation, manuscript
+        drafting and revision, source consultation, checks and repository tooling.
+      prompting_notes: >-
+        The author iteratively specified the framework, mathematical questions,
+        notation and exposition, and requested implementations and audits.
+  notes: >-
+    The manuscript contains a mix of human-written and AI-generated text.
+    Multiple AI sessions contributed; a complete per-run model and cost record
+    was not retained. Human responsibility remains with the named author.
+    The software is Apache-2.0; the manuscript is CC BY 4.0, as specified in
+    the repository's LICENSES.md.

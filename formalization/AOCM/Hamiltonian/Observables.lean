@@ -1,10 +1,14 @@
-import AOCM.Hamiltonian.Basic
-import AOCM.Kinematics.ScalarDerivative
-import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+module
+
+public import AOCM.Hamiltonian.Basic
+public import AOCM.Kinematics.ScalarDerivative
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-!
 # Poisson observables, canonical changes and local Hamiltonian evolution
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

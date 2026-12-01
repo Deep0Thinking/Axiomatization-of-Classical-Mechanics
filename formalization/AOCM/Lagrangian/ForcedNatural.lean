@@ -1,5 +1,7 @@
-import AOCM.Lagrangian.ForcedCriterion
-import AOCM.Lagrangian.PotentialForces
+module
+
+public import AOCM.Lagrangian.ForcedCriterion
+public import AOCM.Lagrangian.PotentialForces
 
 /-!
 # Forced natural mechanics on open potential domains
@@ -9,6 +11,8 @@ plus the configuration differential of the potential. This identifies forced
 variational equations with the already constructed C¹ force model, for arbitrary
 admitted histories and without assuming that a history is already a motion.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology

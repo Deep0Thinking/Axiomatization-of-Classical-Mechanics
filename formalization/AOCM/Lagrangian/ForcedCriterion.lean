@@ -1,4 +1,6 @@
-import AOCM.Lagrangian.ForcedVariation
+module
+
+public import AOCM.Lagrangian.ForcedVariation
 
 /-!
 # Equivalence of the Lagrange–d'Alembert principle and forced equations
@@ -8,6 +10,8 @@ fundamental lemma is applied to the position partial plus external force.
 Together with the momentum-pairing argument this proves both directions for
 all admitted fixed-endpoint variations, without a regular-Hessian assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Interval

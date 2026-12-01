@@ -1,6 +1,8 @@
-import AOCM.Lagrangian.NaturalBasic
-import AOCM.Models.CartesianReference
-import AOCM.Reference.AccelerationComparison
+module
+
+public import AOCM.Lagrangian.NaturalBasic
+public import AOCM.Models.CartesianReference
+public import AOCM.Reference.AccelerationComparison
 
 /-!
 # Constant scalar mass metrics on Euclidean configuration spaces
@@ -9,6 +11,8 @@ The metric and its smoothness are constructed directly. Levi–Civita uniqueness
 identifies its derivatives on differentiable fields and its history accelerations
 with the existing flat connection, without identifying values on arbitrary fields.
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology Matrix

@@ -1,5 +1,7 @@
-import AOCM.Dynamics.MaximalMotion
-import AOCM.Force.StateRegularity
+module
+
+public import AOCM.Dynamics.MaximalMotion
+public import AOCM.Force.StateRegularity
 
 /-!
 # Covariant acceleration of an evolution law
@@ -7,6 +9,8 @@ import AOCM.Force.StateRegularity
 The covariant acceleration of a second-order field is implemented using the proved maximal motion. The local
 formula then proves C¹ regularity and agreement with every motion (A.4–A.5).
 -/
+
+@[expose] public section
 
 noncomputable section
 open scoped Manifold ContDiff Topology
