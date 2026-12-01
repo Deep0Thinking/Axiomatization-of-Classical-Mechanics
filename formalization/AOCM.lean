@@ -91,6 +91,7 @@ public import AOCM.Examples.DiscontinuousEvolution
 public import AOCM.Examples.Hamiltonian
 public import AOCM.Examples.Holonomic
 public import AOCM.Examples.LowRegularity
+public import AOCM.Examples.Noether
 public import AOCM.Examples.Norton
 public import AOCM.Examples.NortonEvolution
 public import AOCM.Examples.Particles
@@ -208,6 +209,7 @@ public import AOCM.Lagrangian.NaturalBasic
 public import AOCM.Lagrangian.NaturalCoordinates
 public import AOCM.Lagrangian.NaturalDomain
 public import AOCM.Lagrangian.NaturalResidual
+public import AOCM.Lagrangian.Noether
 public import AOCM.Lagrangian.PotentialForces
 public import AOCM.Lagrangian.PullbackCalculus
 public import AOCM.Lagrangian.Rayleigh

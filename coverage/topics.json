@@ -3533,13 +3533,25 @@
         "continuous variational symmetry",
         "conserved current"
       ],
-      "qualification": "Historical explanation only. Cyclic-coordinate momentum and Lagrangian-energy balances are proved special cases; no general symmetry-to-conservation theorem is stated in the active manuscript. A point-symmetry draft in paper/archive/sections/lagrangian.tex is not included by paper/sections/main.tex.",
+      "qualification": "Noether momentum is conserved along native stationary histories for C¹, time-independent configuration fields satisfying the infinitesimal variational symmetry condition. Time is fixed; no regular velocity Hessian or global symmetry flow is assumed. A bridge from finite symmetry actions, transformations of time, boundary-term and generalized symmetries, and general momentum maps remain outside this theorem.",
       "importance": "core",
       "locations": [
         {
           "sourceLabel": "intro:noether",
           "code": "h:noether",
           "title": "Noether’s first theorem"
+        },
+        {
+          "block": "Infinitesimal Lagrangian symmetry (fixed time)"
+        },
+        {
+          "block": "Noether momentum"
+        },
+        {
+          "block": "Noether's first theorem (fixed-time configuration symmetries)"
+        },
+        {
+          "block": "Noether momentum balance (applied forces)"
         }
       ]
     },
@@ -3701,7 +3713,7 @@
         "homogeneity of time",
         "Noether energy"
       ],
-      "qualification": "The Lagrangian energy balance proves conservation when L has no explicit time dependence. A general Noether theorem, including boundary-term symmetries, is still pending.",
+      "qualification": "The Lagrangian energy balance proves conservation when L has no explicit time dependence. The Noether theorem for fixed-time configuration symmetries does not transform time; a unified treatment of time transformations and boundary terms remains future work.",
       "importance": "core",
       "locations": [
         {
@@ -3718,9 +3730,25 @@
         "isotropy",
         "momentum"
       ],
-      "qualification": "A general derivation of translation and rotation conservation laws from action symmetries remains planned. The historical discussion of Noether’s first theorem is background rather than coverage of these specific symmetry calculations.",
+      "qualification": "The planar isotropic oscillator derives angular-momentum conservation from the nonconstant infinitesimal rotation field and the Noether momentum identity. Cyclic-coordinate momentum supplies the local coordinate-translation case. General group actions, momentum maps and reduction remain future work.",
       "importance": "core",
-      "locations": []
+      "locations": [
+        {
+          "block": "Planar isotropic oscillator (Lagrangian model)"
+        },
+        {
+          "block": "Angular momentum (planar oscillator): Noether conservation"
+        },
+        {
+          "block": "Cyclic coordinate: conserved canonical momentum"
+        }
+      ],
+      "leanDeclarations": [
+        {
+          "name": "AOCM.NoetherOscillator.linearMomentum_conserved",
+          "module": "AOCM.Examples.Noether"
+        }
+      ]
     },
     {
       "id": "hamiltonian-01",
@@ -4418,13 +4446,20 @@
       "title": "Simple harmonic oscillator",
       "aliases": [
         "Hookean oscillator",
-        "natural frequency"
+        "natural frequency",
+        "planar isotropic oscillator"
       ],
-      "qualification": "Spring and scalar oscillator calculations; no dedicated solution theory.",
+      "qualification": "Spring and scalar oscillator calculations, plus a planar isotropic oscillator specified as a Lagrangian model with angular momentum derived by Noether symmetry. No general oscillator solution theory is supplied.",
       "importance": "core",
       "locations": [
         {
           "block": "Hooke's law: two-particle spring model"
+        },
+        {
+          "block": "Planar isotropic oscillator (Lagrangian model)"
+        },
+        {
+          "block": "Angular momentum (planar oscillator): Noether conservation"
         }
       ]
     },

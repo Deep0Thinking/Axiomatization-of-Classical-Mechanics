@@ -30,6 +30,7 @@ Import `AOCM` or select a subject module.
 | `AOCM.Evolution.Identification` | Identification of a field from all its local motions. |
 | `AOCM.Force.NewtonianModel` | Newtonian models and evolution. |
 | `AOCM.Lagrangian.Model` | Variational models and regular realization. |
+| `AOCM.Lagrangian.Noether` | Noether momentum and fixed-time configuration symmetries. |
 | `AOCM.Hamiltonian.EvolutionModel` | Cotangent Hamiltonian models. |
 | `AOCM.Constraints.EvolutionModel` | Ideal holonomic models. |
 | `AOCM.Particles.EvolutionModel` | Finite-particle models. |
