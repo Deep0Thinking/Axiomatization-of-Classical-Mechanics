@@ -66,6 +66,8 @@ A local Legendre branch retains its domain restrictions.
   mechanical accounting from the supplied potential and force decomposition.
 - `Lagrangian/Basic` defines the variational problem independently. First
   variation and the fundamental lemma precede Euler–Lagrange construction.
+- `Lagrangian/Noether` derives configuration-symmetry momentum balances from
+  Euler–Lagrange equations and stationary action, without Hessian regularity.
 - The Hamiltonian core has no force or Lagrangian dependency. Legendre and
   natural-system comparisons add those structures explicitly.
 - Connection construction precedes dynamics. `Force/AccelerationComparison`

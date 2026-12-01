@@ -17,6 +17,7 @@ public import AOCMTest.LowRegularity
 public import AOCMTest.MechanicalWork
 public import AOCMTest.ModelConstruction
 public import AOCMTest.MotionSpecification
+public import AOCMTest.Noether
 public import AOCMTest.ParticleEvolution
 public import AOCMTest.PositionHamiltonian
 public import AOCMTest.PotentialDomains

@@ -892,8 +892,8 @@
     {
       "key": "noether1918",
       "contribution": "Relates continuous symmetries of variational problems to conservation laws and differential identities through two distinct theorems.",
-      "use": "Credits the first theorem relating finite-parameter continuous action symmetries to conservation laws and motivates a general symmetry theorem beyond the current special cases.",
-      "passage": "Section 1, Theorem I.",
+      "use": "Credits the symmetry-to-conservation theorem and supports its fixed-time configuration-symmetry specialization, derived from the stationary-action principle in AOCM.",
+      "passage": "Section 1, equation (4) and Theorem I.",
       "categories": [
         "energy",
         "lagrangian",

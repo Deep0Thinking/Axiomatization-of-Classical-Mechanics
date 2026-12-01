@@ -4477,7 +4477,116 @@ specialization of the established Lagrangian construction
 \cite[Sections~7.3 and~7.5]{marsden1999introduction}.
 \end{remark}
 
-\subsection{Momentum and energy}
+\subsection{Symmetry, momentum, and energy}
+
+\begin{definition}[Infinitesimal Lagrangian symmetry (fixed time)]
+\label{def:noether-symmetry}
+Let \(Q\) be a configuration manifold, \(D\subseteq\mathcal E_Q\)
+an evolution domain, \(L\in C^\infty(D,\R)\), and
+\(Y\in\mathfrak X^1(Q)\).
+The field \(Y\) is an \emph{infinitesimal Lagrangian symmetry of \(L\)
+with fixed time} if and only if, for every chart
+\(\varphi:\mathcal U\to\mathcal V\subseteq\R^n\),
+\[
+\forall (t,(x,u))\in\widehat D_\varphi,\qquad
+d(L_\varphi)_{(t,(x,u))}
+ \bigl[(0,(Y_\varphi(x),DY_\varphi(x)[u]))\bigr]=0,
+\]
+where \(L_\varphi:=L\circ\widehat\varphi^{-1}\) and
+\[
+Y_\varphi(x):=T_{\varphi^{-1}(x)}\varphi
+ \bigl[Y(\varphi^{-1}(x))\bigr],\qquad x\in\mathcal V.
+\]
+\end{definition}
+
+\begin{definition}[Noether momentum]
+\label{def:noether-momentum}
+Let \(Q\) be a configuration manifold, \(D\subseteq\mathcal E_Q\)
+an evolution domain, \(L\in C^\infty(D,\R)\), and
+\(Y\in\mathfrak X^1(Q)\).
+The \emph{Noether momentum of \(L\) associated with \(Y\)} is
+\[
+J_{L,Y}:D\to\R,\qquad
+J_{L,Y}\bigl((t,(q,v_q))\bigr)
+ :=p_L\bigl((t,(q,v_q))\bigr)[Y(q)].
+\]
+\end{definition}
+
+\begin{statementproof}
+\begin{theorem}[Noether's first theorem (fixed-time configuration symmetries)]
+\label{thm:noether}
+Let \(\mathcal M_L=(Q,D,L)\) be a Lagrangian model and
+\(Y\in\mathfrak X^1(Q)\) an infinitesimal Lagrangian symmetry of \(L\)
+with fixed time. For every nonempty open interval \(I\subseteq\R\) and
+\(\gamma\in\operatorname{Mot}_{\mathcal M_L}(I)\),
+\[
+\forall s,t\in I,\qquad
+J_{L,Y}(\ell_\gamma(s))=J_{L,Y}(\ell_\gamma(t)).
+\]
+\end{theorem}
+\begin{proof}
+Near any time, choose a configuration chart and put
+\(\xi:=\varphi\circ\gamma\),
+\(\varpi_i:=L_{\varphi,u^i}\circ\widehat\varphi\circ\ell_\gamma\).
+Theorem~\ref{thm:euler-lagrange} and the product rule give
+\[
+\begin{aligned}
+\frac{d}{dt}(J_{L,Y}\circ\ell_\gamma)
+ &=\sum_i L_{\varphi,x^i}Y_\varphi^i
+   +\sum_{i,j}\varpi_i\,\partial_jY_\varphi^i\,\dot\xi^j\\
+ &=dL_\varphi\bigl[(0,(Y_\varphi,DY_\varphi[\dot\xi]))\bigr]=0,
+\end{aligned}
+\]
+with all terms evaluated along the coordinate history.
+The derivative vanishes at every time, and \(I\) is an interval.
+\end{proof}
+\end{statementproof}
+
+\begin{remark}
+This is the fixed-time configuration-symmetry case of Noether's first
+theorem \cite[Section~1, equation~(4) and Theorem~I]{noether1918}.
+The term \(DY_\varphi(x)[u]\) is the velocity change induced by the
+configuration variation. No invertibility of the velocity Hessian or global
+symmetry flow is required; the conclusion holds along each admitted
+stationary history. Transformations of time and invariance up to a
+boundary term require additional statements.
+\end{remark}
+
+\begin{statementproof}
+\begin{proposition}[Noether momentum balance (applied forces)]
+\label{prop:noether-forced}
+Let \(Q\) be a configuration manifold, \(D\subseteq\mathcal E_Q\)
+an evolution domain, \(L\in C^\infty(D,\R)\),
+\(F\in\operatorname{Force}^1(D)\), and
+\(Y\in\mathfrak X^1(Q)\) an infinitesimal Lagrangian symmetry of \(L\)
+with fixed time.
+Let \(I\subseteq\R\) be a nonempty open interval and
+\(\gamma\in\operatorname{Adm}_D(I)\). Suppose that in every configuration chart
+\(\varphi:\mathcal U\to\mathcal V\subseteq\R^n\), for all
+\(t\in I\cap\gamma^{-1}(\mathcal U)\) and \(i\in\{1,\ldots,n\}\),
+\[
+\frac{d}{dt}L_{\varphi,u^i}\bigl((t,(\xi(t),\dot\xi(t)))\bigr)
+ =L_{\varphi,x^i}\bigl((t,(\xi(t),\dot\xi(t)))\bigr)
+  +F(\ell_\gamma(t))[\partial_{x^i}|_{\gamma(t)}],
+\]
+where \(\xi:=\varphi\circ\gamma\) on \(I\cap\gamma^{-1}(\mathcal U)\).
+Then
+\[
+\forall t\in I,\qquad
+\frac{d}{dt}(J_{L,Y}\circ\ell_\gamma)(t)
+ =F(\ell_\gamma(t))[Y(\gamma(t))].
+\]
+\end{proposition}
+\begin{proof}
+The computation in Theorem~\ref{thm:noether} now includes
+\[
+\sum_i F(\ell_\gamma(t))[\partial_{x^i}|_{\gamma(t)}]
+ Y_\varphi^i(\xi(t))
+ =F(\ell_\gamma(t))[Y(\gamma(t))].
+\]
+The symmetry condition cancels the remaining terms.
+\end{proof}
+\end{statementproof}
 
 \begin{definition}[Cyclic coordinate]
 \label{def:cyclic-coordinate}
@@ -6718,6 +6827,7 @@ not by itself state a dynamical stability theorem.
 \phantomsection\label{rem:applications-scope}
 The pendulum models exhibit conservative and dissipative motion; the
 gravitational models distinguish mass parameters and compare formulations.
+The planar oscillator derives angular momentum from a configuration symmetry.
 Rod forests provide a family of constrained systems. The cart--pendulum
 specializes that family, combining several interactions without a new
 construction of the dynamics.
@@ -7028,6 +7138,48 @@ Theorem~\ref{cor:no-periodic-dissipation}.
 For \(c=0\), the strictness condition fails and the conservative
 pendulum is outside this exclusion of nonconstant periodic motion.
 \end{remark}
+
+\subsection{Planar isotropic oscillator}
+
+\begin{definition}[Planar isotropic oscillator (Lagrangian model)]
+\label{def:noether-oscillator}
+Let \(m,k>0\), \(Q=\R^2\), and \(D=\R\times TQ\).
+The \emph{planar isotropic oscillator model} with parameters \((m,k)\) is
+\[
+\mathcal M_{L,m,k}:=(Q,D,L),\qquad
+L((t,(q,v_q)))
+ :=\frac m2\bigl((v_q^1)^2+(v_q^2)^2\bigr)
+   -\frac k2\bigl((q^1)^2+(q^2)^2\bigr),
+\]
+using the Cartesian identification \(TQ\cong\R^2\times\R^2\).
+\end{definition}
+
+\begin{statementproof}
+\begin{proposition}[Angular momentum (planar oscillator): Noether conservation]
+\label{prop:noether-oscillator}
+Let \(m,k>0\), let \(\mathcal M_{L,m,k}\) be the planar isotropic
+oscillator model, and let \(I\subseteq\R\) be a nonempty open interval.
+For every \(\gamma\in\operatorname{Mot}_{\mathcal M_{L,m,k}}(I)\),
+\[
+\forall s,t\in I,\qquad
+m\bigl(\gamma^1(s)\dot\gamma^2(s)-\gamma^2(s)\dot\gamma^1(s)\bigr)
+=m\bigl(\gamma^1(t)\dot\gamma^2(t)-\gamma^2(t)\dot\gamma^1(t)\bigr).
+\]
+\end{proposition}
+\begin{proof}
+In the global Cartesian chart, put
+\(Y(q):=(-q^2,q^1)\). Then \(DY_q[v_q]=(-v_q^2,v_q^1)\), and
+\[
+dL_{(t,(q,v_q))}[(0,(Y(q),DY_q[v_q]))]
+ =-k\bigl(-q^1q^2+q^2q^1\bigr)
+   +m\bigl(-v_q^1v_q^2+v_q^2v_q^1\bigr)=0.
+\]
+The product-rule identity in Theorem~\ref{thm:noether} therefore gives
+\(\frac{d}{dt}(J_{L,Y}\circ\ell_\gamma)=0\).
+Since \(p_L(z)[w_q]=m\langle v_q,w_q\rangle\), this is the stated
+angular momentum. No solution formula is required.
+\end{proof}
+\end{statementproof}
 
 \subsection{Motion in a prescribed gravitational field}
 

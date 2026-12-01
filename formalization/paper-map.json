@@ -1583,6 +1583,42 @@
       "note": "Equality of the associated Newtonian and Lagrangian evolution models."
     },
     {
+      "title": "Infinitesimal Lagrangian symmetry (fixed time)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.IsNoetherSymmetry",
+        "AOCM.Lagrangian.noetherVariation",
+        "AOCM.ConfigurationChart.vectorFieldInChart"
+      ],
+      "note": "The paper restricts to C¹ tangent sections. The symmetry condition quantifies over every valid configuration chart and admitted state; time is fixed."
+    },
+    {
+      "title": "Noether momentum",
+      "status": "definition",
+      "declarations": [
+        "AOCM.Lagrangian.noetherMomentum",
+        "AOCM.Lagrangian.noetherMomentum_contMDiff"
+      ],
+      "note": "Canonical momentum is evaluated on the configuration vector field at the same base point."
+    },
+    {
+      "title": "Noether's first theorem (fixed-time configuration symmetries)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.noether_momentum_constant"
+      ],
+      "note": "Derived from the native stationary-action condition via the proved Euler–Lagrange criterion. No regular velocity Hessian or global flow is assumed."
+    },
+    {
+      "title": "Noether momentum balance (applied forces)",
+      "status": "proved",
+      "declarations": [
+        "AOCM.Lagrangian.noether_forced_balance",
+        "AOCM.Lagrangian.noether_balance"
+      ],
+      "note": "The displayed forced Euler–Lagrange hypothesis is used with the supplied C¹ force; the momentum rate equals its pairing with the generator. No forced evolution realization is assumed."
+    },
+    {
       "title": "Cyclic coordinate",
       "status": "definition",
       "declarations": [
@@ -2645,6 +2681,26 @@
         "AOCM.QuadraticDragPendulum.configuration_constant_of_periodic_state"
       ],
       "note": "The actual unit-circle constraint and C¹ drag construct the model. Positive drag makes cubic power loss strict; the periodic-state obstruction applies without a global angular lift."
+    },
+    {
+      "title": "Planar isotropic oscillator (Lagrangian model)",
+      "status": "definition",
+      "declarations": [
+        "AOCM.NoetherOscillator.model",
+        "AOCM.NoetherOscillator.formula",
+        "AOCM.NoetherOscillator.formula_smooth"
+      ],
+      "note": "The Lean constructor permits real parameters; the physical manuscript model specializes to positive mass and stiffness. Native motions use the stationary-action principle."
+    },
+    {
+      "title": "Angular momentum (planar oscillator): Noether conservation",
+      "status": "proved",
+      "declarations": [
+        "AOCM.NoetherOscillator.angularMomentum_conserved",
+        "AOCM.NoetherOscillator.rotation_invariant",
+        "AOCM.NoetherOscillator.noetherMomentum_eq_angularMomentum"
+      ],
+      "note": "The nonconstant rotational generator and its infinitesimal invariance are computed from the supplied quadratic Lagrangian. The chart-local Noether theorem gives conservation along native motions without solving the ODE."
     },
     {
       "title": "Prescribed gravitational field (Newtonian model)",
