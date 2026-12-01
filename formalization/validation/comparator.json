@@ -1,5 +1,5 @@
 {
-  "checkedAtUTC": "2026-11-30T22:40:37.519905+00:00",
+  "checkedAtUTC": "2026-12-01T02:50:41.506334+00:00",
   "result": "pass",
   "mode": "trusted-local-unsandboxed",
   "statementComparison": "same-module; not independent",
@@ -72,6 +72,7 @@
     "AOCM/Energy/GeneralBalance.lean": "6c122b64f280669bef7d7e4793c76d588062f054cc9b3ac1448462d6db4cfe13",
     "AOCM/Energy/PotentialConstruction.lean": "6ba3e1ebbf67d86dcbf9e1d12b95488254e3dce45b3bbcc05327994bf5de1345",
     "AOCM/Energy/PotentialDomain.lean": "51f759d5673c3df86f7271a13284bedf325796d41fc218a6ceed58cbbb9f466b",
+    "AOCM/Energy/Work.lean": "7eeb442096280aa8822f8960f1501fac32343d238785a30000512c93dcc16e61",
     "AOCM/Evolution/Basic.lean": "6da084884af4494564494025a4fc7b307abb16df1ac3e843663af67301570240",
     "AOCM/Evolution/Continuation.lean": "399757fe42fe972a9ea484fb6e4ec1d8d38dcf58484c406a93dbcf426a4ad850",
     "AOCM/Evolution/CurveRegularity.lean": "24175a5c280b592c6ddff4dabf7a605a6028bdd158142bb8f4bc2652d341fe3a",
@@ -85,6 +86,7 @@
     "AOCM/Evolution/MotionSpecification.lean": "7271172ece0a02aaa063c5ebbc185bce65a3c3872d185b20d92f179573725655",
     "AOCM/Evolution/RealizationTransport.lean": "aca728f0307764300224c3d39e00df96b49bfa38df7abd3c7175d25c35c5a6b6",
     "AOCM/Evolution/UniformLocalEvolution.lean": "1fe2a13c04573e6ced54a3c200ab5c2b86571cdca6334a26aab322f34e6bf56f",
+    "AOCM/Evolution/Work.lean": "f67bccf1c5d66b1aeeb286d6ff6f8999d23c070692ae11300e75772d25e0ca09",
     "AOCM/Examples/AlongHistory.lean": "1fff0d50d20b117fe4dde19e1702493c62abc3d1d1daa3f1bb489fe2e2f4385f",
     "AOCM/Examples/Basic.lean": "f01d86fbbac74b183cd77147fddc3937833520598bc8c9058b622711dec71b6f",
     "AOCM/Examples/Blowup.lean": "bb749fb682e20325c15531252fffc65e5c2edd94079ac9e454c9287073a9a18b",
@@ -194,6 +196,7 @@
     "AOCM/Kinematics/OpenConfiguration.lean": "ce27a889f4310c376e0cbe99e1c59792dfe2bd77c715ab808d223317dacbf4bc",
     "AOCM/Kinematics/RestHistory.lean": "22b41229cdc4f099859d6934d31c21c4d2312e392fb0937f6c7e35dbd48929fe",
     "AOCM/Kinematics/ScalarDerivative.lean": "1c9445c5a586681e73a4c5f2a552b5be47a56385d5885b6b50d9c6991116e630",
+    "AOCM/Kinematics/ScalarIntegral.lean": "325d4df642ad72df0f69c40f684150ec5d6da55eb119b76332b6220fbd13e5eb",
     "AOCM/Kinematics/ScalarMonotonicity.lean": "70470261a25de6bd020807bf8c9b4e3258529482c5ca7ff79e93071dde63cbc9",
     "AOCM/Kinematics/StateDerivative.lean": "9006d97be9d2d6fb1f38e22de292be76c80e5cfeac2da1f470a3fa0fbc2bbb83",
     "AOCM/Kinematics/StateManifold.lean": "a12f6c434d51c05727405d03b12ab29872502a4ccfeb645a56ef7497fcf9535c",
@@ -250,6 +253,7 @@
     "AOCM/Models/RodForest/Geometry.lean": "65c65c63caf338e1d414fcbc311af4966c05b94698cba47e43ed28302a3a3487",
     "AOCM/Models/RodForest/Interactions.lean": "bc9826e8b9406cebd838b6b380ba4d6b2ffc8ab0080c2fcfc76f10f17054147e",
     "AOCM/Models/RodForest/Model.lean": "838cc94a5cda82740040e3c12b40b5693b74340513e0c2b91aa0a418cb1df708",
+    "AOCM/Models/RodForest/Work.lean": "4e274a62785ecdb3f4d26aa7456401a678764a0ecea83c581c14c22fc99459eb",
     "AOCM/Models/SphereEmbedding.lean": "45d0b769dfde4b5be955b4d2632f08dd4d0af942ec871f6ba8f92d1b524b1926",
     "AOCM/Models/SphericalConstraint.lean": "6f0c27516d38b8c9b1f73205d9f197e4b91d4809514e05352d03810f7b80a6eb",
     "AOCM/Particles/AppliedForces.lean": "1a6e5af82e5cecb00335c00f258fb6048c9edc2b6dcd7c87dbb2c145c5aa1a77",
@@ -278,6 +282,7 @@
     "AOCMTest/Hamiltonian.lean": "6aae4fb50386f667e4f1977b4860b6648a8f962e27744541cb1ddc0378dddc22",
     "AOCMTest/HamiltonianEvolution.lean": "4c1d67fea283f418ce189a4eda7e42548b27fa0ef646d32af208e5c5f2d1d857",
     "AOCMTest/LowRegularity.lean": "ef0537d2d59d6e9fb5a55657e018dd61b6940333ea1d85a630a7fe8158d82dde",
+    "AOCMTest/MechanicalWork.lean": "db66d46d02145f7c4f8fe48ecb24e351b84cc8cf238074db6a43fdd38b57eb29",
     "AOCMTest/ModelConstruction.lean": "107d4c08fd410419c072d0583fd484a2231485d6bf01cff87965b90d7c161ef7",
     "AOCMTest/MotionSpecification.lean": "c525e51b57927a67c49140b55d45999ccf2cb998ba5cd3f24228929cb87c47a5",
     "AOCMTest/ParticleEvolution.lean": "622b0d29650a00421292b50d5aadf87cf537f6822a9ede03b0799a9358a276ec",
@@ -287,8 +292,10 @@
     "AOCMTest/RodForest.lean": "915c50007b49f0837660efaf51fd2febaf4907bf175632f4eb58f3e929b38f00",
     "AOCMTest/RodForestMechanics.lean": "44f77735d5bd35834fbdc4a4cc09f1360212e11d8615464417db8f857cf2a22b",
     "AOCMTest/Smoke.lean": "62b5cc691e0e1c6e6847406476b03d62bea43f3f212684d85c58e85fe954e79a",
-    "AOCM.lean": "7fd2bdd953865d9b3bc99587cc79f0b32dc5d8c2cafd5539db7f3d0d294134e1",
-    "AOCMTest.lean": "80b33d1a05fc995db0d41ea7e0b3a63d1ecd0327e9582851f196e7295c2c9689",
+    "AOCMTest/Work.lean": "4d16f66b21c0babb1dc713f8a0cdbdb16b68c5106c3132110f8d14ed07100b16",
+    "AOCMTest/WorkContracts.lean": "03d6a856f7d44e292b17e53d4233346a18e108c04e155de442f64da65f97d83d",
+    "AOCM.lean": "6633bb757c22ac6c79af384eded70539edfab30f894416dc5f745226c0184ce7",
+    "AOCMTest.lean": "a467ab710a4003d796ea452b61227d4db16f8a5def2bf9e67a2bbe7c162fabf1",
     "AOCMChecks.lean": "d8d4916eb52dac36ea340b6ac2d8f5fb64a39f4e974f374f8b5dd186265ae7db",
     "architecture.json": "e797587ea0bf4909f0c07c8666331d71afc4739ce959440a84bb2e49a6fa473c",
     "lakefile.toml": "a5d8858e525a1c3b54500d9f8e043049bf6bc08774a1bbe69baf61a487183aaf",
@@ -301,8 +308,8 @@
     "Classical.choice"
   ],
   "externalKernels": [],
-  "compiledInventorySHA256": "5e5f104c52f914ceef533303cfa4296ee2aca68e5082f01dbb923ec77676d336",
-  "targetInventorySHA256": "badad7cadbdc2b329aca4542cf7c4e70435e119dddf50f64046e28ba4d6ef0c9",
+  "compiledInventorySHA256": "3345998004b1ec41c4d95f5153b2a6c0ba08514bc3b3180c06276b956c236fb0",
+  "targetInventorySHA256": "f64a60ac004c056b395fe54620a47acb863a5f45730506f2f04e443a07eb1208",
   "targets": [
     {
       "name": "AOCM.AdmissibleHistory.Extends",
@@ -7085,6 +7092,16 @@
       "unsafe": false
     },
     {
+      "name": "AOCM.DomainPotential.timeDerivative_contMDiff",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.DomainPotential.timeDerivative_eq_deriv",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
       "name": "AOCM.EvolutionDomain.Point",
       "kind": "definition",
       "unsafe": false
@@ -8640,6 +8657,26 @@
       "unsafe": false
     },
     {
+      "name": "AOCM.EvolutionModel.work",
+      "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.EvolutionModel.work_balance",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.EvolutionModel.work_le_input_add_energy_drop",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.EvolutionModel.work_le_input_of_energy_eq",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
       "name": "AOCM.EvolutionModelOn.ConfigurationMotion",
       "kind": "definition",
       "unsafe": false
@@ -9347,6 +9384,21 @@
     {
       "name": "AOCM.GeneralizedForceLaw.toFun",
       "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.GeneralizedForceLaw.work",
+      "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.GeneralizedForceLaw.work._proof_1",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.GeneralizedForceLaw.work.eq_1",
+      "kind": "theorem",
       "unsafe": false
     },
     {
@@ -21855,6 +21907,11 @@
       "unsafe": false
     },
     {
+      "name": "AOCM.PotentialDecompositionOn.input_output_balance",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
       "name": "AOCM.PotentialDecompositionOn.mechanicalEnergy",
       "kind": "definition",
       "unsafe": false
@@ -21915,6 +21972,16 @@
       "unsafe": false
     },
     {
+      "name": "AOCM.PotentialDecompositionOn.parameterWork",
+      "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.PotentialDecompositionOn.parameterWork.eq_1",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
       "name": "AOCM.PotentialDecompositionOn.potential",
       "kind": "definition",
       "unsafe": false
@@ -21927,6 +21994,21 @@
     {
       "name": "AOCM.PotentialDecompositionOn.residual",
       "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.PotentialDecompositionOn.work_balance",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.PotentialDecompositionOn.work_le_input_add_energy_drop",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.PotentialDecompositionOn.work_le_input_of_energy_eq",
+      "kind": "theorem",
       "unsafe": false
     },
     {
@@ -24470,6 +24552,16 @@
       "unsafe": false
     },
     {
+      "name": "AOCM.RodForest.MechanicalData.ambientState_smooth",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.ambientWork",
+      "kind": "definition",
+      "unsafe": false
+    },
+    {
       "name": "AOCM.RodForest.MechanicalData.appliedVector",
       "kind": "definition",
       "unsafe": false
@@ -24582,6 +24674,31 @@
     {
       "name": "AOCM.RodForest.MechanicalData.curvature.match_1",
       "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.dissipatedWork",
+      "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.dissipativePower",
+      "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.dissipativePower._proof_1",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.dissipativePower_continuous",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.dissipativePower_nonneg",
+      "kind": "theorem",
       "unsafe": false
     },
     {
@@ -24940,6 +25057,11 @@
       "unsafe": false
     },
     {
+      "name": "AOCM.RodForest.MechanicalData.net_work_le_parameter_of_energy_eq",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
       "name": "AOCM.RodForest.MechanicalData.noConfusion",
       "kind": "definition",
       "unsafe": false
@@ -24947,6 +25069,11 @@
     {
       "name": "AOCM.RodForest.MechanicalData.noConfusionType",
       "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.parameterWork_eq_ambient",
+      "kind": "theorem",
       "unsafe": false
     },
     {
@@ -25021,6 +25148,11 @@
     },
     {
       "name": "AOCM.RodForest.MechanicalData.reaction_unique_cartesian",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.reaction_work_zero",
       "kind": "theorem",
       "unsafe": false
     },
@@ -25171,6 +25303,21 @@
     },
     {
       "name": "AOCM.RodForest.MechanicalData.witness_constraint",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.work_balance",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.work_le_input_add_energy_drop",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.RodForest.MechanicalData.work_le_input_of_energy_eq",
       "kind": "theorem",
       "unsafe": false
     },
@@ -26395,6 +26542,11 @@
       "unsafe": false
     },
     {
+      "name": "AOCM.TimeInterval.continuousOn_extend",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
       "name": "AOCM.TimeInterval.ctorIdx",
       "kind": "definition",
       "unsafe": false
@@ -26441,6 +26593,41 @@
     },
     {
       "name": "AOCM.TimeInterval.instNonemptySubtypeRealMemOpensPoint",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.integral",
+      "kind": "definition",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.integral.eq_1",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.integral_add",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.integral_eq_sub_of_scalarDeriv",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.integral_nonneg",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.integral_sub",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.intervalIntegrable_extend",
       "kind": "theorem",
       "unsafe": false
     },
@@ -26581,6 +26768,21 @@
     },
     {
       "name": "AOCM.TimeInterval.unitSection_contMDiff",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.work_balance",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.work_le_input_add_energy_drop",
+      "kind": "theorem",
+      "unsafe": false
+    },
+    {
+      "name": "AOCM.TimeInterval.work_le_input_of_energy_eq",
       "kind": "theorem",
       "unsafe": false
     },
@@ -31051,19 +31253,19 @@
     }
   ],
   "targetCounts": {
-    "definition": 1720,
-    "theorem": 4429
+    "definition": 1727,
+    "theorem": 4461
   },
   "compiledDeclarationCounts": {
     "inductive": 57,
-    "definition": 1720,
-    "theorem": 4429,
+    "definition": 1727,
+    "theorem": 4461,
     "constructor": 57,
     "recursor": 57
   },
-  "compiledDeclarations": 6320,
-  "replayedAOCMDeclarations": 6320,
-  "replayedAOCMInventorySHA256": "dcafbf02b6f01a871a41af8b787c63403862987ce9866015d098e15d7813dbac",
+  "compiledDeclarations": 6359,
+  "replayedAOCMDeclarations": 6359,
+  "replayedAOCMInventorySHA256": "8984a05bba2f2fa4ae9836e97a90ef4cb777fdebd1edfe098c19ea680c7c2537",
   "notReplayedAOCMDeclarations": [],
   "batches": [
     {
@@ -31089,11 +31291,11 @@
     },
     {
       "targets": 1000,
-      "configSHA256": "a6d449b33e6050f9a75af1a301abf993189b5d5b7795a60cf23ff4cc5445eb77",
+      "configSHA256": "d19e5899652f46400aa9efd2c9d41eb9574dd69bd1ed5d72bbbcdb37e039b85c",
       "logSHA256": "44185e931f2fc8b47a320483e3fea92b5edc0288cf80f976547fd712815368a4",
-      "exportSHA256": "4140a48f7104bbf6c7ca6873165cd6e48015a19901bab75ac4672ea0691c5242",
-      "exportedDeclarations": 57944,
-      "exportedAOCMDeclarations": 2202,
+      "exportSHA256": "782fd776aad882f7c4757f1704c0c227380a3d619c7a2d78e86e3ff22fc398dd",
+      "exportedDeclarations": 57967,
+      "exportedAOCMDeclarations": 2219,
       "exportMetadata": {
         "exporter": {
           "name": "lean4export",
@@ -31110,11 +31312,11 @@
     },
     {
       "targets": 1000,
-      "configSHA256": "b18e68783d5ef62a5b439898eb957dc39c5b60c1cb3c40863f3eb3e340bd4d79",
+      "configSHA256": "4140aec0fe69fbb2f3526e91a156d131fb77c3db9edf5b5d17c047198f77361f",
       "logSHA256": "44185e931f2fc8b47a320483e3fea92b5edc0288cf80f976547fd712815368a4",
-      "exportSHA256": "fb8b4229758a04ba62fb899474e51105a567bef36ed5dcd5ea0e2c045d07fda0",
-      "exportedDeclarations": 58434,
-      "exportedAOCMDeclarations": 2924,
+      "exportSHA256": "fd6843cc17347930942030c040663808bc7c654d6076dff5c63c390f09953c70",
+      "exportedDeclarations": 58400,
+      "exportedAOCMDeclarations": 2890,
       "exportMetadata": {
         "exporter": {
           "name": "lean4export",
@@ -31131,11 +31333,11 @@
     },
     {
       "targets": 1000,
-      "configSHA256": "a045c6e2798563e886c51513f0dc01c5ba29200ccd6a63fc6461bc705502d19d",
+      "configSHA256": "00d8b69ce4b8030d4f87cea66b59a0fcb2d7d99cf5f3be549b49c3dc07b206ae",
       "logSHA256": "44185e931f2fc8b47a320483e3fea92b5edc0288cf80f976547fd712815368a4",
-      "exportSHA256": "98c9411537995f9352f70174e51dcb2f1d9be5619f1bc57532534b9a8e400119",
-      "exportedDeclarations": 59106,
-      "exportedAOCMDeclarations": 2770,
+      "exportSHA256": "817d5f1e28cc9f2ba1f23290b80f3aba33b252434344679dd1f60dde4489343b",
+      "exportedDeclarations": 59119,
+      "exportedAOCMDeclarations": 2783,
       "exportMetadata": {
         "exporter": {
           "name": "lean4export",
@@ -31152,11 +31354,11 @@
     },
     {
       "targets": 1000,
-      "configSHA256": "3c3e9fde9535e1fa407e805094ef9cc732fc63392fa49368b77faa9f4d9e6d52",
+      "configSHA256": "1635a018c068ba565e00a404214e5ba75c556115e967ee0b5172e0718701c547",
       "logSHA256": "44185e931f2fc8b47a320483e3fea92b5edc0288cf80f976547fd712815368a4",
-      "exportSHA256": "fb8e4de8971b06faafbde5d38f84a0b2bd4d19046681baf937bc0af920882faf",
-      "exportedDeclarations": 60629,
-      "exportedAOCMDeclarations": 3055,
+      "exportSHA256": "7a28c8bc604546b75b51e0e5f25f5d545308e26250854dbb3ea6cb652f950da8",
+      "exportedDeclarations": 60642,
+      "exportedAOCMDeclarations": 3065,
       "exportMetadata": {
         "exporter": {
           "name": "lean4export",
@@ -31173,11 +31375,11 @@
     },
     {
       "targets": 1000,
-      "configSHA256": "ce9d5174f4aa70956e26ead072a72fb4ac1556381ccbf7539c29305d4aa5d172",
+      "configSHA256": "35d6cff5288d3369d0e661844d0c68f3ed3af27039e6b4866f8b35a1fe380535",
       "logSHA256": "44185e931f2fc8b47a320483e3fea92b5edc0288cf80f976547fd712815368a4",
-      "exportSHA256": "9ae20afc6f716540a89038f2c02eb74916b7b6d7099f0dccc8fb87ed6c56d8ce",
-      "exportedDeclarations": 59079,
-      "exportedAOCMDeclarations": 2633,
+      "exportSHA256": "e6ae93d4992a41822ca6ee67ac131c7d725370f81d00fea4a33e997bba893737",
+      "exportedDeclarations": 59288,
+      "exportedAOCMDeclarations": 2835,
       "exportMetadata": {
         "exporter": {
           "name": "lean4export",
@@ -31193,12 +31395,12 @@
       }
     },
     {
-      "targets": 149,
-      "configSHA256": "9d914ee685aeec97611d721c753ff38aa93f7e1ba3a67047d9357c3d5620ddcb",
+      "targets": 188,
+      "configSHA256": "f0fa340fca68755db9d88efed01e89a9bd71afae6bcf0422872ff007523c3db3",
       "logSHA256": "44185e931f2fc8b47a320483e3fea92b5edc0288cf80f976547fd712815368a4",
-      "exportSHA256": "ca8aeb9beba9efe8cb16d3ccb50fa8cf9e605c4a7596e27ee21c8c5d932d9c6e",
-      "exportedDeclarations": 39293,
-      "exportedAOCMDeclarations": 388,
+      "exportSHA256": "1ed7b5775f19529fff8ac64c9a75a9e87b4a9190a366048140555a89de6ef3e9",
+      "exportedDeclarations": 39329,
+      "exportedAOCMDeclarations": 424,
       "exportMetadata": {
         "exporter": {
           "name": "lean4export",
