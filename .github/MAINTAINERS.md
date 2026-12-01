@@ -1,96 +1,94 @@
 # Repository maintenance
 
-Use merge commits and delete merged topic branches. Automatic merging is
-disabled; the maintainer reviews the mathematical statements and verification
-results before merging. The website workflow regenerates documentation from
-the resulting commit on `main`.
+Review the mathematical changes and verification results before merging. Use
+merge commits and delete merged topic branches. Publication assembly builds the
+paper and website from the resulting commit on `main`.
 
-## Contributions
+## Contribution review
 
-Follow the [contribution workflow](../CONTRIBUTING.md#generated-files-and-review).
-Contributors update source inputs and tracked verification records; CI generates
-the API reference and Blueprint as build artifacts. Review changes before
-running contributor code, and keep all required checks in place for the final
-merge.
+Accept focused source-only pull requests. Contributors are not responsible for
+refreshing generated PDFs, audit reports, coverage locations or Blueprint
+chapters. Missing generated files alone do not make a contribution a draft.
 
-Retain the existing issue labels. Apply `good first issue` only to bounded tasks
-that identify the relevant files, expected outcome and verification command;
-use `help wanted` for other tasks open to contributors. Curate a few such issues
-when public contributions open. Questions can use Issues; Discussions, the wiki
-and project boards remain disabled initially.
+Review changes to public definitions, hypotheses, conclusions, independent
+contracts and verification policy explicitly. The paper map and topic
+descriptions are authored claims: generated reports cannot establish their
+mathematical correctness. Coordinate affected manuscript updates when a PR
+changes a statement represented in the paper. Supporting library results need
+not each appear in the manuscript.
+
+Fresh Lean CI builds the library and contracts and checks architecture, admissions
+and axiom dependencies. The protected baseline is also read from the exact PR
+base commit; changing the PR's baseline cannot conceal a removed protected
+public declaration. Private and recognized compiler-generated auxiliaries are
+excluded. Declaration-presence checks do not establish unchanged statement types.
+
+All required check names report on every PR. Ordinary Lean-only changes use the
+source checks without rebuilding the full publication. Changes to manuscript,
+mappings, website or publication tooling receive a complete publication preview.
+That build runs Comparator, generates fresh reports and documentation, and
+validates the resulting artifact. A record-freshness check is not a replay.
+
+Retain the existing issue labels. Use `good first issue` for bounded tasks with
+identified files, an expected result and a verification command; use `help wanted`
+for other tasks open to contributors. Questions can use Issues. Discussions,
+the wiki and project boards remain disabled initially.
 
 ## Branch protection
 
 [branch-protection.json](branch-protection.json) specifies the policy for `main`:
 pull requests, current successful `structure`, `lean`, `paper`, and `website`
-checks from GitHub Actions, resolved conversations, and no force pushes or
-branch deletion. The policy includes administrators. It is a configuration
-payload, not a workflow; committing it does not activate GitHub protection.
+checks, resolved conversations, and no force pushes or branch deletion. The
+policy includes administrators. Committing this file does not activate it.
 
 The independent approval count is zero while the project has one maintainer:
-an author cannot approve their own pull request. Contributor pull requests
-still receive maintainer review. Set the count to one when a second maintainer
-can review the owner's changes.
-
-Apply the policy when the repository's GitHub plan and visibility support it:
+an author cannot approve their own PR. Contributor PRs still receive maintainer
+review. Set the count to one when a second maintainer can review the owner's work.
 
 ```sh
 gh api --method PUT repos/Deep0Thinking/Axiomatization-of-Classical-Mechanics/branches/main/protection \
   --input .github/branch-protection.json
 ```
 
-## Actions
+Keep required workflows free of event-level path filters so every PR reports
+all required checks. Conditional jobs must report what they actually checked;
+a source-only gate must not claim that a publication build ran.
 
-Keep default workflow tokens read-only and permission to approve pull requests
-disabled. Only the deployment jobs receive Pages and OIDC write permissions.
-Keep Dependabot alerts enabled; dependency changes receive normal review.
-For a public repository, require approval before running workflows from any
-external contributor. GitHub does not allow this public-fork policy to be set
-while the repository is private; apply it when publication is authorized:
+## Actions and publication
+
+Keep workflow tokens read-only and permission to approve pull requests disabled.
+Run fork contributions on GitHub-hosted runners, without deployment credentials
+or access to self-hosted machines. Do not use `pull_request_target` to execute
+contributor code. Require approval before workflows from external contributors:
 
 ```sh
 gh api --method PUT repos/Deep0Thinking/Axiomatization-of-Classical-Mechanics/actions/permissions/fork-pr-contributor-approval \
   -f approval_policy=all_external_contributors
 ```
 
-Private fork workflows remain disabled. The website workflow deploys only checked
-`website/dist/` artifacts from `main` in the canonical repository. Pull requests
-and forks cannot upload deployment artifacts or run the deployment job. Deployments
-are serialized and use the `github-pages` environment; restrict that environment
-to `main`. Configure Pages to use GitHub Actions as its source. Keep required
-workflows free of path filters so every pull request reports all required checks.
+Review changes to build scripts before approving their execution. Keep
+Dependabot alerts enabled and review dependency updates normally. Private fork
+workflows remain disabled.
 
-## Local deployment
+Only deployment jobs receive Pages and OIDC write permissions. They publish the
+checked `website/dist/` artifact from canonical `main`. Pull requests and forks
+cannot deploy. Serialize deployments with the `github-pages` environment and
+restrict that environment to `main`; configure Pages to use GitHub Actions.
 
-While the repository is private, the website workflow accepts `prebuilt: true`
-to publish a locally verified site without using a GitHub-hosted runner. The
-normal build remains the default. This option is restricted to manual dispatch
-on canonical `main`; pull requests and public repositories cannot use it.
+The publication workflow generates its PDF, verification records, coverage,
+Blueprint and API documentation from committed source inputs. Preserve the
+source revision and output hashes with the artifact. An unsuccessful build
+must leave the previous published version in place. For durable releases,
+attach the checked paper and verification artifacts to the corresponding tag.
+Never represent an old replay record as verification of changed sources.
 
-Build the site and run `python3 scripts/check_public_release.py` from the exact
-committed revision to deploy. Register an ephemeral runner with only the custom
-label `aocm-pages` (`--ephemeral --no-default-labels --labels aocm-pages`), without
-installing a persistent service. On macOS, the runner needs GNU tar (`gtar`).
-Before starting the runner, copy the checked `website/dist/` to
-`$RUNNER_WORKSPACE/../aocm-pages/site` and write the commit SHA to the sibling
-`revision` file. Then dispatch:
-
-```sh
-gh workflow run website.yml --ref main -f prebuilt=true
-```
-
-The job checks the staged revision, uploads only that site, and deploys it using
-the protected `github-pages` environment. Confirm the live result, then remove
-the temporary runner files and staged site. The artifact expires after one day.
-Self-hosted compute is free; artifact storage remains subject to GitHub's
-allowance. Keep the account's spending budget unchanged.
+The [build guide](../docs/BUILDING.md#publication-and-website) documents local
+assembly. Generated files remain ignored and do not require follow-up commits.
 
 ## Repository setup
 
-Repository settings and labels are not copied by pushing Git files. For a new
-repository, configure the merge policy, labels, branch protection and Actions
-settings above. Put the issue forms, PR template and contribution guide on
-`main`; GitHub uses the default branch for the issue chooser.
-
-Before opening contributions, verify that all required CI jobs run and pass.
-Resolve infrastructure failures without bypassing required checks.
+Pushing files does not copy GitHub settings. For a replacement repository,
+configure the merge policy, labels, branch protection and Actions permissions,
+then put the issue forms, PR template and contribution guide on `main`. Before
+opening contributions, verify the required CI checks. Resolve infrastructure
+failures without bypassing proof or deployment checks.

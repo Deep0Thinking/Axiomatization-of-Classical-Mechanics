@@ -12,6 +12,7 @@ import subprocess
 import shutil
 import tarfile
 from urllib.parse import unquote
+from publication_inputs import partition_inputs
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / 'formalization/verso'
@@ -129,7 +130,7 @@ def main():
     inputs = list((PACKAGE / 'AOCMVerso').rglob('*.lean')) + list((PACKAGE / 'assets').rglob('*'))
     inputs += [PACKAGE / f for f in ['AOCMVerso.lean', 'AOCMVersoMain.lean', 'lakefile.lean', 'lake-manifest.json', 'lean-toolchain', 'source-manifest.json']]
     inputs += [ROOT / f for f in source['sourceHashes']]
-    inputs += [ROOT / f for f in ['scripts/generate_verso_blueprint.py', 'scripts/build_verso_blueprint.py', 'formalization/validation/last-run.json', 'formalization/lake-manifest.json', 'formalization/lean-toolchain']]
+    inputs += [ROOT / f for f in ['scripts/generate_verso_blueprint.py', 'scripts/build_verso_blueprint.py', 'scripts/publication_inputs.py', 'formalization/validation/last-run.json', 'formalization/lake-manifest.json', 'formalization/lean-toolchain']]
     inputs += list((ROOT / 'formalization/AOCM').rglob('*.lean')) + [ROOT / 'formalization/AOCM.lean']
     hashes = {str(p.relative_to(ROOT)): digest(p) for p in sorted(set(inputs)) if p.is_file()}
     normalize_source_links, source_revision = source_link_normalizer(ROOT)
@@ -186,7 +187,8 @@ def main():
         'generator': {'name': 'Verso Blueprint', 'revision': generator['rev']},
         **source_revision,
         'toolchain': (PACKAGE / 'lean-toolchain').read_text().strip(),
-        'sha256': digest(target), 'sourceHashes': hashes, 'files': files,
+        'sha256': digest(target), 'sourceHashes': hashes,
+        **partition_inputs(hashes), 'files': files,
         'paperBlocks': source['blocks'], 'declarations': source['declarations'],
         'proofs': source['proofs'], 'remarks': source['remarks'],
         'readerStyle': 'modern',

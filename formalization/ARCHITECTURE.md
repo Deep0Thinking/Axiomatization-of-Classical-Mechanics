@@ -95,16 +95,19 @@ meaning. For evolution motions, `.timeStateHistory` includes the clock and
 `.evolutionHistory` in new code.
 
 `Hamiltonian/Basic` remains a complete-core compatibility import.
-Declaration names and public types are protected by the baseline and interface
-contracts. See the [contribution guide](../CONTRIBUTING.md#lean-conventions).
+The baseline protects declaration names and admission status. Interface contracts
+check selected public statements; changes to definitions and hypotheses require
+review. See the [contribution guide](../CONTRIBUTING.md#lean-conventions).
 
 ## Validation and documentation
 
 `AOCM.lean`, `AOCMTest.lean` and `AOCMChecks.lean` are the default Lake targets:
 library, interface tests and compiled-declaration audit.
-`check_formalization.py` checks them and records dependencies and source hashes;
-`build_formalization_status.py` uses that audit to resolve manuscript mappings.
+CI runs a fresh audit of those targets, recording dependencies and source hashes
+as build artifacts. `build_formalization_status.py` uses that audit and the
+reviewed paper map to resolve manuscript correspondence for publication.
 
 [Verso Blueprint](verso/README.md) and [doc-gen4](docbuild/README.md) use isolated
-packages. Their generated snapshots are checked against source manifests.
+packages. Generated reports, Blueprint sources and documentation snapshots are
+ignored build artifacts, checked against the sources used to produce them.
 Build commands are in [BUILDING.md](../docs/BUILDING.md).

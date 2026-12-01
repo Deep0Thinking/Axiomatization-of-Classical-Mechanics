@@ -90,13 +90,22 @@ writeFileSync(join(generated,'paper.json'),JSON.stringify({title:paperTitle,date
 const manuscript='output/pdf/aocm.pdf';
 mkdirSync(join(website,'public/output/pdf'),{recursive:true});
 cpSync(join(root,manuscript),join(website,'public',manuscript));
+const sourceRevision=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
+writeFileSync(join(website,'public/verification.json'),JSON.stringify({
+  schemaVersion:1,sourceRepository:repository,sourceRevision,
+  paperMap:`${repository}/blob/${sourceRevision}/formalization/paper-map.json`,
+  lean:audit,axioms:json('formalization/validation/axioms.json'),
+  architecture:json('formalization/validation/architecture.json'),
+  comparator:json('formalization/validation/comparator.json'),
+  paper:json('paper/validation.json')
+},null,2)+'\n');
 console.log(`Prepared ${status.blocks.length} paper blocks and the complete manuscript.`);
 
 prepareApi(website,correspondence);
 prepareBlueprint(website);
 
 // Publish reviewed topic scope and manuscript locations, not internal research links.
-const atlas=json('coverage/topics.json');
+const atlas=json('coverage/generated/topics.json');
 for(const [file,expected] of Object.entries(atlas.manifest))
   assert.equal(hash(join(root,file)),expected,`Stale coverage inventory: ${file}`);
 const levels=Object.fromEntries(atlas.importanceScale.levels.map(l=>[l.id,l.number]));
@@ -149,7 +158,7 @@ const coverage={categories,blockTypes:atlas.blockTypes,items:atlas.items.map(ite
 // Reference information is a reviewed publication input, separate from topic coverage.
 execFileSync('python3', [join(root, 'scripts/build_reference_inventory.py'), '--check'],
   {cwd: root, stdio: 'inherit'});
-const bibliography = json('coverage/references.json');
+const bibliography = json('coverage/generated/references.json');
 coverage.references = bibliography.items.map(item => {
   assert(item.categories.every(id => categories.some(category => category.id === id)),
     `Unknown reference topic area: ${item.key}`);

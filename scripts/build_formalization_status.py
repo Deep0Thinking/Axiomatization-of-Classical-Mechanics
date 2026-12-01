@@ -57,14 +57,14 @@ def declarations():
     return result
 
 
-def inventory():
+def inventory(root=ROOT):
     rows, sections = [], []
     token = re.compile(r"\\section\{([^}]+)\}|"
                        r"\\begin\{(definition|proposition|theorem|corollary|example)\}"
                        r"\[([^]]+)\](.*?)\\end\{\2\}", re.S)
     for file, appendix in [("paper/content.tex", False), ("paper/sections/technical-support.tex", True)]:
         section = 0
-        text = (ROOT / file).read_text()
+        text = (root / file).read_text()
         for match in token.finditer(text):
             heading, kind, title, body = match.groups()
             if heading:

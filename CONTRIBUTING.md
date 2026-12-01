@@ -8,13 +8,19 @@ a proposed proof or fix is not required.
 ## Pull requests
 
 Target `main` and keep each change focused. Explain its purpose, any changed
-definitions or hypotheses, and the checks performed. Source-only draft pull
-requests are welcome; identify generated artifacts still needing a refresh.
+definitions or hypotheses, and the checks performed. Submit the source files
+needed for the change; use a draft pull request for unfinished work.
+
+A Lean contribution normally contains Lean sources, imports, docstrings and
+relevant tests. A proof refactor with unchanged statements does not require a
+manuscript change. A new library result need not appear in the paper; identify
+its relation to existing results when relevant.
 
 Follow the [writing standard](docs/writing-style.md) for manuscript changes
-and the Lean conventions below. Update affected
-[paper mappings](formalization/paper-map.json), [coverage](coverage/topics.json)
-and documentation when their mathematical meaning changes.
+and the Lean conventions below. Changes to definitions, hypotheses or conclusions
+require review of affected manuscript claims, independent contracts,
+[paper mappings](formalization/paper-map.json), [topic descriptions](coverage/topics.json)
+and documentation. Update these authored inputs when their meaning changes.
 Review includes agreement with the manuscript as well as successful compilation.
 Keep discussion respectful and focused on the work.
 
@@ -77,17 +83,20 @@ every mathlib linter.
 
 ## Generated files and review
 
-Edit source inputs and use the documented generators for the manuscript PDF,
-audit reports, coverage locations and Blueprint Lean sources. Include updated
-tracked outputs with the relevant change. Keep the pull request in draft while
-required outputs or checks remain unresolved.
+Submit source inputs, not generated PDFs, audit reports, status files, coverage
+locations or Blueprint and API output. These are ignored build artifacts.
+Their absence from a pull request does not make it unfinished.
 
-API documentation and Blueprint HTML are build artifacts, not Git inputs. CI
-generates them from the reviewed source revision, validates them and rebuilds
-the website after merging to `main`. For a local preview, commit source changes
-before exporting documentation so its source links identify those files.
-Required checks must pass and review conversations must be resolved before
-merging. Repository policy is in the [maintainer guide](.github/MAINTAINERS.md).
+CI compiles the proposed Lean sources and runs fresh proof, dependency and
+interface checks. Publication builds generate the manuscript, correspondence
+data and documentation from the reviewed revision, and run Comparator replay
+before deploying the verified site. A saved verification report does not replace
+these checks or mathematical review.
+
+For a local documentation preview, commit source changes before exporting so
+source links identify those files. Required checks must pass and review
+conversations must be resolved before merging. Repository policy is in the
+[maintainer guide](.github/MAINTAINERS.md).
 
 ## Attribution and licensing
 

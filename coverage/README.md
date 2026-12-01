@@ -1,22 +1,28 @@
 # Coverage inventory
 
-`topics.json` contains the public mechanics topic list, importance levels,
-manuscript locations and additional checked Lean declarations. It is the
-input to the website's Coverage page. The page distinguishes a formal paper
-block, prose context, library-only work and material still missing.
+`topics.json` contains reviewed topic descriptions, importance levels and evidence
+selectors. Formal blocks are identified by their titles; remarks by their preceding
+block or section; context by LaTeX labels. Additional library declarations may be
+listed without adding a manuscript block.
 
-All paper locations refer to the complete manuscript, `output/pdf/aocm.pdf`.
-Named blocks and context use PDF destinations; unnumbered remarks are matched
-against their source order and printed text. Context entries retain stable
-LaTeX labels so their pages can be refreshed after pagination changes.
+`references.json` contains descriptions and topic assignments for the works cited
+in the paper. Bibliographic details come from `paper/sections/references.bib`.
 
-After rebuilding the paper and formalization status, review any changed evidence
-and run `python3 scripts/build_coverage.py`. The `--check` option verifies the
-recorded locations and source hashes without requiring a local TeX build.
-A page or hash refresh does not establish additional mathematical coverage.
+These are editorial inputs. Change them when the mathematical coverage or use of
+a reference changes, not when proof code or page numbers change. Contributors to
+the Lean library do not need to regenerate these inventories.
 
-`references.json` contains the manuscript bibliography, each source’s contribution
-and use, and its citing pages. Run `python3 scripts/build_reference_inventory.py`
-after rebuilding the paper; `--check` validates it against the distributed sources
-and PDF. Reference descriptions and topic assignments are maintained in the inventory.
-References appear under Type in Coverage and are excluded by default.
+Publication builds generate `generated/topics.json` and `generated/references.json`,
+including block numbers, PDF destinations, source hashes and citation pages. The
+website reads these checked outputs. They are ignored by Git.
+
+After building the paper and its Lean correspondence:
+
+```sh
+python3 scripts/build_coverage.py
+python3 scripts/build_reference_inventory.py
+```
+
+Both commands accept `--check` to verify existing generated outputs. Location
+checks establish correspondence with the current manuscript; they do not replace
+review of whether a cited block actually covers a topic.

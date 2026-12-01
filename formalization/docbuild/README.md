@@ -33,9 +33,9 @@ Every website build verifies the archive checksum and source hashes; stale data
 cause a build failure. The reference is rendered from compiled declaration
 types.
 
-Build the complete website using the [build guide](../../docs/BUILDING.md#documentation-and-website).
+Build the complete website using the [build guide](../../docs/BUILDING.md#publication-and-website).
 The published site is mounted at `documentation/`. Its CSS and JavaScript are
-checked against doc-gen4's original assets. The repository records the
-[full-library audit](../validation/last-run.json) and its
-[checked declaration inventory](../validation/axioms.json), including declarations
-that doc-gen4 omits from the reader-facing reference.
+checked against doc-gen4's original assets. The [verification build](../../docs/BUILDING.md)
+generates `validation/last-run.json` and `validation/axioms.json` under
+`formalization/`, including declarations that doc-gen4 omits from the
+reader-facing reference.
