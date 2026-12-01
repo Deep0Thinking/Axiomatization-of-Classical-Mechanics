@@ -11,5 +11,5 @@ Remove this section if it does not apply. -->
 ## Verification
 
 <!-- List checks run and their results, and any relevant checks not run.
-Identify generated files still needing a maintainer refresh. Source-only draft
-PRs are welcome; keep the PR in draft while required work remains. -->
+Submit source inputs; generated PDFs, reports and documentation are built by CI.
+Use a draft PR for unfinished work, not merely for absent generated files. -->

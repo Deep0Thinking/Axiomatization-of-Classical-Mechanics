@@ -5,26 +5,44 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
-    inputs:
-      prebuilt:
-        description: Deploy a locally verified site without rebuilding
-        type: boolean
-        default: false
 
 permissions:
   contents: read
+
+env:
+  LEAN_NUM_THREADS: '2'
 
 concurrency:
   group: website-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  website:
-    if: github.event_name != 'workflow_dispatch' || inputs.prebuilt != true
+  changes:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 5
+    outputs:
+      publication: ${{ steps.scope.outputs.publication }}
+      route: ${{ steps.scope.outputs.route }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Classify changed source inputs
+        id: scope
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}
+        run: python3 scripts/ci_changes.py --event "$GITHUB_EVENT_NAME" --base-ref "$PR_BASE_SHA" --repository "$GITHUB_REPOSITORY" --github-output "$GITHUB_OUTPUT"
+
+  publication:
+    needs: changes
+    if: needs.changes.outputs.publication == 'true' && github.repository == 'Deep0Thinking/Axiomatization-of-Classical-Mechanics'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: read
     env:
-      LEAN_NUM_THREADS: '2'
+      BUNDLE_FROZEN: 'true'
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -37,8 +55,11 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Install validation dependencies
-        run: python3 -m pip install -r requirements.txt
+      - name: Install paper and validation dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk lmodern texlive-bibtex-extra texlive-latex-extra texlive-fonts-recommended texlive-science
+          python3 -m pip install -r requirements.txt
       - uses: actions/setup-node@v7.1.0
         with:
           node-version: '24'
@@ -51,74 +72,73 @@ jobs:
           ruby-version: '4.0'
           working-directory: website
           bundler-cache: true
-      - name: Build and cache the Lean library
+      - name: Install the pinned toolchain and restore dependency caches
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
           lake-package-directory: formalization
           auto-config: 'false'
-          build: 'true'
-          build-args: 'AOCM'
+          build: 'false'
           test: 'false'
           lint: 'false'
           use-mathlib-cache: 'true'
           use-github-cache: 'true'
-      - name: Share identically pinned Lean dependencies
+      - name: Build and verify the complete publication
         run: |
-          python3 - <<'PY'
-          import json
-          import os
-          from pathlib import Path
-          import subprocess
-
-          root = Path('formalization')
-          common = {p['name']: p for p in json.loads((root / 'lake-manifest.json').read_text())['packages']}
-          for package in ('docbuild', 'verso'):
-              target = root / package / '.lake/packages'
-              target.mkdir(parents=True, exist_ok=True)
-              for dependency in json.loads((root / package / 'lake-manifest.json').read_text())['packages']:
-                  name = dependency['name']
-                  original = common.get(name)
-                  if dependency['type'] != 'git' or original is None:
-                      continue
-                  if any(original.get(key) != dependency.get(key) for key in ('type', 'url', 'rev', 'subDir', 'configFile')):
-                      continue
-                  assert name == Path(name).name and name not in ('.', '..'), name
-                  source = root / '.lake/packages' / name
-                  revision = subprocess.check_output(['git', '-C', str(source), 'rev-parse', 'HEAD'], text=True).strip()
-                  assert revision == dependency['rev'], f'Unexpected dependency revision: {name}'
-                  link = target / name
-                  if link.is_symlink():
-                      assert link.resolve() == source.resolve(), f'Unexpected dependency link: {link}'
-                  else:
-                      assert not link.exists(), f'Refusing to replace dependency: {link}'
-                      link.symlink_to(os.path.relpath(source, target), target_is_directory=True)
-                  print(f'{package}: shared {name} at {revision}')
-          PY
-      - name: Restore API package dependencies
-        working-directory: formalization/docbuild
-        run: lake exe cache get
-      - name: Generate API documentation
-        run: npm run export:api --prefix website
-      - name: Release the isolated API build cache
-        run: rm -rf formalization/docbuild/.lake
-      - name: Restore Blueprint package dependencies
-        working-directory: formalization/verso
-        run: lake exe cache get
-      - name: Generate Blueprint
-        run: npm run export:blueprint --prefix website
-      - name: Build and verify the publication artifact
-        run: |
-          npm run build --prefix website
+          set -euo pipefail
+          python3 scripts/build_publication.py --trusted-local
           python3 scripts/check_public_release.py
+      - name: Retain the checked publication preview
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: publication-preview
+          path: website/dist
+          include-hidden-files: true
+          retention-days: 14
+          if-no-files-found: error
       - name: Upload the website only
         if: github.repository == 'Deep0Thinking/Axiomatization-of-Classical-Mechanics' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: website/dist
 
+  website:
+    needs: [changes, publication]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the required website check
+        env:
+          CLASSIFICATION_RESULT: ${{ needs.changes.result }}
+          PUBLICATION_REQUIRED: ${{ needs.changes.outputs.publication }}
+          PUBLICATION_ROUTE: ${{ needs.changes.outputs.route }}
+          PUBLICATION_RESULT: ${{ needs.publication.result }}
+        run: |
+          set -euo pipefail
+          test "$CLASSIFICATION_RESULT" = success
+          case "$PUBLICATION_REQUIRED:$PUBLICATION_ROUTE" in
+            true:publication)
+              test "$GITHUB_REPOSITORY" = Deep0Thinking/Axiomatization-of-Classical-Mechanics
+              test "$PUBLICATION_RESULT" = success
+              echo 'The complete publication artifact passed verification.'
+              ;;
+            false:source-only)
+              test "$GITHUB_REPOSITORY" = Deep0Thinking/Axiomatization-of-Classical-Mechanics
+              test "$GITHUB_EVENT_NAME" = pull_request
+              test "$PUBLICATION_RESULT" = skipped
+              echo 'Source-only contribution: a publication rebuild is not required.'
+              ;;
+            false:fork)
+              test "$GITHUB_REPOSITORY" != Deep0Thinking/Axiomatization-of-Classical-Mechanics
+              test "$PUBLICATION_RESULT" = skipped
+              echo 'Fork source checks run without publishing canonical project artifacts.'
+              ;;
+            *) exit 1 ;;
+          esac
+
   deploy:
-    if: github.repository == 'Deep0Thinking/Axiomatization-of-Classical-Mechanics' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && inputs.prebuilt != true
-    needs: website
+    if: github.repository == 'Deep0Thinking/Axiomatization-of-Classical-Mechanics' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    needs: [publication, website]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -131,40 +151,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy the verified website
-        id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
-
-  prebuilt:
-    if: github.repository == 'Deep0Thinking/Axiomatization-of-Classical-Mechanics' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.prebuilt == true && github.event.repository.private == true
-    runs-on: aocm-pages
-    timeout-minutes: 15
-    permissions:
-      pages: write
-      id-token: write
-    concurrency:
-      group: github-pages
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Validate the staged site
-        id: site
-        shell: bash
-        run: |
-          set -euo pipefail
-          site="$RUNNER_WORKSPACE/../aocm-pages/site"
-          test "$(cat "$RUNNER_WORKSPACE/../aocm-pages/revision")" = "$GITHUB_SHA"
-          test -f "$site/index.html"
-          test -f "$site/.nojekyll"
-          echo "path=$site" >> "$GITHUB_OUTPUT"
-      - name: Upload the verified website
-        uses: actions/upload-pages-artifact@v5.0.0
-        with:
-          path: ${{ steps.site.outputs.path }}
-          include-hidden-files: true
-          retention-days: 1
       - name: Deploy the verified website
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

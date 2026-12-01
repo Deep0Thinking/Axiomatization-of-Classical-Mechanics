@@ -37,7 +37,13 @@ const api=JSON.parse(fs.readFileSync(path.join(website,'_data/api.json'),'utf8')
 const apiManifest=JSON.parse(fs.readFileSync(path.join(website,'reference/manifest.json'),'utf8'));
 const blueprintManifest=JSON.parse(fs.readFileSync(path.join(website,'reference/blueprint-manifest.json'),'utf8'));
 const blueprintSource=JSON.parse(fs.readFileSync(path.join(website,'../formalization/verso/source-manifest.json'),'utf8'));
-const fixed=new Set(['index.html','paper.html','coverage.html','favicon.svg','.nojekyll','assets/css/style.css','assets/project.css','assets/coverage.js','assets/cayman-LICENSE.txt',manuscript,...Object.keys(blueprintManifest.files).map(f=>'blueprint/'+f),...Object.keys(apiManifest.files).map(f=>'documentation/'+f)]);
+const fixed=new Set(['index.html','paper.html','coverage.html','favicon.svg','verification.json','.nojekyll','assets/css/style.css','assets/project.css','assets/coverage.js','assets/cayman-LICENSE.txt',manuscript,...Object.keys(blueprintManifest.files).map(f=>'blueprint/'+f),...Object.keys(apiManifest.files).map(f=>'documentation/'+f)]);
+const verification=JSON.parse(read('verification.json'));
+assert.equal(verification.sourceRepository,blueprintManifest.sourceRepository);
+assert.equal(verification.sourceRevision,execFileSync('git',['rev-parse','HEAD'],{cwd:path.resolve(website,'..'),encoding:'utf8'}).trim());
+for(const [key,file] of Object.entries({lean:'formalization/validation/last-run.json',axioms:'formalization/validation/axioms.json',architecture:'formalization/validation/architecture.json',comparator:'formalization/validation/comparator.json',paper:'paper/validation.json'}))
+  assert.deepEqual(verification[key],JSON.parse(fs.readFileSync(path.join(website,'..',file),'utf8')),`Stale published verification: ${key}`);
+assert.equal(verification.comparator.result,'pass');
 const files=fs.readdirSync(dist,{recursive:true}).filter(file=>fs.statSync(path.join(dist,file)).isFile());
 for(const file of files)assert(fixed.has(file),`Unexpected published file: ${file}`);
 for(const file of fixed)assert(files.includes(file),`Missing published file: ${file}`);

@@ -6,56 +6,42 @@ refer to the complete manuscript, including links to individual blocks.
 
 ## Build and preview
 
-Install the dependencies and matching Lean package caches listed in the
-[build guide](../docs/BUILDING.md#documentation-and-website). From a committed
-source revision, run:
+Install the dependencies in the [build guide](../docs/BUILDING.md#publication-and-website).
+From a committed, reviewed source revision:
 
 ```sh
-npm run export:api --prefix website
-npm run export:blueprint --prefix website
-npm run build --prefix website
+python3 scripts/build_publication.py --trusted-local
 npm run preview --prefix website
 ```
 
 Open <http://127.0.0.1:4321/Axiomatization-of-Classical-Mechanics/>.
-Regenerate documentation after its inputs change; rebuild after page changes.
-`npm run check --prefix website` checks an existing build.
-The API export compiles the AOCM library before generating its documentation.
+The publication command verifies Lean, replays the library with Comparator,
+builds the paper and derives its coverage and documentation. For an existing
+verified build, `npm run build --prefix website` rebuilds the project pages and
+checks that its inputs remain current. `npm run check --prefix website` checks
+the rendered site.
 
 ## Sources
 
 - `_config.yml`, `_data/navigation.yml`, `_layouts/` and `_includes/` define
-  the site metadata and navigation.
+  site metadata and navigation.
 - `index.md`, `paper.md` and `coverage.html` define the project pages.
-- `assets/` contains the project palette, coverage filters and required licenses.
-- `scripts/` prepares the data, builds the site and checks links, PDF destinations,
-  coverage filters and native documentation.
-- `reference/` is an ignored output directory for native documentation archives
-  and their verification manifests.
+- `assets/` contains styles, coverage filters and required licenses.
+- `scripts/` prepares data, builds the site and checks links, manuscript
+  destinations, coverage filters and native documentation.
 
-The website reads `coverage/topics.json`, `coverage/references.json` and the paper-to-Lean map. It distinguishes
-mapped paper results from additional library declarations; prose and remarks do
-not inherit proof status. The full manuscript is the only distributed PDF.
+Coverage uses the generated inventories in `coverage/generated/`. Their reviewed
+inputs are `coverage/topics.json`, `coverage/references.json` and the paper-to-Lean
+map. Mapped paper results, additional library declarations and prose context
+retain distinct meanings. References are excluded by default in the Type filter.
 
-Coverage includes the cited bibliography as the Reference type, excluded by
-default. Type options cycle through unrestricted, included and excluded;
-Reset restores the default exclusion. References have no importance rating or
-Lean proof status. Their numbers and citation pages are checked against the
-complete manuscript during each website build.
+The [Blueprint](../formalization/verso/README.md) and
+[API reference](../formalization/docbuild/README.md) retain their native navigation
+and search. Build data, documentation archives, downloaded dependencies and the
+site output are ignored by Git. `verification.json` publishes the checked revision
+and its generated verification records alongside the manuscript.
 
-Native documentation is retained with its own navigation and search. Blueprint
-uses its Modern preset; reader-selected styles remain available. See the
-[Blueprint guide](../formalization/verso/README.md) and
-[doc-gen4 guide](../formalization/docbuild/README.md) to regenerate the archives.
-
-Build data, native documentation archives, downloaded dependencies and `dist/`
-are ignored. The website workflow generates and checks the complete site, then
-deploys `website/dist/` from `main` in the canonical repository to GitHub Pages.
-Pull requests run the build and checks without deployment.
-CI shares dependency checkouts between the library and documentation packages
-when their pinned sources match, avoiding duplicate mathlib caches.
-
-While the repository is private, maintainers may deploy an already checked local
-site with the workflow's `prebuilt` option. This uses a temporary local runner
-and does not repeat the Lean or documentation builds. See the
-[deployment instructions](../.github/MAINTAINERS.md#local-deployment).
+Ordinary Lean-only pull requests do not build this website. Changes to publication
+inputs receive a complete preview build; canonical `main` builds and deploys a
+verified site to GitHub Pages. Pull requests never deploy. See the
+[maintainer workflow](../.github/MAINTAINERS.md#actions-and-publication).

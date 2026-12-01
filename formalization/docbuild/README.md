@@ -11,17 +11,14 @@ only resolves those external links and links to generated implementation helpers
 
 ## Regenerate
 
-The committed Lake manifest pins the documentation dependencies. From this
-directory, fetch the matching mathlib cache and build the exporter:
+For initial publication assembly, follow the
+[build guide](../../docs/BUILDING.md#publication-and-website). It reuses matching
+dependencies from the verified Lean library. The committed Lake manifest pins
+the documentation dependencies; do not update the parent library's pins for the
+website.
 
-```sh
-lake exe cache get
-lake build aocm-export
-```
-
-Do not update the parent library's pinned dependencies for the website. Commit
-reviewed source changes before exporting so declaration links identify those
-sources. From the repository root:
+To regenerate the reference afterward, commit reviewed source changes so
+declaration links identify those sources, then run from the repository root:
 
 ```sh
 npm run export:api --prefix website
@@ -33,9 +30,9 @@ Every website build verifies the archive checksum and source hashes; stale data
 cause a build failure. The reference is rendered from compiled declaration
 types.
 
-Build the complete website using the [build guide](../../docs/BUILDING.md#documentation-and-website).
+Build the complete website using the [build guide](../../docs/BUILDING.md#publication-and-website).
 The published site is mounted at `documentation/`. Its CSS and JavaScript are
-checked against doc-gen4's original assets. The repository records the
-[full-library audit](../validation/last-run.json) and its
-[checked declaration inventory](../validation/axioms.json), including declarations
-that doc-gen4 omits from the reader-facing reference.
+checked against doc-gen4's original assets. The [verification build](../../docs/BUILDING.md)
+generates `validation/last-run.json` and `validation/axioms.json` under
+`formalization/`, including declarations that doc-gen4 omits from the
+reader-facing reference.

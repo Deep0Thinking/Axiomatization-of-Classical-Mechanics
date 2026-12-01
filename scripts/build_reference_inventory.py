@@ -18,6 +18,7 @@ from paper_validation import check_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 INVENTORY = 'coverage/references.json'
+OUTPUT = 'coverage/generated/references.json'
 PDF = 'output/pdf/aocm.pdf'
 BIB = 'paper/sections/references.bib'
 CURATED = {'contribution', 'use', 'passage', 'categories', 'links'}
@@ -145,6 +146,34 @@ def active_sources(root):
     return paths
 
 
+def validate_sources(root=ROOT):
+    """Check reviewed reference descriptions without generated paper outputs."""
+    data = json.loads((root / INVENTORY).read_text())
+    require(set(data) == {'categoryIds', 'items'}, 'Unexpected reference source fields')
+    paths = active_sources(root)
+    source = '\n'.join(re.sub(r'(?<!\\)%[^\n]*', '', p.read_text())
+                       for p in paths if p.suffix == '.tex')
+    cited = {key.strip() for part in re.findall(
+        r'\\cite[A-Za-z]*\*?(?:\s*\[[^]]*\])*\s*\{([^}]+)\}', source)
+        for key in part.split(',')}
+    records = {item['key']: item for item in data['items']}
+    require(len(records) == len(data['items']) and set(records) == cited,
+            'Reference information must match all cited works exactly once')
+    require(cited <= set(bib_records(root / BIB)), 'Cited reference absent from BibTeX')
+    categories = {c['id'] for c in json.loads((root / 'coverage/topics.json').read_text())['categories']}
+    require(set(data['categoryIds']) == categories, 'Reference taxonomy differs from topics')
+    for key, item in records.items():
+        require(set(item) == CURATED | {'key'}, 'Unexpected reference source fields: ' + key)
+        require(all(isinstance(item[k], str) and item[k].strip()
+                    for k in ('contribution', 'use', 'passage')), 'Empty reference description: ' + key)
+        require(item['categories'] and set(item['categories']) <= categories,
+                'Invalid reference categories: ' + key)
+        for link in item['links']:
+            require(set(link) == {'label', 'url'} and link['label'] and
+                    link['url'].startswith(('https://', 'http://')), 'Invalid reference link: ' + key)
+    return data
+
+
 def normalized(text):
     return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', text).lower())
 
@@ -242,7 +271,7 @@ def refreshed(data, root=ROOT, check=False):
         item.update(key=key, id='ref-' + key, number=number, title=title, citation=citation,
                     authors=authors, year=year, bibliography={'label': f'Reference [{number}]', 'url': f'{PDF}#page={page}'}, citedPages=sorted(pages[key]))
         result.append(item)
-    paths |= {root / PDF, root / 'scripts/build_reference_inventory.py'}
+    paths |= {root / PDF, root / INVENTORY, root / 'scripts/build_reference_inventory.py'}
     manifest = {str(path.relative_to(root)): hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted(paths)}
     return {'categoryIds': data['categoryIds'], 'items': result, 'manifest': manifest}
 
@@ -251,12 +280,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='verify without modifying files or requiring a TeX build directory')
     args = parser.parse_args()
-    path = ROOT / INVENTORY
-    data = json.loads(path.read_text())
+    path = ROOT / OUTPUT
+    source = validate_sources()
+    if args.check:
+        data = json.loads(path.read_text())
+        editorial = {'categoryIds': data['categoryIds'], 'items': [
+            {key: value for key, value in item.items() if key in CURATED | {'key'}}
+            for item in data['items']]}
+        require({x['key']: x for x in editorial['items']} == {x['key']: x for x in source['items']}
+                and editorial['categoryIds'] == source['categoryIds'],
+                'Generated references differ from their editorial source')
+    else:
+        data = {'categoryIds': source['categoryIds'], 'manifest': {}, 'items': [
+            {**{field: None for field in DERIVED}, **item} for item in source['items']]}
     current = refreshed(data, check=args.check)
     if args.check:
         require(data == current, 'Reference inventory is stale; rebuild the paper and refresh the inventory')
     else:
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(current, ensure_ascii=False, indent=2) + '\n')
     print(f"References verified: {len(current['items'])} cited works, manuscript numbering and citation pages.")
 

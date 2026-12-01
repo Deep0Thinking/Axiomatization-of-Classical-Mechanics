@@ -69,7 +69,14 @@ constraints, singular dynamics, impacts, memory and continuum models require
 further constructions. See the manuscript's
 [conclusion](../paper/sections/conclusion.tex).
 
-## Verification records
+## Verification
+
+The tracked [paper map](paper-map.json) records reviewed manuscript correspondence.
+`checked-baseline.json` protects declaration names and admission status;
+`deferred-proofs.json` is empty. Independent interface contracts check selected
+public statements. Changes to definitions and hypotheses require review.
+
+Builds generate the following records; they are not submitted with contributions.
 
 | File | Record |
 | --- | --- |
@@ -77,14 +84,12 @@ further constructions. See the manuscript's
 | `validation/axioms.json` | Compiled axiom dependencies. |
 | `validation/comparator.json` | Export and kernel replay, with checked scope and source hashes. |
 | `validation/architecture.json` | Module dependency graph. |
-| `checked-baseline.json` | Protected declarations and admission status. |
-| `paper-map.json` | Manuscript-to-Lean correspondence. |
 
 The permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
-`deferred-proofs.json` is empty. Website proof status uses the admission audit
-and paper map; the build also checks Comparator record freshness.
-Kernel checking verifies encoded statements;
-agreement with manuscript statements requires review.
+CI performs a fresh admission audit and builds the interface tests. Publication
+builds also replay the exported library with Comparator before publishing its
+verification status. Kernel checking verifies encoded statements; agreement
+with manuscript statements requires separate review.
 
 ## Independent submission statements
 

@@ -12,7 +12,7 @@ It imports the AOCM library at `..`; the library has no Verso dependency.
 `status.json` supplies checked locations. From the repository root, run
 `python3 scripts/generate_verso_blueprint.py` to regenerate
 `AOCMVerso/Chapters/`, `Declarations/`, `Registry.lean`, `References.lean`
-and `Blueprint.lean`. Edit the inputs, not these generated files.
+and `Blueprint.lean`. These generated files are ignored by Git; edit their source inputs.
 
 The reader retains manuscript block types, proofs and exact numbering.
 Paper links target the complete `output/pdf/aocm.pdf`.
@@ -30,11 +30,11 @@ authoritative for admission dependencies.
 
 ## Build and export
 
-After refreshing the paper, audit and correspondence using the
-[build guide](../../docs/BUILDING.md), run from this directory:
+After initial publication assembly using the
+[build guide](../../docs/BUILDING.md#publication-and-website), these commands
+rebuild and inspect the Blueprint from this directory:
 
 ```sh
-lake exe cache get
 LEAN_NUM_THREADS=2 lake exe vbp discover
 LEAN_NUM_THREADS=2 lake exe vbp build
 lake exe vbp query node 'lean:AOCM.EvolutionModel'
@@ -57,7 +57,7 @@ The exporter writes `website/reference/blueprint.tar.gz` and a manifest of
 input and output hashes as ignored build artifacts. CI regenerates them from
 the checked-out source revision. Website builds validate and unpack the output.
 Generate the API reference and build the complete website as described in the
-[build guide](../../docs/BUILDING.md#documentation-and-website). The preview is at
+[build guide](../../docs/BUILDING.md#publication-and-website). The preview is at
 <http://127.0.0.1:4321/Axiomatization-of-Classical-Mechanics/blueprint/>.
 
 ## Rendering

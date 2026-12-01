@@ -14,7 +14,9 @@ import yaml
 
 from check_public_release import (
     check_deployment_workflow, check_documentation, check_history, check_snapshot_source_links, check_source_path, check_text,
+    check_verification_records,
 )
+from publication_inputs import is_generated_input, partition_inputs
 
 
 class DeploymentPolicyTests(unittest.TestCase):
@@ -25,6 +27,7 @@ class DeploymentPolicyTests(unittest.TestCase):
         if True in self.workflow:
             self.workflow['on'] = self.workflow.pop(True)
         self.repository = 'https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics'
+        self.slug = self.repository.removeprefix('https://github.com/')
 
     def check(self):
         check_deployment_workflow(yaml.safe_dump(self.workflow), self.repository)
@@ -45,23 +48,69 @@ class DeploymentPolicyTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'read-only'):
             self.check()
 
-    def test_build_write_permissions_are_rejected(self):
-        self.workflow['jobs']['website']['permissions'] = {'contents': 'write'}
-        with self.assertRaisesRegex(AssertionError, 'read-only'):
+    def test_source_check_write_permissions_are_rejected(self):
+        for job in ('changes', 'publication', 'website'):
+            with self.subTest(job=job):
+                self.workflow['jobs'][job]['permissions'] = {'contents': 'write'}
+                with self.assertRaisesRegex(AssertionError, 'read-only'):
+                    self.check()
+                del self.workflow['jobs'][job]['permissions']
+
+    def test_source_check_self_hosted_runners_are_rejected(self):
+        for job in ('changes', 'publication', 'website'):
+            with self.subTest(job=job):
+                self.workflow['jobs'][job]['runs-on'] = 'self-hosted'
+                with self.assertRaisesRegex(AssertionError, 'hosted runners'):
+                    self.check()
+                self.workflow['jobs'][job]['runs-on'] = 'ubuntu-latest'
+
+    def test_persistent_checkout_credentials_are_rejected(self):
+        self.workflow['jobs']['publication']['steps'][0]['with']['persist-credentials'] = True
+        with self.assertRaisesRegex(AssertionError, 'checkout credentials'):
+            self.check()
+
+    def test_repository_secrets_are_rejected(self):
+        self.workflow['jobs']['publication']['env'] = {'TOKEN': '${{ secrets.PUBLICATION_TOKEN }}'}
+        with self.assertRaisesRegex(AssertionError, 'repository secrets'):
+            self.check()
+
+    def test_unreviewed_classifier_is_rejected(self):
+        self.workflow['jobs']['changes']['steps'][-1]['run'] = 'echo publication=false'
+        with self.assertRaisesRegex(AssertionError, 'reviewed source classifier'):
+            self.check()
+
+    def test_unconditional_publication_is_rejected(self):
+        self.workflow['jobs']['publication']['if'] = 'true'
+        with self.assertRaisesRegex(AssertionError, 'selected canonical inputs'):
             self.check()
 
     def test_workspace_upload_is_rejected(self):
-        self.workflow['jobs']['website']['steps'][-1]['with']['path'] = '.'
+        self.workflow['jobs']['publication']['steps'][-1]['with']['path'] = '.'
         with self.assertRaisesRegex(AssertionError, 'website/dist'):
             self.check()
 
+    def test_workspace_preview_is_rejected(self):
+        self.workflow['jobs']['publication']['steps'][-2]['with']['path'] = '.'
+        with self.assertRaisesRegex(AssertionError, 'website/dist preview'):
+            self.check()
+
     def test_unchecked_upload_is_rejected(self):
-        self.workflow['jobs']['website']['steps'][-2]['run'] = 'echo unchecked'
+        self.workflow['jobs']['publication']['steps'][-3]['run'] = 'echo unchecked'
         with self.assertRaisesRegex(AssertionError, 'checks immediately'):
             self.check()
 
+    def test_publication_checks_cannot_be_skipped(self):
+        self.workflow['jobs']['publication']['steps'][-3]['if'] = 'false'
+        with self.assertRaisesRegex(AssertionError, 'cannot be skipped'):
+            self.check()
+
+    def test_failed_preview_upload_is_rejected(self):
+        self.workflow['jobs']['publication']['steps'][-2]['if'] = 'always()'
+        with self.assertRaisesRegex(AssertionError, 'unchecked failed previews'):
+            self.check()
+
     def test_unguarded_upload_is_rejected(self):
-        del self.workflow['jobs']['website']['steps'][-1]['if']
+        del self.workflow['jobs']['publication']['steps'][-1]['if']
         with self.assertRaisesRegex(AssertionError, 'canonical main'):
             self.check()
 
@@ -77,7 +126,7 @@ class DeploymentPolicyTests(unittest.TestCase):
             self.check()
 
     def test_independent_deployment_is_rejected(self):
-        del self.workflow['jobs']['deploy']['needs']
+        self.workflow['jobs']['deploy']['needs'] = ['website']
         with self.assertRaisesRegex(AssertionError, 'depend on'):
             self.check()
 
@@ -101,84 +150,63 @@ class DeploymentPolicyTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'protected'):
             self.check()
 
-    def test_prebuilt_is_opt_in(self):
-        self.workflow['on']['workflow_dispatch']['inputs']['prebuilt']['default'] = True
-        with self.assertRaisesRegex(AssertionError, 'triggers'):
+    def test_obsolete_self_hosted_job_is_rejected(self):
+        self.workflow['jobs']['prebuilt'] = {'runs-on': 'aocm-pages'}
+        with self.assertRaisesRegex(AssertionError, 'additional website jobs'):
             self.check()
 
-    def test_prebuilt_cannot_start_a_hosted_build(self):
+    def test_required_gate_cannot_silently_skip(self):
         del self.workflow['jobs']['website']['if']
-        with self.assertRaisesRegex(AssertionError, 'Skip hosted'):
+        with self.assertRaisesRegex(AssertionError, 'must run after failures'):
             self.check()
 
-    def test_prebuilt_rejects_weakened_access_gates(self):
-        prebuilt = self.workflow['jobs']['prebuilt']
-        terms = prebuilt['if'].split(' && ')
-        for index, term in enumerate(terms):
-            with self.subTest(removed=term):
-                prebuilt['if'] = ' && '.join(terms[:index] + terms[index + 1:])
-                with self.assertRaisesRegex(AssertionError, 'manual dispatch on private canonical main'):
-                    self.check()
-
-    def test_prebuilt_rejects_hosted_or_shared_runners(self):
-        for runner in ('ubuntu-latest', 'self-hosted'):
-            with self.subTest(runner=runner):
-                self.workflow['jobs']['prebuilt']['runs-on'] = runner
-                with self.assertRaisesRegex(AssertionError, 'dedicated local'):
-                    self.check()
-
-    def test_prebuilt_rejects_repository_write_permission(self):
-        self.workflow['jobs']['prebuilt']['permissions']['contents'] = 'write'
-        with self.assertRaisesRegex(AssertionError, 'permissions'):
+    def test_required_gate_cannot_ignore_failed_builds(self):
+        self.workflow['jobs']['website']['steps'][0]['run'] = 'echo passed'
+        with self.assertRaisesRegex(AssertionError, 'fail closed'):
             self.check()
 
-    def test_prebuilt_rejects_unvalidated_or_workspace_upload(self):
-        staged = self.workflow['jobs']['prebuilt']['steps']
-        for path in ('.', '${{ github.workspace }}', '${{ inputs.path }}'):
-            with self.subTest(path=path):
-                staged[1]['with']['path'] = path
-                with self.assertRaisesRegex(AssertionError, 'validated staged site'):
-                    self.check()
+    def run_gate(self, **changes):
+        script = self.workflow['jobs']['website']['steps'][0]['run']
+        env = {**os.environ, 'GITHUB_REPOSITORY': self.slug, 'GITHUB_EVENT_NAME': 'pull_request',
+               'CLASSIFICATION_RESULT': 'success', 'PUBLICATION_REQUIRED': 'true',
+               'PUBLICATION_ROUTE': 'publication', 'PUBLICATION_RESULT': 'success', **changes}
+        return subprocess.run(['bash', '-c', script], env=env, capture_output=True).returncode
 
-    def test_prebuilt_rejects_arbitrary_code_execution(self):
-        self.workflow['jobs']['prebuilt']['steps'].insert(0, {'run': 'echo unchecked'})
-        with self.assertRaisesRegex(AssertionError, 'only validates'):
-            self.check()
+    def test_required_gate_accepts_successful_full_build(self):
+        self.assertEqual(self.run_gate(), 0)
 
-    def test_staged_site_validation_requires_matching_revision_and_entry_files(self):
-        script = self.workflow['jobs']['prebuilt']['steps'][0]['run']
-        with TemporaryDirectory() as directory:
-            root = Path(directory)
-            workspace = root / '_work'
-            workspace.mkdir()
-            stage = root / 'aocm-pages'
-            site = stage / 'site'
-            site.mkdir(parents=True)
-            revision = stage / 'revision'
-            revision.write_text('a' * 40 + '\n')
-            (site / 'index.html').write_text('<html></html>')
-            (site / '.nojekyll').touch()
-            output = root / 'output'
-            env = {**os.environ, 'RUNNER_WORKSPACE': str(workspace),
-                   'GITHUB_SHA': 'a' * 40, 'GITHUB_OUTPUT': str(output)}
-            result = subprocess.run(['bash', '-c', script], env=env, capture_output=True)
-            self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertEqual(Path(output.read_text().strip().removeprefix('path=')).resolve(), site.resolve())
-            for missing in ('index.html', '.nojekyll', '../revision'):
-                path = site / missing
-                data = path.read_bytes()
-                with self.subTest(missing=missing):
-                    output.unlink(missing_ok=True)
-                    path.unlink()
-                    result = subprocess.run(['bash', '-c', script], env=env, capture_output=True)
-                    self.assertNotEqual(result.returncode, 0)
-                    self.assertFalse(output.exists())
-                    path.write_bytes(data)
-            output.unlink(missing_ok=True)
-            revision.write_text('b' * 40 + '\n')
-            result = subprocess.run(['bash', '-c', script], env=env, capture_output=True)
-            self.assertNotEqual(result.returncode, 0)
-            self.assertFalse(output.exists())
+    def test_required_gate_rejects_failed_cancelled_or_missing_full_build(self):
+        for result in ('failure', 'cancelled', 'skipped', ''):
+            with self.subTest(result=result):
+                self.assertNotEqual(self.run_gate(PUBLICATION_RESULT=result), 0)
+
+    def test_required_gate_rejects_failed_or_missing_classifier(self):
+        for result in ('failure', 'cancelled', 'skipped', ''):
+            with self.subTest(result=result):
+                self.assertNotEqual(self.run_gate(CLASSIFICATION_RESULT=result), 0)
+
+    def test_source_only_pr_accepts_a_deliberately_skipped_publication(self):
+        self.assertEqual(self.run_gate(PUBLICATION_REQUIRED='false', PUBLICATION_ROUTE='source-only',
+                                      PUBLICATION_RESULT='skipped'), 0)
+
+    def test_source_only_gate_cannot_skip_publication_on_main(self):
+        for event in ('push', 'workflow_dispatch'):
+            with self.subTest(event=event):
+                self.assertNotEqual(self.run_gate(GITHUB_EVENT_NAME=event, PUBLICATION_REQUIRED='false',
+                                                 PUBLICATION_ROUTE='source-only', PUBLICATION_RESULT='skipped'), 0)
+
+    def test_fork_gate_accepts_only_nonpublishing_fork_runs(self):
+        self.assertEqual(self.run_gate(GITHUB_REPOSITORY='example/fork', PUBLICATION_REQUIRED='false',
+                                      PUBLICATION_ROUTE='fork', PUBLICATION_RESULT='skipped'), 0)
+        self.assertNotEqual(self.run_gate(PUBLICATION_REQUIRED='false', PUBLICATION_ROUTE='fork',
+                                         PUBLICATION_RESULT='skipped'), 0)
+        self.assertNotEqual(self.run_gate(GITHUB_REPOSITORY='example/fork'), 0)
+
+    def test_required_gate_rejects_unknown_or_conflicting_routes(self):
+        for required, route in [('false', 'publication'), ('true', 'source-only'),
+                                ('true', 'fork'), ('false', ''), ('', 'source-only')]:
+            with self.subTest(required=required, route=route):
+                self.assertNotEqual(self.run_gate(PUBLICATION_REQUIRED=required, PUBLICATION_ROUTE=route), 0)
 
 
 class SnapshotSourceTests(unittest.TestCase):
@@ -250,6 +278,7 @@ class GeneratedDocumentationTests(unittest.TestCase):
                 'sourceHashes': {'README.md': hashlib.sha256((self.root / 'README.md').read_bytes()).hexdigest()},
                 'files': {member_name: hashlib.sha256(data).hexdigest()},
             }
+            manifest.update(partition_inputs(manifest['sourceHashes']))
             (output / manifest_name).write_text(json.dumps(manifest))
 
     def check(self, **kwargs):
@@ -310,6 +339,67 @@ class GeneratedDocumentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'revision does not contain its source'):
             self.check()
 
+    def add_generated_input(self):
+        path = self.root / 'formalization/status.json'
+        path.parent.mkdir()
+        path.write_text('{"blocks": []}\n')
+        for name in ('manifest.json', 'blueprint-manifest.json'):
+            manifest_path = self.root / 'website/reference' / name
+            manifest = json.loads(manifest_path.read_text())
+            manifest['sourceHashes']['formalization/status.json'] = hashlib.sha256(path.read_bytes()).hexdigest()
+            manifest.update(partition_inputs(manifest['sourceHashes']))
+            manifest_path.write_text(json.dumps(manifest))
+        return path
+
+    def test_generated_inputs_need_not_be_committed(self):
+        self.write_artifacts()
+        self.add_generated_input()
+        self.assertEqual(self.git('ls-files', 'formalization/status.json'), b'')
+        self.assertEqual(self.check(), {self.revision})
+
+    def test_changed_generated_input_is_rejected(self):
+        self.write_artifacts()
+        self.add_generated_input().write_text('{"blocks": ["changed"]}\n')
+        with self.assertRaisesRegex(ValueError, 'Stale documentation source'):
+            self.check()
+
+    def test_matching_generated_input_hash_cannot_hide_a_credential(self):
+        self.write_artifacts()
+        generated = self.add_generated_input()
+        secret = 'github_pat_' + 'x' * 30
+        generated.write_text(json.dumps({'token': secret}))
+        for name in ('manifest.json', 'blueprint-manifest.json'):
+            path = self.root / 'website/reference' / name
+            manifest = json.loads(path.read_text())
+            manifest['sourceHashes']['formalization/status.json'] = hashlib.sha256(generated.read_bytes()).hexdigest()
+            manifest.update(partition_inputs(manifest['sourceHashes']))
+            path.write_text(json.dumps(manifest))
+        with self.assertRaisesRegex(ValueError, 'credential-shaped') as error:
+            self.check()
+        self.assertNotIn(secret, str(error.exception))
+
+    def test_authored_input_cannot_be_reclassified_to_bypass_git_check(self):
+        self.write_artifacts()
+        path = self.root / 'website/reference/manifest.json'
+        manifest = json.loads(path.read_text())
+        manifest['generatedInputHashes'] = manifest['authoredSourceHashes']
+        manifest['authoredSourceHashes'] = {}
+        path.write_text(json.dumps(manifest))
+        with self.assertRaisesRegex(ValueError, 'input partition'):
+            self.check()
+
+    def test_input_partition_cannot_omit_or_overlap_entries(self):
+        self.write_artifacts()
+        self.add_generated_input()
+        path = self.root / 'website/reference/manifest.json'
+        original = json.loads(path.read_text())
+        for invalid in ({}, {**original['generatedInputHashes'], **original['authoredSourceHashes']}):
+            with self.subTest(entries=list(invalid)):
+                manifest = {**original, 'generatedInputHashes': invalid}
+                path.write_text(json.dumps(manifest))
+                with self.assertRaisesRegex(ValueError, 'input partition'):
+                    self.check()
+
 
 class HistoryBoundaryTests(unittest.TestCase):
     def setUp(self):
@@ -338,6 +428,36 @@ class HistoryBoundaryTests(unittest.TestCase):
         self.commit('README.md', 'Project and build instructions\n')
         commits, blobs, links = check_history(self.root, self.pattern)
         self.assertEqual((commits, blobs, links), (2, 2, set()))
+
+    def test_former_generated_output_remains_subject_to_history_scan(self):
+        self.commit('formalization/status.json', '{"blocks": []}\n')
+        self.git('rm', '-q', 'formalization/status.json')
+        self.commit('README.md', 'Source-only project\n')
+        commits, _, links = check_history(self.root, self.pattern)
+        self.assertEqual((commits, links), (2, set()))
+
+    def test_generated_path_does_not_hide_historical_credentials(self):
+        self.commit('formalization/status.json', 'ghp_' + 'x' * 30)
+        self.git('rm', '-q', 'formalization/status.json')
+        self.commit('README.md', 'Source-only project\n')
+        with self.assertRaisesRegex(ValueError, 'credential-shaped'):
+            check_history(self.root, self.pattern)
+
+    def test_current_generated_outputs_are_rejected(self):
+        for name in ['formalization/status.json', 'paper/validation.json',
+                     'output/pdf/aocm.pdf', 'formalization/validation/comparator.json',
+                     'formalization/verso/AOCMVerso/Chapters/Chapter6.lean',
+                     'formalization/verso/AOCMVerso/Declarations/Formal6.lean',
+                     'coverage/generated/topics.json', 'coverage/generated/unreviewed.json',
+                     'website/dist/verification.json', 'website/public/verification.json',
+                     'website/_data/coverage.json']:
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, 'outside Git'):
+                check_source_path(name)
+
+    def test_handwritten_blueprint_support_remains_a_source(self):
+        name = 'formalization/verso/AOCMVerso/Support.lean'
+        self.assertFalse(is_generated_input(name))
+        check_source_path(name)
 
     def test_deleted_private_file_still_fails(self):
         self.commit('research/journal.tex', 'Private draft\n')
@@ -384,6 +504,43 @@ class HistoryBoundaryTests(unittest.TestCase):
         with self.assertRaises(ValueError) as error:
             check_text(data, 'fixture')
         self.assertNotIn(data.decode(), str(error.exception))
+
+
+class VerificationRecordTests(unittest.TestCase):
+    def setUp(self):
+        self.directory = TemporaryDirectory()
+        self.addCleanup(self.directory.cleanup)
+        self.root = Path(self.directory.name)
+        for name in ['formalization/validation/last-run.json',
+                     'formalization/validation/axioms.json',
+                     'formalization/validation/architecture.json',
+                     'formalization/validation/comparator.json',
+                     'formalization/status.json', 'paper/validation.json',
+                     'website/public/verification.json', 'website/dist/verification.json']:
+            path = self.root / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text('{}\n')
+        self.pattern = re.compile(rb'example\.invalid/blob/([0-9a-f]{40})/')
+
+    def test_generated_verification_records_are_scanned(self):
+        self.assertEqual(check_verification_records(self.root, self.pattern), set())
+
+    def test_unarchived_verification_report_cannot_hide_a_secret(self):
+        token = 'ghp_' + 'x' * 30
+        (self.root / 'formalization/validation/comparator.json').write_text(token)
+        with self.assertRaisesRegex(ValueError, 'credential-shaped') as error:
+            check_verification_records(self.root, self.pattern)
+        self.assertNotIn(token, str(error.exception))
+
+    def test_missing_report_is_rejected(self):
+        (self.root / 'paper/validation.json').unlink()
+        with self.assertRaisesRegex(ValueError, 'Missing or non-regular'):
+            check_verification_records(self.root, self.pattern)
+
+    def test_changed_published_aggregate_is_rejected(self):
+        (self.root / 'website/dist/verification.json').write_text('{"changed": true}\n')
+        with self.assertRaisesRegex(ValueError, 'differs from its generated input'):
+            check_verification_records(self.root, self.pattern)
 
 
 if __name__ == '__main__':

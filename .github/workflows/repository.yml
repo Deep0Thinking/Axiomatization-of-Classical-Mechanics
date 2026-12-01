@@ -9,13 +9,33 @@ on:
 permissions:
   contents: read
 
+env:
+  LEAN_NUM_THREADS: '2'
+
 concurrency:
   group: repository-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  changes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      paper: ${{ steps.scope.outputs.paper }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Classify changed source inputs
+        id: scope
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}
+        run: python3 scripts/ci_changes.py --event "$GITHUB_EVENT_NAME" --base-ref "$PR_BASE_SHA" --repository "$GITHUB_REPOSITORY" --github-output "$GITHUB_OUTPUT"
+
   structure:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -26,19 +46,14 @@ jobs:
           python-version: '3.12'
       - name: Install validation dependencies
         run: python3 -m pip install -r requirements.txt
-      - name: Check repository paths, guide links and paper inputs
-        run: python3 scripts/check_repository.py
-      - name: Check Lean dependency policy
+      - name: Check source structure and Lean dependency policy
         run: |
-          python3 scripts/test_lean_architecture.py
+          python3 scripts/check_repository.py
           python3 scripts/check_lean_architecture.py
-      - name: Check validation report comparison rules
-        run: |
-          python3 scripts/test_formalization_validation.py
-          python3 scripts/test_comparator_validation.py
-          python3 scripts/test_palomar_validation.py
-          python3 scripts/test_paper_validation.py
-          python3 scripts/test_public_boundary.py
+      - name: Check build and verification tools
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Check the public source boundary
+        run: python3 scripts/check_public_release.py --source-only
 
   lean:
     runs-on: ubuntu-latest
@@ -48,6 +63,9 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - name: Install the pinned toolchain and restore dependency caches
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
@@ -58,15 +76,34 @@ jobs:
           lint: 'false'
           use-mathlib-cache: 'true'
           use-github-cache: 'true'
-      - name: Build library and contracts; rerun and compare the trust audit
-        run: python3 scripts/check_formalization.py --check --timeout 3600
-      - name: Check Comparator record freshness
-        run: python3 scripts/check_comparator.py --check-record
+      - name: Build library and contracts; perform a fresh trust audit
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            python3 scripts/check_formalization.py --baseline-ref "$PR_BASE_SHA" --timeout 3600
+          else
+            python3 scripts/check_formalization.py --timeout 3600
+          fi
       - name: Build independent submission statements and proofs
         working-directory: formalization
         run: lake build Palomar.Challenge Palomar.Solution
+      - name: Retain the generated Lean audit
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lean-audit
+          path: |
+            formalization/validation/last-run.json
+            formalization/validation/axioms.json
+            formalization/validation/architecture.json
+          retention-days: 14
+          if-no-files-found: warn
 
   paper:
+    needs: changes
+    if: needs.changes.outputs.paper == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -74,23 +111,24 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - name: Install paper build dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends latexmk lmodern texlive-bibtex-extra texlive-latex-extra texlive-fonts-recommended texlive-science
-          python3 -m venv .venv
-          .venv/bin/python -m pip install -r requirements.txt
-      - name: Check manuscript and Blueprint validators
-        run: .venv/bin/python scripts/test_verso_blueprint.py
-      - name: Verify the distributed manuscript
+          python3 -m pip install -r requirements.txt
+      - name: Build and verify the manuscript
         run: |
-          .venv/bin/python scripts/paper_validation.py
-          .venv/bin/python scripts/build_coverage.py --check
-          .venv/bin/python scripts/check_public_release.py --source-only
-      - name: Rebuild manuscript and source correspondence
-        run: |
-          .venv/bin/python scripts/build_paper.py
-          .venv/bin/python scripts/build_formalization_status.py
-          # TeX versions can change pagination; resolve locations in the rebuilt PDF.
-          .venv/bin/python scripts/build_coverage.py
-          .venv/bin/python scripts/build_coverage.py --check
+          python3 scripts/build_paper.py
+          python3 scripts/paper_validation.py
+      - name: Retain the manuscript preview
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: manuscript-preview
+          path: |
+            output/pdf/aocm.pdf
+            paper/validation.json
+          retention-days: 14
+          if-no-files-found: error

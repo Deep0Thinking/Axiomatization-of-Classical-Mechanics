@@ -82,7 +82,9 @@ for(const [file,expected]of Object.entries(nativeAssets))
   assert.equal(hash(join(packageRoot,'static',file)),expected,`Default doc-gen4 asset changed: ${file}`);
 const packageManifest=JSON.parse(readFileSync(join(root,'formalization/docbuild/lake-manifest.json'),'utf8'));
 const generator=packageManifest.packages.find(p=>p.url==='https://github.com/leanprover/doc-gen4');
-const sourceHashes=Object.fromEntries(sourceFiles.map(f=>[f,hash(join(root,f))]));
+const authoredSourceHashes=Object.fromEntries(sourceFiles.map(f=>[f,hash(join(root,f))]));
+const generatedInputHashes={'formalization/validation/last-run.json':hash(join(root,'formalization/validation/last-run.json'))};
+const sourceHashes={...authoredSourceHashes,...generatedInputHashes};
 const files=Object.fromEntries(readdirSync(output,{recursive:true}).filter(f=>statSync(join(output,f)).isFile()).sort().map(f=>[f,hash(join(output,f))]));
 const publishedModules=modules.map(m=>({name:m.name,path:'documentation/'+m.name.replaceAll('.','/')+'.html'}));
 const declarations=modules.flatMap(m=>m.declarations.filter(d=>anchors.get(m.name.replaceAll('.','/')+'.html').has(d.info.name)).map(d=>({name:d.info.name,kind:d.info.kind,module:m.name,href:'documentation/'+m.name.replaceAll('.','/')+'.html#'+encodeURIComponent(d.info.name)})));
@@ -99,5 +101,5 @@ with tarfile.open(fileobj=buf,mode='w',format=tarfile.PAX_FORMAT) as out:
   info.size=len(data); info.mode=0o644; info.mtime=0
   out.addfile(info,io.BytesIO(data))
 Path(sys.argv[2]).write_bytes(gzip.compress(buf.getvalue(),compresslevel=9,mtime=0))`,output,archive]);
-writeFileSync(join(website,'reference/manifest.json'),JSON.stringify({generator:{name:'doc-gen4',revision:generator.rev},revision,sha256:hash(archive),sourceHashes,files,nativeAssets,modules:publishedModules,declarations},null,2)+'\n');
+writeFileSync(join(website,'reference/manifest.json'),JSON.stringify({generator:{name:'doc-gen4',revision:generator.rev},revision,sha256:hash(archive),sourceHashes,authoredSourceHashes,generatedInputHashes,files,nativeAssets,modules:publishedModules,declarations},null,2)+'\n');
 console.log(`Saved default doc-gen4 site: ${publishedModules.length} modules, ${declarations.length} declarations, ${Object.keys(files).length} files.`);
