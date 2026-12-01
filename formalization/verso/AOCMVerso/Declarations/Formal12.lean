@@ -429,7 +429,7 @@ Paper: [Proposition 12.25 (Rod-forest constraint regularity)](/chapter-12/#paper
 :::theorem "lean:AOCM.RodForest.Geometry.exists_configuration" (lean := "AOCM.RodForest.Geometry.exists_configuration") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.Geometry.exists_configuration`
 
-Paper: [Definition 12.26 (Rod-forest configuration manifold)](/chapter-12/#paper-12-26), [Definition 12.50 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-50).
+Paper: [Definition 12.26 (Rod-forest configuration manifold)](/chapter-12/#paper-12-26), [Definition 12.52 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-52).
 :::
 
 :::definition "lean:AOCM.RodForest.Geometry.configuration" (lean := "AOCM.RodForest.Geometry.configuration") (autoDeps := true) (parent := "section-12")
@@ -477,7 +477,7 @@ Paper: [Definition 12.30 (Rod-forest evolution domain)](/chapter-12/#paper-12-30
 :::definition "lean:AOCM.RodForest.MechanicalData.domain" (lean := "AOCM.RodForest.MechanicalData.domain") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.domain`
 
-Paper: [Definition 12.30 (Rod-forest evolution domain)](/chapter-12/#paper-12-30), [Definition 12.54 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-54).
+Paper: [Definition 12.30 (Rod-forest evolution domain)](/chapter-12/#paper-12-30), [Definition 12.56 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-56).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.admitted_nonempty" (lean := "AOCM.RodForest.MechanicalData.admitted_nonempty") (autoDeps := true) (parent := "section-12")
@@ -489,19 +489,19 @@ Paper: [Definition 12.30 (Rod-forest evolution domain)](/chapter-12/#paper-12-30
 :::definition "lean:AOCM.RodForest.MechanicalData.ambientMetric" (lean := "AOCM.RodForest.MechanicalData.ambientMetric") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.ambientMetric`
 
-Paper: [Definition 12.31 (Rod forest (holonomic Newtonian model))](/chapter-12/#paper-12-31), [Definition 12.54 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-54).
+Paper: [Definition 12.31 (Rod forest (holonomic Newtonian model))](/chapter-12/#paper-12-31), [Definition 12.56 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-56).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.ambientApplied" (lean := "AOCM.RodForest.MechanicalData.ambientApplied") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.ambientApplied`
 
-Paper: [Definition 12.31 (Rod forest (holonomic Newtonian model))](/chapter-12/#paper-12-31), [Definition 12.54 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-54).
+Paper: [Definition 12.31 (Rod forest (holonomic Newtonian model))](/chapter-12/#paper-12-31), [Definition 12.56 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-56).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.mechanicalModel" (lean := "AOCM.RodForest.MechanicalData.mechanicalModel") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.mechanicalModel`
 
-Paper: [Definition 12.31 (Rod forest (holonomic Newtonian model))](/chapter-12/#paper-12-31), [Definition 12.54 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-54).
+Paper: [Definition 12.31 (Rod forest (holonomic Newtonian model))](/chapter-12/#paper-12-31), [Definition 12.56 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-56).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.potentialDecomposition" (lean := "AOCM.RodForest.MechanicalData.potentialDecomposition") (autoDeps := true) (parent := "section-12")
@@ -513,13 +513,13 @@ Paper: [Definition 12.31 (Rod forest (holonomic Newtonian model))](/chapter-12/#
 :::theorem "lean:AOCM.RodForest.MechanicalData.existsUnique_initialState" (lean := "AOCM.RodForest.MechanicalData.existsUnique_initialState") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.existsUnique_initialState`
 
-Paper: [Proposition 12.32 (Rod-forest initial-state representation)](/chapter-12/#paper-12-32), [Theorem 12.33 (Rod-forest initial-value problem)](/chapter-12/#paper-12-33), [Proposition 12.56 (Cart–pendulum initial-value problem)](/chapter-12/#paper-12-56).
+Paper: [Proposition 12.32 (Rod-forest initial-state representation)](/chapter-12/#paper-12-32), [Theorem 12.33 (Rod-forest initial-value problem)](/chapter-12/#paper-12-33), [Proposition 12.58 (Cart–pendulum initial-value problem)](/chapter-12/#paper-12-58).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion" (lean := "AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion`
 
-Paper: [Theorem 12.33 (Rod-forest initial-value problem)](/chapter-12/#paper-12-33), [Proposition 12.56 (Cart–pendulum initial-value problem)](/chapter-12/#paper-12-56).
+Paper: [Theorem 12.33 (Rod-forest initial-value problem)](/chapter-12/#paper-12-33), [Proposition 12.58 (Cart–pendulum initial-value problem)](/chapter-12/#paper-12-58).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.constraint_curvature" (lean := "AOCM.RodForest.MechanicalData.constraint_curvature") (autoDeps := true) (parent := "section-12")
@@ -573,7 +573,7 @@ Paper: [Definition 12.36 (Rod-forest reaction multipliers)](/chapter-12/#paper-1
 :::theorem "lean:AOCM.RodForest.MechanicalData.reaction_formula" (lean := "AOCM.RodForest.MechanicalData.reaction_formula") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.reaction_formula`
 
-Paper: [Proposition 12.37 (Rod-forest reaction reconstruction)](/chapter-12/#paper-12-37), [Proposition 12.57 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-57).
+Paper: [Proposition 12.37 (Rod-forest reaction reconstruction)](/chapter-12/#paper-12-37), [Proposition 12.59 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-59).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.reaction_cartesian" (lean := "AOCM.RodForest.MechanicalData.reaction_cartesian") (autoDeps := true) (parent := "section-12")
@@ -603,7 +603,7 @@ Paper: [Definition 12.39 (Rod-forest mechanical energy)](/chapter-12/#paper-12-3
 :::theorem "lean:AOCM.RodForest.MechanicalData.energy_formula" (lean := "AOCM.RodForest.MechanicalData.energy_formula") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.energy_formula`
 
-Paper: [Definition 12.39 (Rod-forest mechanical energy)](/chapter-12/#paper-12-39), [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59).
+Paper: [Definition 12.39 (Rod-forest mechanical energy)](/chapter-12/#paper-12-39), [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.residual_power" (lean := "AOCM.RodForest.MechanicalData.residual_power") (autoDeps := true) (parent := "section-12")
@@ -615,281 +615,299 @@ Paper: [Proposition 12.40 (Rod-forest energy balance)](/chapter-12/#paper-12-40)
 :::theorem "lean:AOCM.RodForest.MechanicalData.energy_balance_on_motion" (lean := "AOCM.RodForest.MechanicalData.energy_balance_on_motion") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.energy_balance_on_motion`
 
-Paper: [Proposition 12.40 (Rod-forest energy balance)](/chapter-12/#paper-12-40), [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59), [Proposition 12.60 (Cart–pendulum dissipation)](/chapter-12/#paper-12-60).
+Paper: [Proposition 12.40 (Rod-forest energy balance)](/chapter-12/#paper-12-40), [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61), [Proposition 12.62 (Cart–pendulum dissipation)](/chapter-12/#paper-12-62).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.reaction_power_zero" (lean := "AOCM.RodForest.MechanicalData.reaction_power_zero") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.reaction_power_zero`
 
-Paper: [Proposition 12.40 (Rod-forest energy balance)](/chapter-12/#paper-12-40), [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59).
+Paper: [Proposition 12.40 (Rod-forest energy balance)](/chapter-12/#paper-12-40), [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61).
+:::
+
+:::theorem "lean:AOCM.RodForest.MechanicalData.work_balance" (lean := "AOCM.RodForest.MechanicalData.work_balance") (autoDeps := true) (parent := "section-12")
+`AOCM.RodForest.MechanicalData.work_balance`
+
+Paper: [Proposition 12.41 (Rod-forest work balance)](/chapter-12/#paper-12-41).
+:::
+
+:::theorem "lean:AOCM.RodForest.MechanicalData.parameterWork_eq_ambient" (lean := "AOCM.RodForest.MechanicalData.parameterWork_eq_ambient") (autoDeps := true) (parent := "section-12")
+`AOCM.RodForest.MechanicalData.parameterWork_eq_ambient`
+
+Paper: [Proposition 12.41 (Rod-forest work balance)](/chapter-12/#paper-12-41).
+:::
+
+:::theorem "lean:AOCM.RodForest.MechanicalData.net_work_le_parameter_of_energy_eq" (lean := "AOCM.RodForest.MechanicalData.net_work_le_parameter_of_energy_eq") (autoDeps := true) (parent := "section-12")
+`AOCM.RodForest.MechanicalData.net_work_le_parameter_of_energy_eq`
+
+Paper: [Proposition 12.42 (Rod-forest passive cyclic work bound)](/chapter-12/#paper-12-42).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical" (lean := "AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical`
 
-Paper: [Proposition 12.41 (Rod-forest rest criterion)](/chapter-12/#paper-12-41).
+Paper: [Proposition 12.43 (Rod-forest rest criterion)](/chapter-12/#paper-12-43).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.residual" (lean := "AOCM.RodForest.MechanicalData.residual") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.residual`
 
-Paper: [Definition 12.42 (Rod-forest residual force)](/chapter-12/#paper-12-42).
+Paper: [Definition 12.44 (Rod-forest residual force)](/chapter-12/#paper-12-44).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.ambientResidual" (lean := "AOCM.RodForest.MechanicalData.ambientResidual") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.ambientResidual`
 
-Paper: [Definition 12.42 (Rod-forest residual force)](/chapter-12/#paper-12-42).
+Paper: [Definition 12.44 (Rod-forest residual force)](/chapter-12/#paper-12-44).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.lagrangian" (lean := "AOCM.RodForest.MechanicalData.lagrangian") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.lagrangian`
 
-Paper: [Definition 12.43 (Rod-forest natural Lagrangian)](/chapter-12/#paper-12-43).
+Paper: [Definition 12.45 (Rod-forest natural Lagrangian)](/chapter-12/#paper-12-45).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.hamiltonian" (lean := "AOCM.RodForest.MechanicalData.hamiltonian") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.hamiltonian`
 
-Paper: [Definition 12.44 (Rod-forest natural Hamiltonian)](/chapter-12/#paper-12-44).
+Paper: [Definition 12.46 (Rod-forest natural Hamiltonian)](/chapter-12/#paper-12-46).
 :::
 
 :::definition "lean:AOCM.Hamiltonian.IsForcedMotion" (lean := "AOCM.Hamiltonian.IsForcedMotion") (autoDeps := true) (parent := "section-12")
 `AOCM.Hamiltonian.IsForcedMotion`
 
-Paper: [Definition 12.45 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-45).
+Paper: [Definition 12.47 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-47).
 :::
 
 :::definition "lean:AOCM.Hamiltonian.forcedField" (lean := "AOCM.Hamiltonian.forcedField") (autoDeps := true) (parent := "section-12")
 `AOCM.Hamiltonian.forcedField`
 
-Paper: [Definition 12.45 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-45).
+Paper: [Definition 12.47 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-47).
 :::
 
 :::definition "lean:AOCM.Hamiltonian.externalWork" (lean := "AOCM.Hamiltonian.externalWork") (autoDeps := true) (parent := "section-12")
 `AOCM.Hamiltonian.externalWork`
 
-Paper: [Definition 12.45 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-45).
+Paper: [Definition 12.47 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-47).
 :::
 
 :::definition "lean:AOCM.Lagrangian.Branch.phaseForce" (lean := "AOCM.Lagrangian.Branch.phaseForce") (autoDeps := true) (parent := "section-12")
 `AOCM.Lagrangian.Branch.phaseForce`
 
-Paper: [Definition 12.45 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-45).
+Paper: [Definition 12.47 (Forced Hamiltonian motion (rod forests))](/chapter-12/#paper-12-47).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedEulerLagrange" (lean := "AOCM.RodForest.MechanicalData.ideal_iff_forcedEulerLagrange") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.ideal_iff_forcedEulerLagrange`
 
-Paper: [Theorem 12.46 (Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests))](/chapter-12/#paper-12-46).
+Paper: [Theorem 12.48 (Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests))](/chapter-12/#paper-12-48).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.ideal_iff_lagrangeDAlembert" (lean := "AOCM.RodForest.MechanicalData.ideal_iff_lagrangeDAlembert") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.ideal_iff_lagrangeDAlembert`
 
-Paper: [Theorem 12.46 (Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests))](/chapter-12/#paper-12-46).
+Paper: [Theorem 12.48 (Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests))](/chapter-12/#paper-12-48).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian" (lean := "AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian`
 
-Paper: [Theorem 12.46 (Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests))](/chapter-12/#paper-12-46), [Proposition 12.55 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-55).
+Paper: [Theorem 12.48 (Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests))](/chapter-12/#paper-12-48), [Proposition 12.57 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-57).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique" (lean := "AOCM.RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique`
 
-Paper: [Proposition 12.47 (Forced phase-motion correspondence (rod forests))](/chapter-12/#paper-12-47).
+Paper: [Proposition 12.49 (Forced phase-motion correspondence (rod forests))](/chapter-12/#paper-12-49).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.forcedHamiltonian_history_bijection" (lean := "AOCM.RodForest.MechanicalData.forcedHamiltonian_history_bijection") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.forcedHamiltonian_history_bijection`
 
-Paper: [Proposition 12.47 (Forced phase-motion correspondence (rod forests))](/chapter-12/#paper-12-47).
+Paper: [Proposition 12.49 (Forced phase-motion correspondence (rod forests))](/chapter-12/#paper-12-49).
 :::
 
 :::definition "lean:AOCM.CartChainBenchmark.Parameters" (lean := "AOCM.CartChainBenchmark.Parameters") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters`
 
-Paper: [Definition 12.48 (Cart–pendulum parameter tuple)](/chapter-12/#paper-12-48).
+Paper: [Definition 12.50 (Cart–pendulum parameter tuple)](/chapter-12/#paper-12-50).
 :::
 
 :::definition "lean:AOCM.CartChainBenchmark.forestGeometry" (lean := "AOCM.CartChainBenchmark.forestGeometry") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.forestGeometry`
 
-Paper: [Definition 12.49 (Cart–pendulum geometry)](/chapter-12/#paper-12-49), [Definition 12.50 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-50).
+Paper: [Definition 12.51 (Cart–pendulum geometry)](/chapter-12/#paper-12-51), [Definition 12.52 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-52).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.forestGeometry_equations" (lean := "AOCM.CartChainBenchmark.forestGeometry_equations") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.forestGeometry_equations`
 
-Paper: [Definition 12.50 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-50), [Proposition 12.57 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-57).
+Paper: [Definition 12.52 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-52), [Proposition 12.59 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-59).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.forestGeometry_restingPosition" (lean := "AOCM.CartChainBenchmark.forestGeometry_restingPosition") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.forestGeometry_restingPosition`
 
-Paper: [Definition 12.50 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-50), [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53).
+Paper: [Definition 12.52 (Cart–pendulum configuration manifold)](/chapter-12/#paper-12-52), [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_dimension" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_dimension") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_dimension`
 
-Paper: [Proposition 12.51 (Cart–pendulum degrees of freedom)](/chapter-12/#paper-12-51).
+Paper: [Proposition 12.53 (Cart–pendulum degrees of freedom)](/chapter-12/#paper-12-53).
 :::
 
 :::definition "lean:AOCM.CartChainBenchmark.Parameters.potentialValue" (lean := "AOCM.CartChainBenchmark.Parameters.potentialValue") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.potentialValue`
 
-Paper: [Definition 12.52 (Cart–pendulum potential)](/chapter-12/#paper-12-52).
+Paper: [Definition 12.54 (Cart–pendulum potential)](/chapter-12/#paper-12-54).
 :::
 
 :::definition "lean:AOCM.CartChainBenchmark.Parameters.ambientPotential" (lean := "AOCM.CartChainBenchmark.Parameters.ambientPotential") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.ambientPotential`
 
-Paper: [Definition 12.52 (Cart–pendulum potential)](/chapter-12/#paper-12-52).
+Paper: [Definition 12.54 (Cart–pendulum potential)](/chapter-12/#paper-12-54).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt" (lean := "AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt`
 
-Paper: [Definition 12.52 (Cart–pendulum potential)](/chapter-12/#paper-12-52), [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53).
+Paper: [Definition 12.54 (Cart–pendulum potential)](/chapter-12/#paper-12-54), [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55).
 :::
 
 :::definition "lean:AOCM.CartChainBenchmark.Parameters.forestData" (lean := "AOCM.CartChainBenchmark.Parameters.forestData") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData`
 
-Paper: [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53), [Definition 12.54 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-54).
+Paper: [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55), [Definition 12.56 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-56).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.collisionFree_isOpen" (lean := "AOCM.CartChainBenchmark.collisionFree_isOpen") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.collisionFree_isOpen`
 
-Paper: [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53).
+Paper: [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.restingPosition_collisionFree" (lean := "AOCM.CartChainBenchmark.Parameters.restingPosition_collisionFree") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.restingPosition_collisionFree`
 
-Paper: [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53).
+Paper: [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55).
 :::
 
 :::theorem "lean:AOCM.Particles.harmonicDrive_onStates_smooth" (lean := "AOCM.Particles.harmonicDrive_onStates_smooth") (autoDeps := true) (parent := "section-12")
 `AOCM.Particles.harmonicDrive_onStates_smooth`
 
-Paper: [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53).
+Paper: [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_equations" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_equations") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_equations`
 
-Paper: [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53), [Proposition 12.56 (Cart–pendulum initial-value problem)](/chapter-12/#paper-12-56).
+Paper: [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55), [Proposition 12.58 (Cart–pendulum initial-value problem)](/chapter-12/#paper-12-58).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_applied" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_applied") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_applied`
 
-Paper: [Definition 12.53 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-53), [Definition 12.54 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-54).
+Paper: [Definition 12.55 (Cart–pendulum mechanical data)](/chapter-12/#paper-12-55), [Definition 12.56 (Cart–pendulum (holonomic Newtonian model))](/chapter-12/#paper-12-56).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.ideal_iff_evolution" (lean := "AOCM.RodForest.MechanicalData.ideal_iff_evolution") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.ideal_iff_evolution`
 
-Paper: [Proposition 12.55 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-55).
+Paper: [Proposition 12.57 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-57).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.rail_reaction_work" (lean := "AOCM.RodForest.MechanicalData.rail_reaction_work") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.rail_reaction_work`
 
-Paper: [Proposition 12.57 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-57).
+Paper: [Proposition 12.59 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-59).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.rod_reaction_work" (lean := "AOCM.RodForest.MechanicalData.rod_reaction_work") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.rod_reaction_work`
 
-Paper: [Proposition 12.57 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-57).
+Paper: [Proposition 12.59 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-59).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.forestGeometry_link" (lean := "AOCM.CartChainBenchmark.forestGeometry_link") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.forestGeometry_link`
 
-Paper: [Proposition 12.57 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-57).
+Paper: [Proposition 12.59 (Cart–pendulum reaction forces)](/chapter-12/#paper-12-59).
 :::
 
 :::definition "lean:AOCM.RodForest.MechanicalData.tension" (lean := "AOCM.RodForest.MechanicalData.tension") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.tension`
 
-Paper: [Definition 12.58 (Cart–pendulum rod tension)](/chapter-12/#paper-12-58).
+Paper: [Definition 12.60 (Cart–pendulum rod tension)](/chapter-12/#paper-12-60).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.rodForce_eq_tension" (lean := "AOCM.RodForest.MechanicalData.rodForce_eq_tension") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.rodForce_eq_tension`
 
-Paper: [Definition 12.58 (Cart–pendulum rod tension)](/chapter-12/#paper-12-58).
+Paper: [Definition 12.60 (Cart–pendulum rod tension)](/chapter-12/#paper-12-60).
 :::
 
 :::theorem "lean:AOCM.Cartesian.potentialOfConfiguration_timeDerivative" (lean := "AOCM.Cartesian.potentialOfConfiguration_timeDerivative") (autoDeps := true) (parent := "section-12")
 `AOCM.Cartesian.potentialOfConfiguration_timeDerivative`
 
-Paper: [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59), [Proposition 12.60 (Cart–pendulum dissipation)](/chapter-12/#paper-12-60), [Proposition 12.61 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-61).
+Paper: [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61), [Proposition 12.62 (Cart–pendulum dissipation)](/chapter-12/#paper-12-62), [Proposition 12.63 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-63).
 :::
 
 :::theorem "lean:AOCM.Particles.harmonicDrive_power" (lean := "AOCM.Particles.harmonicDrive_power") (autoDeps := true) (parent := "section-12")
 `AOCM.Particles.harmonicDrive_power`
 
-Paper: [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59), [Proposition 12.60 (Cart–pendulum dissipation)](/chapter-12/#paper-12-60), [Proposition 12.61 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-61).
+Paper: [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61), [Proposition 12.62 (Cart–pendulum dissipation)](/chapter-12/#paper-12-62), [Proposition 12.63 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-63).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_balance" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_energy_balance") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_energy_balance`
 
-Paper: [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59).
+Paper: [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_energy") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_energy`
 
-Paper: [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59).
+Paper: [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_potential_timeDerivative" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_potential_timeDerivative") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_potential_timeDerivative`
 
-Paper: [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59).
+Paper: [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_drive_power" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_drive_power") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_drive_power`
 
-Paper: [Proposition 12.59 (Cart–pendulum energy balance)](/chapter-12/#paper-12-59).
+Paper: [Proposition 12.61 (Cart–pendulum energy balance)](/chapter-12/#paper-12-61).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.energy_rate_nonpos" (lean := "AOCM.RodForest.MechanicalData.energy_rate_nonpos") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.energy_rate_nonpos`
 
-Paper: [Proposition 12.60 (Cart–pendulum dissipation)](/chapter-12/#paper-12-60).
+Paper: [Proposition 12.62 (Cart–pendulum dissipation)](/chapter-12/#paper-12-62).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_rate_nonpos" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_energy_rate_nonpos") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_energy_rate_nonpos`
 
-Paper: [Proposition 12.60 (Cart–pendulum dissipation)](/chapter-12/#paper-12-60).
+Paper: [Proposition 12.62 (Cart–pendulum dissipation)](/chapter-12/#paper-12-62).
 :::
 
 :::theorem "lean:AOCM.RodForest.MechanicalData.energy_conserved" (lean := "AOCM.RodForest.MechanicalData.energy_conserved") (autoDeps := true) (parent := "section-12")
 `AOCM.RodForest.MechanicalData.energy_conserved`
 
-Paper: [Proposition 12.61 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-61).
+Paper: [Proposition 12.63 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-63).
 :::
 
 :::theorem "lean:AOCM.SecondOrderField.firstIntegral_iff_constant_on_motions" (lean := "AOCM.SecondOrderField.firstIntegral_iff_constant_on_motions") (autoDeps := true) (parent := "section-12")
 `AOCM.SecondOrderField.firstIntegral_iff_constant_on_motions`
 
-Paper: [Proposition 12.61 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-61).
+Paper: [Proposition 12.63 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-63).
 :::
 
 :::theorem "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_constant" (lean := "AOCM.CartChainBenchmark.Parameters.forestData_energy_constant") (autoDeps := true) (parent := "section-12")
 `AOCM.CartChainBenchmark.Parameters.forestData_energy_constant`
 
-Paper: [Proposition 12.61 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-61).
+Paper: [Proposition 12.63 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-63).
 :::

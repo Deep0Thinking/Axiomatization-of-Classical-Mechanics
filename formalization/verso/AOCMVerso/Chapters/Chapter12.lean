@@ -42,7 +42,7 @@ F((t,(q,v_q))):=-dU_q.`
 
 
 :::aocm_links
-[Paper, p. 85](/../output/pdf/aocm.pdf#page=85) · {bpref "lean:AOCM.Pendulum.Parameters"}[`Pendulum.Parameters`] · {bpref "lean:AOCM.Pendulum.Parameters.metric"}[`Pendulum.Parameters.metric`] · {bpref "lean:AOCM.Pendulum.Parameters.potential"}[`Pendulum.Parameters.potential`] · {bpref "lean:AOCM.Pendulum.Parameters.mechanicalModel"}[`Pendulum.Parameters.mechanicalModel`]
+[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.Pendulum.Parameters"}[`Pendulum.Parameters`] · {bpref "lean:AOCM.Pendulum.Parameters.metric"}[`Pendulum.Parameters.metric`] · {bpref "lean:AOCM.Pendulum.Parameters.potential"}[`Pendulum.Parameters.potential`] · {bpref "lean:AOCM.Pendulum.Parameters.mechanicalModel"}[`Pendulum.Parameters.mechanicalModel`]
 :::
 ::::
 
@@ -72,7 +72,7 @@ $$`P_q:\mathbb R^2\to T_qS^1,\qquad P_qw:=w-\langle q,w\rangle q.`
 
 
 :::aocm_links
-[Paper, p. 85](/../output/pdf/aocm.pdf#page=85) · {bpref "lean:AOCM.Pendulum.projection"}[`Pendulum.projection`] · {bpref "lean:AOCM.Pendulum.projection_apply"}[`Pendulum.projection_apply`] · {bpref "lean:AOCM.Pendulum.projection_existsUnique"}[`Pendulum.projection_existsUnique`]
+[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.Pendulum.projection"}[`Pendulum.projection`] · {bpref "lean:AOCM.Pendulum.projection_apply"}[`Pendulum.projection_apply`] · {bpref "lean:AOCM.Pendulum.projection_existsUnique"}[`Pendulum.projection_existsUnique`]
 :::
 ::::
 
@@ -93,7 +93,7 @@ A_{\nabla^h,\gamma}(t)=-\frac{g_0}{\ell}P_{\gamma(t)}e_2
 
 
 :::aocm_links
-[Paper, p. 85](/../output/pdf/aocm.pdf#page=85) · {bpref "lean:AOCM.Pendulum.Parameters.intrinsic_equation"}[`Pendulum.Parameters.intrinsic_equation`] · {bpref "lean:AOCM.Pendulum.Parameters.potential_configurationDifferential"}[`Pendulum.Parameters.potential_configurationDifferential`] · {bpref "lean:AOCM.Pendulum.Parameters.force_flat_projection"}[`Pendulum.Parameters.force_flat_projection`]
+[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.Pendulum.Parameters.intrinsic_equation"}[`Pendulum.Parameters.intrinsic_equation`] · {bpref "lean:AOCM.Pendulum.Parameters.potential_configurationDifferential"}[`Pendulum.Parameters.potential_configurationDifferential`] · {bpref "lean:AOCM.Pendulum.Parameters.force_flat_projection"}[`Pendulum.Parameters.force_flat_projection`]
 :::
 ::::
 
@@ -125,7 +125,7 @@ $$`\begin{aligned}
 
 
 :::aocm_links
-[Paper, p. 85](/../output/pdf/aocm.pdf#page=85) · {bpref "lean:AOCM.Pendulum.Parameters.ambient_equation"}[`Pendulum.Parameters.ambient_equation`] · {bpref "lean:AOCM.Pendulum.ambient_acceleration"}[`Pendulum.ambient_acceleration`] · {bpref "lean:AOCM.Pendulum.normal_acceleration"}[`Pendulum.normal_acceleration`] · {bpref "lean:AOCM.Pendulum.Parameters.isMotion_iff_ambient_history"}[`Pendulum.Parameters.isMotion_iff_ambient_history`] · {bpref "lean:AOCM.ReferenceConnection.acceleration_eq_of_difference_eq_zero"}[`ReferenceConnection.acceleration_eq_of_difference_eq_zero`] · {bpref "lean:AOCM.AdmissibleHistory.isMotion_iff_evolution"}[`AdmissibleHistory.isMotion_iff_evolution`] · {bpref "lean:AOCM.Motion.toEvolutionMotion_ofEvolutionMotion"}[`Motion.toEvolutionMotion_ofEvolutionMotion`]
+[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.Pendulum.Parameters.ambient_equation"}[`Pendulum.Parameters.ambient_equation`] · {bpref "lean:AOCM.Pendulum.ambient_acceleration"}[`Pendulum.ambient_acceleration`] · {bpref "lean:AOCM.Pendulum.normal_acceleration"}[`Pendulum.normal_acceleration`] · {bpref "lean:AOCM.Pendulum.Parameters.isMotion_iff_ambient_history"}[`Pendulum.Parameters.isMotion_iff_ambient_history`] · {bpref "lean:AOCM.ReferenceConnection.acceleration_eq_of_difference_eq_zero"}[`ReferenceConnection.acceleration_eq_of_difference_eq_zero`] · {bpref "lean:AOCM.AdmissibleHistory.isMotion_iff_evolution"}[`AdmissibleHistory.isMotion_iff_evolution`] · {bpref "lean:AOCM.Motion.toEvolutionMotion_ofEvolutionMotion"}[`Motion.toEvolutionMotion_ofEvolutionMotion`]
 :::
 ::::
 
@@ -159,7 +159,7 @@ $$`\gamma\in\operatorname{Mot}_{\mathcal M_F}(I)
 
 
 :::aocm_links
-[Paper, p. 86](/../output/pdf/aocm.pdf#page=86) · {bpref "lean:AOCM.Pendulum.Parameters.angular_equation"}[`Pendulum.Parameters.angular_equation`] · {bpref "lean:AOCM.CircleKinematics.history_acceleration"}[`CircleKinematics.history_acceleration`] · {bpref "lean:AOCM.CircleKinematics.projected_vertical"}[`CircleKinematics.projected_vertical`] · {bpref "lean:AOCM.CircleKinematics.tangent_ne_zero"}[`CircleKinematics.tangent_ne_zero`]
+[Paper, p. 88](/../output/pdf/aocm.pdf#page=88) · {bpref "lean:AOCM.Pendulum.Parameters.angular_equation"}[`Pendulum.Parameters.angular_equation`] · {bpref "lean:AOCM.CircleKinematics.history_acceleration"}[`CircleKinematics.history_acceleration`] · {bpref "lean:AOCM.CircleKinematics.projected_vertical"}[`CircleKinematics.projected_vertical`] · {bpref "lean:AOCM.CircleKinematics.tangent_ne_zero"}[`CircleKinematics.tangent_ne_zero`]
 :::
 ::::
 
@@ -187,7 +187,7 @@ $$`E\bigl((t,(q,v_q))\bigr)=\frac12m\ell^2\lVert v_q\rVert^2
 is a first integral of $`\mathscr E_{\mathcal M_F}`.
 
 :::aocm_links
-[Paper, p. 86](/../output/pdf/aocm.pdf#page=86) · {bpref "lean:AOCM.Pendulum.Parameters.energy_conserved"}[`Pendulum.Parameters.energy_conserved`] · {bpref "lean:AOCM.ReferenceConnection.IsMetricCompatible.scaled"}[`ReferenceConnection.IsMetricCompatible.scaled`] · {bpref "lean:AOCM.Pendulum.Parameters.potential_timeDerivative"}[`Pendulum.Parameters.potential_timeDerivative`]
+[Paper, p. 88](/../output/pdf/aocm.pdf#page=88) · {bpref "lean:AOCM.Pendulum.Parameters.energy_conserved"}[`Pendulum.Parameters.energy_conserved`] · {bpref "lean:AOCM.ReferenceConnection.IsMetricCompatible.scaled"}[`ReferenceConnection.IsMetricCompatible.scaled`] · {bpref "lean:AOCM.Pendulum.Parameters.potential_timeDerivative"}[`Pendulum.Parameters.potential_timeDerivative`]
 :::
 ::::
 
@@ -203,7 +203,7 @@ For every [simple pendulum model](/chapter-12/#paper-12-1) $`\mathcal M_F`,
 the model $`\mathscr E_{\mathcal M_F}` is complete.
 
 :::aocm_links
-[Paper, p. 86](/../output/pdf/aocm.pdf#page=86) · {bpref "lean:AOCM.Pendulum.Parameters.complete"}[`Pendulum.Parameters.complete`] · {bpref "lean:AOCM.Pendulum.projection_smooth"}[`Pendulum.projection_smooth`] · {bpref "lean:AOCM.Pendulum.compact_state_container"}[`Pendulum.compact_state_container`] · {bpref "lean:AOCM.Pendulum.Parameters.energy_surface_bounded"}[`Pendulum.Parameters.energy_surface_bounded`] · {bpref "lean:AOCM.Pendulum.Parameters.maximal_interval_eq_top"}[`Pendulum.Parameters.maximal_interval_eq_top`] · {bpref "lean:AOCM.MechanicalModel.isComplete_iff_evolutionComplete"}[`MechanicalModel.isComplete_iff_evolutionComplete`]
+[Paper, p. 88](/../output/pdf/aocm.pdf#page=88) · {bpref "lean:AOCM.Pendulum.Parameters.complete"}[`Pendulum.Parameters.complete`] · {bpref "lean:AOCM.Pendulum.projection_smooth"}[`Pendulum.projection_smooth`] · {bpref "lean:AOCM.Pendulum.compact_state_container"}[`Pendulum.compact_state_container`] · {bpref "lean:AOCM.Pendulum.Parameters.energy_surface_bounded"}[`Pendulum.Parameters.energy_surface_bounded`] · {bpref "lean:AOCM.Pendulum.Parameters.maximal_interval_eq_top"}[`Pendulum.Parameters.maximal_interval_eq_top`] · {bpref "lean:AOCM.MechanicalModel.isComplete_iff_evolutionComplete"}[`MechanicalModel.isComplete_iff_evolutionComplete`]
 :::
 ::::
 
@@ -236,7 +236,7 @@ $$`\forall q\in\{-e_2,e_2\},\qquad
 
 
 :::aocm_links
-[Paper, p. 86](/../output/pdf/aocm.pdf#page=86) · {bpref "lean:AOCM.Pendulum.Parameters.vertical_rest_motion"}[`Pendulum.Parameters.vertical_rest_motion`]
+[Paper, p. 88](/../output/pdf/aocm.pdf#page=88) · {bpref "lean:AOCM.Pendulum.Parameters.vertical_rest_motion"}[`Pendulum.Parameters.vertical_rest_motion`]
 :::
 ::::
 
@@ -258,7 +258,7 @@ U(q)<U(q_+)\quad(q\ne q_+),
 
 
 :::aocm_links
-[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.Pendulum.Parameters.potential_strict_extrema"}[`Pendulum.Parameters.potential_strict_extrema`]
+[Paper, p. 89](/../output/pdf/aocm.pdf#page=89) · {bpref "lean:AOCM.Pendulum.Parameters.potential_strict_extrema"}[`Pendulum.Parameters.potential_strict_extrema`]
 :::
 ::::
 
@@ -299,7 +299,7 @@ $$`F_c(z)[w_q]:=-g_0\langle e_2,w_q\rangle
 
 
 :::aocm_links
-[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.QuadraticDragPendulum.mechanicalModel"}[`QuadraticDragPendulum.mechanicalModel`] · {bpref "lean:AOCM.QuadraticDragPendulum.ambientApplied_regular"}[`QuadraticDragPendulum.ambientApplied_regular`] · {bpref "lean:AOCM.QuadraticDragPendulum.angularRate_of_lift"}[`QuadraticDragPendulum.angularRate_of_lift`]
+[Paper, p. 89](/../output/pdf/aocm.pdf#page=89) · {bpref "lean:AOCM.QuadraticDragPendulum.mechanicalModel"}[`QuadraticDragPendulum.mechanicalModel`] · {bpref "lean:AOCM.QuadraticDragPendulum.ambientApplied_regular"}[`QuadraticDragPendulum.ambientApplied_regular`] · {bpref "lean:AOCM.QuadraticDragPendulum.angularRate_of_lift"}[`QuadraticDragPendulum.angularRate_of_lift`]
 :::
 ::::
 
@@ -333,7 +333,7 @@ $$`(\Gamma E)(z)=-c|\omega(z)|^3
 
 
 :::aocm_links
-[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.QuadraticDragPendulum.energy_eq"}[`QuadraticDragPendulum.energy_eq`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_balance"}[`QuadraticDragPendulum.energy_balance`]
+[Paper, p. 89](/../output/pdf/aocm.pdf#page=89) · {bpref "lean:AOCM.QuadraticDragPendulum.energy_eq"}[`QuadraticDragPendulum.energy_eq`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_balance"}[`QuadraticDragPendulum.energy_balance`]
 :::
 ::::
 
@@ -355,7 +355,7 @@ $$`(\Gamma E)(z)<0\quad\Longleftrightarrow\quad v_q\ne0.`
 
 
 :::aocm_links
-[Paper, p. 87](/../output/pdf/aocm.pdf#page=87) · {bpref "lean:AOCM.QuadraticDragPendulum.energy_rate_nonpos"}[`QuadraticDragPendulum.energy_rate_nonpos`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_rate_eq_zero_iff"}[`QuadraticDragPendulum.energy_rate_eq_zero_iff`]
+[Paper, p. 89](/../output/pdf/aocm.pdf#page=89) · {bpref "lean:AOCM.QuadraticDragPendulum.energy_rate_nonpos"}[`QuadraticDragPendulum.energy_rate_nonpos`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_rate_eq_zero_iff"}[`QuadraticDragPendulum.energy_rate_eq_zero_iff`]
 :::
 ::::
 
@@ -381,7 +381,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 88](/../output/pdf/aocm.pdf#page=88) · {bpref "lean:AOCM.QuadraticDragPendulum.angularRate_eq_zero_iff"}[`QuadraticDragPendulum.angularRate_eq_zero_iff`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_eq"}[`QuadraticDragPendulum.energy_eq`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_balance"}[`QuadraticDragPendulum.energy_balance`] · {bpref "lean:AOCM.QuadraticDragPendulum.powerLoss_eq_zero_iff"}[`QuadraticDragPendulum.powerLoss_eq_zero_iff`] · {bpref "lean:AOCM.QuadraticDragPendulum.configuration_constant_of_periodic_state"}[`QuadraticDragPendulum.configuration_constant_of_periodic_state`]
+[Paper, p. 90](/../output/pdf/aocm.pdf#page=90) · {bpref "lean:AOCM.QuadraticDragPendulum.angularRate_eq_zero_iff"}[`QuadraticDragPendulum.angularRate_eq_zero_iff`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_eq"}[`QuadraticDragPendulum.energy_eq`] · {bpref "lean:AOCM.QuadraticDragPendulum.energy_balance"}[`QuadraticDragPendulum.energy_balance`] · {bpref "lean:AOCM.QuadraticDragPendulum.powerLoss_eq_zero_iff"}[`QuadraticDragPendulum.powerLoss_eq_zero_iff`] · {bpref "lean:AOCM.QuadraticDragPendulum.configuration_constant_of_periodic_state"}[`QuadraticDragPendulum.configuration_constant_of_periodic_state`]
 :::
 ::::
 
@@ -416,7 +416,7 @@ F((t,(q,v_q))):=-\mu\,d\Phi_q.`
 
 
 :::aocm_links
-[Paper, p. 88](/../output/pdf/aocm.pdf#page=88) · {bpref "lean:AOCM.Gravity.mechanicalModel"}[`Gravity.mechanicalModel`] · {bpref "lean:AOCM.Gravity.force_regular"}[`Gravity.force_regular`] · {bpref "lean:AOCM.scalarDifferential_contMDiffAt_of_succ"}[`scalarDifferential_contMDiffAt_of_succ`]
+[Paper, p. 90](/../output/pdf/aocm.pdf#page=90) · {bpref "lean:AOCM.Gravity.mechanicalModel"}[`Gravity.mechanicalModel`] · {bpref "lean:AOCM.Gravity.force_regular"}[`Gravity.force_regular`] · {bpref "lean:AOCM.scalarDifferential_contMDiffAt_of_succ"}[`scalarDifferential_contMDiffAt_of_succ`]
 :::
 ::::
 
@@ -456,7 +456,7 @@ A_{\nabla^h,\gamma}(t)
 
 
 :::aocm_links
-[Paper, p. 88](/../output/pdf/aocm.pdf#page=88) · {bpref "lean:AOCM.Gravity.acceleration_equation"}[`Gravity.acceleration_equation`]
+[Paper, p. 90](/../output/pdf/aocm.pdf#page=90) · {bpref "lean:AOCM.Gravity.acceleration_equation"}[`Gravity.acceleration_equation`]
 :::
 ::::
 
@@ -487,7 +487,7 @@ $$`A_{\nabla^h}^{\Gamma_1}\bigl((t,(q,v_q))\bigr)
 
 
 :::aocm_links
-[Paper, p. 89](/../output/pdf/aocm.pdf#page=89) · {bpref "lean:AOCM.Gravity.universality_iff_ratio"}[`Gravity.universality_iff_ratio`]
+[Paper, p. 91](/../output/pdf/aocm.pdf#page=91) · {bpref "lean:AOCM.Gravity.universality_iff_ratio"}[`Gravity.universality_iff_ratio`]
 :::
 ::::
 
@@ -533,7 +533,7 @@ where $`D_B:=\{(t,(q,v_q))\in\mathbb R\times TQ:(t,q)\in B\}`
 and $`\nabla^0` is the flat connection.
 
 :::aocm_links
-[Paper, p. 89](/../output/pdf/aocm.pdf#page=89) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.mechanicalModel"}[`TwoBodyGravity.Parameters.mechanicalModel`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.mechanicalModel_force"}[`TwoBodyGravity.Parameters.mechanicalModel_force`] · {bpref "lean:AOCM.TwoBodyGravity.collisionFree_isOpen"}[`TwoBodyGravity.collisionFree_isOpen`] · {bpref "lean:AOCM.TwoBodyGravity.collisionFree_nonempty"}[`TwoBodyGravity.collisionFree_nonempty`]
+[Paper, p. 91](/../output/pdf/aocm.pdf#page=91) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.mechanicalModel"}[`TwoBodyGravity.Parameters.mechanicalModel`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.mechanicalModel_force"}[`TwoBodyGravity.Parameters.mechanicalModel_force`] · {bpref "lean:AOCM.TwoBodyGravity.collisionFree_isOpen"}[`TwoBodyGravity.collisionFree_isOpen`] · {bpref "lean:AOCM.TwoBodyGravity.collisionFree_nonempty"}[`TwoBodyGravity.collisionFree_nonempty`]
 :::
 ::::
 
@@ -570,7 +570,7 @@ m_2\ddot\gamma_2(t)=\kappa\dfrac{\gamma_1(t)-\gamma_2(t)}
 
 
 :::aocm_links
-[Paper, p. 90](/../output/pdf/aocm.pdf#page=90) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.newton_equations"}[`TwoBodyGravity.Parameters.newton_equations`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.mechanicalModel_force"}[`TwoBodyGravity.Parameters.mechanicalModel_force`] · {bpref "lean:AOCM.TwoBodyGravity.conservativeForce_apply"}[`TwoBodyGravity.conservativeForce_apply`] · {bpref "lean:AOCM.TwoBodyGravity.potential_differential"}[`TwoBodyGravity.potential_differential`]
+[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.newton_equations"}[`TwoBodyGravity.Parameters.newton_equations`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.mechanicalModel_force"}[`TwoBodyGravity.Parameters.mechanicalModel_force`] · {bpref "lean:AOCM.TwoBodyGravity.conservativeForce_apply"}[`TwoBodyGravity.conservativeForce_apply`] · {bpref "lean:AOCM.TwoBodyGravity.potential_differential"}[`TwoBodyGravity.potential_differential`]
 :::
 ::::
 
@@ -606,7 +606,7 @@ p_i=m_iv_i\quad(i=1,2).`
 
 
 :::aocm_links
-[Paper, p. 90](/../output/pdf/aocm.pdf#page=90) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.lagrangian_formula"}[`TwoBodyGravity.Parameters.lagrangian_formula`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.lagrangian_momentum"}[`TwoBodyGravity.Parameters.lagrangian_momentum`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.legendreDiffeomorph_apply"}[`TwoBodyGravity.Parameters.legendreDiffeomorph_apply`]
+[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.lagrangian_formula"}[`TwoBodyGravity.Parameters.lagrangian_formula`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.lagrangian_momentum"}[`TwoBodyGravity.Parameters.lagrangian_momentum`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.legendreDiffeomorph_apply"}[`TwoBodyGravity.Parameters.legendreDiffeomorph_apply`]
 :::
 ::::
 
@@ -633,7 +633,7 @@ $$`H((t,(q,p_q)))
 
 
 :::aocm_links
-[Paper, p. 90](/../output/pdf/aocm.pdf#page=90) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.hamiltonian_formula"}[`TwoBodyGravity.Parameters.hamiltonian_formula`]
+[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.hamiltonian_formula"}[`TwoBodyGravity.Parameters.hamiltonian_formula`]
 :::
 ::::
 
@@ -662,7 +662,7 @@ $`\operatorname{Mot}_{\mathcal M_H}(I)`.
 Its inverse is $`\sigma\mapsto\rho_Q\circ\sigma`.
 
 :::aocm_links
-[Paper, p. 91](/../output/pdf/aocm.pdf#page=91) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.stationary_iff_motion"}[`TwoBodyGravity.Parameters.stationary_iff_motion`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.motion_iff_hamiltonian"}[`TwoBodyGravity.Parameters.motion_iff_hamiltonian`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.hamiltonian_reconstruct"}[`TwoBodyGravity.Parameters.hamiltonian_reconstruct`]
+[Paper, p. 93](/../output/pdf/aocm.pdf#page=93) · {bpref "lean:AOCM.TwoBodyGravity.Parameters.stationary_iff_motion"}[`TwoBodyGravity.Parameters.stationary_iff_motion`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.motion_iff_hamiltonian"}[`TwoBodyGravity.Parameters.motion_iff_hamiltonian`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.hamiltonian_reconstruct"}[`TwoBodyGravity.Parameters.hamiltonian_reconstruct`]
 :::
 ::::
 
@@ -686,7 +686,7 @@ $$`E((t,(q,v_q)))=\tfrac12m_1\|v_1\|^2+\tfrac12m_2\|v_2\|^2
 is a first integral of $`\mathscr E_{\mathcal M_F}`.
 
 :::aocm_links
-[Paper, p. 91](/../output/pdf/aocm.pdf#page=91) · {bpref "lean:AOCM.TwoBodyGravity.potential_timeDerivative"}[`TwoBodyGravity.potential_timeDerivative`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.energy_formula"}[`TwoBodyGravity.Parameters.energy_formula`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.energy_conserved"}[`TwoBodyGravity.Parameters.energy_conserved`]
+[Paper, p. 93](/../output/pdf/aocm.pdf#page=93) · {bpref "lean:AOCM.TwoBodyGravity.potential_timeDerivative"}[`TwoBodyGravity.potential_timeDerivative`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.energy_formula"}[`TwoBodyGravity.Parameters.energy_formula`] · {bpref "lean:AOCM.TwoBodyGravity.Parameters.energy_conserved"}[`TwoBodyGravity.Parameters.energy_conserved`]
 :::
 ::::
 
@@ -729,7 +729,7 @@ r\in\mathbb N_{>0},\qquad e\in\mathbb N,\\
 
 
 :::aocm_links
-[Paper, p. 91](/../output/pdf/aocm.pdf#page=91) · {bpref "lean:AOCM.RodForest.Geometry"}[`RodForest.Geometry`]
+[Paper, p. 93](/../output/pdf/aocm.pdf#page=93) · {bpref "lean:AOCM.RodForest.Geometry"}[`RodForest.Geometry`]
 :::
 ::::
 
@@ -766,7 +766,7 @@ $$`c(x):=\left(
 
 
 :::aocm_links
-[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.RodForest.Geometry.equations"}[`RodForest.Geometry.equations`] · {bpref "lean:AOCM.RodForest.Geometry.equations_eq_zero_iff"}[`RodForest.Geometry.equations_eq_zero_iff`] · {bpref "lean:AOCM.RodForest.Geometry.scalarDerivative"}[`RodForest.Geometry.scalarDerivative`]
+[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.RodForest.Geometry.equations"}[`RodForest.Geometry.equations`] · {bpref "lean:AOCM.RodForest.Geometry.equations_eq_zero_iff"}[`RodForest.Geometry.equations_eq_zero_iff`] · {bpref "lean:AOCM.RodForest.Geometry.scalarDerivative"}[`RodForest.Geometry.scalarDerivative`]
 :::
 ::::
 
@@ -790,7 +790,7 @@ $$`\forall x\in c^{-1}(\{0\}),\qquad
 
 
 :::aocm_links
-[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.RodForest.Geometry.equations_regular"}[`RodForest.Geometry.equations_regular`]
+[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.RodForest.Geometry.equations_regular"}[`RodForest.Geometry.equations_regular`]
 :::
 ::::
 
@@ -823,7 +823,7 @@ $$`Q:=c^{-1}(\{0\})`
 with the regular-level smooth structure and inclusion $`i:Q\hookrightarrow M`.
 
 :::aocm_links
-[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.RodForest.Geometry.exists_configuration"}[`RodForest.Geometry.exists_configuration`] · {bpref "lean:AOCM.RodForest.Geometry.configuration"}[`RodForest.Geometry.configuration`] · {bpref "lean:AOCM.RodForest.Geometry.constraint"}[`RodForest.Geometry.constraint`] · {bpref "lean:AOCM.RodForest.Geometry.constraintEquations"}[`RodForest.Geometry.constraintEquations`]
+[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.RodForest.Geometry.exists_configuration"}[`RodForest.Geometry.exists_configuration`] · {bpref "lean:AOCM.RodForest.Geometry.configuration"}[`RodForest.Geometry.configuration`] · {bpref "lean:AOCM.RodForest.Geometry.constraint"}[`RodForest.Geometry.constraint`] · {bpref "lean:AOCM.RodForest.Geometry.constraintEquations"}[`RodForest.Geometry.constraintEquations`]
 :::
 ::::
 
@@ -838,7 +838,7 @@ $$`T_qi(T_qQ)=\ker Dc_{i(q)}\qquad(q\in Q).`
 
 
 :::aocm_links
-[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.ConstraintEquations.tangent_eq_kernel"}[`ConstraintEquations.tangent_eq_kernel`] · {bpref "lean:AOCM.RodForest.Geometry.constraintEquations_function"}[`RodForest.Geometry.constraintEquations_function`]
+[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.ConstraintEquations.tangent_eq_kernel"}[`ConstraintEquations.tangent_eq_kernel`] · {bpref "lean:AOCM.RodForest.Geometry.constraintEquations_function"}[`RodForest.Geometry.constraintEquations_function`]
 :::
 ::::
 
@@ -857,7 +857,7 @@ $$`\dim Q=r+2e.`
 
 
 :::aocm_links
-[Paper, p. 92](/../output/pdf/aocm.pdf#page=92) · {bpref "lean:AOCM.RodForest.Geometry.configuration_dim"}[`RodForest.Geometry.configuration_dim`]
+[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.RodForest.Geometry.configuration_dim"}[`RodForest.Geometry.configuration_dim`]
 :::
 ::::
 
@@ -896,7 +896,7 @@ The covectors in $`M^*` are identified with the cotangent fibers
 of $`M` by its Cartesian trivialization.
 
 :::aocm_links
-[Paper, p. 93](/../output/pdf/aocm.pdf#page=93) · {bpref "lean:AOCM.RodForest.MechanicalData"}[`RodForest.MechanicalData`]
+[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData"}[`RodForest.MechanicalData`]
 :::
 ::::
 
@@ -929,7 +929,7 @@ $$`D_\vartheta:=\{(t,(q,v_q))\in\mathbb R\times TQ:(t,i(q))\in B\}.`
 
 
 :::aocm_links
-[Paper, p. 93](/../output/pdf/aocm.pdf#page=93) · {bpref "lean:AOCM.RodForest.MechanicalData.baseDomain"}[`RodForest.MechanicalData.baseDomain`] · {bpref "lean:AOCM.RodForest.MechanicalData.domain"}[`RodForest.MechanicalData.domain`] · {bpref "lean:AOCM.RodForest.MechanicalData.admitted_nonempty"}[`RodForest.MechanicalData.admitted_nonempty`]
+[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData.baseDomain"}[`RodForest.MechanicalData.baseDomain`] · {bpref "lean:AOCM.RodForest.MechanicalData.domain"}[`RodForest.MechanicalData.domain`] · {bpref "lean:AOCM.RodForest.MechanicalData.admitted_nonempty"}[`RodForest.MechanicalData.admitted_nonempty`]
 :::
 ::::
 
@@ -966,7 +966,7 @@ differential from the
 [time-slice notation](/chapter-6/#conv-time-slice-derivatives).
 
 :::aocm_links
-[Paper, p. 93](/../output/pdf/aocm.pdf#page=93) · {bpref "lean:AOCM.RodForest.MechanicalData.ambientMetric"}[`RodForest.MechanicalData.ambientMetric`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientApplied"}[`RodForest.MechanicalData.ambientApplied`] · {bpref "lean:AOCM.RodForest.MechanicalData.mechanicalModel"}[`RodForest.MechanicalData.mechanicalModel`] · {bpref "lean:AOCM.RodForest.MechanicalData.potentialDecomposition"}[`RodForest.MechanicalData.potentialDecomposition`]
+[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData.ambientMetric"}[`RodForest.MechanicalData.ambientMetric`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientApplied"}[`RodForest.MechanicalData.ambientApplied`] · {bpref "lean:AOCM.RodForest.MechanicalData.mechanicalModel"}[`RodForest.MechanicalData.mechanicalModel`] · {bpref "lean:AOCM.RodForest.MechanicalData.potentialDecomposition"}[`RodForest.MechanicalData.potentialDecomposition`]
 :::
 ::::
 
@@ -1003,7 +1003,7 @@ i(q_0)=x_0,\quad T_{q_0}i[v_{q_0}]=u_0.`
 
 
 :::aocm_links
-[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.RodForest.MechanicalData.existsUnique_initialState"}[`RodForest.MechanicalData.existsUnique_initialState`]
+[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.RodForest.MechanicalData.existsUnique_initialState"}[`RodForest.MechanicalData.existsUnique_initialState`]
 :::
 ::::
 
@@ -1037,7 +1037,7 @@ $$`(i\circ\gamma)(t_0)=x_0,\qquad
 
 
 :::aocm_links
-[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.RodForest.MechanicalData.existsUnique_initialState"}[`RodForest.MechanicalData.existsUnique_initialState`] · {bpref "lean:AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion"}[`RodForest.MechanicalData.unique_maximal_ideal_motion`]
+[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.RodForest.MechanicalData.existsUnique_initialState"}[`RodForest.MechanicalData.existsUnique_initialState`] · {bpref "lean:AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion"}[`RodForest.MechanicalData.unique_maximal_ideal_motion`]
 :::
 ::::
 
@@ -1058,7 +1058,7 @@ $$`D^2c_x[u,u]=
 
 
 :::aocm_links
-[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.RodForest.MechanicalData.constraint_curvature"}[`RodForest.MechanicalData.constraint_curvature`] · {bpref "lean:AOCM.RodForest.MechanicalData.jacobian_second_derivative"}[`RodForest.MechanicalData.jacobian_second_derivative`]
+[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.RodForest.MechanicalData.constraint_curvature"}[`RodForest.MechanicalData.constraint_curvature`] · {bpref "lean:AOCM.RodForest.MechanicalData.jacobian_second_derivative"}[`RodForest.MechanicalData.jacobian_second_derivative`]
 :::
 ::::
 
@@ -1082,7 +1082,7 @@ $$`\zeta^{\mathsf T}S_x\zeta>0
 
 
 :::aocm_links
-[Paper, p. 94](/../output/pdf/aocm.pdf#page=94) · {bpref "lean:AOCM.ConstraintEquations.gram_positive"}[`ConstraintEquations.gram_positive`] · {bpref "lean:AOCM.RodForest.Geometry.exists_configuration_of_equations"}[`RodForest.Geometry.exists_configuration_of_equations`] · {bpref "lean:AOCM.RodForest.MechanicalData.gram_positive"}[`RodForest.MechanicalData.gram_positive`] · {bpref "lean:AOCM.RodForest.MechanicalData.gram_cartesian"}[`RodForest.MechanicalData.gram_cartesian`]
+[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.ConstraintEquations.gram_positive"}[`ConstraintEquations.gram_positive`] · {bpref "lean:AOCM.RodForest.Geometry.exists_configuration_of_equations"}[`RodForest.Geometry.exists_configuration_of_equations`] · {bpref "lean:AOCM.RodForest.MechanicalData.gram_positive"}[`RodForest.MechanicalData.gram_positive`] · {bpref "lean:AOCM.RodForest.MechanicalData.gram_cartesian"}[`RodForest.MechanicalData.gram_cartesian`]
 :::
 ::::
 
@@ -1113,7 +1113,7 @@ $`J_x=Dc_x`, and $`f_z\in M` is determined by
 $`\widetilde F(z)[w]=\langle f_z,w\rangle` for every $`w\in M`.
 
 :::aocm_links
-[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData.multipliers"}[`RodForest.MechanicalData.multipliers`] · {bpref "lean:AOCM.RodForest.MechanicalData.multipliers_formula"}[`RodForest.MechanicalData.multipliers_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.multipliers_cartesian"}[`RodForest.MechanicalData.multipliers_cartesian`]
+[Paper, p. 97](/../output/pdf/aocm.pdf#page=97) · {bpref "lean:AOCM.RodForest.MechanicalData.multipliers"}[`RodForest.MechanicalData.multipliers`] · {bpref "lean:AOCM.RodForest.MechanicalData.multipliers_formula"}[`RodForest.MechanicalData.multipliers_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.multipliers_cartesian"}[`RodForest.MechanicalData.multipliers_cartesian`]
 :::
 ::::
 
@@ -1133,7 +1133,7 @@ $$`R_\gamma(t)[w]=
 
 
 :::aocm_links
-[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_formula"}[`RodForest.MechanicalData.reaction_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_cartesian"}[`RodForest.MechanicalData.reaction_cartesian`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_unique_cartesian"}[`RodForest.MechanicalData.reaction_unique_cartesian`]
+[Paper, p. 97](/../output/pdf/aocm.pdf#page=97) · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_formula"}[`RodForest.MechanicalData.reaction_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_cartesian"}[`RodForest.MechanicalData.reaction_cartesian`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_unique_cartesian"}[`RodForest.MechanicalData.reaction_unique_cartesian`]
 :::
 ::::
 
@@ -1166,7 +1166,7 @@ $$`\gamma\in\operatorname{Mot}_{\mathcal M_{C,\vartheta}}(I)
 
 
 :::aocm_links
-[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData.motion_iff_cartesian_newton"}[`RodForest.MechanicalData.motion_iff_cartesian_newton`]
+[Paper, p. 97](/../output/pdf/aocm.pdf#page=97) · {bpref "lean:AOCM.RodForest.MechanicalData.motion_iff_cartesian_newton"}[`RodForest.MechanicalData.motion_iff_cartesian_newton`]
 :::
 ::::
 
@@ -1190,7 +1190,7 @@ E((t,(q,v_q))):=\tfrac12\sum_{j<n}m_j\|(T_qi[v_q])_j\|^2+U((t,i(q))).`
 
 
 :::aocm_links
-[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData.energy"}[`RodForest.MechanicalData.energy`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_formula"}[`RodForest.MechanicalData.energy_formula`]
+[Paper, p. 97](/../output/pdf/aocm.pdf#page=97) · {bpref "lean:AOCM.RodForest.MechanicalData.energy"}[`RodForest.MechanicalData.energy`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_formula"}[`RodForest.MechanicalData.energy_formula`]
 :::
 ::::
 
@@ -1212,7 +1212,7 @@ $$`\frac{d}{dt}(E\circ\ell_\gamma)(t)
 
 
 :::aocm_links
-[Paper, p. 95](/../output/pdf/aocm.pdf#page=95) · {bpref "lean:AOCM.RodForest.MechanicalData.residual_power"}[`RodForest.MechanicalData.residual_power`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_balance_on_motion"}[`RodForest.MechanicalData.energy_balance_on_motion`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_power_zero"}[`RodForest.MechanicalData.reaction_power_zero`]
+[Paper, p. 97](/../output/pdf/aocm.pdf#page=97) · {bpref "lean:AOCM.RodForest.MechanicalData.residual_power"}[`RodForest.MechanicalData.residual_power`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_balance_on_motion"}[`RodForest.MechanicalData.energy_balance_on_motion`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_power_zero"}[`RodForest.MechanicalData.reaction_power_zero`]
 :::
 ::::
 
@@ -1225,7 +1225,86 @@ Ideal reactions have zero power because
 $`Dc_{\beta(t)}[\dot\beta(t)]=0`.
 :::
 
-::::aocm_block "Proposition" "12.41" "Rod-forest rest criterion" "paper-12-41"
+::::aocm_block "Proposition" "12.41" "Rod-forest work balance" "paper-12-41"
+Let $`\vartheta=(\mathfrak T,m,B,U,\eta,W,t_*,x_*)` be rod-forest
+mechanical data with $`n` particles, model
+$`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`,
+and mechanical energy $`E:D_\vartheta\to\mathbb R`.
+Put $`A_B:=\{(t,(x,u))\in\mathbb R\times TM:(t,x)\in B\}`.
+Let $`W_{\mathrm{in}},W_{\mathrm{out}}\in C^1(A_B,M^*)` satisfy
+$`W=W_{\mathrm{in}}-W_{\mathrm{out}}`.
+For $`z=(t,(q,v_q))\in D_\vartheta`, put $`x:=i(q)`,
+$`u:=T_qi[v_q]`, and
+
+
+$$`\begin{aligned}
+P_{\mathrm{in}}(z)&:=W_{\mathrm{in}}((t,(x,u)))[u],&
+P_{\mathrm{out}}(z)&:=W_{\mathrm{out}}((t,(x,u)))[u],\\
+P_U(z)&:=\partial_tU((t,x)),&
+\delta(z)&:=\sum_{j<n}\eta_j\|u_j\|^2.
+\end{aligned}`
+
+
+For every nonempty open interval $`I\subseteq\mathbb R`,
+$`\gamma\in\operatorname{Mot}_{\mathcal M_{C,\vartheta}}(I)`, and
+$`a,b\in I` with $`a<b`,
+
+
+$$`\begin{aligned}
+\mathcal W_{P_{\mathrm{out}}}[\ell_\gamma;a,b]
+={}&\mathcal W_{P_{\mathrm{in}}}[\ell_\gamma;a,b]
+   +\mathcal W_{P_U}[\ell_\gamma;a,b]\\
+ &+E(\ell_\gamma(a))-E(\ell_\gamma(b))
+   -\mathcal W_\delta[\ell_\gamma;a,b].
+\end{aligned}`
+
+
+
+:::aocm_links
+[Paper, p. 98](/../output/pdf/aocm.pdf#page=98) · {bpref "lean:AOCM.RodForest.MechanicalData.work_balance"}[`RodForest.MechanicalData.work_balance`] · {bpref "lean:AOCM.RodForest.MechanicalData.parameterWork_eq_ambient"}[`RodForest.MechanicalData.parameterWork_eq_ambient`]
+:::
+::::
+
+:::aocm_proof
+Proposition [12.40](/chapter-12/#paper-12-40) and the drive decomposition give
+the energy derivative $`(P_U+P_{\mathrm{in}}-P_{\mathrm{out}}-\delta)
+\circ\ell_\gamma`. The power functions are continuous by the
+supplied regularity. Integrate on $`[a,b]`.
+:::
+
+::::aocm_block "Proposition" "12.42" "Rod-forest passive cyclic work bound" "paper-12-42"
+Let $`\vartheta=(\mathfrak T,m,B,U,\eta,W,t_*,x_*)` be rod-forest
+mechanical data with model
+$`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`
+and mechanical energy $`E:D_\vartheta\to\mathbb R`.
+Put $`A_B:=\{(t,(x,u))\in\mathbb R\times TM:(t,x)\in B\}`.
+Let $`W_{\mathrm{in}},W_{\mathrm{out}}\in C^1(A_B,M^*)` satisfy
+$`W=W_{\mathrm{in}}-W_{\mathrm{out}}`.
+For a nonempty open interval $`I\subseteq\mathbb R`,
+$`\gamma\in\operatorname{Mot}_{\mathcal M_{C,\vartheta}}(I)`, and
+$`a,b\in I` with $`a<b`, put $`\beta:=i\circ\gamma`.
+If $`E(\ell_\gamma(a))=E(\ell_\gamma(b))`, then
+
+
+$$`\int_a^b (W_{\mathrm{out}}-W_{\mathrm{in}})
+ ((t,(\beta(t),\dot\beta(t))))[\dot\beta(t)]\,dt
+ \leq\int_a^b\partial_tU((t,\beta(t)))\,dt.`
+
+
+
+:::aocm_links
+[Paper, p. 98](/../output/pdf/aocm.pdf#page=98) · {bpref "lean:AOCM.RodForest.MechanicalData.net_work_le_parameter_of_energy_eq"}[`RodForest.MechanicalData.net_work_le_parameter_of_energy_eq`]
+:::
+::::
+
+:::aocm_proof
+The drag coefficients satisfy $`\eta_j\geq0`, so
+$`\sum_j\eta_j\|\dot\beta_j(t)\|^2\geq0`.
+Apply Proposition [12.41](/chapter-12/#paper-12-41) and discard the
+nonnegative integrated loss.
+:::
+
+::::aocm_block "Proposition" "12.43" "Rod-forest rest criterion" "paper-12-43"
 Let $`\vartheta=(\mathfrak T,m,B,U,\eta,W,t_*,x_*)` be rod-forest
 mechanical data with model
 $`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`.
@@ -1247,7 +1326,7 @@ d_MU((t,i(q)))\circ T_qi=0\quad(t\in I).`
 
 
 :::aocm_links
-[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical"}[`RodForest.MechanicalData.equilibriumOn_iff_critical`]
+[Paper, p. 98](/../output/pdf/aocm.pdf#page=98) · {bpref "lean:AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical"}[`RodForest.MechanicalData.equilibriumOn_iff_critical`]
 :::
 ::::
 
@@ -1264,7 +1343,7 @@ number := false
 htmlSplit := .never
 %%%
 
-::::aocm_block "Definition" "12.42" "Rod-forest residual force" "paper-12-42"
+::::aocm_block "Definition" "12.44" "Rod-forest residual force" "paper-12-44"
 Let $`\vartheta=(\mathfrak T,m,B,U,\eta,W,t_*,x_*)` be rod-forest
 mechanical data, with regular-level inclusion
 $`i:Q\hookrightarrow M=(\mathbb R^3)^n`.
@@ -1281,11 +1360,11 @@ $$`F_{\rm res}(z)[w_q]
 
 
 :::aocm_links
-[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.RodForest.MechanicalData.residual"}[`RodForest.MechanicalData.residual`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientResidual"}[`RodForest.MechanicalData.ambientResidual`]
+[Paper, p. 99](/../output/pdf/aocm.pdf#page=99) · {bpref "lean:AOCM.RodForest.MechanicalData.residual"}[`RodForest.MechanicalData.residual`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientResidual"}[`RodForest.MechanicalData.ambientResidual`]
 :::
 ::::
 
-::::aocm_block "Definition" "12.43" "Rod-forest natural Lagrangian" "paper-12-43"
+::::aocm_block "Definition" "12.45" "Rod-forest natural Lagrangian" "paper-12-45"
 Let $`\vartheta=(\mathfrak T,m,B,U,\eta,W,t_*,x_*)` be rod-forest
 mechanical data with model
 $`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`.
@@ -1299,11 +1378,11 @@ $$`L((t,(q,v_q))):=\tfrac12g_q(v_q,v_q)-U((t,i(q)))
 
 
 :::aocm_links
-[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.RodForest.MechanicalData.lagrangian"}[`RodForest.MechanicalData.lagrangian`]
+[Paper, p. 99](/../output/pdf/aocm.pdf#page=99) · {bpref "lean:AOCM.RodForest.MechanicalData.lagrangian"}[`RodForest.MechanicalData.lagrangian`]
 :::
 ::::
 
-::::aocm_block "Definition" "12.44" "Rod-forest natural Hamiltonian" "paper-12-44"
+::::aocm_block "Definition" "12.46" "Rod-forest natural Hamiltonian" "paper-12-46"
 Let $`\vartheta=(\mathfrak T,m,B,U,\eta,W,t_*,x_*)` be rod-forest
 mechanical data with model
 $`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`.
@@ -1320,7 +1399,7 @@ $$`H((t,(q,p_q)))
 
 
 :::aocm_links
-[Paper, p. 96](/../output/pdf/aocm.pdf#page=96) · {bpref "lean:AOCM.RodForest.MechanicalData.hamiltonian"}[`RodForest.MechanicalData.hamiltonian`]
+[Paper, p. 99](/../output/pdf/aocm.pdf#page=99) · {bpref "lean:AOCM.RodForest.MechanicalData.hamiltonian"}[`RodForest.MechanicalData.hamiltonian`]
 :::
 ::::
 
@@ -1334,7 +1413,7 @@ The virtual-work identity and its Legendre transport agree with the
 forced formulations in ([Marsden and West 2001](/references/#cite-marsdenwest2001), Sections 3.1.1–3.1.3).
 :::
 
-::::aocm_block "Definition" "12.45" "Forced Hamiltonian motion (rod forests)" "paper-12-45"
+::::aocm_block "Definition" "12.47" "Forced Hamiltonian motion (rod forests)" "paper-12-47"
 Let $`\vartheta` be rod-forest mechanical data with model
 $`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`,
 induced metric $`g:=i^*h`, natural Hamiltonian
@@ -1358,11 +1437,11 @@ $$`\begin{gathered}
 These histories form $`\operatorname{Mot}^{\mathrm{fH}}_\vartheta(I)`.
 
 :::aocm_links
-[Paper, p. 97](/../output/pdf/aocm.pdf#page=97) · {bpref "lean:AOCM.Hamiltonian.IsForcedMotion"}[`Hamiltonian.IsForcedMotion`] · {bpref "lean:AOCM.Hamiltonian.forcedField"}[`Hamiltonian.forcedField`] · {bpref "lean:AOCM.Hamiltonian.externalWork"}[`Hamiltonian.externalWork`] · {bpref "lean:AOCM.Lagrangian.Branch.phaseForce"}[`Lagrangian.Branch.phaseForce`]
+[Paper, p. 99](/../output/pdf/aocm.pdf#page=99) · {bpref "lean:AOCM.Hamiltonian.IsForcedMotion"}[`Hamiltonian.IsForcedMotion`] · {bpref "lean:AOCM.Hamiltonian.forcedField"}[`Hamiltonian.forcedField`] · {bpref "lean:AOCM.Hamiltonian.externalWork"}[`Hamiltonian.externalWork`] · {bpref "lean:AOCM.Lagrangian.Branch.phaseForce"}[`Lagrangian.Branch.phaseForce`]
 :::
 ::::
 
-::::aocm_block "Theorem" "12.46" "Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests)" "paper-12-46"
+::::aocm_block "Theorem" "12.48" "Newtonian–Lagrangian–Hamiltonian correspondence (forced rod forests)" "paper-12-48"
 Let $`\vartheta` be rod-forest mechanical data with model
 $`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`.
 Fix a nonempty open
@@ -1417,7 +1496,7 @@ $$`\left.\frac{d}{d\varepsilon}\right|_0
 (iv) $`\sigma\in\operatorname{Mot}^{\mathrm{fH}}_\vartheta(I)`.
 
 :::aocm_links
-[Paper, p. 97](/../output/pdf/aocm.pdf#page=97) · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedEulerLagrange"}[`RodForest.MechanicalData.ideal_iff_forcedEulerLagrange`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_lagrangeDAlembert"}[`RodForest.MechanicalData.ideal_iff_lagrangeDAlembert`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian"}[`RodForest.MechanicalData.ideal_iff_forcedHamiltonian`]
+[Paper, p. 100](/../output/pdf/aocm.pdf#page=100) · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedEulerLagrange"}[`RodForest.MechanicalData.ideal_iff_forcedEulerLagrange`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_lagrangeDAlembert"}[`RodForest.MechanicalData.ideal_iff_lagrangeDAlembert`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian"}[`RodForest.MechanicalData.ideal_iff_forcedHamiltonian`]
 :::
 ::::
 
@@ -1439,14 +1518,14 @@ $$`H_\varphi((t,(x,p))):=
 H\bigl((t,\varphi_{\mathrm{cot}}^{-1}((x,p)))\bigr).`
 
 
-Definition [12.45](/chapter-12/#paper-12-45)
+Definition [12.47](/chapter-12/#paper-12-47)
 is $`\dot\xi^a=H_{\varphi,p_a}`,
 $`\dot\varpi_a=-H_{\varphi,x^a}+(F_{\rm res})_{\varphi,a}`.
 The Legendre identities from Theorem [10.27](/chapter-10/#paper-10-27)
 therefore give (ii)$`\Longleftrightarrow`(iv).
 :::
 
-::::aocm_block "Proposition" "12.47" "Forced phase-motion correspondence (rod forests)" "paper-12-47"
+::::aocm_block "Proposition" "12.49" "Forced phase-motion correspondence (rod forests)" "paper-12-49"
 Let $`\vartheta` be rod-forest mechanical data with model
 $`\mathcal M_{C,\vartheta}=(M,h,Q,i,D_\vartheta,\widetilde F)`,
 and put $`g:=i^*h`. For every nonempty open interval $`I\subseteq\mathbb R`,
@@ -1466,12 +1545,12 @@ $$`\begin{aligned}
 are inverse bijections.
 
 :::aocm_links
-[Paper, p. 98](/../output/pdf/aocm.pdf#page=98) · {bpref "lean:AOCM.RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique"}[`RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique`] · {bpref "lean:AOCM.RodForest.MechanicalData.forcedHamiltonian_history_bijection"}[`RodForest.MechanicalData.forcedHamiltonian_history_bijection`]
+[Paper, p. 101](/../output/pdf/aocm.pdf#page=101) · {bpref "lean:AOCM.RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique"}[`RodForest.MechanicalData.forcedHamiltonian_reconstruct_unique`] · {bpref "lean:AOCM.RodForest.MechanicalData.forcedHamiltonian_history_bijection"}[`RodForest.MechanicalData.forcedHamiltonian_history_bijection`]
 :::
 ::::
 
 :::aocm_proof
-Theorem [12.46](/chapter-12/#paper-12-46) gives the forward map.
+Theorem [12.48](/chapter-12/#paper-12-48) gives the forward map.
 For $`\sigma\in\operatorname{Mot}^{\mathrm{fH}}_\vartheta(I)`, write
 $`\sigma(t)=(\gamma(t),p(t))`.
 The cotangent-coordinate form of its law gives
@@ -1494,7 +1573,7 @@ number := false
 htmlSplit := .never
 %%%
 
-::::aocm_block "Definition" "12.48" "Cart–pendulum parameter tuple" "paper-12-48"
+::::aocm_block "Definition" "12.50" "Cart–pendulum parameter tuple" "paper-12-50"
 A tuple
 $`\chi=(b,\ell,m,g_0,G,k,s,k_s,\ell_s,\eta,A,\omega)`
 is a _cart–pendulum parameter tuple_ if and only if
@@ -1513,7 +1592,7 @@ s=(s_i)_{i=0}^1\in\mathbb R^2,\qquad
 
 
 :::aocm_links
-[Paper, p. 98](/../output/pdf/aocm.pdf#page=98) · {bpref "lean:AOCM.CartChainBenchmark.Parameters"}[`CartChainBenchmark.Parameters`]
+[Paper, p. 101](/../output/pdf/aocm.pdf#page=101) · {bpref "lean:AOCM.CartChainBenchmark.Parameters"}[`CartChainBenchmark.Parameters`]
 :::
 ::::
 
@@ -1529,7 +1608,7 @@ The model omits cart rotation, wheel inertia, rod mass and contact;
 rail and joint reactions are ideal.
 :::
 
-::::aocm_block "Definition" "12.49" "Cart–pendulum geometry" "paper-12-49"
+::::aocm_block "Definition" "12.51" "Cart–pendulum geometry" "paper-12-51"
 Let $`\chi` be a cart–pendulum parameter tuple with rail separation
 $`b` and rod lengths $`\ell=(\ell_0,\ell_1,\ell_2)`.
 Its _cart–pendulum geometry_ is the rooted rail–rod geometry
@@ -1540,11 +1619,11 @@ $$`\mathfrak T_\chi:=(2,3,(0,2,3),\ell,((0,0),(b,0))).`
 
 
 :::aocm_links
-[Paper, p. 98](/../output/pdf/aocm.pdf#page=98) · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry"}[`CartChainBenchmark.forestGeometry`]
+[Paper, p. 101](/../output/pdf/aocm.pdf#page=101) · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry"}[`CartChainBenchmark.forestGeometry`]
 :::
 ::::
 
-::::aocm_block "Definition" "12.50" "Cart–pendulum configuration manifold" "paper-12-50"
+::::aocm_block "Definition" "12.52" "Cart–pendulum configuration manifold" "paper-12-52"
 Let $`\chi` be a cart–pendulum parameter tuple and
 $`c:(\mathbb R^3)^5\to\mathbb R^7` the constraint map of $`\mathfrak T_\chi`.
 Its _cart–pendulum configuration manifold_ is
@@ -1557,7 +1636,7 @@ with the regular-level smooth structure and inclusion
 $`i:Q\hookrightarrow(\mathbb R^3)^5`.
 
 :::aocm_links
-[Paper, p. 98](/../output/pdf/aocm.pdf#page=98) · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry"}[`CartChainBenchmark.forestGeometry`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_equations"}[`CartChainBenchmark.forestGeometry_equations`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_restingPosition"}[`CartChainBenchmark.forestGeometry_restingPosition`] · {bpref "lean:AOCM.RodForest.Geometry.exists_configuration"}[`RodForest.Geometry.exists_configuration`]
+[Paper, p. 101](/../output/pdf/aocm.pdf#page=101) · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry"}[`CartChainBenchmark.forestGeometry`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_equations"}[`CartChainBenchmark.forestGeometry_equations`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_restingPosition"}[`CartChainBenchmark.forestGeometry_restingPosition`] · {bpref "lean:AOCM.RodForest.Geometry.exists_configuration"}[`RodForest.Geometry.exists_configuration`]
 :::
 ::::
 
@@ -1574,7 +1653,7 @@ belongs to $`c^{-1}(\{0\})`. Proposition [12.25](/chapter-12/#paper-12-25)
 supplies the regular-level smooth structure.
 :::
 
-::::aocm_block "Proposition" "12.51" "Cart–pendulum degrees of freedom" "paper-12-51"
+::::aocm_block "Proposition" "12.53" "Cart–pendulum degrees of freedom" "paper-12-53"
 For every cart–pendulum configuration manifold $`Q`,
 
 
@@ -1583,7 +1662,7 @@ $$`\dim Q=8.`
 
 
 :::aocm_links
-[Paper, p. 99](/../output/pdf/aocm.pdf#page=99) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_dimension"}[`CartChainBenchmark.Parameters.forestData_dimension`]
+[Paper, p. 102](/../output/pdf/aocm.pdf#page=102) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_dimension"}[`CartChainBenchmark.Parameters.forestData_dimension`]
 :::
 ::::
 
@@ -1591,7 +1670,7 @@ $$`\dim Q=8.`
 Proposition [12.28](/chapter-12/#paper-12-28) gives $`r+2e=2+2\cdot3=8`.
 :::
 
-::::aocm_block "Definition" "12.52" "Cart–pendulum potential" "paper-12-52"
+::::aocm_block "Definition" "12.54" "Cart–pendulum potential" "paper-12-54"
 Let $`\chi=(b,\ell,m,g_0,G,k,s,k_s,\ell_s,\eta,A,\omega)`
 be a cart–pendulum parameter tuple. Put $`M:=(\mathbb R^3)^5`, write
 $`x_i=(X_i,Y_i,Z_i)` for $`x=(x_0,\ldots,x_4)\in M`, and set
@@ -1614,11 +1693,11 @@ V(x):={}&g_0\sum_{i=0}^4m_iZ_i
 
 
 :::aocm_links
-[Paper, p. 99](/../output/pdf/aocm.pdf#page=99) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.potentialValue"}[`CartChainBenchmark.Parameters.potentialValue`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.ambientPotential"}[`CartChainBenchmark.Parameters.ambientPotential`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt"}[`CartChainBenchmark.Parameters.potentialValue_contDiffAt`]
+[Paper, p. 102](/../output/pdf/aocm.pdf#page=102) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.potentialValue"}[`CartChainBenchmark.Parameters.potentialValue`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.ambientPotential"}[`CartChainBenchmark.Parameters.ambientPotential`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt"}[`CartChainBenchmark.Parameters.potentialValue_contDiffAt`]
 :::
 ::::
 
-::::aocm_block "Definition" "12.53" "Cart–pendulum mechanical data" "paper-12-53"
+::::aocm_block "Definition" "12.55" "Cart–pendulum mechanical data" "paper-12-55"
 Let $`\chi=(b,\ell,m,g_0,G,k,s,k_s,\ell_s,\eta,A,\omega)`
 be a cart–pendulum parameter tuple, with geometry $`\mathfrak T_\chi`
 and potential $`V:O\to\mathbb R`.
@@ -1643,7 +1722,7 @@ Here $`(t,(x,u))\in A_{\mathbb R\times O}`, $`w\in(\mathbb R^3)^5`, and
 $`e_1,e_2,e_3` are the standard basis of $`\mathbb R^3`.
 
 :::aocm_links
-[Paper, p. 99](/../output/pdf/aocm.pdf#page=99) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData"}[`CartChainBenchmark.Parameters.forestData`] · {bpref "lean:AOCM.CartChainBenchmark.collisionFree_isOpen"}[`CartChainBenchmark.collisionFree_isOpen`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.restingPosition_collisionFree"}[`CartChainBenchmark.Parameters.restingPosition_collisionFree`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_restingPosition"}[`CartChainBenchmark.forestGeometry_restingPosition`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt"}[`CartChainBenchmark.Parameters.potentialValue_contDiffAt`] · {bpref "lean:AOCM.Particles.harmonicDrive_onStates_smooth"}[`Particles.harmonicDrive_onStates_smooth`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_equations"}[`CartChainBenchmark.Parameters.forestData_equations`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_applied"}[`CartChainBenchmark.Parameters.forestData_applied`]
+[Paper, p. 102](/../output/pdf/aocm.pdf#page=102) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData"}[`CartChainBenchmark.Parameters.forestData`] · {bpref "lean:AOCM.CartChainBenchmark.collisionFree_isOpen"}[`CartChainBenchmark.collisionFree_isOpen`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.restingPosition_collisionFree"}[`CartChainBenchmark.Parameters.restingPosition_collisionFree`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_restingPosition"}[`CartChainBenchmark.forestGeometry_restingPosition`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.potentialValue_contDiffAt"}[`CartChainBenchmark.Parameters.potentialValue_contDiffAt`] · {bpref "lean:AOCM.Particles.harmonicDrive_onStates_smooth"}[`Particles.harmonicDrive_onStates_smooth`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_equations"}[`CartChainBenchmark.Parameters.forestData_equations`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_applied"}[`CartChainBenchmark.Parameters.forestData_applied`]
 :::
 ::::
 
@@ -1658,7 +1737,7 @@ moreover $`c(x_*)=0`. Hence $`(0,x_*)\in\mathbb R\times O` is an admitted
 witness, and the tuple is rod-forest mechanical data.
 :::
 
-::::aocm_block "Definition" "12.54" "Cart–pendulum (holonomic Newtonian model)" "paper-12-54"
+::::aocm_block "Definition" "12.56" "Cart–pendulum (holonomic Newtonian model)" "paper-12-56"
 Let $`\chi` be a cart–pendulum parameter tuple, with masses $`m`,
 drag coefficients $`\eta`, and drive parameters $`(A,\omega)`.
 Let $`i:Q\hookrightarrow M=(\mathbb R^3)^5` and $`V:O\to\mathbb R` be its
@@ -1695,13 +1774,13 @@ Here tangent vectors to $`M` are identified with Cartesian vectors,
 and $`e_1=(1,0,0)`.
 
 :::aocm_links
-[Paper, p. 100](/../output/pdf/aocm.pdf#page=100) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData"}[`CartChainBenchmark.Parameters.forestData`] · {bpref "lean:AOCM.RodForest.MechanicalData.domain"}[`RodForest.MechanicalData.domain`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientMetric"}[`RodForest.MechanicalData.ambientMetric`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientApplied"}[`RodForest.MechanicalData.ambientApplied`] · {bpref "lean:AOCM.RodForest.MechanicalData.mechanicalModel"}[`RodForest.MechanicalData.mechanicalModel`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_applied"}[`CartChainBenchmark.Parameters.forestData_applied`]
+[Paper, p. 103](/../output/pdf/aocm.pdf#page=103) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData"}[`CartChainBenchmark.Parameters.forestData`] · {bpref "lean:AOCM.RodForest.MechanicalData.domain"}[`RodForest.MechanicalData.domain`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientMetric"}[`RodForest.MechanicalData.ambientMetric`] · {bpref "lean:AOCM.RodForest.MechanicalData.ambientApplied"}[`RodForest.MechanicalData.ambientApplied`] · {bpref "lean:AOCM.RodForest.MechanicalData.mechanicalModel"}[`RodForest.MechanicalData.mechanicalModel`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_applied"}[`CartChainBenchmark.Parameters.forestData_applied`]
 :::
 ::::
 
 :::aocm_proof
 Apply Definition [12.31](/chapter-12/#paper-12-31) to the mechanical data
-of Definition [12.53](/chapter-12/#paper-12-53). Substitution of $`U((t,x))=V(x)`
+of Definition [12.55](/chapter-12/#paper-12-55). Substitution of $`U((t,x))=V(x)`
 and the supplied drive gives the displayed force.
 :::
 
@@ -1711,7 +1790,7 @@ number := false
 htmlSplit := .never
 %%%
 
-::::aocm_block "Proposition" "12.55" "Motion correspondence (cart–pendulum)" "paper-12-55"
+::::aocm_block "Proposition" "12.57" "Motion correspondence (cart–pendulum)" "paper-12-57"
 Let $`\mathcal M_C` be a cart–pendulum model, with
 
 
@@ -1745,7 +1824,7 @@ $$`\begin{aligned}
 
 
 :::aocm_links
-[Paper, p. 100](/../output/pdf/aocm.pdf#page=100) · {bpref "lean:AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic"}[`HolonomicNewtonianModel.ideal_iff_intrinsic`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_evolution"}[`RodForest.MechanicalData.ideal_iff_evolution`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian"}[`RodForest.MechanicalData.ideal_iff_forcedHamiltonian`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_phaseLift"}[`MassMetric.naturalBranchOn_phaseLift`]
+[Paper, p. 103](/../output/pdf/aocm.pdf#page=103) · {bpref "lean:AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic"}[`HolonomicNewtonianModel.ideal_iff_intrinsic`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_evolution"}[`RodForest.MechanicalData.ideal_iff_evolution`] · {bpref "lean:AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian"}[`RodForest.MechanicalData.ideal_iff_forcedHamiltonian`] · {bpref "lean:AOCM.MassMetric.naturalBranchOn_phaseLift"}[`MassMetric.naturalBranchOn_phaseLift`]
 :::
 ::::
 
@@ -1753,12 +1832,12 @@ $$`\begin{aligned}
 Theorem [11.13](/chapter-11/#paper-11-13) identifies the holonomic and
 intrinsic Newtonian motions. Proposition [11.17](/chapter-11/#paper-11-17)
 identifies their time–state lifts with evolution motions.
-Theorem [12.46](/chapter-12/#paper-12-46), applied to
+Theorem [12.48](/chapter-12/#paper-12-48), applied to
 $`\vartheta_\chi`, gives the forced Hamiltonian criterion through
 $`\sigma_\gamma`.
 :::
 
-::::aocm_block "Proposition" "12.56" "Cart–pendulum initial-value problem" "paper-12-56"
+::::aocm_block "Proposition" "12.58" "Cart–pendulum initial-value problem" "paper-12-58"
 Let $`\mathcal M_{C,\vartheta_\chi}` be a cart–pendulum model with
 inclusion $`i:Q\hookrightarrow(\mathbb R^3)^5`, constraint map
 $`c:(\mathbb R^3)^5\to\mathbb R^7`, and collision-free domain $`O`.
@@ -1779,17 +1858,17 @@ $$`(i\circ\gamma)(t_0)=x_0,\qquad
 
 
 :::aocm_links
-[Paper, p. 101](/../output/pdf/aocm.pdf#page=101) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_equations"}[`CartChainBenchmark.Parameters.forestData_equations`] · {bpref "lean:AOCM.RodForest.MechanicalData.existsUnique_initialState"}[`RodForest.MechanicalData.existsUnique_initialState`] · {bpref "lean:AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion"}[`RodForest.MechanicalData.unique_maximal_ideal_motion`]
+[Paper, p. 104](/../output/pdf/aocm.pdf#page=104) · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_equations"}[`CartChainBenchmark.Parameters.forestData_equations`] · {bpref "lean:AOCM.RodForest.MechanicalData.existsUnique_initialState"}[`RodForest.MechanicalData.existsUnique_initialState`] · {bpref "lean:AOCM.RodForest.MechanicalData.unique_maximal_ideal_motion"}[`RodForest.MechanicalData.unique_maximal_ideal_motion`]
 :::
 ::::
 
 :::aocm_proof
-Definition [12.53](/chapter-12/#paper-12-53) supplies rod-forest mechanical data
+Definition [12.55](/chapter-12/#paper-12-55) supplies rod-forest mechanical data
 with $`B=\mathbb R\times O`. Apply Theorem [12.33](/chapter-12/#paper-12-33)
 and the holonomic motion correspondence.
 :::
 
-::::aocm_block "Proposition" "12.57" "Cart–pendulum reaction forces" "paper-12-57"
+::::aocm_block "Proposition" "12.59" "Cart–pendulum reaction forces" "paper-12-59"
 Let $`\mathcal M_{C,\vartheta_\chi}=(M,h,Q,i,D_{\vartheta_\chi},\widetilde F)`
 be a cart–pendulum model, with $`M=(\mathbb R^3)^5`, constraint map
 $`c:M\to\mathbb R^7`, and reaction multipliers
@@ -1817,7 +1896,7 @@ $$`f^{\mathrm{reac}}(z)=
 
 
 :::aocm_links
-[Paper, p. 101](/../output/pdf/aocm.pdf#page=101) · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_formula"}[`RodForest.MechanicalData.reaction_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.rail_reaction_work"}[`RodForest.MechanicalData.rail_reaction_work`] · {bpref "lean:AOCM.RodForest.MechanicalData.rod_reaction_work"}[`RodForest.MechanicalData.rod_reaction_work`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_link"}[`CartChainBenchmark.forestGeometry_link`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_equations"}[`CartChainBenchmark.forestGeometry_equations`]
+[Paper, p. 104](/../output/pdf/aocm.pdf#page=104) · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_formula"}[`RodForest.MechanicalData.reaction_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.rail_reaction_work"}[`RodForest.MechanicalData.rail_reaction_work`] · {bpref "lean:AOCM.RodForest.MechanicalData.rod_reaction_work"}[`RodForest.MechanicalData.rod_reaction_work`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_link"}[`CartChainBenchmark.forestGeometry_link`] · {bpref "lean:AOCM.CartChainBenchmark.forestGeometry_equations"}[`CartChainBenchmark.forestGeometry_equations`]
 :::
 ::::
 
@@ -1838,7 +1917,7 @@ $$`\begin{aligned}
 Collect the coefficients of each $`w_i`.
 :::
 
-::::aocm_block "Definition" "12.58" "Cart–pendulum rod tension" "paper-12-58"
+::::aocm_block "Definition" "12.60" "Cart–pendulum rod tension" "paper-12-60"
 Let $`\mathcal M_{C,\vartheta_\chi}` be a cart–pendulum model,
 with rod lengths $`(\ell_j)_{j=0}^2` and reaction multipliers
 $`\lambda:D_{\vartheta_\chi}\to\mathbb R^7`.
@@ -1851,7 +1930,7 @@ T_j(z):=-\lambda_{4+j}(z)\ell_j\qquad(j=0,1,2).`
 
 
 :::aocm_links
-[Paper, p. 101](/../output/pdf/aocm.pdf#page=101) · {bpref "lean:AOCM.RodForest.MechanicalData.tension"}[`RodForest.MechanicalData.tension`] · {bpref "lean:AOCM.RodForest.MechanicalData.rodForce_eq_tension"}[`RodForest.MechanicalData.rodForce_eq_tension`]
+[Paper, p. 104](/../output/pdf/aocm.pdf#page=104) · {bpref "lean:AOCM.RodForest.MechanicalData.tension"}[`RodForest.MechanicalData.tension`] · {bpref "lean:AOCM.RodForest.MechanicalData.rodForce_eq_tension"}[`RodForest.MechanicalData.rodForce_eq_tension`]
 :::
 ::::
 
@@ -1872,7 +1951,7 @@ number := false
 htmlSplit := .never
 %%%
 
-::::aocm_block "Proposition" "12.59" "Cart–pendulum energy balance" "paper-12-59"
+::::aocm_block "Proposition" "12.61" "Cart–pendulum energy balance" "paper-12-61"
 Let $`\mathcal M_{C,\vartheta_\chi}` be the holonomic Newtonian model
 of a cart–pendulum parameter tuple $`\chi`, with driving amplitude
 $`A`, frequency $`\omega`, drag coefficients
@@ -1891,7 +1970,7 @@ $$`\frac{d}{dt}(E\circ\ell_\gamma)(t)
 
 
 :::aocm_links
-[Paper, p. 102](/../output/pdf/aocm.pdf#page=102) · {bpref "lean:AOCM.RodForest.MechanicalData.energy_formula"}[`RodForest.MechanicalData.energy_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_balance_on_motion"}[`RodForest.MechanicalData.energy_balance_on_motion`] · {bpref "lean:AOCM.Cartesian.potentialOfConfiguration_timeDerivative"}[`Cartesian.potentialOfConfiguration_timeDerivative`] · {bpref "lean:AOCM.Particles.harmonicDrive_power"}[`Particles.harmonicDrive_power`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_power_zero"}[`RodForest.MechanicalData.reaction_power_zero`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_balance"}[`CartChainBenchmark.Parameters.forestData_energy_balance`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy"}[`CartChainBenchmark.Parameters.forestData_energy`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_potential_timeDerivative"}[`CartChainBenchmark.Parameters.forestData_potential_timeDerivative`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_drive_power"}[`CartChainBenchmark.Parameters.forestData_drive_power`]
+[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.RodForest.MechanicalData.energy_formula"}[`RodForest.MechanicalData.energy_formula`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_balance_on_motion"}[`RodForest.MechanicalData.energy_balance_on_motion`] · {bpref "lean:AOCM.Cartesian.potentialOfConfiguration_timeDerivative"}[`Cartesian.potentialOfConfiguration_timeDerivative`] · {bpref "lean:AOCM.Particles.harmonicDrive_power"}[`Particles.harmonicDrive_power`] · {bpref "lean:AOCM.RodForest.MechanicalData.reaction_power_zero"}[`RodForest.MechanicalData.reaction_power_zero`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_balance"}[`CartChainBenchmark.Parameters.forestData_energy_balance`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy"}[`CartChainBenchmark.Parameters.forestData_energy`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_potential_timeDerivative"}[`CartChainBenchmark.Parameters.forestData_potential_timeDerivative`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_drive_power"}[`CartChainBenchmark.Parameters.forestData_drive_power`]
 :::
 ::::
 
@@ -1901,7 +1980,7 @@ the driving covector evaluated on velocity is
 $`A\cos(\omega t)\langle e_1,\dot\beta_0(t)\rangle`.
 :::
 
-::::aocm_block "Proposition" "12.60" "Cart–pendulum dissipation" "paper-12-60"
+::::aocm_block "Proposition" "12.62" "Cart–pendulum dissipation" "paper-12-62"
 Let $`\mathcal M_{C,\vartheta_\chi}` be the holonomic Newtonian model
 of a cart–pendulum parameter tuple $`\chi` with driving amplitude
 $`A=0`, inclusion $`i:Q\hookrightarrow(\mathbb R^3)^5`, and drag
@@ -1916,7 +1995,7 @@ $$`\frac{d}{dt}(E\circ\ell_\gamma)(t)\leq0\qquad(t\in I).`
 
 
 :::aocm_links
-[Paper, p. 102](/../output/pdf/aocm.pdf#page=102) · {bpref "lean:AOCM.RodForest.MechanicalData.energy_rate_nonpos"}[`RodForest.MechanicalData.energy_rate_nonpos`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_balance_on_motion"}[`RodForest.MechanicalData.energy_balance_on_motion`] · {bpref "lean:AOCM.Cartesian.potentialOfConfiguration_timeDerivative"}[`Cartesian.potentialOfConfiguration_timeDerivative`] · {bpref "lean:AOCM.Particles.harmonicDrive_power"}[`Particles.harmonicDrive_power`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_rate_nonpos"}[`CartChainBenchmark.Parameters.forestData_energy_rate_nonpos`]
+[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.RodForest.MechanicalData.energy_rate_nonpos"}[`RodForest.MechanicalData.energy_rate_nonpos`] · {bpref "lean:AOCM.RodForest.MechanicalData.energy_balance_on_motion"}[`RodForest.MechanicalData.energy_balance_on_motion`] · {bpref "lean:AOCM.Cartesian.potentialOfConfiguration_timeDerivative"}[`Cartesian.potentialOfConfiguration_timeDerivative`] · {bpref "lean:AOCM.Particles.harmonicDrive_power"}[`Particles.harmonicDrive_power`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_rate_nonpos"}[`CartChainBenchmark.Parameters.forestData_energy_rate_nonpos`]
 :::
 ::::
 
@@ -1925,7 +2004,7 @@ Put $`\beta=i\circ\gamma`. The drive term vanishes, and each
 $`\eta_i\|\dot\beta_i(t)\|^2` is nonnegative.
 :::
 
-::::aocm_block "Proposition" "12.61" "Cart–pendulum energy conservation" "paper-12-61"
+::::aocm_block "Proposition" "12.63" "Cart–pendulum energy conservation" "paper-12-63"
 Let $`\mathcal M_{C,\vartheta_\chi}` be the holonomic Newtonian model
 of a cart–pendulum parameter tuple $`\chi` with driving amplitude
 $`A=0` and drag coefficients $`\eta=(0,0,0,0,0)`. Let $`E:D_{\vartheta_\chi}\to\mathbb R` be its mechanical energy.
@@ -1934,7 +2013,7 @@ $`\gamma\in\operatorname{Mot}_{\mathcal M_{C,\vartheta_\chi}}(I)`,
 $`E\circ\ell_\gamma` is constant on $`I`.
 
 :::aocm_links
-[Paper, p. 102](/../output/pdf/aocm.pdf#page=102) · {bpref "lean:AOCM.RodForest.MechanicalData.energy_conserved"}[`RodForest.MechanicalData.energy_conserved`] · {bpref "lean:AOCM.Cartesian.potentialOfConfiguration_timeDerivative"}[`Cartesian.potentialOfConfiguration_timeDerivative`] · {bpref "lean:AOCM.Particles.harmonicDrive_power"}[`Particles.harmonicDrive_power`] · {bpref "lean:AOCM.SecondOrderField.firstIntegral_iff_constant_on_motions"}[`SecondOrderField.firstIntegral_iff_constant_on_motions`] · {bpref "lean:AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic"}[`HolonomicNewtonianModel.ideal_iff_intrinsic`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_constant"}[`CartChainBenchmark.Parameters.forestData_energy_constant`]
+[Paper, p. 105](/../output/pdf/aocm.pdf#page=105) · {bpref "lean:AOCM.RodForest.MechanicalData.energy_conserved"}[`RodForest.MechanicalData.energy_conserved`] · {bpref "lean:AOCM.Cartesian.potentialOfConfiguration_timeDerivative"}[`Cartesian.potentialOfConfiguration_timeDerivative`] · {bpref "lean:AOCM.Particles.harmonicDrive_power"}[`Particles.harmonicDrive_power`] · {bpref "lean:AOCM.SecondOrderField.firstIntegral_iff_constant_on_motions"}[`SecondOrderField.firstIntegral_iff_constant_on_motions`] · {bpref "lean:AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic"}[`HolonomicNewtonianModel.ideal_iff_intrinsic`] · {bpref "lean:AOCM.CartChainBenchmark.Parameters.forestData_energy_constant"}[`CartChainBenchmark.Parameters.forestData_energy_constant`]
 :::
 ::::
 

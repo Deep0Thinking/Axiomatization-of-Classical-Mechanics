@@ -39,7 +39,7 @@ $$`B_\gamma(\mu)(t):=
 
 
 :::aocm_links
-[Paper, p. 47](/../output/pdf/aocm.pdf#page=47) · {bpref "lean:AOCM.Particles.balanceOperator"}[`Particles.balanceOperator`]
+[Paper, p. 48](/../output/pdf/aocm.pdf#page=48) · {bpref "lean:AOCM.Particles.balanceOperator"}[`Particles.balanceOperator`]
 :::
 ::::
 
@@ -74,7 +74,7 @@ $$`\ker B_\gamma\cap(0,\infty)^N=\{\lambda m:\lambda>0\}
 
 
 :::aocm_links
-[Paper, p. 47](/../output/pdf/aocm.pdf#page=47) · {bpref "lean:AOCM.Particles.positive_balance_kernel_iff"}[`Particles.positive_balance_kernel_iff`] · {bpref "lean:AOCM.Particles.balance_kernel_rank_iff"}[`Particles.balance_kernel_rank_iff`]
+[Paper, p. 49](/../output/pdf/aocm.pdf#page=49) · {bpref "lean:AOCM.Particles.positive_balance_kernel_iff"}[`Particles.positive_balance_kernel_iff`] · {bpref "lean:AOCM.Particles.balance_kernel_rank_iff"}[`Particles.balance_kernel_rank_iff`]
 :::
 ::::
 
@@ -115,7 +115,7 @@ external forces realizes this history. Centrality is automatic in
 one spatial dimension.
 
 :::aocm_links
-[Paper, p. 47](/../output/pdf/aocm.pdf#page=47) · {bpref "lean:AOCM.Particles.Examples.two_particle_mass_ratio"}[`Particles.Examples.two_particle_mass_ratio`]
+[Paper, p. 49](/../output/pdf/aocm.pdf#page=49) · {bpref "lean:AOCM.Particles.Examples.two_particle_mass_ratio"}[`Particles.Examples.two_particle_mass_ratio`]
 :::
 ::::
 
@@ -136,7 +136,7 @@ $`f_{12}(z)=2\lambda`, $`f_{21}(z)=-2\lambda`, and all other
 pair forces zero.
 
 :::aocm_links
-[Paper, p. 48](/../output/pdf/aocm.pdf#page=48) · {bpref "lean:AOCM.Particles.Examples.third_mass_free"}[`Particles.Examples.third_mass_free`]
+[Paper, p. 49](/../output/pdf/aocm.pdf#page=49) · {bpref "lean:AOCM.Particles.Examples.third_mass_free"}[`Particles.Examples.third_mass_free`]
 :::
 ::::
 
@@ -166,7 +166,7 @@ f_2:=-f_1.`
 
 
 :::aocm_links
-[Paper, p. 48](/../output/pdf/aocm.pdf#page=48) · {bpref "lean:AOCM.Particles.Spring.domain"}[`Particles.Spring.domain`] · {bpref "lean:AOCM.Particles.Spring.mechanicalModel"}[`Particles.Spring.mechanicalModel`] · {bpref "lean:AOCM.Particles.Spring.ordered_open"}[`Particles.Spring.ordered_open`] · {bpref "lean:AOCM.Particles.Spring.forceValue_regular"}[`Particles.Spring.forceValue_regular`]
+[Paper, p. 49](/../output/pdf/aocm.pdf#page=49) · {bpref "lean:AOCM.Particles.Spring.domain"}[`Particles.Spring.domain`] · {bpref "lean:AOCM.Particles.Spring.mechanicalModel"}[`Particles.Spring.mechanicalModel`] · {bpref "lean:AOCM.Particles.Spring.ordered_open"}[`Particles.Spring.ordered_open`] · {bpref "lean:AOCM.Particles.Spring.forceValue_regular"}[`Particles.Spring.forceValue_regular`]
 :::
 ::::
 
@@ -190,7 +190,7 @@ $`\gamma\in\operatorname{Mot}_{\mathcal M_{F,m_1,m_2,k}}(I)`,
 $`E\circ\ell_\gamma` is constant on $`I`.
 
 :::aocm_links
-[Paper, p. 48](/../output/pdf/aocm.pdf#page=48) · {bpref "lean:AOCM.Particles.Spring.potential_identity"}[`Particles.Spring.potential_identity`] · {bpref "lean:AOCM.Particles.Spring.energy_conserved"}[`Particles.Spring.energy_conserved`]
+[Paper, p. 50](/../output/pdf/aocm.pdf#page=50) · {bpref "lean:AOCM.Particles.Spring.potential_identity"}[`Particles.Spring.potential_identity`] · {bpref "lean:AOCM.Particles.Spring.energy_conserved"}[`Particles.Spring.energy_conserved`]
 :::
 ::::
 
@@ -259,7 +259,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 49](/../output/pdf/aocm.pdf#page=49) · {bpref "lean:AOCM.Particles.Spring.full_history_identification"}[`Particles.Spring.full_history_identification`]
+[Paper, p. 50](/../output/pdf/aocm.pdf#page=50) · {bpref "lean:AOCM.Particles.Spring.full_history_identification"}[`Particles.Spring.full_history_identification`]
 :::
 ::::
 
@@ -300,7 +300,7 @@ particle equations hold. Even fixing $`k` leaves every positive
 mass pair compatible with this history.
 
 :::aocm_links
-[Paper, p. 49](/../output/pdf/aocm.pdf#page=49) · {bpref "lean:AOCM.Particles.Spring.unextended_history"}[`Particles.Spring.unextended_history`]
+[Paper, p. 51](/../output/pdf/aocm.pdf#page=51) · {bpref "lean:AOCM.Particles.Spring.unextended_history"}[`Particles.Spring.unextended_history`]
 :::
 ::::
 
@@ -328,7 +328,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 50](/../output/pdf/aocm.pdf#page=50) · {bpref "lean:AOCM.Particles.Spring.separation_identification"}[`Particles.Spring.separation_identification`]
+[Paper, p. 51](/../output/pdf/aocm.pdf#page=51) · {bpref "lean:AOCM.Particles.Spring.separation_identification"}[`Particles.Spring.separation_identification`]
 :::
 ::::
 
@@ -396,7 +396,7 @@ $$`\begin{aligned}
 
 
 :::aocm_links
-[Paper, p. 50](/../output/pdf/aocm.pdf#page=50) · {bpref "lean:AOCM.Particles.equilibriumLinear"}[`Particles.equilibriumLinear`] · {bpref "lean:AOCM.Particles.equilibriumOperator"}[`Particles.equilibriumOperator`]
+[Paper, p. 52](/../output/pdf/aocm.pdf#page=52) · {bpref "lean:AOCM.Particles.equilibriumLinear"}[`Particles.equilibriumLinear`] · {bpref "lean:AOCM.Particles.equilibriumOperator"}[`Particles.equilibriumOperator`]
 :::
 ::::
 
@@ -428,7 +428,7 @@ h\perp\ker\mathsf A^{\mathsf T}.`
 
 
 :::aocm_links
-[Paper, p. 51](/../output/pdf/aocm.pdf#page=51) · {bpref "lean:AOCM.Particles.pointwise_pair_existence"}[`Particles.pointwise_pair_existence`] · {bpref "lean:AOCM.Particles.pointwise_pair_range"}[`Particles.pointwise_pair_range`]
+[Paper, p. 52](/../output/pdf/aocm.pdf#page=52) · {bpref "lean:AOCM.Particles.pointwise_pair_existence"}[`Particles.pointwise_pair_existence`] · {bpref "lean:AOCM.Particles.pointwise_pair_range"}[`Particles.pointwise_pair_range`]
 :::
 ::::
 
@@ -453,7 +453,7 @@ $$`\{\lambda\in\mathbb R^{\mathscr G}:\mathsf A\lambda=h\}
 
 
 :::aocm_links
-[Paper, p. 51](/../output/pdf/aocm.pdf#page=51) · {bpref "lean:AOCM.Particles.pointwise_pair_fiber"}[`Particles.pointwise_pair_fiber`]
+[Paper, p. 52](/../output/pdf/aocm.pdf#page=52) · {bpref "lean:AOCM.Particles.pointwise_pair_fiber"}[`Particles.pointwise_pair_fiber`]
 :::
 ::::
 
@@ -477,7 +477,7 @@ $$`\bigl(\exists!\lambda\in\mathbb R^{\mathscr G},\ \mathsf A\lambda=h\bigr)
 
 
 :::aocm_links
-[Paper, p. 51](/../output/pdf/aocm.pdf#page=51) · {bpref "lean:AOCM.Particles.pointwise_pair_unique"}[`Particles.pointwise_pair_unique`]
+[Paper, p. 52](/../output/pdf/aocm.pdf#page=52) · {bpref "lean:AOCM.Particles.pointwise_pair_unique"}[`Particles.pointwise_pair_unique`]
 :::
 ::::
 
@@ -505,7 +505,7 @@ $`\mathsf A_{\mathscr G,q}\lambda` is horizontal.
 Thus zero total force and torque do not suffice for such a realization.
 
 :::aocm_links
-[Paper, p. 51](/../output/pdf/aocm.pdf#page=51) · {bpref "lean:AOCM.Particles.Examples.balanced_not_realizable"}[`Particles.Examples.balanced_not_realizable`]
+[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Particles.Examples.balanced_not_realizable"}[`Particles.Examples.balanced_not_realizable`]
 :::
 ::::
 
@@ -531,7 +531,7 @@ $$`\forall z=(t,(q,v_q))\in D,\qquad
 
 
 :::aocm_links
-[Paper, p. 51](/../output/pdf/aocm.pdf#page=51) · {bpref "lean:AOCM.Particles.PairProblem"}[`Particles.PairProblem`] · {bpref "lean:AOCM.Particles.PairProblem.IsRealization"}[`Particles.PairProblem.IsRealization`]
+[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Particles.PairProblem"}[`Particles.PairProblem`] · {bpref "lean:AOCM.Particles.PairProblem.IsRealization"}[`Particles.PairProblem.IsRealization`]
 :::
 ::::
 
@@ -568,7 +568,7 @@ $$`\lambda_{\{i,j\}}(z):=
 
 
 :::aocm_links
-[Paper, p. 52](/../output/pdf/aocm.pdf#page=52) · {bpref "lean:AOCM.Particles.PairProblem.coefficient_correspondence"}[`Particles.PairProblem.coefficient_correspondence`]
+[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Particles.PairProblem.coefficient_correspondence"}[`Particles.PairProblem.coefficient_correspondence`]
 :::
 ::::
 
@@ -617,7 +617,7 @@ $$`\begin{aligned}
 
 
 :::aocm_links
-[Paper, p. 52](/../output/pdf/aocm.pdf#page=52) · {bpref "lean:AOCM.Particles.PairProblem.regular_pair_identification"}[`Particles.PairProblem.regular_pair_identification`] · {bpref "lean:AOCM.Particles.PairProblem.regular_pair_formula"}[`Particles.PairProblem.regular_pair_formula`]
+[Paper, p. 54](/../output/pdf/aocm.pdf#page=54) · {bpref "lean:AOCM.Particles.PairProblem.regular_pair_identification"}[`Particles.PairProblem.regular_pair_identification`] · {bpref "lean:AOCM.Particles.PairProblem.regular_pair_formula"}[`Particles.PairProblem.regular_pair_formula`]
 :::
 ::::
 
@@ -679,6 +679,6 @@ Both give exactly the same net equations $`\ddot\gamma_i=0`
 and the same motions in $`D`.
 
 :::aocm_links
-[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Particles.Examples.invisible_pair_forces"}[`Particles.Examples.invisible_pair_forces`]
+[Paper, p. 54](/../output/pdf/aocm.pdf#page=54) · {bpref "lean:AOCM.Particles.Examples.invisible_pair_forces"}[`Particles.Examples.invisible_pair_forces`]
 :::
 ::::

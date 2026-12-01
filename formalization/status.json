@@ -3730,6 +3730,113 @@
       "destination": "theorem.6.13"
     },
     {
+      "id": "6.14",
+      "section": "6",
+      "type": "Definition",
+      "title": "Work of a power observable",
+      "labels": [
+        "def:work"
+      ],
+      "source": "paper/content.tex",
+      "line": 2585,
+      "status": "definition",
+      "note": "",
+      "declarations": [
+        {
+          "name": "AOCM.EvolutionModel.work",
+          "file": "formalization/AOCM/Evolution/Work.lean",
+          "line": 26,
+          "kind": "def",
+          "trust": "checked"
+        }
+      ],
+      "mappingStatus": "definition",
+      "page": 38,
+      "destination": "theorem.6.14"
+    },
+    {
+      "id": "6.15",
+      "section": "6",
+      "type": "Theorem",
+      "title": "Work--energy balance (integral form)",
+      "labels": [
+        "thm:integrated-work-balance"
+      ],
+      "source": "paper/content.tex",
+      "line": 2598,
+      "status": "proved",
+      "note": "",
+      "declarations": [
+        {
+          "name": "AOCM.EvolutionModel.work_balance",
+          "file": "formalization/AOCM/Evolution/Work.lean",
+          "line": 30,
+          "kind": "theorem",
+          "trust": "checked"
+        }
+      ],
+      "mappingStatus": "proved",
+      "page": 38,
+      "destination": "theorem.6.15"
+    },
+    {
+      "id": "6.16",
+      "section": "6",
+      "type": "Proposition",
+      "title": "Passive cyclic work bound",
+      "labels": [
+        "prop:passive-cyclic-work"
+      ],
+      "source": "paper/content.tex",
+      "line": 2624,
+      "status": "proved",
+      "note": "",
+      "declarations": [
+        {
+          "name": "AOCM.EvolutionModel.work_le_input_of_energy_eq",
+          "file": "formalization/AOCM/Evolution/Work.lean",
+          "line": 59,
+          "kind": "theorem",
+          "trust": "checked"
+        }
+      ],
+      "mappingStatus": "proved",
+      "page": 39,
+      "destination": "theorem.6.16"
+    },
+    {
+      "id": "6.17",
+      "section": "6",
+      "type": "Proposition",
+      "title": "Mechanical work balance",
+      "labels": [
+        "prop:mechanical-work-balance"
+      ],
+      "source": "paper/content.tex",
+      "line": 2660,
+      "status": "proved",
+      "note": "",
+      "declarations": [
+        {
+          "name": "AOCM.PotentialDecompositionOn.work_balance",
+          "file": "formalization/AOCM/Energy/Work.lean",
+          "line": 105,
+          "kind": "theorem",
+          "trust": "checked"
+        },
+        {
+          "name": "AOCM.DomainPotential.timeDerivative_contMDiff",
+          "file": "formalization/AOCM/Energy/Work.lean",
+          "line": 40,
+          "kind": "theorem",
+          "trust": "checked"
+        }
+      ],
+      "mappingStatus": "proved",
+      "page": 39,
+      "destination": "theorem.6.17"
+    },
+    {
       "id": "7.1",
       "section": "7",
       "type": "Definition",
@@ -3739,7 +3846,7 @@
         "ex:particles"
       ],
       "source": "paper/content.tex",
-      "line": 2589,
+      "line": 2717,
       "status": "definition",
       "note": "Finite positive constant masses and C¹ component forces on a nonempty open domain construct a Newtonian mechanicalModel and its associated evolution model. Its motion correspondence is inherited from Newtonian mechanics. Its physical law defines the family of permitted histories; no independent solution family is stored.",
       "declarations": [
@@ -3773,7 +3880,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 38,
+      "page": 40,
       "destination": "theorem.7.1"
     },
     {
@@ -3785,7 +3892,7 @@
         "prop:particle-equations"
       ],
       "source": "paper/content.tex",
-      "line": 2619,
+      "line": 2747,
       "status": "proved",
       "note": "Both directions proved without admissions: the original manifold motion predicate is equivalent to the component constant-mass Newton equations. The proof identifies flat acceleration with the second derivative and tests the assembled force covector on individual particle components.",
       "declarations": [
@@ -3805,7 +3912,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 39,
+      "page": 40,
       "destination": "theorem.7.2"
     },
     {
@@ -3817,7 +3924,7 @@
         "def:interaction"
       ],
       "source": "paper/content.tex",
-      "line": 2639,
+      "line": 2767,
       "status": "definition",
       "note": "C¹ external and pair laws with the exact net-force identity; diagonal pair forces are canonically zero.",
       "declarations": [
@@ -3830,7 +3937,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 39,
+      "page": 40,
       "destination": "theorem.7.3"
     },
     {
@@ -3840,7 +3947,7 @@
       "title": "Newton's third law (reciprocal form)",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 2667,
+      "line": 2795,
       "status": "definition",
       "note": "Pairwise equal and opposite force values.",
       "declarations": [
@@ -3853,7 +3960,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 39,
+      "page": 41,
       "destination": "theorem.7.4"
     },
     {
@@ -3863,7 +3970,7 @@
       "title": "Central pair forces",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 2694,
+      "line": 2822,
       "status": "definition",
       "note": "Vanishing of the actual exterior product of separation and pair force.",
       "declarations": [
@@ -3876,7 +3983,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 40,
+      "page": 41,
       "destination": "theorem.7.5"
     },
     {
@@ -3888,7 +3995,7 @@
         "def:linear-momentum"
       ],
       "source": "paper/content.tex",
-      "line": 2725,
+      "line": 2853,
       "status": "definition",
       "note": "The mass-weighted sum of recorded particle velocities.",
       "declarations": [
@@ -3901,7 +4008,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 40,
+      "page": 41,
       "destination": "theorem.7.6"
     },
     {
@@ -3913,7 +4020,7 @@
         "thm:momentum-balance"
       ],
       "source": "paper/content.tex",
-      "line": 2737,
+      "line": 2865,
       "status": "proved",
       "note": "Proved without admissions: differentiate the constant mass-weighted velocity map, apply the component Newton equations, and cancel reciprocal internal forces. No centrality or conservative-force assumption is required.",
       "declarations": [
@@ -3926,7 +4033,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 40,
+      "page": 42,
       "destination": "theorem.7.7"
     },
     {
@@ -3936,7 +4043,7 @@
       "title": "Conservation of total linear momentum",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 2775,
+      "line": 2903,
       "status": "proved",
       "note": "Proved without admission dependencies from linear-momentum balance, zero external resultant, momentum regularity and the checked zero-derivative criterion on the original open interval.",
       "declarations": [
@@ -3949,7 +4056,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 41,
+      "page": 42,
       "destination": "theorem.7.8"
     },
     {
@@ -3961,7 +4068,7 @@
         "def:center-mass"
       ],
       "source": "paper/content.tex",
-      "line": 2791,
+      "line": 2919,
       "status": "definition",
       "note": "Mass-weighted configuration average; positivity of total mass is proved.",
       "declarations": [
@@ -3981,7 +4088,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 41,
+      "page": 42,
       "destination": "theorem.7.9"
     },
     {
@@ -3991,7 +4098,7 @@
       "title": "Center-of-mass theorem",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 2803,
+      "line": 2931,
       "status": "proved",
       "note": "Proved without admissions: the constant center-of-mass map commutes with the two history derivatives. Positivity of total mass and linear-momentum balance give M times the actual center acceleration equal to the external resultant.",
       "declarations": [
@@ -4004,7 +4111,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 41,
+      "page": 42,
       "destination": "theorem.7.10"
     },
     {
@@ -4016,7 +4123,7 @@
         "def:angular-momentum"
       ],
       "source": "paper/content.tex",
-      "line": 2834,
+      "line": 2962,
       "status": "definition",
       "note": "The mass-weighted exterior products q_i ∧ v_i in the actual exterior square, for arbitrary dimension.",
       "declarations": [
@@ -4029,7 +4136,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 41,
+      "page": 43,
       "destination": "theorem.7.11"
     },
     {
@@ -4041,7 +4148,7 @@
         "thm:angular-balance"
       ],
       "source": "paper/content.tex",
-      "line": 2853,
+      "line": 2981,
       "status": "proved",
       "note": "Proved without admissions in every finite spatial dimension using the actual exterior square. The continuous bilinear product rule and component Newton equations give total torque; reciprocal central pair forces cancel the internal contribution.",
       "declarations": [
@@ -4054,7 +4161,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 42,
+      "page": 43,
       "destination": "theorem.7.12"
     },
     {
@@ -4064,7 +4171,7 @@
       "title": "Conservation of total angular momentum",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 2889,
+      "line": 3017,
       "status": "proved",
       "note": "Proved without admission dependencies from angular-momentum balance, checked C¹ regularity and the zero-derivative criterion on the original interval. Reciprocity, centrality and zero external torque about the same fixed origin are retained.",
       "declarations": [
@@ -4077,7 +4184,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 42,
+      "page": 43,
       "destination": "theorem.7.13"
     },
     {
@@ -4089,7 +4196,7 @@
         "def:moving-angular"
       ],
       "source": "paper/content.tex",
-      "line": 2912,
+      "line": 3040,
       "status": "definition",
       "note": "Defined for every C² particle history and every C¹ reference-point history, without assuming motion or forcing.",
       "declarations": [
@@ -4102,7 +4209,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 42,
+      "page": 44,
       "destination": "theorem.7.14"
     },
     {
@@ -4114,7 +4221,7 @@
         "prop:moving-angular-balance"
       ],
       "source": "paper/content.tex",
-      "line": 2938,
+      "line": 3066,
       "status": "proved",
       "note": "Proved without admissions for an arbitrary C¹ reference-point history, retaining absolute Cartesian particle momenta. Differentiate L_R = L - R wedge P to obtain external torque about R minus R-dot wedge P; no extra reference acceleration or regularity hypothesis is added.",
       "declarations": [
@@ -4127,7 +4234,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 43,
+      "page": 44,
       "destination": "theorem.7.15"
     },
     {
@@ -4139,7 +4246,7 @@
         "cor:com-angular-balance"
       ],
       "source": "paper/content.tex",
-      "line": 2978,
+      "line": 3106,
       "status": "proved",
       "note": "Proved without admissions. The center-map derivative is P/M, so its exterior product with P is zero. This cancels the transport term without requiring the center of mass to move at constant velocity.",
       "declarations": [
@@ -4152,7 +4259,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 43,
+      "page": 44,
       "destination": "theorem.7.16"
     },
     {
@@ -4165,7 +4272,7 @@
         "ex:moving-origin-free"
       ],
       "source": "paper/content.tex",
-      "line": 3011,
+      "line": 3139,
       "status": "proved",
       "note": "A force-free straight-line particle and a transverse moving reference point have angular momentum mt(e₁∧e₂), with nonzero derivative m(e₁∧e₂). The actual exterior product and intrinsic history derivatives are used.",
       "declarations": [
@@ -4178,8 +4285,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 43,
-      "destination": "section*.102"
+      "page": 45,
+      "destination": "section*.103"
     },
     {
       "id": "7.17",
@@ -4190,7 +4297,7 @@
         "def:cm-velocity"
       ],
       "source": "paper/content.tex",
-      "line": 3033,
+      "line": 3161,
       "status": "definition",
       "note": "Mass-weighted recorded velocity.",
       "declarations": [
@@ -4203,7 +4310,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 44,
+      "page": 45,
       "destination": "theorem.7.17"
     },
     {
@@ -4215,7 +4322,7 @@
         "def:cm-kinetic"
       ],
       "source": "paper/content.tex",
-      "line": 3045,
+      "line": 3173,
       "status": "definition",
       "note": "Kinetic energy of total mass moving at the center velocity.",
       "declarations": [
@@ -4228,7 +4335,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 44,
+      "page": 45,
       "destination": "theorem.7.18"
     },
     {
@@ -4240,7 +4347,7 @@
         "def:relative-kinetic"
       ],
       "source": "paper/content.tex",
-      "line": 3057,
+      "line": 3185,
       "status": "definition",
       "note": "Sum of kinetic energies relative to the center velocity.",
       "declarations": [
@@ -4253,7 +4360,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 44,
+      "page": 45,
       "destination": "theorem.7.19"
     },
     {
@@ -4265,7 +4372,7 @@
         "prop:kinetic-decomposition"
       ],
       "source": "paper/content.tex",
-      "line": 3080,
+      "line": 3208,
       "status": "proved",
       "note": "Proved for the actual particle mass metric. The mass-weighted center identity and expansion of squared norms give the decomposition, without any force or motion hypothesis.",
       "declarations": [
@@ -4278,7 +4385,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 44,
+      "page": 46,
       "destination": "theorem.7.20"
     },
     {
@@ -4290,7 +4397,7 @@
         "prop:cm-kinetic-balance"
       ],
       "source": "paper/content.tex",
-      "line": 3113,
+      "line": 3241,
       "status": "proved",
       "note": "Proved by the bilinear product rule and linear-momentum balance. Positive constant total mass cancels; reciprocity leaves external resultant power at the center velocity.",
       "declarations": [
@@ -4303,7 +4410,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 45,
+      "page": 46,
       "destination": "theorem.7.21"
     },
     {
@@ -4315,7 +4422,7 @@
         "prop:relative-kinetic-balance"
       ],
       "source": "paper/content.tex",
-      "line": 3139,
+      "line": 3267,
       "status": "proved",
       "note": "Proved by subtracting center kinetic power from the checked total work–energy identity. Ordered reciprocal pair contributions combine into the unordered-pair relative power sum; internal work is retained, without centrality or conservativity assumptions.",
       "declarations": [
@@ -4328,7 +4435,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 45,
+      "page": 47,
       "destination": "theorem.7.22"
     },
     {
@@ -4341,7 +4448,7 @@
         "ex:internal-damping"
       ],
       "source": "paper/content.tex",
-      "line": 3183,
+      "line": 3311,
       "status": "proved",
       "note": "The reciprocal internal damping example has conserved linear momentum and relative kinetic-energy rate −b(v₁−v₂)².",
       "declarations": [
@@ -4354,8 +4461,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 46,
-      "destination": "section*.103"
+      "page": 47,
+      "destination": "section*.104"
     },
     {
       "id": "7.23",
@@ -4366,7 +4473,7 @@
         "cor:no-internal-propulsion"
       ],
       "source": "paper/content.tex",
-      "line": 3213,
+      "line": 3341,
       "status": "proved",
       "note": "Fixed positive particle masses, reciprocal internal forces and zero external resultant on the evolution domain. The conclusion concerns the whole-system center of mass on the admitted interval.",
       "declarations": [
@@ -4379,7 +4486,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 46,
+      "page": 48,
       "destination": "theorem.7.23"
     },
     {
@@ -4391,7 +4498,7 @@
         "def:balance-operator"
       ],
       "source": "paper/content.tex",
-      "line": 3260,
+      "line": 3388,
       "status": "definition",
       "note": "The actual acceleration and torque-balance linear map into continuous functions. Continuity is proved from the C² history, continuous coordinate projections and the continuous exterior product.",
       "declarations": [
@@ -4404,7 +4511,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 47,
+      "page": 48,
       "destination": "theorem.8.1"
     },
     {
@@ -4416,7 +4523,7 @@
         "prop:mass-ratios"
       ],
       "source": "paper/content.tex",
-      "line": 3293,
+      "line": 3421,
       "status": "proved",
       "note": "Both equivalences are proved. Strictly positive masses allow small perturbations in any kernel direction; a single positive ray therefore forces a one-dimensional kernel. The converse and rank–nullity equivalence are checked with the original hypotheses.",
       "declarations": [
@@ -4436,7 +4543,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 47,
+      "page": 49,
       "destination": "theorem.8.2"
     },
     {
@@ -4449,7 +4556,7 @@
         "ex:two-particle-ratio"
       ],
       "source": "paper/content.tex",
-      "line": 3326,
+      "line": 3454,
       "status": "proved",
       "note": "The positive kernel is exactly (c, 2c), c > 0. Explicit quadratic histories, constant reciprocal central pair forces and the component Newton equations realize every allowed common scale without admission dependencies.",
       "declarations": [
@@ -4462,8 +4569,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 47,
-      "destination": "section*.104"
+      "page": 49,
+      "destination": "section*.105"
     },
     {
       "id": "8.ex2",
@@ -4475,7 +4582,7 @@
         "ex:free-particle-mass"
       ],
       "source": "paper/content.tex",
-      "line": 3344,
+      "line": 3472,
       "status": "proved",
       "note": "The positive kernel is exactly (c, c, b), c > 0 and b > 0. The constructed realization has no force involving the stationary third particle and is checked for every allowed parameter pair.",
       "declarations": [
@@ -4488,8 +4595,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 48,
-      "destination": "section*.105"
+      "page": 49,
+      "destination": "section*.106"
     },
     {
       "id": "8.3",
@@ -4500,7 +4607,7 @@
         "ex:spring-presentation"
       ],
       "source": "paper/content.tex",
-      "line": 3364,
+      "line": 3492,
       "status": "definition",
       "note": "Constructs the ordered two-particle Newtonian spring model from the specified positive parameters. The paired proof verifies the nonempty open domain and smooth force laws. Potential and energy identification are proved in the following energy proposition. The redundant pair-decomposition assertion has no subsequent use; its checked Lean theorem is retained.",
       "declarations": [
@@ -4534,7 +4641,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 48,
+      "page": 49,
       "destination": "theorem.8.3"
     },
     {
@@ -4546,7 +4653,7 @@
         "prop:spring-energy"
       ],
       "source": "paper/content.tex",
-      "line": 3387,
+      "line": 3515,
       "status": "proved",
       "note": "The force--potential identity identifies the displayed function as the spring model's mechanical energy; time independence and metric compatibility imply conservation along every motion.",
       "declarations": [
@@ -4566,7 +4673,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 48,
+      "page": 50,
       "destination": "theorem.8.4"
     },
     {
@@ -4578,7 +4685,7 @@
         "prop:spring-full-identification"
       ],
       "source": "paper/content.tex",
-      "line": 3427,
+      "line": 3555,
       "status": "proved",
       "note": "The spring motion equations and the parameter algebra are checked without admission dependencies. The full-interval acceleration condition is retained; this is not merely a one-time fit.",
       "declarations": [
@@ -4591,7 +4698,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 49,
+      "page": 50,
       "destination": "theorem.8.5"
     },
     {
@@ -4604,7 +4711,7 @@
         "ex:unextended-spring"
       ],
       "source": "paper/content.tex",
-      "line": 3481,
+      "line": 3609,
       "status": "proved",
       "note": "One explicit affine unextended history remains in the ordered domain and satisfies the checked spring equations for every positive mass/stiffness triple.",
       "declarations": [
@@ -4617,8 +4724,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 49,
-      "destination": "section*.106"
+      "page": 51,
+      "destination": "section*.107"
     },
     {
       "id": "8.6",
@@ -4629,7 +4736,7 @@
         "prop:spring-separation-identification"
       ],
       "source": "paper/content.tex",
-      "line": 3496,
+      "line": 3624,
       "status": "proved",
       "note": "Both directions of the reduced-mass criterion are checked. One nonzero extension identifies the parameter combination; a fixed-center C² reconstruction realizes every compatible mass pair throughout the original positive separation history.",
       "declarations": [
@@ -4642,7 +4749,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 50,
+      "page": 51,
       "destination": "theorem.8.6"
     },
     {
@@ -4654,7 +4761,7 @@
         "def:equilibrium-operator"
       ],
       "source": "paper/content.tex",
-      "line": 3556,
+      "line": 3684,
       "status": "definition",
       "note": "Actual central-force equilibrium operator for a finite allowed-edge graph, with the standard Euclidean adjoint.",
       "declarations": [
@@ -4674,7 +4781,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 50,
+      "page": 52,
       "destination": "theorem.8.7"
     },
     {
@@ -4686,7 +4793,7 @@
         "prop:pointwise-pair-identification"
       ],
       "source": "paper/content.tex",
-      "line": 3587,
+      "line": 3715,
       "status": "proved",
       "note": "Existence of pair coefficients is equivalent to membership in the equilibrium image and to orthogonality to the adjoint kernel.",
       "declarations": [
@@ -4706,7 +4813,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 51,
+      "page": 52,
       "destination": "theorem.8.8"
     },
     {
@@ -4718,7 +4825,7 @@
         "prop:pointwise-pair-fiber"
       ],
       "source": "paper/content.tex",
-      "line": 3610,
+      "line": 3738,
       "status": "proved",
       "note": "Every nonempty coefficient solution set is a translate of the equilibrium-operator kernel.",
       "declarations": [
@@ -4731,7 +4838,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 51,
+      "page": 52,
       "destination": "theorem.8.9"
     },
     {
@@ -4743,7 +4850,7 @@
         "cor:pointwise-pair-unique"
       ],
       "source": "paper/content.tex",
-      "line": 3630,
+      "line": 3758,
       "status": "proved",
       "note": "For a compatible resultant, uniqueness of its coefficient family is equivalent to a trivial equilibrium-operator kernel.",
       "declarations": [
@@ -4756,7 +4863,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 51,
+      "page": 52,
       "destination": "theorem.8.10"
     },
     {
@@ -4769,7 +4876,7 @@
         "ex:balanced-unrealizable"
       ],
       "source": "paper/content.tex",
-      "line": 3650,
+      "line": 3778,
       "status": "proved",
       "note": "The three collinear positions and vertical resultants are checked explicitly: total resultant and exterior torque vanish, while a vertical coordinate functional annihilates every equilibrium image and takes value one on the prescribed resultant. Thus no central pair coefficients realize it.",
       "declarations": [
@@ -4782,8 +4889,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 51,
-      "destination": "section*.107"
+      "page": 53,
+      "destination": "section*.108"
     },
     {
       "id": "8.11",
@@ -4794,7 +4901,7 @@
         "def:pair-realization"
       ],
       "source": "paper/content.tex",
-      "line": 3668,
+      "line": 3796,
       "status": "definition",
       "note": "C¹ coefficient laws solving the pointwise equilibrium equation; prescribed external laws and separated allowed endpoints retained.",
       "declarations": [
@@ -4814,7 +4921,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 51,
+      "page": 53,
       "destination": "theorem.8.11"
     },
     {
@@ -4826,7 +4933,7 @@
         "prop:pair-coefficient-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 3690,
+      "line": 3818,
       "status": "proved",
       "note": "The original bijection is proved with an explicit C¹ forward construction and inverse coefficient recovery. Exterior-product centrality implies parallelism in every finite spatial dimension; separated endpoints make the scalar coefficient unique and C¹. Reciprocity, zero disallowed forces and the exact net-force sums are checked without an injectivity assumption on the equilibrium operator.",
       "declarations": [
@@ -4839,7 +4946,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 52,
+      "page": 53,
       "destination": "theorem.8.12"
     },
     {
@@ -4851,7 +4958,7 @@
         "prop:regular-pair-identification"
       ],
       "source": "paper/content.tex",
-      "line": 3741,
+      "line": 3869,
       "status": "proved",
       "note": "The original global equivalence and inverse-Gram formula are proved. The equilibrium operator is smooth, the prescribed internal resultant is C¹, and pointwise injectivity makes the Gram inverse C¹. Pointwise image membership yields one unique C¹ coefficient realization on the whole admitted domain. The separate central pair-force correspondence identifies coefficient families with interaction decompositions.",
       "declarations": [
@@ -4871,7 +4978,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 52,
+      "page": 54,
       "destination": "theorem.8.13"
     },
     {
@@ -4884,7 +4991,7 @@
         "ex:pair-force-ambiguity"
       ],
       "source": "paper/content.tex",
-      "line": 3790,
+      "line": 3918,
       "status": "proved",
       "note": "The ordered open domain supports two distinct C¹ reciprocal central pair decompositions of the same Newtonian mechanicalModel with zero net force. The nonzero cycle cancels at each particle; its separation coefficients and distinctness are checked.",
       "declarations": [
@@ -4897,8 +5004,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 53,
-      "destination": "section*.108"
+      "page": 54,
+      "destination": "section*.109"
     },
     {
       "id": "9.1",
@@ -4909,7 +5016,7 @@
         "def:lagrangian"
       ],
       "source": "paper/content.tex",
-      "line": 3822,
+      "line": 3950,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -4922,7 +5029,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 53,
+      "page": 54,
       "destination": "theorem.9.1"
     },
     {
@@ -4934,7 +5041,7 @@
         "def:canonical-momentum"
       ],
       "source": "paper/content.tex",
-      "line": 3835,
+      "line": 3963,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -4947,7 +5054,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 53,
+      "page": 55,
       "destination": "theorem.9.2"
     },
     {
@@ -4959,7 +5066,7 @@
         "def:velocity-hessian"
       ],
       "source": "paper/content.tex",
-      "line": 3848,
+      "line": 3976,
       "status": "definition",
       "note": "The actual second fiber derivative is symmetric by local smoothness and equality of mixed derivatives. The auxiliary extension is used only near admitted states; no invertibility or positivity of the Hessian is assumed.",
       "declarations": [
@@ -4979,7 +5086,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 53,
+      "page": 55,
       "destination": "theorem.9.3"
     },
     {
@@ -4991,7 +5098,7 @@
         "def:regular-lagrangian"
       ],
       "source": "paper/content.tex",
-      "line": 3862,
+      "line": 3990,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -5004,7 +5111,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 53,
+      "page": 55,
       "destination": "theorem.9.4"
     },
     {
@@ -5016,7 +5123,7 @@
         "def:singular-lagrangian"
       ],
       "source": "paper/content.tex",
-      "line": 3874,
+      "line": 4002,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -5029,7 +5136,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 53,
+      "page": 55,
       "destination": "theorem.9.5"
     },
     {
@@ -5041,7 +5148,7 @@
         "def:action"
       ],
       "source": "paper/content.tex",
-      "line": 3903,
+      "line": 4031,
       "status": "definition",
       "note": "Compact-interval C2 histories in the paper are represented in Lean by total maps that are C2 on a neighborhood of the interval. The action integral is evaluated only on that interval; values of the total extension outside it are not additional mechanical data.",
       "declarations": [
@@ -5054,7 +5161,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 54,
+      "page": 55,
       "destination": "theorem.9.6"
     },
     {
@@ -5066,7 +5173,7 @@
         "def:admissible-variation"
       ],
       "source": "paper/content.tex",
-      "line": 3922,
+      "line": 4050,
       "status": "definition",
       "note": "Variations have a C² extension to an open neighborhood of the full parameter rectangle and fixed endpoints.",
       "declarations": [
@@ -5079,7 +5186,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 54,
+      "page": 56,
       "destination": "theorem.9.7"
     },
     {
@@ -5091,7 +5198,7 @@
         "def:stationary-history"
       ],
       "source": "paper/content.tex",
-      "line": 3944,
+      "line": 4072,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -5104,7 +5211,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 54,
+      "page": 56,
       "destination": "theorem.9.8"
     },
     {
@@ -5116,7 +5223,7 @@
         "def:lagrangian-principle"
       ],
       "source": "paper/content.tex",
-      "line": 3961,
+      "line": 4089,
       "status": "definition",
       "note": "The Lagrangian principle reuses fixed-endpoint stationarity; regularity is not assumed.",
       "declarations": [
@@ -5129,7 +5236,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 54,
+      "page": 56,
       "destination": "theorem.9.9"
     },
     {
@@ -5141,7 +5248,7 @@
         "def:lagrangian-presentation"
       ],
       "source": "paper/content.tex",
-      "line": 3971,
+      "line": 4099,
       "status": "definition",
       "note": "The tuple supplies the mechanical data. Its fixed physical-law predicate is represented by IsMotion, independently of an associated evolution model; no extra law or solution family is freely supplied.",
       "declarations": [
@@ -5161,7 +5268,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 55,
+      "page": 56,
       "destination": "theorem.9.10"
     },
     {
@@ -5173,7 +5280,7 @@
         "def:lagrangian-motion"
       ],
       "source": "paper/content.tex",
-      "line": 3993,
+      "line": 4121,
       "status": "definition",
       "note": "The native motion family consists exactly of candidate histories satisfying the mechanicalModel's physical-law predicate. Lean represents this family by the corresponding subtype Motion.",
       "declarations": [
@@ -5193,7 +5300,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 55,
+      "page": 56,
       "destination": "theorem.9.11"
     },
     {
@@ -5205,7 +5312,7 @@
         "thm:euler-lagrange"
       ],
       "source": "paper/content.tex",
-      "line": 4024,
+      "line": 4152,
       "status": "proved",
       "note": "Both directions of the original stationary-action/Euler–Lagrange criterion are checked. Sufficiency follows by differentiating the intrinsic momentum–variation pairing and using the fixed endpoints. For necessity, the actual admitted local C² coordinate tests yield the component first-variation identity. Local C¹ momentum permits integration by parts; positive endpoint-zero quadratic tests force each continuous residual to vanish. The ordinary derivative is identified with the original intrinsic time derivative. The public theorem name, statement and hypotheses are unchanged; its proof now resides in EulerLagrange after its dependencies. No regular Hessian, global chart, completeness or stronger variation regularity is assumed.",
       "declarations": [
@@ -5351,7 +5458,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 55,
+      "page": 57,
       "destination": "theorem.9.12"
     },
     {
@@ -5363,7 +5470,7 @@
         "prop:lagrangian-dynamics"
       ],
       "source": "paper/content.tex",
-      "line": 4091,
+      "line": 4219,
       "status": "proved",
       "note": "A unique smooth second-order field satisfies the pointwise Euler–Lagrange coordinate equations. Invertibility of the velocity Hessian determines its acceleration; coordinate covariance supplies a global field. Stationary-history correspondence is stated separately.",
       "declarations": [
@@ -5446,7 +5553,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 56,
+      "page": 58,
       "destination": "theorem.9.13"
     },
     {
@@ -5458,7 +5565,7 @@
         "cor:lagrangian-evolution-motion"
       ],
       "source": "paper/content.tex",
-      "line": 4145,
+      "line": 4273,
       "status": "proved",
       "note": "The supplied mechanical data determine an evolution model realizing the native principle through the prescribed lift, uniquely on the fixed state space and admitted domain.",
       "declarations": [
@@ -5499,7 +5606,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 57,
+      "page": 58,
       "destination": "theorem.9.14"
     },
     {
@@ -5512,7 +5619,7 @@
         "def:lagrangian-mechanical-model"
       ],
       "source": "paper/content.tex",
-      "line": 4179,
+      "line": 4307,
       "status": "definition",
       "note": "The mechanicalModel constructs the common evolution model directly and proves its second-order property.",
       "declarations": [
@@ -5539,7 +5646,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 57,
+      "page": 59,
       "destination": "theorem.9.15"
     },
     {
@@ -5551,7 +5658,7 @@
         "prop:lagrangian-motion-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 4190,
+      "line": 4318,
       "status": "proved",
       "note": "The prescribed native-to-evolution motion bijection and its inverse.",
       "declarations": [
@@ -5571,7 +5678,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 57,
+      "page": 59,
       "destination": "theorem.9.16"
     },
     {
@@ -5583,7 +5690,7 @@
         "cor:lagrangian-motion-extensions"
       ],
       "source": "paper/content.tex",
-      "line": 4210,
+      "line": 4338,
       "status": "proved",
       "note": "Preservation and reflection of maximality within the prescribed domains.",
       "declarations": [
@@ -5610,7 +5717,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 57,
+      "page": 59,
       "destination": "theorem.9.17"
     },
     {
@@ -5623,7 +5730,7 @@
         "ex:singular-constraint"
       ],
       "source": "paper/content.tex",
-      "line": 4233,
+      "line": 4361,
       "status": "proved",
       "note": "The singular stationary-action law excludes some states of its original full tangent domain. Exact realization would require a local native motion through every admitted state, so no deterministic model on that domain can realize it. Reduced-domain descriptions are not excluded.",
       "declarations": [
@@ -5664,8 +5771,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 58,
-      "destination": "section*.111"
+      "page": 59,
+      "destination": "section*.112"
     },
     {
       "id": "9.18",
@@ -5676,7 +5783,7 @@
         "def:natural-lagrangian"
       ],
       "source": "paper/content.tex",
-      "line": 4254,
+      "line": 4382,
       "status": "definition",
       "note": "The smooth function K−U on D, for U smooth on an open base domain covering D. Restricting a globally defined potential to the full base domain recovers the earlier construction exactly.",
       "declarations": [
@@ -5696,7 +5803,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 58,
+      "page": 59,
       "destination": "theorem.9.18"
     },
     {
@@ -5708,7 +5815,7 @@
         "prop:natural-regularity"
       ],
       "source": "paper/content.tex",
-      "line": 4268,
+      "line": 4396,
       "status": "proved",
       "note": "Natural Lagrangian regularity.",
       "declarations": [
@@ -5728,7 +5835,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 58,
+      "page": 59,
       "destination": "theorem.9.19"
     },
     {
@@ -5740,7 +5847,7 @@
         "thm:newton-lagrange"
       ],
       "source": "paper/content.tex",
-      "line": 4284,
+      "line": 4412,
       "status": "proved",
       "note": "The natural Lagrangian and conservative Newtonian model have the same native motions on the stated admitted domain.",
       "declarations": [
@@ -5760,7 +5867,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 58,
+      "page": 60,
       "destination": "theorem.9.20"
     },
     {
@@ -5772,7 +5879,7 @@
         "cor:natural-evolution-models"
       ],
       "source": "paper/content.tex",
-      "line": 4321,
+      "line": 4449,
       "status": "proved",
       "note": "Equality of the associated Newtonian and Lagrangian evolution models.",
       "declarations": [
@@ -5785,7 +5892,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 59,
+      "page": 60,
       "destination": "theorem.9.21"
     },
     {
@@ -5797,7 +5904,7 @@
         "def:cyclic-coordinate"
       ],
       "source": "paper/content.tex",
-      "line": 4354,
+      "line": 4482,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -5810,7 +5917,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 59,
+      "page": 60,
       "destination": "theorem.9.22"
     },
     {
@@ -5822,7 +5929,7 @@
         "prop:cyclic-momentum"
       ],
       "source": "paper/content.tex",
-      "line": 4369,
+      "line": 4497,
       "status": "proved",
       "note": "Cyclicity and stationarity imply constant canonical momentum on every chart-contained subinterval J of the original motion interval I. The theorem uses the original history and its actual first variation; neither global chart containment nor regularity of the velocity Hessian is required.",
       "declarations": [
@@ -5849,7 +5956,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 59,
+      "page": 61,
       "destination": "theorem.9.23"
     },
     {
@@ -5861,7 +5968,7 @@
         "def:lagrangian-energy"
       ],
       "source": "paper/content.tex",
-      "line": 4392,
+      "line": 4520,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -5874,7 +5981,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 59,
+      "page": 61,
       "destination": "theorem.9.24"
     },
     {
@@ -5886,7 +5993,7 @@
         "prop:lagrangian-energy"
       ],
       "source": "paper/content.tex",
-      "line": 4405,
+      "line": 4533,
       "status": "proved",
       "note": "The original Lagrangian energy-balance theorem is checked. The actual energy is p(v)-L in a local chart; the actual fixed-configuration, fixed-velocity time derivative equals the coordinate time partial. The original state-history tangent has components (1,v,a), and the Euler–Lagrange equations identify the momentum rate on every vector. The product and chain rules cancel the position/velocity terms, leaving minus the explicit time partial. A chart is chosen at each time, with no global-chart, regular-Hessian or autonomy assumption.",
       "declarations": [
@@ -5927,7 +6034,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 59,
+      "page": 61,
       "destination": "theorem.9.25"
     },
     {
@@ -5939,7 +6046,7 @@
         "prop:natural-energy"
       ],
       "source": "paper/content.tex",
-      "line": 4431,
+      "line": 4559,
       "status": "proved",
       "note": "The actual momentum formula identifies Lagrangian energy with kinetic energy plus the potential value at an admitted point of B.",
       "declarations": [
@@ -5952,7 +6059,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 60,
+      "page": 61,
       "destination": "theorem.9.26"
     },
     {
@@ -5965,7 +6072,7 @@
         "ex:caldirola-kanai"
       ],
       "source": "paper/content.tex",
-      "line": 4453,
+      "line": 4581,
       "status": "proved",
       "note": "The complete original example is proved. The actual smooth exponential-weighted oscillator Lagrangian has the stated fiber momentum, invertible velocity Hessian and weighted energy. Its intrinsic stationary-action predicate is equivalent to the damped oscillator equation. Along every original stationary history, the ordinary mechanical-energy derivative is minus mass times damping times squared velocity. The original positive parameter hypotheses and every clause are retained.",
       "declarations": [
@@ -6027,8 +6134,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 60,
-      "destination": "section*.112"
+      "page": 62,
+      "destination": "section*.113"
     },
     {
       "id": "9.27",
@@ -6039,7 +6146,7 @@
         "prop:lagrangian-boundary"
       ],
       "source": "paper/content.tex",
-      "line": 4481,
+      "line": 4609,
       "status": "proved",
       "note": "Proved without admissions for the original fixed-endpoint variations. C² slices have continuous admitted state lifts; the chain rule and fundamental theorem of calculus give the endpoint action shift. Fixed endpoints make this shift constant near parameter zero, so the actual first variations agree. No Euler–Lagrange equivalence is used.",
       "declarations": [
@@ -6052,7 +6159,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 60,
+      "page": 62,
       "destination": "theorem.9.27"
     },
     {
@@ -6064,7 +6171,7 @@
         "prop:boundary-quantities"
       ],
       "source": "paper/content.tex",
-      "line": 4511,
+      "line": 4639,
       "status": "proved",
       "note": "Adding a total derivative shifts canonical momentum by the configuration differential of the boundary function.",
       "declarations": [
@@ -6077,7 +6184,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 61,
+      "page": 62,
       "destination": "theorem.9.28"
     },
     {
@@ -6089,7 +6196,7 @@
         "prop:boundary-hessian"
       ],
       "source": "paper/content.tex",
-      "line": 4531,
+      "line": 4659,
       "status": "proved",
       "note": "Boundary terms leave the velocity Hessian unchanged.",
       "declarations": [
@@ -6102,7 +6209,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 61,
+      "page": 62,
       "destination": "theorem.9.29"
     },
     {
@@ -6114,7 +6221,7 @@
         "prop:boundary-energy"
       ],
       "source": "paper/content.tex",
-      "line": 4548,
+      "line": 4676,
       "status": "proved",
       "note": "The Lagrangian energy shift under a boundary term.",
       "declarations": [
@@ -6127,7 +6234,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 61,
+      "page": 63,
       "destination": "theorem.9.30"
     },
     {
@@ -6139,7 +6246,7 @@
         "def:phase-space"
       ],
       "source": "paper/content.tex",
-      "line": 4590,
+      "line": 4718,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -6152,7 +6259,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 62,
+      "page": 63,
       "destination": "theorem.10.1"
     },
     {
@@ -6164,7 +6271,7 @@
         "def:cotangent-projection"
       ],
       "source": "paper/content.tex",
-      "line": 4600,
+      "line": 4728,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -6177,7 +6284,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 62,
+      "page": 63,
       "destination": "theorem.10.2"
     },
     {
@@ -6189,7 +6296,7 @@
         "def:cotangent-coordinates"
       ],
       "source": "paper/content.tex",
-      "line": 4608,
+      "line": 4736,
       "status": "definition",
       "note": "The actual coordinate covector map and explicit inverse are smooth on the full chart source and target; both inverse identities are proved. The partial homeomorphism and its specification are admission-free.",
       "declarations": [
@@ -6209,7 +6316,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 62,
+      "page": 63,
       "destination": "theorem.10.3"
     },
     {
@@ -6221,7 +6328,7 @@
         "def:liouville-form"
       ],
       "source": "paper/content.tex",
-      "line": 4630,
+      "line": 4758,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -6234,7 +6341,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 62,
+      "page": 64,
       "destination": "theorem.10.4"
     },
     {
@@ -6246,7 +6353,7 @@
         "def:canonical-form"
       ],
       "source": "paper/content.tex",
-      "line": 4642,
+      "line": 4770,
       "status": "definition",
       "note": "The original minus-d-Liouville construction is proved independent of the chosen configuration chart. The overlap pullback rule and symmetry of second derivatives prove the cancellation explicitly.",
       "declarations": [
@@ -6266,7 +6373,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 62,
+      "page": 64,
       "destination": "theorem.10.5"
     },
     {
@@ -6278,7 +6385,7 @@
         "prop:canonical-coordinate-forms"
       ],
       "source": "paper/content.tex",
-      "line": 4652,
+      "line": 4780,
       "status": "proved",
       "note": "Coordinate formula for the canonical two-form; the one-form calculation is in the proof.",
       "declarations": [
@@ -6298,7 +6405,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 62,
+      "page": 64,
       "destination": "theorem.10.6"
     },
     {
@@ -6310,7 +6417,7 @@
         "prop:canonical-symplectic"
       ],
       "source": "paper/content.tex",
-      "line": 4670,
+      "line": 4798,
       "status": "proved",
       "note": "The canonical two-form is smooth, closed, and nondegenerate on the cotangent manifold.",
       "declarations": [
@@ -6351,7 +6458,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 62,
+      "page": 64,
       "destination": "theorem.10.7"
     },
     {
@@ -6363,7 +6470,7 @@
         "def:hamiltonian"
       ],
       "source": "paper/content.tex",
-      "line": 4696,
+      "line": 4824,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -6383,7 +6490,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 63,
+      "page": 64,
       "destination": "theorem.10.8"
     },
     {
@@ -6395,7 +6502,7 @@
         "def:admissible-phase-history"
       ],
       "source": "paper/content.tex",
-      "line": 4704,
+      "line": 4832,
       "status": "definition",
       "note": "A C¹ phase history is bundled with admission into the given time–phase domain, independently of Hamilton’s equations.",
       "declarations": [
@@ -6408,7 +6515,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 63,
+      "page": 64,
       "destination": "theorem.10.9"
     },
     {
@@ -6420,7 +6527,7 @@
         "def:phase-history-lift"
       ],
       "source": "paper/content.tex",
-      "line": 4717,
+      "line": 4845,
       "status": "definition",
       "note": "The prescribed lift adds the physical time to an admitted phase history; phase projection is its inverse.",
       "declarations": [
@@ -6433,7 +6540,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 63,
+      "page": 64,
       "destination": "theorem.10.10"
     },
     {
@@ -6445,7 +6552,7 @@
         "def:hamiltonian-principle"
       ],
       "source": "paper/content.tex",
-      "line": 4731,
+      "line": 4859,
       "status": "definition",
       "note": "The principle is the native symplectic equation on an already-admitted phase history, before solving for its field.",
       "declarations": [
@@ -6458,7 +6565,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 63,
+      "page": 65,
       "destination": "theorem.10.11"
     },
     {
@@ -6470,7 +6577,7 @@
         "def:cotangent-hamiltonian-presentation"
       ],
       "source": "paper/content.tex",
-      "line": 4747,
+      "line": 4875,
       "status": "definition",
       "note": "The tuple supplies the mechanical data. Its fixed physical-law predicate is represented by IsMotion, independently of an associated evolution model; no extra law or solution family is freely supplied.",
       "declarations": [
@@ -6490,7 +6597,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 63,
+      "page": 65,
       "destination": "theorem.10.12"
     },
     {
@@ -6502,7 +6609,7 @@
         "def:hamiltonian-motion"
       ],
       "source": "paper/content.tex",
-      "line": 4761,
+      "line": 4889,
       "status": "definition",
       "note": "The native motion family consists exactly of candidate histories satisfying the mechanicalModel's physical-law predicate. Lean represents this family by the corresponding subtype Motion.",
       "declarations": [
@@ -6529,7 +6636,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 63,
+      "page": 65,
       "destination": "theorem.10.13"
     },
     {
@@ -6541,7 +6648,7 @@
         "def:hamiltonian-field"
       ],
       "source": "paper/content.tex",
-      "line": 4804,
+      "line": 4932,
       "status": "definition",
       "note": "The symplectic equation determines the field uniquely on each open time slice. A Hamiltonian mechanicalModel has a nonempty admitted time–phase domain; individual time slices may be empty.",
       "declarations": [
@@ -6596,7 +6703,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 64,
+      "page": 66,
       "destination": "theorem.10.14"
     },
     {
@@ -6608,7 +6715,7 @@
         "prop:hamiltonian-native-equation"
       ],
       "source": "paper/content.tex",
-      "line": 4835,
+      "line": 4963,
       "status": "proved",
       "note": "",
       "declarations": [
@@ -6628,7 +6735,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 64,
+      "page": 66,
       "destination": "theorem.10.15"
     },
     {
@@ -6640,7 +6747,7 @@
         "def:extended-hamiltonian-field"
       ],
       "source": "paper/content.tex",
-      "line": 4855,
+      "line": 4983,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -6653,7 +6760,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 64,
+      "page": 66,
       "destination": "theorem.10.16"
     },
     {
@@ -6665,7 +6772,7 @@
         "prop:hamiltonian-evolution-field"
       ],
       "source": "paper/content.tex",
-      "line": 4872,
+      "line": 5000,
       "status": "proved",
       "note": "The smooth Hamiltonian evolution field has unit clock and the prescribed tangent phase projection. Those two components uniquely determine the field; no motion correspondence or momentum-Hessian regularity is assumed.",
       "declarations": [
@@ -6706,7 +6813,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 65,
+      "page": 67,
       "destination": "theorem.10.17"
     },
     {
@@ -6718,7 +6825,7 @@
         "prop:hamiltonian-evolution-motion"
       ],
       "source": "paper/content.tex",
-      "line": 4914,
+      "line": 5042,
       "status": "proved",
       "note": "The supplied mechanical data determine an evolution model realizing the native principle through the prescribed lift, uniquely on the fixed state space and admitted domain.",
       "declarations": [
@@ -6759,7 +6866,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 65,
+      "page": 67,
       "destination": "theorem.10.18"
     },
     {
@@ -6771,7 +6878,7 @@
         "def:hamiltonian-evolution-model"
       ],
       "source": "paper/content.tex",
-      "line": 4946,
+      "line": 5074,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -6791,7 +6898,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 65,
+      "page": 67,
       "destination": "theorem.10.19"
     },
     {
@@ -6803,7 +6910,7 @@
         "prop:hamiltonian-motion-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 4957,
+      "line": 5085,
       "status": "proved",
       "note": "The prescribed native-to-evolution motion bijection and its inverse.",
       "declarations": [
@@ -6823,7 +6930,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 65,
+      "page": 67,
       "destination": "theorem.10.20"
     },
     {
@@ -6835,7 +6942,7 @@
         "cor:hamiltonian-motion-extensions"
       ],
       "source": "paper/content.tex",
-      "line": 4977,
+      "line": 5105,
       "status": "proved",
       "note": "Preservation and reflection of maximality within the prescribed domains.",
       "declarations": [
@@ -6862,7 +6969,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 66,
+      "page": 68,
       "destination": "theorem.10.21"
     },
     {
@@ -6874,7 +6981,7 @@
         "prop:hamilton-equations"
       ],
       "source": "paper/content.tex",
-      "line": 5014,
+      "line": 5142,
       "status": "proved",
       "note": "Both directions of the original geometric-motion/coordinate-equation equivalence are checked in every induced cotangent chart. The derivatives are those of the actual totalized Hamiltonian chart expression, evaluated only at admitted states; no independent coordinate acceleration law is supplied.",
       "declarations": [
@@ -6908,7 +7015,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 66,
+      "page": 68,
       "destination": "theorem.10.22"
     },
     {
@@ -6921,7 +7028,7 @@
         "ex:hamiltonian-degenerate-momentum"
       ],
       "source": "paper/content.tex",
-      "line": 5046,
+      "line": 5174,
       "status": "proved",
       "note": "The actual smooth Hamiltonian on the cotangent bundle of the Cartesian line has the displayed global solution through every admitted state. The uniqueness and completeness proofs use the common evolution model; the vanishing momentum Hessian and noninjective velocity rule are proved for this same Hamiltonian.",
       "declarations": [
@@ -6990,8 +7097,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 66,
-      "destination": "section*.115"
+      "page": 68,
+      "destination": "section*.116"
     },
     {
       "id": "10.23",
@@ -7002,7 +7109,7 @@
         "def:legendre-map"
       ],
       "source": "paper/content.tex",
-      "line": 5067,
+      "line": 5195,
       "status": "definition",
       "note": "The actual momentum covector family and time-preserving Legendre map are proved smooth on the original open evolution domain. No Hessian invertibility is needed for smoothness.",
       "declarations": [
@@ -7015,7 +7122,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 67,
+      "page": 69,
       "destination": "theorem.10.23"
     },
     {
@@ -7027,7 +7134,7 @@
         "prop:local-legendre"
       ],
       "source": "paper/content.tex",
-      "line": 5079,
+      "line": 5207,
       "status": "proved",
       "note": "Both directions of the original local Legendre criterion are checked. Differentiation in the admitted velocity fiber identifies coordinate momentum and its vertical derivative with the actual momentum and velocity Hessian. The time–configuration identity blocks make the coordinate Legendre derivative bijective exactly when that Hessian is. The inverse function theorem constructs a smooth local inverse on the original open chart domain; smooth coordinate changes transfer it to the actual Legendre map. Conversely an actual local diffeomorphism has a bijective derivative. No positive Hessian, global inverse, surjectivity or motion correspondence is assumed.",
       "declarations": [
@@ -7082,7 +7189,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 67,
+      "page": 69,
       "destination": "theorem.10.24"
     },
     {
@@ -7094,7 +7201,7 @@
         "def:hyperregular"
       ],
       "source": "paper/content.tex",
-      "line": 5105,
+      "line": 5233,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -7107,7 +7214,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 67,
+      "page": 69,
       "destination": "theorem.10.25"
     },
     {
@@ -7120,7 +7227,7 @@
         "ex:regular-not-hyperregular"
       ],
       "source": "paper/content.tex",
-      "line": 5116,
+      "line": 5244,
       "status": "proved",
       "note": "The original regular-but-not-hyperregular example is proved in full. The actual derivative of L(v)=exp(v₀)cos(v₁) gives the stated momentum, Hessian determinant and bijective Hessian. Momentum never vanishes and is 2π-periodic in v₁; distinct actual states therefore have the same base-retaining Legendre value. This proves failure of injectivity and hyperregularity without weakening the original claim.",
       "declarations": [
@@ -7175,8 +7282,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 67,
-      "destination": "section*.116"
+      "page": 69,
+      "destination": "section*.117"
     },
     {
       "id": "10.26",
@@ -7187,7 +7294,7 @@
         "def:legendre-hamiltonian"
       ],
       "source": "paper/content.tex",
-      "line": 5132,
+      "line": 5260,
       "status": "definition",
       "note": "The actual Lagrangian energy is proved smooth; transporting it through the given smooth branch inverse constructs the Hamiltonian without admissions.",
       "declarations": [
@@ -7200,7 +7307,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 67,
+      "page": 69,
       "destination": "theorem.10.26"
     },
     {
@@ -7212,7 +7319,7 @@
         "thm:legendre-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 5146,
+      "line": 5274,
       "status": "proved",
       "note": "The specified local Legendre branch gives a native-motion bijection with phase projection as inverse. The inverse reconstructs a C² configuration history from a C¹ Hamiltonian history within those domains.",
       "declarations": [
@@ -7253,7 +7360,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 68,
+      "page": 70,
       "destination": "theorem.10.27"
     },
     {
@@ -7265,7 +7372,7 @@
         "cor:legendre-evolution-fields"
       ],
       "source": "paper/content.tex",
-      "line": 5209,
+      "line": 5337,
       "status": "proved",
       "note": "Legendre conjugacy of evolution fields.",
       "declarations": [
@@ -7278,7 +7385,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 68,
+      "page": 70,
       "destination": "theorem.10.28"
     },
     {
@@ -7290,7 +7397,7 @@
         "cor:legendre-motion-extensions"
       ],
       "source": "paper/content.tex",
-      "line": 5234,
+      "line": 5362,
       "status": "proved",
       "note": "Branch-relative maximality correspondence.",
       "declarations": [
@@ -7317,7 +7424,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 69,
+      "page": 71,
       "destination": "theorem.10.29"
     },
     {
@@ -7329,7 +7436,7 @@
         "cor:three-formulations"
       ],
       "source": "paper/content.tex",
-      "line": 5275,
+      "line": 5403,
       "status": "proved",
       "note": "The metric Legendre diffeomorphism identifies all velocity and momentum fibers over the same open B. The explicit Hamiltonian and unique C² Newtonian/Lagrangian reconstruction of every C¹ Hamiltonian motion are proved. Energy identification is stated separately. This is global over admitted domains, not a completeness assertion.",
       "declarations": [
@@ -7384,7 +7491,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 69,
+      "page": 71,
       "destination": "theorem.10.30"
     },
     {
@@ -7396,7 +7503,7 @@
         "prop:natural-energy-identification"
       ],
       "source": "paper/content.tex",
-      "line": 5322,
+      "line": 5450,
       "status": "proved",
       "note": "The Hamiltonian pulled back along the metric Legendre map equals Lagrangian energy, and natural Lagrangian energy equals kinetic plus potential energy on the admitted domain. These identities do not imply conservation for time-dependent data.",
       "declarations": [
@@ -7416,7 +7523,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 70,
+      "page": 72,
       "destination": "theorem.10.31"
     },
     {
@@ -7429,7 +7536,7 @@
         "ex:kanai-hamiltonian"
       ],
       "source": "paper/content.tex",
-      "line": 5348,
+      "line": 5476,
       "status": "proved",
       "note": "The Legendre construction gives the displayed Hamiltonian and canonical equations, which reproduce the linearly damped oscillator. The exponential momentum map and its inverse are verified globally.",
       "declarations": [
@@ -7484,8 +7591,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 70,
-      "destination": "section*.117"
+      "page": 72,
+      "destination": "section*.118"
     },
     {
       "id": "10.32",
@@ -7496,7 +7603,7 @@
         "def:poisson"
       ],
       "source": "paper/content.tex",
-      "line": 5373,
+      "line": 5501,
       "status": "definition",
       "note": "The original differential-on-field formula is proved smooth, so its packaging as a smooth observable is now a checked construction. No extra regularity is supplied as data.",
       "declarations": [
@@ -7516,7 +7623,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 70,
+      "page": 72,
       "destination": "theorem.10.32"
     },
     {
@@ -7528,7 +7635,7 @@
         "prop:poisson-algebra"
       ],
       "source": "paper/content.tex",
-      "line": 5386,
+      "line": 5514,
       "status": "proved",
       "note": "The full canonical coordinate formula, bilinearity, antisymmetry, Leibniz rule and Jacobi identity are checked for the original constructed bracket. In each induced cotangent chart, the bracket agrees locally with the constant skew canonical bracket. The product rule and symmetry of the three Hessians prove Jacobi, and local agreement transfers the identity to the actual manifold bracket. No global chart or additional hypothesis is assumed.",
       "declarations": [
@@ -7632,7 +7739,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 71,
+      "page": 73,
       "destination": "theorem.10.33"
     },
     {
@@ -7644,7 +7751,7 @@
         "prop:hamilton-observables"
       ],
       "source": "paper/content.tex",
-      "line": 5416,
+      "line": 5544,
       "status": "proved",
       "note": "The chain rule along the original admitted C¹ phase history gives the explicit time derivative plus the Hamiltonian contribution. Both terms are identified with actual partial differentials of the given observable; this is a checked theorem.",
       "declarations": [
@@ -7671,7 +7778,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 71,
+      "page": 73,
       "destination": "theorem.10.34"
     },
     {
@@ -7683,7 +7790,7 @@
         "cor:hamilton-energy"
       ],
       "source": "paper/content.tex",
-      "line": 5436,
+      "line": 5564,
       "status": "proved",
       "note": "Along a Hamiltonian motion, the derivative of the Hamiltonian equals its explicit time derivative.",
       "declarations": [
@@ -7696,7 +7803,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 71,
+      "page": 73,
       "destination": "theorem.10.35"
     },
     {
@@ -7708,7 +7815,7 @@
         "cor:hamilton-energy-conservation"
       ],
       "source": "paper/content.tex",
-      "line": 5453,
+      "line": 5581,
       "status": "proved",
       "note": "Conservation under a vanishing explicit time derivative.",
       "declarations": [
@@ -7721,7 +7828,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 71,
+      "page": 73,
       "destination": "theorem.10.36"
     },
     {
@@ -7733,7 +7840,7 @@
         "def:canonical-transformation"
       ],
       "source": "paper/content.tex",
-      "line": 5484,
+      "line": 5612,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -7746,7 +7853,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 72,
+      "page": 74,
       "destination": "theorem.10.37"
     },
     {
@@ -7758,7 +7865,7 @@
         "prop:canonical-covariance"
       ],
       "source": "paper/content.tex",
-      "line": 5496,
+      "line": 5624,
       "status": "proved",
       "note": "The transformed smooth Hamiltonian is constructed with its required values. Differentiating the actual local pullback identity and preserving the canonical two-form proves the vector-field transformation. Smooth transformed histories solve the new equation on the original interval; the inverse canonical transformation gives the prescribed pointwise inverse. The original full motion-bijection theorem and its constructed-Hamiltonian instance are checked without admissions.",
       "declarations": [
@@ -7820,7 +7927,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 72,
+      "page": 74,
       "destination": "theorem.10.38"
     },
     {
@@ -7833,7 +7940,7 @@
         "ex:canonical-shift"
       ],
       "source": "paper/content.tex",
-      "line": 5536,
+      "line": 5664,
       "status": "proved",
       "note": "The original exact momentum shift and its stated inverse form a smooth diffeomorphism of the actual cotangent bundle. The Liouville form changes by the pullback of the generating scalar differential. In induced charts the tangent map adds the actual Hessian; Hessian symmetry cancels the extra terms and proves preservation of the canonical two-form. All parts of the original example are checked.",
       "declarations": [
@@ -7902,8 +8009,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 72,
-      "destination": "section*.118"
+      "page": 74,
+      "destination": "section*.119"
     },
     {
       "id": "10.39",
@@ -7914,7 +8021,7 @@
         "def:hamiltonian-evolution"
       ],
       "source": "paper/content.tex",
-      "line": 5572,
+      "line": 5700,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -7927,7 +8034,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 73,
+      "page": 75,
       "destination": "theorem.10.39"
     },
     {
@@ -7939,7 +8046,7 @@
         "thm:symplectic-evolution"
       ],
       "source": "paper/content.tex",
-      "line": 5596,
+      "line": 5724,
       "status": "proved",
       "note": "The original local symplectic-preservation theorem is checked. The Hamiltonian equation gives a local exact-differential identity for the canonical time–space pairing. Symmetry of second derivatives makes the pulled-back two-form have zero time derivative. Centered input charts and local output charts transfer this to the actual manifold family; connectedness of the original time interval and the given initial identity yield preservation. No completeness, global chart, autonomous Hamiltonian or assumed symplecticity is added.",
       "declarations": [
@@ -7994,7 +8101,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 73,
+      "page": 75,
       "destination": "theorem.10.40"
     },
     {
@@ -8006,7 +8113,7 @@
         "cor:liouville"
       ],
       "source": "paper/content.tex",
-      "line": 5623,
+      "line": 5751,
       "status": "proved",
       "note": "The original Liouville volume-form proof is unchanged and now admission-free through the completed symplectic-preservation theorem. Preservation of each two-form factor proves preservation of the defined normalized alternating product, including its zero-dimensional convention. The result concerns the supplied local evolution, without asserting a complete flow.",
       "declarations": [
@@ -8019,7 +8126,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 73,
+      "page": 75,
       "destination": "theorem.10.41"
     },
     {
@@ -8031,7 +8138,7 @@
         "prop:damping-obstruction"
       ],
       "source": "paper/content.tex",
-      "line": 5654,
+      "line": 5782,
       "status": "proved",
       "note": "The nonexistence theorem is checked on every nonempty open time–phase domain in the fixed mechanical momentum coordinates. The actual Hamilton equations force position and momentum partials whose mixed derivatives differ by the positive damping coefficient. Local equality on an open neighborhood and Hessian symmetry give the contradiction. The theorem does not exclude Hamiltonian descriptions using different momentum variables or an enlarged state space.",
       "declarations": [
@@ -8065,7 +8172,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 74,
+      "page": 76,
       "destination": "theorem.10.42"
     },
     {
@@ -8077,7 +8184,7 @@
         "def:holonomic-constraint"
       ],
       "source": "paper/content.tex",
-      "line": 5692,
+      "line": 5820,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -8090,7 +8197,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 74,
+      "page": 76,
       "destination": "theorem.11.1"
     },
     {
@@ -8102,7 +8209,7 @@
         "def:configuration-degrees-freedom"
       ],
       "source": "paper/content.tex",
-      "line": 5699,
+      "line": 5827,
       "status": "definition",
       "note": "The configuration-degree count is the dim field already supplied by ConfigurationManifold. This definition names that existing dimensional datum; it introduces no additional field or assumption.",
       "declarations": [
@@ -8115,7 +8222,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 74,
+      "page": 76,
       "destination": "theorem.11.2"
     },
     {
@@ -8127,7 +8234,7 @@
         "def:constrained-state-map"
       ],
       "source": "paper/content.tex",
-      "line": 5705,
+      "line": 5833,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -8140,7 +8247,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 74,
+      "page": 76,
       "destination": "theorem.11.3"
     },
     {
@@ -8152,7 +8259,7 @@
         "def:virtual-displacement"
       ],
       "source": "paper/content.tex",
-      "line": 5716,
+      "line": 5844,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -8165,7 +8272,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 74,
+      "page": 76,
       "destination": "theorem.11.4"
     },
     {
@@ -8177,7 +8284,7 @@
         "def:virtual-work"
       ],
       "source": "paper/content.tex",
-      "line": 5724,
+      "line": 5852,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -8190,7 +8297,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 74,
+      "page": 76,
       "destination": "theorem.11.5"
     },
     {
@@ -8202,7 +8309,7 @@
         "def:ideal-reaction"
       ],
       "source": "paper/content.tex",
-      "line": 5736,
+      "line": 5864,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -8222,7 +8329,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 75,
+      "page": 77,
       "destination": "theorem.11.6"
     },
     {
@@ -8234,7 +8341,7 @@
         "def:holonomic-principle"
       ],
       "source": "paper/content.tex",
-      "line": 5764,
+      "line": 5892,
       "status": "definition",
       "note": "The principle requires ambient Newton balance with a continuous ideal reaction; it is stated independently of intrinsic evolution.",
       "declarations": [
@@ -8247,7 +8354,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 75,
+      "page": 77,
       "destination": "theorem.11.7"
     },
     {
@@ -8259,7 +8366,7 @@
         "def:holonomic-presentation"
       ],
       "source": "paper/content.tex",
-      "line": 5787,
+      "line": 5915,
       "status": "definition",
       "note": "The tuple supplies the mechanical data. Its fixed physical-law predicate is represented by IsMotion, independently of an associated evolution model; no extra law or solution family is freely supplied.",
       "declarations": [
@@ -8279,7 +8386,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 75,
+      "page": 77,
       "destination": "theorem.11.8"
     },
     {
@@ -8291,7 +8398,7 @@
         "def:ideal-motion"
       ],
       "source": "paper/content.tex",
-      "line": 5805,
+      "line": 5933,
       "status": "definition",
       "note": "The native motion family consists exactly of candidate histories satisfying the mechanicalModel's physical-law predicate. Lean represents this family by the corresponding subtype Motion.",
       "declarations": [
@@ -8318,7 +8425,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 75,
+      "page": 77,
       "destination": "theorem.11.9"
     },
     {
@@ -8330,7 +8437,7 @@
         "def:induced-force"
       ],
       "source": "paper/content.tex",
-      "line": 5852,
+      "line": 5980,
       "status": "definition",
       "note": "The C¹ induced covector is obtained by pairing the C¹ applied force with the smooth tangent map. The induced metric is constructed from the ambient metric and embedding; differential injectivity supplies positivity. Acceleration projection and ambient–intrinsic motion correspondence are proved separately.",
       "declarations": [
@@ -8378,7 +8485,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 76,
+      "page": 78,
       "destination": "theorem.11.10"
     },
     {
@@ -8390,7 +8497,7 @@
         "def:induced-newtonian-presentation"
       ],
       "source": "paper/content.tex",
-      "line": 5874,
+      "line": 6002,
       "status": "definition",
       "note": "The smooth ambient metric and embedding, together with the C¹ applied force, construct the induced metric, Levi–Civita connection and C¹ intrinsic force. The constructor verifies the Newtonian mechanicalModel requirements; a reaction history is not an extra input.",
       "declarations": [
@@ -8403,7 +8510,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 76,
+      "page": 78,
       "destination": "theorem.11.11"
     },
     {
@@ -8415,7 +8522,7 @@
         "prop:induced-acceleration"
       ],
       "source": "paper/content.tex",
-      "line": 5897,
+      "line": 6025,
       "status": "proved",
       "note": "The exact original C²-history theorem is proved for the actual Levi–Civita connections and choice-defined induced metric. The scalar kinetic pullback and momentum identities give a rectangular coordinate residual transformation; the natural residual equals the metric-lowered connector. Differentiating the actual embedded history yields acceleration projection. No projection identity, motion condition or equal-dimension assumption is added.",
       "declarations": [
@@ -8470,7 +8577,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 77,
+      "page": 79,
       "destination": "theorem.11.12"
     },
     {
@@ -8482,7 +8589,7 @@
         "thm:holonomic-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 5928,
+      "line": 6056,
       "status": "proved",
       "note": "The ideal ambient Newton equation, vanishing virtual work of its residual, and intrinsic Newton equation are equivalent for the prescribed admissible history.",
       "declarations": [
@@ -8495,7 +8602,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 77,
+      "page": 79,
       "destination": "theorem.11.13"
     },
     {
@@ -8507,7 +8614,7 @@
         "cor:holonomic-reaction-unique"
       ],
       "source": "paper/content.tex",
-      "line": 5962,
+      "line": 6090,
       "status": "proved",
       "note": "Unique reaction residual along an ideal motion.",
       "declarations": [
@@ -8520,7 +8627,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 77,
+      "page": 79,
       "destination": "theorem.11.14"
     },
     {
@@ -8532,7 +8639,7 @@
         "cor:holonomic-evolution-motion"
       ],
       "source": "paper/content.tex",
-      "line": 5990,
+      "line": 6118,
       "status": "proved",
       "note": "The supplied mechanical data determine an evolution model realizing the native principle through the prescribed lift, uniquely on the fixed state space and admitted domain.",
       "declarations": [
@@ -8573,7 +8680,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 78,
+      "page": 80,
       "destination": "theorem.11.15"
     },
     {
@@ -8586,7 +8693,7 @@
         "def:holonomic-mechanical-model"
       ],
       "source": "paper/content.tex",
-      "line": 6012,
+      "line": 6140,
       "status": "definition",
       "note": "The mechanicalModel constructs the common evolution model directly and proves its second-order property.",
       "declarations": [
@@ -8613,7 +8720,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 78,
+      "page": 80,
       "destination": "theorem.11.16"
     },
     {
@@ -8625,7 +8732,7 @@
         "prop:holonomic-motion-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 6024,
+      "line": 6152,
       "status": "proved",
       "note": "The prescribed native-to-evolution motion bijection and its inverse.",
       "declarations": [
@@ -8645,7 +8752,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 78,
+      "page": 80,
       "destination": "theorem.11.17"
     },
     {
@@ -8657,7 +8764,7 @@
         "cor:holonomic-motion-extensions"
       ],
       "source": "paper/content.tex",
-      "line": 6044,
+      "line": 6172,
       "status": "proved",
       "note": "Preservation and reflection of maximality within the prescribed domains.",
       "declarations": [
@@ -8684,7 +8791,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 78,
+      "page": 80,
       "destination": "theorem.11.18"
     },
     {
@@ -8696,7 +8803,7 @@
         "cor:holonomic-determinism"
       ],
       "source": "paper/content.tex",
-      "line": 6068,
+      "line": 6196,
       "status": "proved",
       "note": "The induced Newtonian mechanicalModel and ideal-motion correspondence transfer the unique maximal motion and its universal extension property. Maximality does not assert completeness.",
       "declarations": [
@@ -8716,7 +8823,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 78,
+      "page": 80,
       "destination": "theorem.11.19"
     },
     {
@@ -8728,7 +8835,7 @@
         "cor:holonomic-lagrangian"
       ],
       "source": "paper/content.tex",
-      "line": 6091,
+      "line": 6219,
       "status": "proved",
       "note": "The manifold chain rule identifies the induced force with the conservative force of the pulled-back potential. The original stationary-action equivalence is stated as equality of the holonomic Newtonian and resulting Lagrangian native motion families; the hypotheses are unchanged.",
       "declarations": [
@@ -8748,7 +8855,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 79,
+      "page": 81,
       "destination": "theorem.11.20"
     },
     {
@@ -8760,7 +8867,7 @@
         "prop:holonomic-count"
       ],
       "source": "paper/content.tex",
-      "line": 6129,
+      "line": 6257,
       "status": "proved",
       "note": "A nonempty regular level carries the smooth configuration manifold and inclusion with configuration dimension dim(M) − k.",
       "declarations": [
@@ -8794,7 +8901,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 79,
+      "page": 81,
       "destination": "theorem.11.21"
     },
     {
@@ -8806,7 +8913,7 @@
         "prop:regular-constraint-tangent"
       ],
       "source": "paper/content.tex",
-      "line": 6147,
+      "line": 6275,
       "status": "proved",
       "note": "Tangent-space kernel characterization.",
       "declarations": [
@@ -8819,7 +8926,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 79,
+      "page": 81,
       "destination": "theorem.11.22"
     },
     {
@@ -8831,7 +8938,7 @@
         "cor:regular-constraint-state-dimension"
       ],
       "source": "paper/content.tex",
-      "line": 6166,
+      "line": 6294,
       "status": "proved",
       "note": "Dimension of open admitted position-velocity data; uses the original tangent model-space dimension equality.",
       "declarations": [
@@ -8844,7 +8951,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 79,
+      "page": 81,
       "destination": "theorem.11.23"
     },
     {
@@ -8856,7 +8963,7 @@
         "prop:reaction-multipliers"
       ],
       "source": "paper/content.tex",
-      "line": 6200,
+      "line": 6328,
       "status": "proved",
       "note": "The original unique-multiplier characterization is proved: tangent-kernel equality identifies ideal reactions with the annihilator of the constraint differential kernel; the dual-map range gives existence, and original differential independence gives uniqueness. No regular-level-manifold construction is assumed.",
       "declarations": [
@@ -8869,7 +8976,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 80,
+      "page": 82,
       "destination": "theorem.11.24"
     },
     {
@@ -8881,7 +8988,7 @@
         "def:constraint-gram"
       ],
       "source": "paper/content.tex",
-      "line": 6223,
+      "line": 6351,
       "status": "definition",
       "note": "Constraint Gram matrix.",
       "declarations": [
@@ -8894,7 +9001,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 80,
+      "page": 82,
       "destination": "theorem.11.25"
     },
     {
@@ -8906,7 +9013,7 @@
         "prop:constraint-gram-positive"
       ],
       "source": "paper/content.tex",
-      "line": 6239,
+      "line": 6367,
       "status": "proved",
       "note": "Positive definiteness of that matrix.",
       "declarations": [
@@ -8919,7 +9026,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 80,
+      "page": 82,
       "destination": "theorem.11.26"
     },
     {
@@ -8931,7 +9038,7 @@
         "def:constraint-acceleration-residual"
       ],
       "source": "paper/content.tex",
-      "line": 6274,
+      "line": 6402,
       "status": "definition",
       "note": "The typed residual b in the twice-differentiated constraint equation.",
       "declarations": [
@@ -8944,7 +9051,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 81,
+      "page": 83,
       "destination": "theorem.11.27"
     },
     {
@@ -8956,7 +9063,7 @@
         "def:constraint-multiplier-field"
       ],
       "source": "paper/content.tex",
-      "line": 6291,
+      "line": 6419,
       "status": "definition",
       "note": "The multiplier field lambda=-G^{-1}b.",
       "declarations": [
@@ -8969,7 +9076,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 81,
+      "page": 83,
       "destination": "theorem.11.28"
     },
     {
@@ -8981,7 +9088,7 @@
         "def:constraint-reaction-field"
       ],
       "source": "paper/content.tex",
-      "line": 6312,
+      "line": 6440,
       "status": "definition",
       "note": "The reconstructed covector field R.",
       "declarations": [
@@ -8994,7 +9101,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 81,
+      "page": 83,
       "destination": "theorem.11.29"
     },
     {
@@ -9006,7 +9113,7 @@
         "prop:constraint-reaction-regularity"
       ],
       "source": "paper/content.tex",
-      "line": 6329,
+      "line": 6457,
       "status": "proved",
       "note": "C1 regularity of reconstructed reaction.",
       "declarations": [
@@ -9019,7 +9126,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 81,
+      "page": 83,
       "destination": "theorem.11.30"
     },
     {
@@ -9031,7 +9138,7 @@
         "thm:constraint-multipliers"
       ],
       "source": "paper/content.tex",
-      "line": 6349,
+      "line": 6477,
       "status": "proved",
       "note": "Native ideal motion is equivalent to the ambient Newton equation with the reconstructed multiplier reaction; the given constraint differentiation fixes its coefficients.",
       "declarations": [
@@ -9065,7 +9172,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 82,
+      "page": 84,
       "destination": "theorem.11.31"
     },
     {
@@ -9078,7 +9185,7 @@
         "ex:sphere-reaction"
       ],
       "source": "paper/content.tex",
-      "line": 6401,
+      "line": 6529,
       "status": "proved",
       "note": "The original complete example is proved. A positive-radius sphere is constructed as an actual regular embedded level set, with its original dimension and equation. The constant scalar mass metric, constraint differential and Levi–Civita Hessian give the exact Gram entry, multiplier and inward radial reaction. Ideality and nonzero reaction at nonzero speed are proved. Both original motion equivalences hold: the ambient centripetal equation and intrinsic free motion for the induced metric.",
       "declarations": [
@@ -9126,8 +9233,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 82,
-      "destination": "section*.123"
+      "page": 84,
+      "destination": "section*.124"
     },
     {
       "id": "11.32",
@@ -9138,7 +9245,7 @@
         "def:constrained-equilibrium"
       ],
       "source": "paper/content.tex",
-      "line": 6422,
+      "line": 6550,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -9151,7 +9258,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 82,
+      "page": 84,
       "destination": "theorem.11.32"
     },
     {
@@ -9163,7 +9270,7 @@
         "thm:static-virtual-work"
       ],
       "source": "paper/content.tex",
-      "line": 6433,
+      "line": 6561,
       "status": "proved",
       "note": "The exact original equivalence is checked. Constant histories have zero velocity and actual covariant acceleration; the checked ideal-motion residual criterion then reduces to zero virtual work. Full-domain admissibility constructs the constant history, and the original time-independence hypothesis identifies the applied force with its time-zero rest value. No global constraint equations are used.",
       "declarations": [
@@ -9197,7 +9304,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 83,
+      "page": 85,
       "destination": "theorem.11.33"
     },
     {
@@ -9209,7 +9316,7 @@
         "prop:constrained-critical"
       ],
       "source": "paper/content.tex",
-      "line": 6458,
+      "line": 6586,
       "status": "proved",
       "note": "For the stated conservative full-domain model, equilibrium is equivalent to criticality of the pulled-back autonomous potential.",
       "declarations": [
@@ -9229,7 +9336,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 83,
+      "page": 85,
       "destination": "theorem.11.34"
     },
     {
@@ -9241,7 +9348,7 @@
         "cor:equilibrium-multipliers"
       ],
       "source": "paper/content.tex",
-      "line": 6479,
+      "line": 6607,
       "status": "proved",
       "note": "Multiplier criterion for autonomous potential equilibria.",
       "declarations": [
@@ -9254,7 +9361,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 83,
+      "page": 85,
       "destination": "theorem.11.35"
     },
     {
@@ -9266,7 +9373,7 @@
         "prop:constrained-second-variation"
       ],
       "source": "paper/content.tex",
-      "line": 6514,
+      "line": 6642,
       "status": "proved",
       "note": "At a constrained critical point, the pulled-back potential Hessian is the restriction of the augmented-potential ambient Hessian.",
       "declarations": [
@@ -9300,7 +9407,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 84,
+      "page": 86,
       "destination": "theorem.11.36"
     },
     {
@@ -9312,7 +9419,7 @@
         "cor:potential-second-derivative-test"
       ],
       "source": "paper/content.tex",
-      "line": 6541,
+      "line": 6669,
       "status": "proved",
       "note": "Positive-definite Hessian at a critical point implies a strict local minimum.",
       "declarations": [
@@ -9325,7 +9432,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 84,
+      "page": 86,
       "destination": "theorem.11.37"
     },
     {
@@ -9337,7 +9444,7 @@
         "prop:potential-minimum-necessary"
       ],
       "source": "paper/content.tex",
-      "line": 6563,
+      "line": 6691,
       "status": "proved",
       "note": "A local minimum at a critical point has positive-semidefinite Hessian.",
       "declarations": [
@@ -9350,7 +9457,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 84,
+      "page": 86,
       "destination": "theorem.11.38"
     },
     {
@@ -9362,7 +9469,7 @@
         "ex:pendulum"
       ],
       "source": "paper/content.tex",
-      "line": 6601,
+      "line": 6729,
       "status": "definition",
       "note": "The supplied positive parameters construct the actual unit-circle Newtonian model. Physical position is length times unit configuration, giving mass times length squared in the metric. Its intrinsic, ambient, angular and energy consequences have separate blocks.",
       "declarations": [
@@ -9396,7 +9503,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 85,
+      "page": 87,
       "destination": "theorem.12.1"
     },
     {
@@ -9406,7 +9513,7 @@
       "title": "Tangent projection on the circle",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 6629,
+      "line": 6757,
       "status": "definition",
       "note": "The ambient orthogonal projection is proved perpendicular to the unit position. The actual tangent-space remodel gives an intrinsic preimage, and differential injectivity proves uniqueness. The original choice-defined projection and its evaluation theorem are now admission-free.",
       "declarations": [
@@ -9433,7 +9540,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 85,
+      "page": 87,
       "destination": "theorem.12.2"
     },
     {
@@ -9445,7 +9552,7 @@
         "prop:pendulum"
       ],
       "source": "paper/content.tex",
-      "line": 6639,
+      "line": 6767,
       "status": "proved",
       "note": "The actual potential differential pairs ambient vertical displacement with m g ℓ. Tangent projection preserves pairing against tangent vectors, and the scaled metric gives projected acceleration −(g/ℓ)Πq e₂. The original Newton equivalence and metric injectivity prove both directions for every original admitted history.",
       "declarations": [
@@ -9472,7 +9579,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 85,
+      "page": 87,
       "destination": "theorem.12.3"
     },
     {
@@ -9482,7 +9589,7 @@
       "title": "Simple pendulum equation (ambient form)",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 6664,
+      "line": 6792,
       "status": "proved",
       "note": "Both directions of the original equivalence are proved. The induced-metric acceleration identity gives the tangential part; differentiating tangency gives the inward normal term −‖v‖²q. Inclusion-derivative injectivity recovers the intrinsic velocity condition from the C¹ state curve. The existing reconstruction theorem then produces the required C² history with exactly that normalized state lift. The original C¹ hypothesis is not strengthened. The paper now expresses the left side as membership in the associated evolution-model motion family, using the checked lift/reconstruction bridge.",
       "declarations": [
@@ -9537,7 +9644,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 85,
+      "page": 87,
       "destination": "theorem.12.4"
     },
     {
@@ -9547,7 +9654,7 @@
       "title": "Simple pendulum equation (angular coordinates)",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 6695,
+      "line": 6823,
       "status": "proved",
       "note": "The theorem retains every supplied C² angular lift. The sine–cosine parameterization has a nonzero unit tangent, velocity θ̇ times that tangent, and acceleration θ̈ times the tangent minus θ̇² times position. Projecting the vertical vector gives sin(θ) times the tangent. The ambient-history equivalence and scalar cancellation give both directions of the original angular equation. No single-chart or global-lift-existence hypothesis is added.",
       "declarations": [
@@ -9581,7 +9688,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 86,
+      "page": 88,
       "destination": "theorem.12.5"
     },
     {
@@ -9593,7 +9700,7 @@
         "prop:pendulum-energy"
       ],
       "source": "paper/content.tex",
-      "line": 6718,
+      "line": 6846,
       "status": "proved",
       "note": "Positive constant metric scaling preserves compatibility with the same circle Levi–Civita connection. The original potential has zero explicit time derivative and zero residual force. Its exact kinetic-plus-potential expression is the general mechanical energy, so the existing energy theorem proves the original first-integral statement.",
       "declarations": [
@@ -9620,7 +9727,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 86,
+      "page": 88,
       "destination": "theorem.12.6"
     },
     {
@@ -9630,7 +9737,7 @@
       "title": "Completeness (simple pendulum)",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 6741,
+      "line": 6869,
       "status": "proved",
       "note": "The original model is proved complete in both time directions. The choice-defined projection is smooth by its inverse-metric expression. Its continuous state map sends a compact time window, the actual compact circle and a closed ambient velocity ball to a compact set of full admitted states containing every state with those bounds. The original conserved energy supplies a uniform speed bound. The proved compact-escape theorems exclude bounded upper and lower maximal-time endpoints; order connectedness then makes the maximal interval all real times. Configuration compactness alone is not substituted for state compactness. The configuration-completeness bridge identifies this conclusion with completeness of the associated evolution model.",
       "declarations": [
@@ -9678,7 +9785,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 86,
+      "page": 88,
       "destination": "theorem.12.7"
     },
     {
@@ -9690,7 +9797,7 @@
         "ex:pendulum-equilibria"
       ],
       "source": "paper/content.tex",
-      "line": 6764,
+      "line": 6892,
       "status": "proved",
       "note": "For every time interval, either explicitly constructed vertical point gives a constant motion of the exact Pendulum.Parameters.mechanicalModel used in this application. The intrinsic equation and vanishing tangent projection prove this directly; no identification with a separately constructed radius-r manifold is assumed.",
       "declarations": [
@@ -9703,7 +9810,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 86,
+      "page": 88,
       "destination": "theorem.12.8"
     },
     {
@@ -9715,7 +9822,7 @@
         "prop:pendulum-extrema"
       ],
       "source": "paper/content.tex",
-      "line": 6780,
+      "line": 6908,
       "status": "proved",
       "note": "The exact Pendulum.Parameters potential has strict global bottom and top extrema. The theorem quantifies over every other point of the actual unit-circle configuration and every time; positive mass, gravity and length give strict inequalities.",
       "declarations": [
@@ -9728,7 +9835,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 87,
+      "page": 89,
       "destination": "theorem.12.9"
     },
     {
@@ -9740,7 +9847,7 @@
         "ex:quadratic-drag-pendulum"
       ],
       "source": "paper/content.tex",
-      "line": 6801,
+      "line": 6929,
       "status": "definition",
       "note": "The C1 quadratic-drag force constructs the circle holonomic model and its induced Newtonian model. The paper specializes to positive gravity and drag and unit mass/length.",
       "declarations": [
@@ -9767,7 +9874,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 87,
+      "page": 89,
       "destination": "theorem.12.10"
     },
     {
@@ -9779,7 +9886,7 @@
         "prop:quadratic-drag-energy"
       ],
       "source": "paper/content.tex",
-      "line": 6836,
+      "line": 6964,
       "status": "proved",
       "note": "The actual pendulum energy has derivative −c|ω|³ at every admitted state.",
       "declarations": [
@@ -9799,7 +9906,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 87,
+      "page": 89,
       "destination": "theorem.12.11"
     },
     {
@@ -9811,7 +9918,7 @@
         "cor:quadratic-drag-strict-loss"
       ],
       "source": "paper/content.tex",
-      "line": 6857,
+      "line": 6985,
       "status": "proved",
       "note": "Nonpositivity and the exact zero-rate criterion imply strict negativity exactly at nonzero velocity when c > 0.",
       "declarations": [
@@ -9831,7 +9938,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 87,
+      "page": 89,
       "destination": "theorem.12.12"
     },
     {
@@ -9843,7 +9950,7 @@
         "prop:quadratic-drag-obstruction"
       ],
       "source": "paper/content.tex",
-      "line": 6876,
+      "line": 7004,
       "status": "proved",
       "note": "The actual unit-circle constraint and C¹ drag construct the model. Positive drag makes cubic power loss strict; the periodic-state obstruction applies without a global angular lift.",
       "declarations": [
@@ -9884,7 +9991,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 88,
+      "page": 90,
       "destination": "theorem.12.13"
     },
     {
@@ -9896,7 +10003,7 @@
         "ex:gravitational-mass"
       ],
       "source": "paper/content.tex",
-      "line": 6907,
+      "line": 7035,
       "status": "definition",
       "note": "The prescribed C2 potential gives a C1 cotangent force; the independent inertial and passive masses construct the scaled-metric Newtonian model.",
       "declarations": [
@@ -9923,7 +10030,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 88,
+      "page": 90,
       "destination": "theorem.12.14"
     },
     {
@@ -9935,7 +10042,7 @@
         "prop:gravitational-motion"
       ],
       "source": "paper/content.tex",
-      "line": 6940,
+      "line": 7068,
       "status": "proved",
       "note": "The original equivalence is proved for every admitted C² history using the Newton equation and inverse of the scaled metric. No higher potential or history regularity is assumed; every original hypothesis is retained.",
       "declarations": [
@@ -9948,7 +10055,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 88,
+      "page": 90,
       "destination": "theorem.12.15"
     },
     {
@@ -9958,7 +10065,7 @@
       "title": "Universality of free fall: mass-ratio criterion",
       "labels": [],
       "source": "paper/content.tex",
-      "line": 6964,
+      "line": 7092,
       "status": "proved",
       "note": "The original proof now has no admission dependencies: actual law accelerations agree at the same nonzero-field state exactly when the two passive-to-inertial mass ratios agree. The nonzero-field assumption and both original positive mass assumptions remain unchanged.",
       "declarations": [
@@ -9971,7 +10078,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 89,
+      "page": 91,
       "destination": "theorem.12.16"
     },
     {
@@ -9983,7 +10090,7 @@
         "ex:two-body-gravity"
       ],
       "source": "paper/content.tex",
-      "line": 6997,
+      "line": 7125,
       "status": "definition",
       "note": "The positive particle masses and collision-free base construct the Newtonian particle model. The assembled force is proved equal to the negative differential of the supplied inverse-distance potential.",
       "declarations": [
@@ -10017,7 +10124,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 89,
+      "page": 91,
       "destination": "theorem.12.17"
     },
     {
@@ -10029,7 +10136,7 @@
         "prop:two-body-equations"
       ],
       "source": "paper/content.tex",
-      "line": 7032,
+      "line": 7160,
       "status": "proved",
       "note": "The exact motion predicate is equivalent to the particle Newton equations with actual ambient acceleration; the conservative-force identity identifies the supplied -dU model. The displayed two components are the definitional forcePair cases.",
       "declarations": [
@@ -10063,7 +10170,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 90,
+      "page": 92,
       "destination": "theorem.12.18"
     },
     {
@@ -10075,7 +10182,7 @@
         "prop:two-body-legendre"
       ],
       "source": "paper/content.tex",
-      "line": 7062,
+      "line": 7190,
       "status": "proved",
       "note": "The natural Lagrangian yields the metric momentum map pᵢ = mᵢvᵢ on the collision-free tangent domain.",
       "declarations": [
@@ -10102,7 +10209,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 90,
+      "page": 92,
       "destination": "theorem.12.19"
     },
     {
@@ -10114,7 +10221,7 @@
         "cor:two-body-hamiltonian"
       ],
       "source": "paper/content.tex",
-      "line": 7084,
+      "line": 7212,
       "status": "proved",
       "note": "The inverse metric Legendre map gives the stated kinetic-minus-inverse-distance Hamiltonian on the collision-free cotangent domain.",
       "declarations": [
@@ -10127,7 +10234,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 90,
+      "page": 92,
       "destination": "theorem.12.20"
     },
     {
@@ -10139,7 +10246,7 @@
         "prop:two-body-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 7106,
+      "line": 7234,
       "status": "proved",
       "note": "The constituent checked declarations establish this extracted result for the same supplied two-body mechanicalModel; no collision continuation, completeness or orbit classification is asserted.",
       "declarations": [
@@ -10166,7 +10273,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 91,
+      "page": 93,
       "destination": "theorem.12.21"
     },
     {
@@ -10178,7 +10285,7 @@
         "prop:two-body-energy"
       ],
       "source": "paper/content.tex",
-      "line": 7133,
+      "line": 7261,
       "status": "proved",
       "note": "The constituent checked declarations establish this extracted result for the same supplied two-body mechanicalModel; no collision continuation, completeness or orbit classification is asserted.",
       "declarations": [
@@ -10205,7 +10312,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 91,
+      "page": 93,
       "destination": "theorem.12.22"
     },
     {
@@ -10217,7 +10324,7 @@
         "def:forest-geometry"
       ],
       "source": "paper/content.tex",
-      "line": 7162,
+      "line": 7290,
       "status": "definition",
       "note": "The ordered-parent encoding represents a finite rooted forest, with one rail-supported root per component.",
       "declarations": [
@@ -10230,7 +10337,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 91,
+      "page": 93,
       "destination": "theorem.12.23"
     },
     {
@@ -10242,7 +10349,7 @@
         "def:forest-equations"
       ],
       "source": "paper/content.tex",
-      "line": 7189,
+      "line": 7317,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -10269,7 +10376,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 92,
+      "page": 94,
       "destination": "theorem.12.24"
     },
     {
@@ -10281,7 +10388,7 @@
         "prop:forest-regularity"
       ],
       "source": "paper/content.tex",
-      "line": 7217,
+      "line": 7345,
       "status": "proved",
       "note": "The tree order and positive rod lengths give a surjective constraint derivative at every zero-level configuration.",
       "declarations": [
@@ -10294,7 +10401,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 92,
+      "page": 94,
       "destination": "theorem.12.25"
     },
     {
@@ -10306,7 +10413,7 @@
         "def:forest-configuration"
       ],
       "source": "paper/content.tex",
-      "line": 7242,
+      "line": 7370,
       "status": "definition",
       "note": "The supplied zero-level point permits the regular-level manifold and its embedding to be constructed.",
       "declarations": [
@@ -10340,7 +10447,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 92,
+      "page": 94,
       "destination": "theorem.12.26"
     },
     {
@@ -10352,7 +10459,7 @@
         "prop:forest-tangent"
       ],
       "source": "paper/content.tex",
-      "line": 7255,
+      "line": 7383,
       "status": "proved",
       "note": "The differential of the regular-level inclusion has image exactly the kernel of the supplied forest constraint derivative.",
       "declarations": [
@@ -10372,7 +10479,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 92,
+      "page": 94,
       "destination": "theorem.12.27"
     },
     {
@@ -10384,7 +10491,7 @@
         "cor:forest-dimension"
       ],
       "source": "paper/content.tex",
-      "line": 7271,
+      "line": 7399,
       "status": "proved",
       "note": "The configuration dimension is r + 2e.",
       "declarations": [
@@ -10397,7 +10504,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 92,
+      "page": 94,
       "destination": "theorem.12.28"
     },
     {
@@ -10409,7 +10516,7 @@
         "def:forest-specification"
       ],
       "source": "paper/content.tex",
-      "line": 7286,
+      "line": 7414,
       "status": "definition",
       "note": "Lean admits C¹ drives; the paper uses their smooth specialization. The compatible witness certifies nonempty admission without supplying a trajectory.",
       "declarations": [
@@ -10422,7 +10529,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 93,
+      "page": 95,
       "destination": "theorem.12.29"
     },
     {
@@ -10434,7 +10541,7 @@
         "def:forest-domain"
       ],
       "source": "paper/content.tex",
-      "line": 7327,
+      "line": 7455,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -10461,7 +10568,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 93,
+      "page": 95,
       "destination": "theorem.12.30"
     },
     {
@@ -10473,7 +10580,7 @@
         "def:forest-presentation"
       ],
       "source": "paper/content.tex",
-      "line": 7350,
+      "line": 7478,
       "status": "definition",
       "note": "The applied force is constructed from the potential differential, particle drag and independent drive before constructing dynamics.",
       "declarations": [
@@ -10507,7 +10614,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 93,
+      "page": 95,
       "destination": "theorem.12.31"
     },
     {
@@ -10519,7 +10626,7 @@
         "prop:forest-initial-state"
       ],
       "source": "paper/content.tex",
-      "line": 7384,
+      "line": 7512,
       "status": "proved",
       "note": "A compatible admitted ambient position and tangent velocity determine exactly one intrinsic time–state pair.",
       "declarations": [
@@ -10532,7 +10639,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 94,
+      "page": 96,
       "destination": "theorem.12.32"
     },
     {
@@ -10544,7 +10651,7 @@
         "prop:forest-initial"
       ],
       "source": "paper/content.tex",
-      "line": 7408,
+      "line": 7536,
       "status": "proved",
       "note": "The compatible ambient initial data determine a unique maximal ideal motion through their unique intrinsic initial state.",
       "declarations": [
@@ -10564,7 +10671,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 94,
+      "page": 96,
       "destination": "theorem.12.33"
     },
     {
@@ -10576,7 +10683,7 @@
         "prop:forest-constraint-hessian"
       ],
       "source": "paper/content.tex",
-      "line": 7434,
+      "line": 7562,
       "status": "proved",
       "note": "The actual Cartesian second derivative has zero rail entries and squared relative-speed rod entries.",
       "declarations": [
@@ -10596,7 +10703,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 94,
+      "page": 96,
       "destination": "theorem.12.34"
     },
     {
@@ -10608,7 +10715,7 @@
         "prop:forest-gram-positive"
       ],
       "source": "paper/content.tex",
-      "line": 7451,
+      "line": 7579,
       "status": "proved",
       "note": "Positive masses and independent constraint covectors give a positive-definite Gram matrix. The Cartesian identification is J M⁻¹ Jᵀ.",
       "declarations": [
@@ -10642,7 +10749,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 94,
+      "page": 96,
       "destination": "theorem.12.35"
     },
     {
@@ -10654,7 +10761,7 @@
         "def:forest-multipliers"
       ],
       "source": "paper/content.tex",
-      "line": 7472,
+      "line": 7600,
       "status": "definition",
       "note": "The constructed covariant multipliers have the displayed inverse-Gram Cartesian formula.",
       "declarations": [
@@ -10681,7 +10788,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 95,
+      "page": 97,
       "destination": "theorem.12.36"
     },
     {
@@ -10693,7 +10800,7 @@
         "prop:forest-reactions"
       ],
       "source": "paper/content.tex",
-      "line": 7492,
+      "line": 7620,
       "status": "proved",
       "note": "The ideal reaction along a native motion is the reconstructed constraint covector Jᵀλ, evaluated on ambient virtual displacements.",
       "declarations": [
@@ -10720,7 +10827,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 95,
+      "page": 97,
       "destination": "theorem.12.37"
     },
     {
@@ -10732,7 +10839,7 @@
         "cor:forest-motion-equations"
       ],
       "source": "paper/content.tex",
-      "line": 7516,
+      "line": 7644,
       "status": "proved",
       "note": "Both directions identify native ideal motion with the reconstructed Cartesian Newton equation.",
       "declarations": [
@@ -10745,7 +10852,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 95,
+      "page": 97,
       "destination": "theorem.12.38"
     },
     {
@@ -10757,7 +10864,7 @@
         "def:forest-energy"
       ],
       "source": "paper/content.tex",
-      "line": 7544,
+      "line": 7672,
       "status": "definition",
       "note": "The constructed energy is the induced kinetic energy plus the supplied potential.",
       "declarations": [
@@ -10777,7 +10884,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 95,
+      "page": 97,
       "destination": "theorem.12.39"
     },
     {
@@ -10789,7 +10896,7 @@
         "prop:forest-energy"
       ],
       "source": "paper/content.tex",
-      "line": 7556,
+      "line": 7684,
       "status": "proved",
       "note": "The energy derivative is the explicit potential time derivative plus drive power minus viscous losses; ideal reactions contribute zero power.",
       "declarations": [
@@ -10816,11 +10923,68 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 95,
+      "page": 97,
       "destination": "theorem.12.40"
     },
     {
       "id": "12.41",
+      "section": "12",
+      "type": "Proposition",
+      "title": "Rod-forest work balance",
+      "labels": [
+        "prop:forest-integrated-work"
+      ],
+      "source": "paper/content.tex",
+      "line": 7711,
+      "status": "proved",
+      "note": "",
+      "declarations": [
+        {
+          "name": "AOCM.RodForest.MechanicalData.work_balance",
+          "file": "formalization/AOCM/Models/RodForest/Work.lean",
+          "line": 76,
+          "kind": "theorem",
+          "trust": "checked"
+        },
+        {
+          "name": "AOCM.RodForest.MechanicalData.parameterWork_eq_ambient",
+          "file": "formalization/AOCM/Models/RodForest/Work.lean",
+          "line": 61,
+          "kind": "theorem",
+          "trust": "checked"
+        }
+      ],
+      "mappingStatus": "proved",
+      "page": 98,
+      "destination": "theorem.12.41"
+    },
+    {
+      "id": "12.42",
+      "section": "12",
+      "type": "Proposition",
+      "title": "Rod-forest passive cyclic work bound",
+      "labels": [
+        "prop:forest-cyclic-work"
+      ],
+      "source": "paper/content.tex",
+      "line": 7752,
+      "status": "proved",
+      "note": "",
+      "declarations": [
+        {
+          "name": "AOCM.RodForest.MechanicalData.net_work_le_parameter_of_energy_eq",
+          "file": "formalization/AOCM/Models/RodForest/Work.lean",
+          "line": 153,
+          "kind": "theorem",
+          "trust": "checked"
+        }
+      ],
+      "mappingStatus": "proved",
+      "page": 98,
+      "destination": "theorem.12.42"
+    },
+    {
+      "id": "12.43",
       "section": "12",
       "type": "Proposition",
       "title": "Rod-forest rest criterion",
@@ -10828,7 +10992,7 @@
         "prop:forest-rest"
       ],
       "source": "paper/content.tex",
-      "line": 7583,
+      "line": 7780,
       "status": "proved",
       "note": "Admission is required throughout the stated interval. Only the tangential drive at rest must vanish; normal forces may be balanced by ideal reactions.",
       "declarations": [
@@ -10841,11 +11005,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 96,
-      "destination": "theorem.12.41"
+      "page": 98,
+      "destination": "theorem.12.43"
     },
     {
-      "id": "12.42",
+      "id": "12.44",
       "section": "12",
       "type": "Definition",
       "title": "Rod-forest residual force",
@@ -10853,7 +11017,7 @@
         "def:forest-residual"
       ],
       "source": "paper/content.tex",
-      "line": 7612,
+      "line": 7809,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -10873,11 +11037,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 96,
-      "destination": "theorem.12.42"
+      "page": 99,
+      "destination": "theorem.12.44"
     },
     {
-      "id": "12.43",
+      "id": "12.45",
       "section": "12",
       "type": "Definition",
       "title": "Rod-forest natural Lagrangian",
@@ -10885,7 +11049,7 @@
         "def:forest-lagrangian"
       ],
       "source": "paper/content.tex",
-      "line": 7628,
+      "line": 7825,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -10898,11 +11062,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 96,
-      "destination": "theorem.12.43"
+      "page": 99,
+      "destination": "theorem.12.45"
     },
     {
-      "id": "12.44",
+      "id": "12.46",
       "section": "12",
       "type": "Definition",
       "title": "Rod-forest natural Hamiltonian",
@@ -10910,7 +11074,7 @@
         "def:forest-hamiltonian"
       ],
       "source": "paper/content.tex",
-      "line": 7641,
+      "line": 7838,
       "status": "definition",
       "note": "",
       "declarations": [
@@ -10923,11 +11087,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 96,
-      "destination": "theorem.12.44"
+      "page": 99,
+      "destination": "theorem.12.46"
     },
     {
-      "id": "12.45",
+      "id": "12.47",
       "section": "12",
       "type": "Definition",
       "title": "Forced Hamiltonian motion (rod forests)",
@@ -10935,7 +11099,7 @@
         "def:forest-forced-phase-motion"
       ],
       "source": "paper/content.tex",
-      "line": 7668,
+      "line": 7865,
       "status": "definition",
       "note": "The residual force is transported by the inverse metric Legendre map. The paper writes the intrinsic covector equation; Lean applies the inverse symplectic map to that equation in IsForcedMotion. Both representations give qdot = H_p and pdot = -H_q + F_res.",
       "declarations": [
@@ -10969,11 +11133,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 97,
-      "destination": "theorem.12.45"
+      "page": 99,
+      "destination": "theorem.12.47"
     },
     {
-      "id": "12.46",
+      "id": "12.48",
       "section": "12",
       "type": "Theorem",
       "title": "Newtonian--Lagrangian--Hamiltonian correspondence (forced rod forests)",
@@ -10981,7 +11145,7 @@
         "thm:forest-forced-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 7691,
+      "line": 7888,
       "status": "proved",
       "note": "The four native, forced variational, and forced Hamiltonian conditions agree for the prescribed configuration history; the same residual force is retained.",
       "declarations": [
@@ -11008,11 +11172,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 97,
-      "destination": "theorem.12.46"
+      "page": 100,
+      "destination": "theorem.12.48"
     },
     {
-      "id": "12.47",
+      "id": "12.49",
       "section": "12",
       "type": "Proposition",
       "title": "Forced phase-motion correspondence (rod forests)",
@@ -11020,7 +11184,7 @@
         "cor:forest-forced-phase-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 7769,
+      "line": 7966,
       "status": "proved",
       "note": "The metric phase lift and phase projection give inverse bijections between ideal configuration motions and forced Hamiltonian phase histories.",
       "declarations": [
@@ -11040,11 +11204,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 98,
-      "destination": "theorem.12.47"
+      "page": 101,
+      "destination": "theorem.12.49"
     },
     {
-      "id": "12.48",
+      "id": "12.50",
       "section": "12",
       "type": "Definition",
       "title": "Cart--pendulum parameter tuple",
@@ -11052,7 +11216,7 @@
         "def:cart-parameters"
       ],
       "source": "paper/content.tex",
-      "line": 7806,
+      "line": 8003,
       "status": "definition",
       "note": "The parameter structure records exactly the positive lengths, masses, stiffnesses, gravitational coupling and frequency; nonnegative uniform gravity and drag; and unrestricted spring centers and drive amplitude. Equality of inertial and gravitational mass parameters is stipulated in this model. The paper writes the concrete tuple as chi and its scalar spring centers as s_i, distinct from the forest specification and vector-valued rail offsets; the Lean field names are retained.",
       "declarations": [
@@ -11065,11 +11229,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 98,
-      "destination": "theorem.12.48"
+      "page": 101,
+      "destination": "theorem.12.50"
     },
     {
-      "id": "12.49",
+      "id": "12.51",
       "section": "12",
       "type": "Definition",
       "title": "Cart--pendulum geometry",
@@ -11077,7 +11241,7 @@
         "def:cart-geometry"
       ],
       "source": "paper/content.tex",
-      "line": 7836,
+      "line": 8033,
       "status": "definition",
       "note": "The geometry has two rail roots, three rods with parents (0, 2, 3), and transverse rail offsets (0, 0) and (b, 0).",
       "declarations": [
@@ -11090,11 +11254,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 98,
-      "destination": "theorem.12.49"
+      "page": 101,
+      "destination": "theorem.12.51"
     },
     {
-      "id": "12.50",
+      "id": "12.52",
       "section": "12",
       "type": "Definition",
       "title": "Cart--pendulum configuration manifold",
@@ -11102,7 +11266,7 @@
         "ex:cart-configuration"
       ],
       "source": "paper/content.tex",
-      "line": 7847,
+      "line": 8044,
       "status": "definition",
       "note": "The two-root, three-rod parent data construct the regular level. A hanging configuration proves nonemptiness; the regularity and degree-of-freedom conclusions are separated into a proposition.",
       "declarations": [
@@ -11136,11 +11300,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 98,
-      "destination": "theorem.12.50"
+      "page": 101,
+      "destination": "theorem.12.52"
     },
     {
-      "id": "12.51",
+      "id": "12.53",
       "section": "12",
       "type": "Proposition",
       "title": "Cart--pendulum degrees of freedom",
@@ -11148,7 +11312,7 @@
         "prop:cart-dimension"
       ],
       "source": "paper/content.tex",
-      "line": 7871,
+      "line": 8068,
       "status": "proved",
       "note": "The two-root, three-rod configuration manifold has dimension eight.",
       "declarations": [
@@ -11161,11 +11325,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 99,
-      "destination": "theorem.12.51"
+      "page": 102,
+      "destination": "theorem.12.53"
     },
     {
-      "id": "12.52",
+      "id": "12.54",
       "section": "12",
       "type": "Definition",
       "title": "Cart--pendulum potential",
@@ -11173,7 +11337,7 @@
         "def:cart-potential"
       ],
       "source": "paper/content.tex",
-      "line": 7883,
+      "line": 8080,
       "status": "definition",
       "note": "The potential includes uniform gravity, both ground springs, the finite-rest-length coupling spring and all ten unordered gravitational pairs. The smooth potential is restricted to the collision-free ambient open set; no smooth extension through collisions is used.",
       "declarations": [
@@ -11200,11 +11364,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 99,
-      "destination": "theorem.12.52"
+      "page": 102,
+      "destination": "theorem.12.54"
     },
     {
-      "id": "12.53",
+      "id": "12.55",
       "section": "12",
       "type": "Definition",
       "title": "Cart--pendulum mechanical data",
@@ -11212,7 +11376,7 @@
         "ex:cart-model"
       ],
       "source": "paper/content.tex",
-      "line": 7904,
+      "line": 8101,
       "status": "definition",
       "note": "The constructor supplies the exact geometry, potential, masses, drag, harmonic drive and admitted witness to RodForest.MechanicalData. Its proof establishes regularity and collision-free admission; the witness is not assumed to be an equilibrium.",
       "declarations": [
@@ -11274,11 +11438,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 99,
-      "destination": "theorem.12.53"
+      "page": 102,
+      "destination": "theorem.12.55"
     },
     {
-      "id": "12.54",
+      "id": "12.56",
       "section": "12",
       "type": "Definition",
       "title": "Cart--pendulum (holonomic Newtonian model)",
@@ -11286,7 +11450,7 @@
         "def:cart-pendulum-model"
       ],
       "source": "paper/content.tex",
-      "line": 7938,
+      "line": 8135,
       "status": "definition",
       "note": "The existing rod-forest holonomic Newtonian constructor is specialized at CartChainBenchmark.Parameters.forestData. The resulting model is the same model denoted M_C,vartheta_chi, with the collision-free domain, positive particle metric and original potential, drag and harmonic drive; no new model alias or independent evolution law is introduced.",
       "declarations": [
@@ -11334,11 +11498,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 100,
-      "destination": "theorem.12.54"
+      "page": 103,
+      "destination": "theorem.12.56"
     },
     {
-      "id": "12.55",
+      "id": "12.57",
       "section": "12",
       "type": "Proposition",
       "title": "Motion correspondence (cart--pendulum)",
@@ -11346,7 +11510,7 @@
         "prop:cart-motion-correspondence"
       ],
       "source": "paper/content.tex",
-      "line": 7979,
+      "line": 8176,
       "status": "proved",
       "note": "Specializing the checked holonomic and rod-forest correspondences at CartChainBenchmark.Parameters.forestData identifies the four stated conditions: native ideal motion, induced Newtonian motion, its time-state lift as an evolution motion, and its metric phase lift as a forced Hamiltonian motion. The phase lift is the displayed (gamma, g-flat gamma-dot), and the transported residual retains both drag and drive on the original admitted domain.",
       "declarations": [
@@ -11380,11 +11544,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 100,
-      "destination": "theorem.12.55"
+      "page": 103,
+      "destination": "theorem.12.57"
     },
     {
-      "id": "12.56",
+      "id": "12.58",
       "section": "12",
       "type": "Proposition",
       "title": "Cart--pendulum initial-value problem",
@@ -11392,7 +11556,7 @@
         "cor:cart-initial"
       ],
       "source": "paper/content.tex",
-      "line": 8018,
+      "line": 8215,
       "status": "proved",
       "note": "The cart mechanical data specialize the compatible-state construction and unique maximal ideal-motion theorem.",
       "declarations": [
@@ -11419,11 +11583,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 101,
-      "destination": "theorem.12.56"
+      "page": 104,
+      "destination": "theorem.12.58"
     },
     {
-      "id": "12.57",
+      "id": "12.59",
       "section": "12",
       "type": "Proposition",
       "title": "Cart--pendulum reaction forces",
@@ -11431,7 +11595,7 @@
         "ex:cart-supports"
       ],
       "source": "paper/content.tex",
-      "line": 8043,
+      "line": 8240,
       "status": "proved",
       "note": "The displayed Euclidean reaction vector is represented in Lean through the reconstructed reaction covector and its rail/rod virtual-work formulas. Specializing the forest geometry gives the five displayed particle components; no separate theorem states that assembled vector equality.",
       "declarations": [
@@ -11472,11 +11636,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 101,
-      "destination": "theorem.12.57"
+      "page": 104,
+      "destination": "theorem.12.59"
     },
     {
-      "id": "12.58",
+      "id": "12.60",
       "section": "12",
       "type": "Definition",
       "title": "Cart--pendulum rod tension",
@@ -11484,7 +11648,7 @@
         "def:cart-rod-tension"
       ],
       "source": "paper/content.tex",
-      "line": 8083,
+      "line": 8280,
       "status": "definition",
       "note": "The signed tension is −λ times rod length; positive values pull the endpoints together and negative values represent compression.",
       "declarations": [
@@ -11504,11 +11668,11 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 101,
-      "destination": "theorem.12.58"
+      "page": 104,
+      "destination": "theorem.12.60"
     },
     {
-      "id": "12.59",
+      "id": "12.61",
       "section": "12",
       "type": "Proposition",
       "title": "Cart--pendulum energy balance",
@@ -11516,7 +11680,7 @@
         "prop:cart-energy"
       ],
       "source": "paper/content.tex",
-      "line": 8111,
+      "line": 8308,
       "status": "proved",
       "note": "For the assembled cart specification, the physical kinetic and potential energy and its derivative along every ideal motion are identified explicitly. The balance uses the original harmonic drive and all five drag coefficients, with no power identity supplied as an assumption.",
       "declarations": [
@@ -11585,11 +11749,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 102,
-      "destination": "theorem.12.59"
+      "page": 105,
+      "destination": "theorem.12.61"
     },
     {
-      "id": "12.60",
+      "id": "12.62",
       "section": "12",
       "type": "Proposition",
       "title": "Cart--pendulum dissipation",
@@ -11597,7 +11761,7 @@
         "cor:cart-dissipation"
       ],
       "source": "paper/content.tex",
-      "line": 8136,
+      "line": 8333,
       "status": "proved",
       "note": "Zero drive amplitude and the stored nonnegative drag coefficients imply a nonpositive derivative of the assembled cart energy along every ideal motion.",
       "declarations": [
@@ -11638,11 +11802,11 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 102,
-      "destination": "theorem.12.60"
+      "page": 105,
+      "destination": "theorem.12.62"
     },
     {
-      "id": "12.61",
+      "id": "12.63",
       "section": "12",
       "type": "Proposition",
       "title": "Cart--pendulum energy conservation",
@@ -11650,7 +11814,7 @@
         "cor:cart-conservation"
       ],
       "source": "paper/content.tex",
-      "line": 8156,
+      "line": 8353,
       "status": "proved",
       "note": "Zero drive amplitude and zero drag imply equality of the assembled cart energy at any two times in every ideal motion interval.",
       "declarations": [
@@ -11698,8 +11862,8 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 102,
-      "destination": "theorem.12.61"
+      "page": 105,
+      "destination": "theorem.12.63"
     },
     {
       "id": "A.1",
@@ -11744,7 +11908,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 104,
+      "page": 107,
       "destination": "theorem.A.1"
     },
     {
@@ -11790,7 +11954,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 104,
+      "page": 107,
       "destination": "theorem.A.2"
     },
     {
@@ -11829,7 +11993,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 105,
+      "page": 108,
       "destination": "theorem.A.3"
     },
     {
@@ -11854,7 +12018,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 105,
+      "page": 108,
       "destination": "theorem.A.4"
     },
     {
@@ -11886,7 +12050,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 105,
+      "page": 108,
       "destination": "theorem.A.5"
     },
     {
@@ -11918,7 +12082,7 @@
         }
       ],
       "mappingStatus": "definition",
-      "page": 105,
+      "page": 108,
       "destination": "theorem.A.6"
     },
     {
@@ -11957,7 +12121,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 105,
+      "page": 108,
       "destination": "theorem.A.7"
     },
     {
@@ -12003,7 +12167,7 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 106,
+      "page": 109,
       "destination": "theorem.A.8"
     },
     {
@@ -12063,30 +12227,30 @@
         }
       ],
       "mappingStatus": "proved",
-      "page": 106,
+      "page": 109,
       "destination": "theorem.A.9"
     }
   ],
   "notationIndex": {
-    "page": 107,
-    "destination": "section*.140"
+    "page": 110,
+    "destination": "section*.141"
   },
   "architecture": {
-    "modules": 248,
-    "directProjectImports": 483,
+    "modules": 252,
+    "directProjectImports": 491,
     "groups": {
       "Constraints": 23,
       "Coordinates": 12,
       "Dynamics": 13,
-      "Energy": 8,
-      "Evolution": 13,
+      "Energy": 9,
+      "Evolution": 14,
       "Examples": 34,
       "Force": 17,
       "Geometry": 29,
       "Hamiltonian": 21,
-      "Kinematics": 12,
+      "Kinematics": 13,
       "Lagrangian": 28,
-      "Models": 26,
+      "Models": 27,
       "Particles": 9,
       "Reference": 3
     },
@@ -12319,6 +12483,10 @@
       "AOCM.Energy.PotentialDomain": [
         "AOCM.Energy.Balance"
       ],
+      "AOCM.Energy.Work": [
+        "AOCM.Energy.PotentialDomain",
+        "AOCM.Kinematics.ScalarIntegral"
+      ],
       "AOCM.Evolution.Basic": [
         "AOCM.Kinematics.StateManifold",
         "AOCM.Kinematics.TimeInterval"
@@ -12361,6 +12529,10 @@
       ],
       "AOCM.Evolution.UniformLocalEvolution": [
         "AOCM.Evolution.MaximalMotion"
+      ],
+      "AOCM.Evolution.Work": [
+        "AOCM.Evolution.FirstIntegral",
+        "AOCM.Kinematics.ScalarIntegral"
       ],
       "AOCM.Examples.AlongHistory": [
         "AOCM.Geometry.Connection.Acceleration",
@@ -12767,6 +12939,9 @@
         "AOCM.Kinematics.History",
         "AOCM.Kinematics.TimeInterval"
       ],
+      "AOCM.Kinematics.ScalarIntegral": [
+        "AOCM.Kinematics.ScalarDerivative"
+      ],
       "AOCM.Kinematics.ScalarMonotonicity": [
         "AOCM.Kinematics.ScalarDerivative"
       ],
@@ -13003,6 +13178,11 @@
         "AOCM.Models.RodForest.Interactions",
         "AOCM.Particles.AppliedForces"
       ],
+      "AOCM.Models.RodForest.Work": [
+        "AOCM.Energy.Work",
+        "AOCM.Models.RodForest.Dynamics",
+        "AOCM.Models.RodForest.Energy"
+      ],
       "AOCM.Models.SphereEmbedding": [
         "AOCM.Geometry.LevelSet",
         "AOCM.Models.Euclidean"
@@ -13098,6 +13278,7 @@
       "AOCMTest.Hamiltonian",
       "AOCMTest.HamiltonianEvolution",
       "AOCMTest.LowRegularity",
+      "AOCMTest.MechanicalWork",
       "AOCMTest.ModelConstruction",
       "AOCMTest.MotionSpecification",
       "AOCMTest.ParticleEvolution",
@@ -13106,7 +13287,9 @@
       "AOCMTest.RealizationTransport",
       "AOCMTest.RodForest",
       "AOCMTest.RodForestMechanics",
-      "AOCMTest.Smoke"
+      "AOCMTest.Smoke",
+      "AOCMTest.Work",
+      "AOCMTest.WorkContracts"
     ],
     "defaultTargets": [
       "AOCM",
@@ -13116,11 +13299,11 @@
     "result": "pass"
   },
   "counts": {
-    "definition": 146,
-    "proved": 183
+    "definition": 147,
+    "proved": 188
   },
   "validation": {
-    "checkedAtUTC": "2026-11-30T22:21:35.559688+00:00",
+    "checkedAtUTC": "2026-12-01T02:25:38.778066+00:00",
     "result": "pass",
     "sourceHashes": {
       "AOCM/Constraints/Construction.lean": "97ba3ca8f558c445974559f807a3be408ddef7bca3f6310648b485b39111e263",
@@ -13179,6 +13362,7 @@
       "AOCM/Energy/GeneralBalance.lean": "6c122b64f280669bef7d7e4793c76d588062f054cc9b3ac1448462d6db4cfe13",
       "AOCM/Energy/PotentialConstruction.lean": "6ba3e1ebbf67d86dcbf9e1d12b95488254e3dce45b3bbcc05327994bf5de1345",
       "AOCM/Energy/PotentialDomain.lean": "51f759d5673c3df86f7271a13284bedf325796d41fc218a6ceed58cbbb9f466b",
+      "AOCM/Energy/Work.lean": "7eeb442096280aa8822f8960f1501fac32343d238785a30000512c93dcc16e61",
       "AOCM/Evolution/Basic.lean": "6da084884af4494564494025a4fc7b307abb16df1ac3e843663af67301570240",
       "AOCM/Evolution/Continuation.lean": "399757fe42fe972a9ea484fb6e4ec1d8d38dcf58484c406a93dbcf426a4ad850",
       "AOCM/Evolution/CurveRegularity.lean": "24175a5c280b592c6ddff4dabf7a605a6028bdd158142bb8f4bc2652d341fe3a",
@@ -13192,6 +13376,7 @@
       "AOCM/Evolution/MotionSpecification.lean": "7271172ece0a02aaa063c5ebbc185bce65a3c3872d185b20d92f179573725655",
       "AOCM/Evolution/RealizationTransport.lean": "aca728f0307764300224c3d39e00df96b49bfa38df7abd3c7175d25c35c5a6b6",
       "AOCM/Evolution/UniformLocalEvolution.lean": "1fe2a13c04573e6ced54a3c200ab5c2b86571cdca6334a26aab322f34e6bf56f",
+      "AOCM/Evolution/Work.lean": "f67bccf1c5d66b1aeeb286d6ff6f8999d23c070692ae11300e75772d25e0ca09",
       "AOCM/Examples/AlongHistory.lean": "1fff0d50d20b117fe4dde19e1702493c62abc3d1d1daa3f1bb489fe2e2f4385f",
       "AOCM/Examples/Basic.lean": "f01d86fbbac74b183cd77147fddc3937833520598bc8c9058b622711dec71b6f",
       "AOCM/Examples/Blowup.lean": "bb749fb682e20325c15531252fffc65e5c2edd94079ac9e454c9287073a9a18b",
@@ -13301,6 +13486,7 @@
       "AOCM/Kinematics/OpenConfiguration.lean": "ce27a889f4310c376e0cbe99e1c59792dfe2bd77c715ab808d223317dacbf4bc",
       "AOCM/Kinematics/RestHistory.lean": "22b41229cdc4f099859d6934d31c21c4d2312e392fb0937f6c7e35dbd48929fe",
       "AOCM/Kinematics/ScalarDerivative.lean": "1c9445c5a586681e73a4c5f2a552b5be47a56385d5885b6b50d9c6991116e630",
+      "AOCM/Kinematics/ScalarIntegral.lean": "325d4df642ad72df0f69c40f684150ec5d6da55eb119b76332b6220fbd13e5eb",
       "AOCM/Kinematics/ScalarMonotonicity.lean": "70470261a25de6bd020807bf8c9b4e3258529482c5ca7ff79e93071dde63cbc9",
       "AOCM/Kinematics/StateDerivative.lean": "9006d97be9d2d6fb1f38e22de292be76c80e5cfeac2da1f470a3fa0fbc2bbb83",
       "AOCM/Kinematics/StateManifold.lean": "a12f6c434d51c05727405d03b12ab29872502a4ccfeb645a56ef7497fcf9535c",
@@ -13357,6 +13543,7 @@
       "AOCM/Models/RodForest/Geometry.lean": "65c65c63caf338e1d414fcbc311af4966c05b94698cba47e43ed28302a3a3487",
       "AOCM/Models/RodForest/Interactions.lean": "bc9826e8b9406cebd838b6b380ba4d6b2ffc8ab0080c2fcfc76f10f17054147e",
       "AOCM/Models/RodForest/Model.lean": "838cc94a5cda82740040e3c12b40b5693b74340513e0c2b91aa0a418cb1df708",
+      "AOCM/Models/RodForest/Work.lean": "4e274a62785ecdb3f4d26aa7456401a678764a0ecea83c581c14c22fc99459eb",
       "AOCM/Models/SphereEmbedding.lean": "45d0b769dfde4b5be955b4d2632f08dd4d0af942ec871f6ba8f92d1b524b1926",
       "AOCM/Models/SphericalConstraint.lean": "6f0c27516d38b8c9b1f73205d9f197e4b91d4809514e05352d03810f7b80a6eb",
       "AOCM/Particles/AppliedForces.lean": "1a6e5af82e5cecb00335c00f258fb6048c9edc2b6dcd7c87dbb2c145c5aa1a77",
@@ -13385,6 +13572,7 @@
       "AOCMTest/Hamiltonian.lean": "6aae4fb50386f667e4f1977b4860b6648a8f962e27744541cb1ddc0378dddc22",
       "AOCMTest/HamiltonianEvolution.lean": "4c1d67fea283f418ce189a4eda7e42548b27fa0ef646d32af208e5c5f2d1d857",
       "AOCMTest/LowRegularity.lean": "ef0537d2d59d6e9fb5a55657e018dd61b6940333ea1d85a630a7fe8158d82dde",
+      "AOCMTest/MechanicalWork.lean": "db66d46d02145f7c4f8fe48ecb24e351b84cc8cf238074db6a43fdd38b57eb29",
       "AOCMTest/ModelConstruction.lean": "107d4c08fd410419c072d0583fd484a2231485d6bf01cff87965b90d7c161ef7",
       "AOCMTest/MotionSpecification.lean": "c525e51b57927a67c49140b55d45999ccf2cb998ba5cd3f24228929cb87c47a5",
       "AOCMTest/ParticleEvolution.lean": "622b0d29650a00421292b50d5aadf87cf537f6822a9ede03b0799a9358a276ec",
@@ -13394,8 +13582,10 @@
       "AOCMTest/RodForest.lean": "915c50007b49f0837660efaf51fd2febaf4907bf175632f4eb58f3e929b38f00",
       "AOCMTest/RodForestMechanics.lean": "44f77735d5bd35834fbdc4a4cc09f1360212e11d8615464417db8f857cf2a22b",
       "AOCMTest/Smoke.lean": "62b5cc691e0e1c6e6847406476b03d62bea43f3f212684d85c58e85fe954e79a",
-      "AOCM.lean": "7fd2bdd953865d9b3bc99587cc79f0b32dc5d8c2cafd5539db7f3d0d294134e1",
-      "AOCMTest.lean": "80b33d1a05fc995db0d41ea7e0b3a63d1ecd0327e9582851f196e7295c2c9689",
+      "AOCMTest/Work.lean": "4d16f66b21c0babb1dc713f8a0cdbdb16b68c5106c3132110f8d14ed07100b16",
+      "AOCMTest/WorkContracts.lean": "03d6a856f7d44e292b17e53d4233346a18e108c04e155de442f64da65f97d83d",
+      "AOCM.lean": "6633bb757c22ac6c79af384eded70539edfab30f894416dc5f745226c0184ce7",
+      "AOCMTest.lean": "a467ab710a4003d796ea452b61227d4db16f8a5def2bf9e67a2bbe7c162fabf1",
       "AOCMChecks.lean": "d8d4916eb52dac36ea340b6ac2d8f5fb64a39f4e974f374f8b5dd186265ae7db",
       "architecture.json": "e797587ea0bf4909f0c07c8666331d71afc4739ce959440a84bb2e49a6fa473c",
       "lakefile.toml": "a5d8858e525a1c3b54500d9f8e043049bf6bc08774a1bbe69baf61a487183aaf",
@@ -13404,7 +13594,7 @@
     },
     "toolchain": "leanprover/lean4:v4.35.0",
     "mathlibRevision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
-    "declarationsChecked": 6320,
+    "declarationsChecked": 6359,
     "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -13413,28 +13603,28 @@
     "directAdmissions": [],
     "admissionDependent": [],
     "admissionRegistrySHA256": "41bb73cfee17d7b069e9a794de98ae26d40abcee8c71a0b0fa6c27550ae6fbbb",
-    "checkedBaselineSHA256": "932bd4ae133e0b79a99e6abd8ad8a381b2c976acd32975e53f389819f1f87074",
+    "checkedBaselineSHA256": "6620ad6faa779278e4284400cefe81146f619d4b67cbd5447477818407580553",
     "scope": "Compilation and dependency audit; admitted and admission-dependent declarations are not proved. Paper correspondence is reviewed separately."
   },
   "mainBody": {
-    "blocks": 320,
-    "represented": 320,
+    "blocks": 326,
+    "represented": 326,
     "pending": 0,
-    "checked": 320
+    "checked": 326
   },
   "deferredProofs": [],
   "paperHashes": {
-    "output/pdf/aocm.pdf": "3a0ebb6f4c5e5a863aa5ae8790d7d34ee241a54793c40a1d10449f719b518d43",
+    "output/pdf/aocm.pdf": "3240291ef719cc434fc4caff384d61f6c5854f7fc8ff5cb58e5097554c03710c",
     "paper/aocm.tex": "69ad67cc87331baa622fd8bdc00ce64edd1be9279412f8a4ffc207ab2729fb1a",
-    "paper/content.tex": "89f518b91457296be75fe19e69796abd1d1d6e431b413adfea14311e9b4cae60",
+    "paper/content.tex": "896962d6602f0febd2319b4b4194c227b5ab8bf4e056f1f3d49bc6ac8360a403",
     "paper/sections/abstract.tex": "73e3a84153f017e7101d057bfb4f8696e08369300cb9e1cc7d7d52241f86e9a7",
     "paper/sections/acknowledgment.tex": "77711456637a333a32850149ce73d4705ddb6972c1ea05f90253dac8eb97b3f2",
     "paper/sections/conclusion.tex": "649a5bc289488c5a8e9c19fd23628a336fe8b74d9ee0fa37976c8f21374eb91e",
     "paper/sections/formalization.tex": "78911c7f4e99de4f05f5c632600c3cfe712bd3881d428522e32b399b1d61bb7c",
     "paper/sections/historical-background.tex": "4ed0e62bc9c9bb3ea4d495a42eb8edd5b9813fd07f6817d692f7cd5092dfa8e3",
     "paper/sections/introduction.tex": "df58e8b8280b1607b7d428e9b07652986419d39d1a405642032482ea4d404e96",
-    "paper/sections/main.tex": "63f0c4769e7563ad7510422d691438be0fedf87b5305a518b8d26e684fe7bd9f",
-    "paper/sections/notation-index.tex": "fafbc3c017438a1753edf3dbc343286905b9e59da6e2baad688a038c7a7d72d2",
+    "paper/sections/main.tex": "9aa95af15732dc9bb37c55cd4577ca040f1c1f8ca7ae497060ae50b70823f846",
+    "paper/sections/notation-index.tex": "e367b21d213c5856d857ee531f9b9fd0633780cafcb7a4bd757f27c42f08ec2a",
     "paper/sections/preamble.tex": "7f85030523ee51f511e282f0718e731cd5b6025e9ca3541c00dbfa39b8f80808",
     "paper/sections/references.bib": "f52377d7a610376e3df39bef26d02465dd491ba81991dccec7dfdc63dc6678d2",
     "paper/sections/technical-support.tex": "a50e33d1342aa3bf91878f76d6789b77d589300c0360d9f74335c10bc79aa1d6"

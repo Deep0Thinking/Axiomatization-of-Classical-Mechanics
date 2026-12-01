@@ -26,6 +26,7 @@ Import `AOCM` or select a subject module.
 | `AOCM.Evolution.LocalMotion` | Evolution models and motions on a state manifold. |
 | `AOCM.Evolution.Continuation` | Maximal motion, continuation and completeness. |
 | `AOCM.Evolution.FirstIntegral` | Observable rates and conservation. |
+| `AOCM.Evolution.Work` | Finite-interval work balance and passive cyclic-work bounds. |
 | `AOCM.Evolution.Identification` | Identification of a field from all its local motions. |
 | `AOCM.Force.NewtonianModel` | Newtonian models and evolution. |
 | `AOCM.Lagrangian.Model` | Variational models and regular realization. |

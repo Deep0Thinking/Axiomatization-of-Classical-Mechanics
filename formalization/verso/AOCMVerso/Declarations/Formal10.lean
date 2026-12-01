@@ -585,7 +585,7 @@ Paper: [Theorem 10.30 (Newtonian–Lagrangian–Hamiltonian correspondence)](/ch
 :::theorem "lean:AOCM.MassMetric.naturalBranchOn_phaseLift" (lean := "AOCM.MassMetric.naturalBranchOn_phaseLift") (autoDeps := true) (parent := "section-10")
 `AOCM.MassMetric.naturalBranchOn_phaseLift`
 
-Paper: [Theorem 10.30 (Newtonian–Lagrangian–Hamiltonian correspondence)](/chapter-10/#paper-10-30), [Proposition 12.55 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-55).
+Paper: [Theorem 10.30 (Newtonian–Lagrangian–Hamiltonian correspondence)](/chapter-10/#paper-10-30), [Proposition 12.57 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-57).
 :::
 
 :::theorem "lean:AOCM.MassMetric.naturalHamiltonianOn_legendre_energy" (lean := "AOCM.MassMetric.naturalHamiltonianOn_legendre_energy") (autoDeps := true) (parent := "section-10")

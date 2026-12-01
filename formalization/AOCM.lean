@@ -56,6 +56,7 @@ public import AOCM.Energy.ForceComposition
 public import AOCM.Energy.GeneralBalance
 public import AOCM.Energy.PotentialConstruction
 public import AOCM.Energy.PotentialDomain
+public import AOCM.Energy.Work
 public import AOCM.Evolution.Basic
 public import AOCM.Evolution.Continuation
 public import AOCM.Evolution.CurveRegularity
@@ -69,6 +70,7 @@ public import AOCM.Evolution.MaximalMotion
 public import AOCM.Evolution.MotionSpecification
 public import AOCM.Evolution.RealizationTransport
 public import AOCM.Evolution.UniformLocalEvolution
+public import AOCM.Evolution.Work
 public import AOCM.Examples.AlongHistory
 public import AOCM.Examples.Basic
 public import AOCM.Examples.Blowup
@@ -178,6 +180,7 @@ public import AOCM.Kinematics.HistoryRigidity
 public import AOCM.Kinematics.OpenConfiguration
 public import AOCM.Kinematics.RestHistory
 public import AOCM.Kinematics.ScalarDerivative
+public import AOCM.Kinematics.ScalarIntegral
 public import AOCM.Kinematics.ScalarMonotonicity
 public import AOCM.Kinematics.StateDerivative
 public import AOCM.Kinematics.StateManifold
@@ -234,6 +237,7 @@ public import AOCM.Models.RodForest.Energy
 public import AOCM.Models.RodForest.Geometry
 public import AOCM.Models.RodForest.Interactions
 public import AOCM.Models.RodForest.Model
+public import AOCM.Models.RodForest.Work
 public import AOCM.Models.SphereEmbedding
 public import AOCM.Models.SphericalConstraint
 public import AOCM.Particles.AppliedForces

@@ -171,7 +171,7 @@ Paper: [Proposition 11.12 (Induced Levi–Civita acceleration)](/chapter-11/#pap
 :::theorem "lean:AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic" (lean := "AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic") (autoDeps := true) (parent := "section-11")
 `AOCM.HolonomicNewtonianModel.ideal_iff_intrinsic`
 
-Paper: [Theorem 11.13 (D'Alembert–Lagrange principle (holonomic): ambient–intrinsic correspondence)](/chapter-11/#paper-11-13), [Proposition 12.55 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-55), [Proposition 12.61 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-61).
+Paper: [Theorem 11.13 (D'Alembert–Lagrange principle (holonomic): ambient–intrinsic correspondence)](/chapter-11/#paper-11-13), [Proposition 12.57 (Motion correspondence (cart–pendulum))](/chapter-12/#paper-12-57), [Proposition 12.63 (Cart–pendulum energy conservation)](/chapter-12/#paper-12-63).
 :::
 
 :::theorem "lean:AOCM.HolonomicNewtonianModel.reaction_unique" (lean := "AOCM.HolonomicNewtonianModel.reaction_unique") (autoDeps := true) (parent := "section-11")

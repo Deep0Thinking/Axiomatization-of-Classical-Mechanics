@@ -26,7 +26,7 @@ A _smooth Lagrangian on $`D`_ is a function
 $`L\in C^\infty(D,\mathbb R)`.
 
 :::aocm_links
-[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Lagrangian"}[`Lagrangian`]
+[Paper, p. 54](/../output/pdf/aocm.pdf#page=54) · {bpref "lean:AOCM.Lagrangian"}[`Lagrangian`]
 :::
 ::::
 
@@ -50,7 +50,7 @@ $$`p_{L}(z)[w_q]:=
 
 
 :::aocm_links
-[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Lagrangian.momentum"}[`Lagrangian.momentum`]
+[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.Lagrangian.momentum"}[`Lagrangian.momentum`]
 :::
 ::::
 
@@ -69,7 +69,7 @@ L\bigl((t,(q,v_q+\varepsilon w_q+\delta r_q))\bigr)
 
 
 :::aocm_links
-[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Lagrangian.velocityHessian"}[`Lagrangian.velocityHessian`] · {bpref "lean:AOCM.Lagrangian.velocityHessian_symmetric"}[`Lagrangian.velocityHessian_symmetric`]
+[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.Lagrangian.velocityHessian"}[`Lagrangian.velocityHessian`] · {bpref "lean:AOCM.Lagrangian.velocityHessian_symmetric"}[`Lagrangian.velocityHessian_symmetric`]
 :::
 ::::
 
@@ -86,7 +86,7 @@ $$`\forall z=(t,(q,v_q))\in D,\qquad
 
 
 :::aocm_links
-[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Lagrangian.IsRegular"}[`Lagrangian.IsRegular`]
+[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.Lagrangian.IsRegular"}[`Lagrangian.IsRegular`]
 :::
 ::::
 
@@ -96,7 +96,7 @@ an evolution domain, and $`L\in C^\infty(D,\mathbb R)`.
 The Lagrangian $`L` is _singular_ if and only if it is not regular.
 
 :::aocm_links
-[Paper, p. 53](/../output/pdf/aocm.pdf#page=53) · {bpref "lean:AOCM.Lagrangian.IsSingular"}[`Lagrangian.IsSingular`]
+[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.Lagrangian.IsSingular"}[`Lagrangian.IsSingular`]
 :::
 ::::
 
@@ -147,7 +147,7 @@ $$`\mathcal A_{L,[a,b]}[\gamma]
 
 
 :::aocm_links
-[Paper, p. 54](/../output/pdf/aocm.pdf#page=54) · {bpref "lean:AOCM.Lagrangian.action"}[`Lagrangian.action`]
+[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.Lagrangian.action"}[`Lagrangian.action`]
 :::
 ::::
 
@@ -174,7 +174,7 @@ Here $`\partial_tV((\varepsilon,t))` denotes the velocity of
 $`t\mapsto V((\varepsilon,t))`.
 
 :::aocm_links
-[Paper, p. 54](/../output/pdf/aocm.pdf#page=54) · {bpref "lean:AOCM.Lagrangian.Variation"}[`Lagrangian.Variation`]
+[Paper, p. 56](/../output/pdf/aocm.pdf#page=56) · {bpref "lean:AOCM.Lagrangian.Variation"}[`Lagrangian.Variation`]
 :::
 ::::
 
@@ -194,7 +194,7 @@ for every $`[a,b]\subset I`, $`a<b`, and every admissible
 fixed-endpoint variation $`V` of $`\gamma` on $`[a,b]`.
 
 :::aocm_links
-[Paper, p. 54](/../output/pdf/aocm.pdf#page=54) · {bpref "lean:AOCM.Lagrangian.IsStationary"}[`Lagrangian.IsStationary`]
+[Paper, p. 56](/../output/pdf/aocm.pdf#page=56) · {bpref "lean:AOCM.Lagrangian.IsStationary"}[`Lagrangian.IsStationary`]
 :::
 ::::
 
@@ -213,7 +213,7 @@ The history $`\gamma` satisfies the _Lagrangian principle for $`L`_
 if and only if it is stationary for $`L`.
 
 :::aocm_links
-[Paper, p. 54](/../output/pdf/aocm.pdf#page=54) · {bpref "lean:AOCM.LagrangianPrinciple"}[`LagrangianPrinciple`]
+[Paper, p. 56](/../output/pdf/aocm.pdf#page=56) · {bpref "lean:AOCM.LagrangianPrinciple"}[`LagrangianPrinciple`]
 :::
 ::::
 
@@ -232,7 +232,7 @@ $$`\begin{aligned}
 Its principle is the Lagrangian principle.
 
 :::aocm_links
-[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.LagrangianModel"}[`LagrangianModel`] · {bpref "lean:AOCM.LagrangianModel.IsMotion"}[`LagrangianModel.IsMotion`]
+[Paper, p. 56](/../output/pdf/aocm.pdf#page=56) · {bpref "lean:AOCM.LagrangianModel"}[`LagrangianModel`] · {bpref "lean:AOCM.LagrangianModel.IsMotion"}[`LagrangianModel.IsMotion`]
 :::
 ::::
 
@@ -257,7 +257,7 @@ $$`\operatorname{Mot}_{\mathcal M_L}(I):=
 
 
 :::aocm_links
-[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.LagrangianModel.IsMotion"}[`LagrangianModel.IsMotion`] · {bpref "lean:AOCM.LagrangianModel.Motion"}[`LagrangianModel.Motion`]
+[Paper, p. 56](/../output/pdf/aocm.pdf#page=56) · {bpref "lean:AOCM.LagrangianModel.IsMotion"}[`LagrangianModel.IsMotion`] · {bpref "lean:AOCM.LagrangianModel.Motion"}[`LagrangianModel.Motion`]
 :::
 ::::
 
@@ -303,7 +303,7 @@ $$`\frac{d}{dt}\left[
 
 
 :::aocm_links
-[Paper, p. 55](/../output/pdf/aocm.pdf#page=55) · {bpref "lean:AOCM.Lagrangian.stationary_iff_eulerLagrange"}[`Lagrangian.stationary_iff_eulerLagrange`] · {bpref "lean:AOCM.Lagrangian.Variation.stateMap_contMDiffOn"}[`Lagrangian.Variation.stateMap_contMDiffOn`] · {bpref "lean:AOCM.Lagrangian.Variation.integrand_contDiffAt"}[`Lagrangian.Variation.integrand_contDiffAt`] · {bpref "lean:AOCM.Lagrangian.Variation.action_hasDerivAt"}[`Lagrangian.Variation.action_hasDerivAt`] · {bpref "lean:AOCM.Lagrangian.Variation.action_deriv_inChart"}[`Lagrangian.Variation.action_deriv_inChart`] · {bpref "lean:AOCM.Lagrangian.Variation.parameterVector_endpoint"}[`Lagrangian.Variation.parameterVector_endpoint`] · {bpref "lean:AOCM.Lagrangian.isStationary_iff_integral_firstVariation"}[`Lagrangian.isStationary_iff_integral_firstVariation`] · {bpref "lean:AOCM.Lagrangian.stationary_of_eulerLagrange"}[`Lagrangian.stationary_of_eulerLagrange`] · {bpref "lean:AOCM.Lagrangian.Variation.initial_stateMap"}[`Lagrangian.Variation.initial_stateMap`] · {bpref "lean:AOCM.Lagrangian.Variation.initial_momentum_rate"}[`Lagrangian.Variation.initial_momentum_rate`] · {bpref "lean:AOCM.Lagrangian.Variation.firstVariation_eq_pairing_rate"}[`Lagrangian.Variation.firstVariation_eq_pairing_rate`] · {bpref "lean:AOCM.Lagrangian.Variation.action_deriv_eq_zero_of_eulerLagrange"}[`Lagrangian.Variation.action_deriv_eq_zero_of_eulerLagrange`] · {bpref "lean:AOCM.Lagrangian.Variation.exists_coordinatePerturbation"}[`Lagrangian.Variation.exists_coordinatePerturbation`] · {bpref "lean:AOCM.Lagrangian.Variation.exists_prescribed_coordinate_variation"}[`Lagrangian.Variation.exists_prescribed_coordinate_variation`] · {bpref "lean:AOCM.Lagrangian.integral_coordinate_variation_eq_zero"}[`Lagrangian.integral_coordinate_variation_eq_zero`] · {bpref "lean:AOCM.Lagrangian.eulerLagrange_of_stationary"}[`Lagrangian.eulerLagrange_of_stationary`] · {bpref "lean:AOCM.Lagrangian.integral_component_variation_eq_zero"}[`Lagrangian.integral_component_variation_eq_zero`] · {bpref "lean:AOCM.Lagrangian.partialV_scalarDeriv_eq_deriv_history"}[`Lagrangian.partialV_scalarDeriv_eq_deriv_history`] · {bpref "lean:AOCM.eq_zero_of_integral_polynomial_tests"}[`eq_zero_of_integral_polynomial_tests`] · {bpref "lean:AOCM.deriv_eq_of_integral_variations"}[`deriv_eq_of_integral_variations`]
+[Paper, p. 57](/../output/pdf/aocm.pdf#page=57) · {bpref "lean:AOCM.Lagrangian.stationary_iff_eulerLagrange"}[`Lagrangian.stationary_iff_eulerLagrange`] · {bpref "lean:AOCM.Lagrangian.Variation.stateMap_contMDiffOn"}[`Lagrangian.Variation.stateMap_contMDiffOn`] · {bpref "lean:AOCM.Lagrangian.Variation.integrand_contDiffAt"}[`Lagrangian.Variation.integrand_contDiffAt`] · {bpref "lean:AOCM.Lagrangian.Variation.action_hasDerivAt"}[`Lagrangian.Variation.action_hasDerivAt`] · {bpref "lean:AOCM.Lagrangian.Variation.action_deriv_inChart"}[`Lagrangian.Variation.action_deriv_inChart`] · {bpref "lean:AOCM.Lagrangian.Variation.parameterVector_endpoint"}[`Lagrangian.Variation.parameterVector_endpoint`] · {bpref "lean:AOCM.Lagrangian.isStationary_iff_integral_firstVariation"}[`Lagrangian.isStationary_iff_integral_firstVariation`] · {bpref "lean:AOCM.Lagrangian.stationary_of_eulerLagrange"}[`Lagrangian.stationary_of_eulerLagrange`] · {bpref "lean:AOCM.Lagrangian.Variation.initial_stateMap"}[`Lagrangian.Variation.initial_stateMap`] · {bpref "lean:AOCM.Lagrangian.Variation.initial_momentum_rate"}[`Lagrangian.Variation.initial_momentum_rate`] · {bpref "lean:AOCM.Lagrangian.Variation.firstVariation_eq_pairing_rate"}[`Lagrangian.Variation.firstVariation_eq_pairing_rate`] · {bpref "lean:AOCM.Lagrangian.Variation.action_deriv_eq_zero_of_eulerLagrange"}[`Lagrangian.Variation.action_deriv_eq_zero_of_eulerLagrange`] · {bpref "lean:AOCM.Lagrangian.Variation.exists_coordinatePerturbation"}[`Lagrangian.Variation.exists_coordinatePerturbation`] · {bpref "lean:AOCM.Lagrangian.Variation.exists_prescribed_coordinate_variation"}[`Lagrangian.Variation.exists_prescribed_coordinate_variation`] · {bpref "lean:AOCM.Lagrangian.integral_coordinate_variation_eq_zero"}[`Lagrangian.integral_coordinate_variation_eq_zero`] · {bpref "lean:AOCM.Lagrangian.eulerLagrange_of_stationary"}[`Lagrangian.eulerLagrange_of_stationary`] · {bpref "lean:AOCM.Lagrangian.integral_component_variation_eq_zero"}[`Lagrangian.integral_component_variation_eq_zero`] · {bpref "lean:AOCM.Lagrangian.partialV_scalarDeriv_eq_deriv_history"}[`Lagrangian.partialV_scalarDeriv_eq_deriv_history`] · {bpref "lean:AOCM.eq_zero_of_integral_polynomial_tests"}[`eq_zero_of_integral_polynomial_tests`] · {bpref "lean:AOCM.deriv_eq_of_integral_variations"}[`deriv_eq_of_integral_variations`]
 :::
 ::::
 
@@ -376,7 +376,7 @@ at every $`(t,(x,u))` in the coordinate domain, with all derivatives
 of $`L_\varphi` evaluated at that state.
 
 :::aocm_links
-[Paper, p. 56](/../output/pdf/aocm.pdf#page=56) · {bpref "lean:AOCM.Lagrangian.dynamics_stationary"}[`Lagrangian.dynamics_stationary`] · {bpref "lean:AOCM.Lagrangian.dynamics_coordinate"}[`Lagrangian.dynamics_coordinate`] · {bpref "lean:AOCM.Lagrangian.regularAcceleration_contDiffAt"}[`Lagrangian.regularAcceleration_contDiffAt`] · {bpref "lean:AOCM.Lagrangian.coordinateEulerLagrange_iff_regularAcceleration"}[`Lagrangian.coordinateEulerLagrange_iff_regularAcceleration`] · {bpref "lean:AOCM.Lagrangian.eulerLagrangeResidual_transition"}[`Lagrangian.eulerLagrangeResidual_transition`] · {bpref "lean:AOCM.Lagrangian.regularFieldInChart_eq"}[`Lagrangian.regularFieldInChart_eq`] · {bpref "lean:AOCM.Lagrangian.regularField_contMDiff"}[`Lagrangian.regularField_contMDiff`] · {bpref "lean:AOCM.Lagrangian.regularLaw_motion_iff_stationary"}[`Lagrangian.regularLaw_motion_iff_stationary`] · {bpref "lean:AOCM.Lagrangian.dynamics_eq_regularLaw"}[`Lagrangian.dynamics_eq_regularLaw`] · {bpref "lean:AOCM.Lagrangian.existsUnique_coordinate_dynamics"}[`Lagrangian.existsUnique_coordinate_dynamics`] · {bpref "lean:AOCM.Lagrangian.eq_dynamics_of_coordinate"}[`Lagrangian.eq_dynamics_of_coordinate`]
+[Paper, p. 58](/../output/pdf/aocm.pdf#page=58) · {bpref "lean:AOCM.Lagrangian.dynamics_stationary"}[`Lagrangian.dynamics_stationary`] · {bpref "lean:AOCM.Lagrangian.dynamics_coordinate"}[`Lagrangian.dynamics_coordinate`] · {bpref "lean:AOCM.Lagrangian.regularAcceleration_contDiffAt"}[`Lagrangian.regularAcceleration_contDiffAt`] · {bpref "lean:AOCM.Lagrangian.coordinateEulerLagrange_iff_regularAcceleration"}[`Lagrangian.coordinateEulerLagrange_iff_regularAcceleration`] · {bpref "lean:AOCM.Lagrangian.eulerLagrangeResidual_transition"}[`Lagrangian.eulerLagrangeResidual_transition`] · {bpref "lean:AOCM.Lagrangian.regularFieldInChart_eq"}[`Lagrangian.regularFieldInChart_eq`] · {bpref "lean:AOCM.Lagrangian.regularField_contMDiff"}[`Lagrangian.regularField_contMDiff`] · {bpref "lean:AOCM.Lagrangian.regularLaw_motion_iff_stationary"}[`Lagrangian.regularLaw_motion_iff_stationary`] · {bpref "lean:AOCM.Lagrangian.dynamics_eq_regularLaw"}[`Lagrangian.dynamics_eq_regularLaw`] · {bpref "lean:AOCM.Lagrangian.existsUnique_coordinate_dynamics"}[`Lagrangian.existsUnique_coordinate_dynamics`] · {bpref "lean:AOCM.Lagrangian.eq_dynamics_of_coordinate"}[`Lagrangian.eq_dynamics_of_coordinate`]
 :::
 ::::
 
@@ -434,7 +434,7 @@ $$`\mathscr E=(TQ,D,\Gamma)\text{ is an evolution model},
 
 
 :::aocm_links
-[Paper, p. 57](/../output/pdf/aocm.pdf#page=57) · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel_motion_iff"}[`LagrangianModel.toEvolutionModel_motion_iff`] · {bpref "lean:AOCM.LagrangianModel.realizes"}[`LagrangianModel.realizes`] · {bpref "lean:AOCM.LagrangianModel.realizesModel"}[`LagrangianModel.realizesModel`] · {bpref "lean:AOCM.LagrangianModel.realization_unique"}[`LagrangianModel.realization_unique`] · {bpref "lean:AOCM.LagrangianModel.existsUnique_realization"}[`LagrangianModel.existsUnique_realization`]
+[Paper, p. 58](/../output/pdf/aocm.pdf#page=58) · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel_motion_iff"}[`LagrangianModel.toEvolutionModel_motion_iff`] · {bpref "lean:AOCM.LagrangianModel.realizes"}[`LagrangianModel.realizes`] · {bpref "lean:AOCM.LagrangianModel.realizesModel"}[`LagrangianModel.realizesModel`] · {bpref "lean:AOCM.LagrangianModel.realization_unique"}[`LagrangianModel.realization_unique`] · {bpref "lean:AOCM.LagrangianModel.existsUnique_realization"}[`LagrangianModel.existsUnique_realization`]
 :::
 ::::
 
@@ -473,7 +473,7 @@ $$`\mathscr E_{\mathcal M_L}:=(TQ,D,\Gamma_{L}).`
 
 
 :::aocm_links
-[Paper, p. 57](/../output/pdf/aocm.pdf#page=57) · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel"}[`LagrangianModel.toEvolutionModel`] · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel_isSecondOrder"}[`LagrangianModel.toEvolutionModel_isSecondOrder`] · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel_field"}[`LagrangianModel.toEvolutionModel_field`]
+[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel"}[`LagrangianModel.toEvolutionModel`] · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel_isSecondOrder"}[`LagrangianModel.toEvolutionModel_isSecondOrder`] · {bpref "lean:AOCM.LagrangianModel.toEvolutionModel_field"}[`LagrangianModel.toEvolutionModel_field`]
 :::
 ::::
 
@@ -490,7 +490,7 @@ $$`\operatorname{Mot}_{\mathcal M_L}(I)
 with inverse $`\eta\mapsto\pi_D\circ\eta`.
 
 :::aocm_links
-[Paper, p. 57](/../output/pdf/aocm.pdf#page=57) · {bpref "lean:AOCM.LagrangianModel.motionEquiv_bijective"}[`LagrangianModel.motionEquiv_bijective`] · {bpref "lean:AOCM.LagrangianModel.motionEquiv_curve"}[`LagrangianModel.motionEquiv_curve`]
+[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.LagrangianModel.motionEquiv_bijective"}[`LagrangianModel.motionEquiv_bijective`] · {bpref "lean:AOCM.LagrangianModel.motionEquiv_curve"}[`LagrangianModel.motionEquiv_curve`]
 :::
 ::::
 
@@ -517,7 +517,7 @@ $$`\begin{gathered}
 
 
 :::aocm_links
-[Paper, p. 57](/../output/pdf/aocm.pdf#page=57) · {bpref "lean:AOCM.LagrangianModel.motionEquiv_isMaximal_iff"}[`LagrangianModel.motionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.LagrangianModel.motionEquiv_extends_iff"}[`LagrangianModel.motionEquiv_extends_iff`] · {bpref "lean:AOCM.LagrangianModel.motionEquiv_restrict"}[`LagrangianModel.motionEquiv_restrict`]
+[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.LagrangianModel.motionEquiv_isMaximal_iff"}[`LagrangianModel.motionEquiv_isMaximal_iff`] · {bpref "lean:AOCM.LagrangianModel.motionEquiv_extends_iff"}[`LagrangianModel.motionEquiv_extends_iff`] · {bpref "lean:AOCM.LagrangianModel.motionEquiv_restrict"}[`LagrangianModel.motionEquiv_restrict`]
 :::
 ::::
 
@@ -546,7 +546,7 @@ This conclusion fixes the original state space and domain; it does not
 exclude a description on a reduced constraint space.
 
 :::aocm_links
-[Paper, p. 58](/../output/pdf/aocm.pdf#page=58) · {bpref "lean:AOCM.VariationalExamples.singular_unique_history"}[`VariationalExamples.singular_unique_history`] · {bpref "lean:AOCM.VariationalExamples.singularLagrangian_hessian"}[`VariationalExamples.singularLagrangian_hessian`] · {bpref "lean:AOCM.VariationalExamples.singularLagrangian_stationary"}[`VariationalExamples.singularLagrangian_stationary`] · {bpref "lean:AOCM.Lagrangian.stationary_iff_eulerLagrange_chart"}[`Lagrangian.stationary_iff_eulerLagrange_chart`] · {bpref "lean:AOCM.VariationalExamples.singularModel_not_realizes"}[`VariationalExamples.singularModel_not_realizes`]
+[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.VariationalExamples.singular_unique_history"}[`VariationalExamples.singular_unique_history`] · {bpref "lean:AOCM.VariationalExamples.singularLagrangian_hessian"}[`VariationalExamples.singularLagrangian_hessian`] · {bpref "lean:AOCM.VariationalExamples.singularLagrangian_stationary"}[`VariationalExamples.singularLagrangian_stationary`] · {bpref "lean:AOCM.Lagrangian.stationary_iff_eulerLagrange_chart"}[`Lagrangian.stationary_iff_eulerLagrange_chart`] · {bpref "lean:AOCM.VariationalExamples.singularModel_not_realizes"}[`VariationalExamples.singularModel_not_realizes`]
 :::
 ::::
 
@@ -564,7 +564,7 @@ $$`L_{g,U}\bigl((t,(q,v_q))\bigr)
 
 
 :::aocm_links
-[Paper, p. 58](/../output/pdf/aocm.pdf#page=58) · {bpref "lean:AOCM.MassMetric.naturalLagrangianOn"}[`MassMetric.naturalLagrangianOn`] · {bpref "lean:AOCM.MassMetric.naturalLagrangianOn_restrict_full"}[`MassMetric.naturalLagrangianOn_restrict_full`]
+[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.MassMetric.naturalLagrangianOn"}[`MassMetric.naturalLagrangianOn`] · {bpref "lean:AOCM.MassMetric.naturalLagrangianOn_restrict_full"}[`MassMetric.naturalLagrangianOn_restrict_full`]
 :::
 ::::
 
@@ -576,7 +576,7 @@ $`(t,q)\in B` for every $`(t,(q,v_q))\in D`, and put $`L:=L_{g,U}`.
 Then $`L` is regular.
 
 :::aocm_links
-[Paper, p. 58](/../output/pdf/aocm.pdf#page=58) · {bpref "lean:AOCM.MassMetric.naturalOn_velocityHessian"}[`MassMetric.naturalOn_velocityHessian`] · {bpref "lean:AOCM.MassMetric.naturalOn_regular"}[`MassMetric.naturalOn_regular`]
+[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.MassMetric.naturalOn_velocityHessian"}[`MassMetric.naturalOn_velocityHessian`] · {bpref "lean:AOCM.MassMetric.naturalOn_regular"}[`MassMetric.naturalOn_regular`]
 :::
 ::::
 
@@ -606,7 +606,7 @@ $$`\operatorname{Mot}_{\mathcal M_L}(I)=\operatorname{Mot}_{\mathcal M_F}(I).`
 
 
 :::aocm_links
-[Paper, p. 58](/../output/pdf/aocm.pdf#page=58) · {bpref "lean:AOCM.MassMetric.naturalOn_stationary_iff_Newton"}[`MassMetric.naturalOn_stationary_iff_Newton`] · {bpref "lean:AOCM.MassMetric.naturalOn_motion_iff"}[`MassMetric.naturalOn_motion_iff`]
+[Paper, p. 60](/../output/pdf/aocm.pdf#page=60) · {bpref "lean:AOCM.MassMetric.naturalOn_stationary_iff_Newton"}[`MassMetric.naturalOn_stationary_iff_Newton`] · {bpref "lean:AOCM.MassMetric.naturalOn_motion_iff"}[`MassMetric.naturalOn_motion_iff`]
 :::
 ::::
 
@@ -646,7 +646,7 @@ $$`\mathscr E_{\mathcal M_L}=\mathscr E_{\mathcal M_F}.`
 
 
 :::aocm_links
-[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.MassMetric.naturalOn_evolutionModel_eq"}[`MassMetric.naturalOn_evolutionModel_eq`]
+[Paper, p. 60](/../output/pdf/aocm.pdf#page=60) · {bpref "lean:AOCM.MassMetric.naturalOn_evolutionModel_eq"}[`MassMetric.naturalOn_evolutionModel_eq`]
 :::
 ::::
 
@@ -687,7 +687,7 @@ $$`\forall\widehat z\in\widehat D_\varphi,\qquad
 
 
 :::aocm_links
-[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.Lagrangian.IsCyclic"}[`Lagrangian.IsCyclic`]
+[Paper, p. 60](/../output/pdf/aocm.pdf#page=60) · {bpref "lean:AOCM.Lagrangian.IsCyclic"}[`Lagrangian.IsCyclic`]
 :::
 ::::
 
@@ -707,7 +707,7 @@ p_L(\ell_\gamma(s))[\partial_{x^i}|_{\gamma(s)}]
 
 
 :::aocm_links
-[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.Lagrangian.cyclic_momentum_constant"}[`Lagrangian.cyclic_momentum_constant`] · {bpref "lean:AOCM.Lagrangian.momentum_coordinateVector"}[`Lagrangian.momentum_coordinateVector`] · {bpref "lean:AOCM.Lagrangian.cyclic_momentum_constantOn"}[`Lagrangian.cyclic_momentum_constantOn`]
+[Paper, p. 61](/../output/pdf/aocm.pdf#page=61) · {bpref "lean:AOCM.Lagrangian.cyclic_momentum_constant"}[`Lagrangian.cyclic_momentum_constant`] · {bpref "lean:AOCM.Lagrangian.momentum_coordinateVector"}[`Lagrangian.momentum_coordinateVector`] · {bpref "lean:AOCM.Lagrangian.cyclic_momentum_constantOn"}[`Lagrangian.cyclic_momentum_constantOn`]
 :::
 ::::
 
@@ -732,7 +732,7 @@ E_L\bigl((t,(q,v_q))\bigr)
 
 
 :::aocm_links
-[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.Lagrangian.energy"}[`Lagrangian.energy`]
+[Paper, p. 61](/../output/pdf/aocm.pdf#page=61) · {bpref "lean:AOCM.Lagrangian.energy"}[`Lagrangian.energy`]
 :::
 ::::
 
@@ -748,7 +748,7 @@ $$`\frac{d}{dt}(E_{L}\circ\ell_\gamma)(t)
 
 
 :::aocm_links
-[Paper, p. 59](/../output/pdf/aocm.pdf#page=59) · {bpref "lean:AOCM.Lagrangian.energy_balance"}[`Lagrangian.energy_balance`] · {bpref "lean:AOCM.Lagrangian.energy_inChart"}[`Lagrangian.energy_inChart`] · {bpref "lean:AOCM.Lagrangian.timeDerivative_inChart"}[`Lagrangian.timeDerivative_inChart`] · {bpref "lean:AOCM.Lagrangian.coordinateMomentum_history_rate"}[`Lagrangian.coordinateMomentum_history_rate`] · {bpref "lean:AOCM.ConfigurationChart.extendedStateHistory_deriv_components"}[`ConfigurationChart.extendedStateHistory_deriv_components`]
+[Paper, p. 61](/../output/pdf/aocm.pdf#page=61) · {bpref "lean:AOCM.Lagrangian.energy_balance"}[`Lagrangian.energy_balance`] · {bpref "lean:AOCM.Lagrangian.energy_inChart"}[`Lagrangian.energy_inChart`] · {bpref "lean:AOCM.Lagrangian.timeDerivative_inChart"}[`Lagrangian.timeDerivative_inChart`] · {bpref "lean:AOCM.Lagrangian.coordinateMomentum_history_rate"}[`Lagrangian.coordinateMomentum_history_rate`] · {bpref "lean:AOCM.ConfigurationChart.extendedStateHistory_deriv_components"}[`ConfigurationChart.extendedStateHistory_deriv_components`]
 :::
 ::::
 
@@ -779,7 +779,7 @@ $$`E_{L}(z)=K_g(z)+U((t,q)).`
 
 
 :::aocm_links
-[Paper, p. 60](/../output/pdf/aocm.pdf#page=60) · {bpref "lean:AOCM.MassMetric.naturalOn_energy"}[`MassMetric.naturalOn_energy`]
+[Paper, p. 61](/../output/pdf/aocm.pdf#page=61) · {bpref "lean:AOCM.MassMetric.naturalOn_energy"}[`MassMetric.naturalOn_energy`]
 :::
 ::::
 
@@ -822,7 +822,7 @@ This is the Lagrangian corresponding to Kanai's
 Hamiltonian ([Kanai 1948](/references/#cite-kanai1948), pp. 440–441).
 
 :::aocm_links
-[Paper, p. 60](/../output/pdf/aocm.pdf#page=60) · {bpref "lean:AOCM.VariationalExamples.caldirola_kanai"}[`VariationalExamples.caldirola_kanai`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.lagrangian_apply"}[`VariationalExamples.CaldirolaKanai.lagrangian_apply`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.momentum"}[`VariationalExamples.CaldirolaKanai.momentum`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hessian"}[`VariationalExamples.CaldirolaKanai.hessian`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.regular"}[`VariationalExamples.CaldirolaKanai.regular`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.energy"}[`VariationalExamples.CaldirolaKanai.energy`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.stationary"}[`VariationalExamples.CaldirolaKanai.stationary`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.mechanicalEnergy_decay"}[`VariationalExamples.CaldirolaKanai.mechanicalEnergy_decay`]
+[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.VariationalExamples.caldirola_kanai"}[`VariationalExamples.caldirola_kanai`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.lagrangian_apply"}[`VariationalExamples.CaldirolaKanai.lagrangian_apply`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.momentum"}[`VariationalExamples.CaldirolaKanai.momentum`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.hessian"}[`VariationalExamples.CaldirolaKanai.hessian`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.regular"}[`VariationalExamples.CaldirolaKanai.regular`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.energy"}[`VariationalExamples.CaldirolaKanai.energy`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.stationary"}[`VariationalExamples.CaldirolaKanai.stationary`] · {bpref "lean:AOCM.VariationalExamples.CaldirolaKanai.mechanicalEnergy_decay"}[`VariationalExamples.CaldirolaKanai.mechanicalEnergy_decay`]
 :::
 ::::
 
@@ -853,7 +853,7 @@ $$`\gamma\text{ is stationary for }L
 
 
 :::aocm_links
-[Paper, p. 60](/../output/pdf/aocm.pdf#page=60) · {bpref "lean:AOCM.Lagrangian.boundary_stationary"}[`Lagrangian.boundary_stationary`]
+[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.Lagrangian.boundary_stationary"}[`Lagrangian.boundary_stationary`]
 :::
 ::::
 
@@ -888,7 +888,7 @@ $$`p_{\widetilde{L}}(z)=p_{L}(z)+d_Q\chi((t,q)).`
 
 
 :::aocm_links
-[Paper, p. 61](/../output/pdf/aocm.pdf#page=61) · {bpref "lean:AOCM.Lagrangian.boundary_momentum"}[`Lagrangian.boundary_momentum`]
+[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.Lagrangian.boundary_momentum"}[`Lagrangian.boundary_momentum`]
 :::
 ::::
 
@@ -909,7 +909,7 @@ $$`\widetilde{L}((t,(q,v_q)))
 Then $`W_{\widetilde{L}}=W_{L}` on $`D`.
 
 :::aocm_links
-[Paper, p. 61](/../output/pdf/aocm.pdf#page=61) · {bpref "lean:AOCM.Lagrangian.boundary_velocityHessian"}[`Lagrangian.boundary_velocityHessian`]
+[Paper, p. 62](/../output/pdf/aocm.pdf#page=62) · {bpref "lean:AOCM.Lagrangian.boundary_velocityHessian"}[`Lagrangian.boundary_velocityHessian`]
 :::
 ::::
 
@@ -935,7 +935,7 @@ $$`E_{\widetilde{L}}(z)=E_{L}(z)-\partial_t\chi((t,q)).`
 
 
 :::aocm_links
-[Paper, p. 61](/../output/pdf/aocm.pdf#page=61) · {bpref "lean:AOCM.Lagrangian.boundary_energy"}[`Lagrangian.boundary_energy`]
+[Paper, p. 63](/../output/pdf/aocm.pdf#page=63) · {bpref "lean:AOCM.Lagrangian.boundary_energy"}[`Lagrangian.boundary_energy`]
 :::
 ::::
 

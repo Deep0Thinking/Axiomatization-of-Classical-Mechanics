@@ -1,19 +1,19 @@
 {
-  "modules": 248,
-  "directProjectImports": 483,
+  "modules": 252,
+  "directProjectImports": 491,
   "groups": {
     "Constraints": 23,
     "Coordinates": 12,
     "Dynamics": 13,
-    "Energy": 8,
-    "Evolution": 13,
+    "Energy": 9,
+    "Evolution": 14,
     "Examples": 34,
     "Force": 17,
     "Geometry": 29,
     "Hamiltonian": 21,
-    "Kinematics": 12,
+    "Kinematics": 13,
     "Lagrangian": 28,
-    "Models": 26,
+    "Models": 27,
     "Particles": 9,
     "Reference": 3
   },
@@ -246,6 +246,10 @@
     "AOCM.Energy.PotentialDomain": [
       "AOCM.Energy.Balance"
     ],
+    "AOCM.Energy.Work": [
+      "AOCM.Energy.PotentialDomain",
+      "AOCM.Kinematics.ScalarIntegral"
+    ],
     "AOCM.Evolution.Basic": [
       "AOCM.Kinematics.StateManifold",
       "AOCM.Kinematics.TimeInterval"
@@ -288,6 +292,10 @@
     ],
     "AOCM.Evolution.UniformLocalEvolution": [
       "AOCM.Evolution.MaximalMotion"
+    ],
+    "AOCM.Evolution.Work": [
+      "AOCM.Evolution.FirstIntegral",
+      "AOCM.Kinematics.ScalarIntegral"
     ],
     "AOCM.Examples.AlongHistory": [
       "AOCM.Geometry.Connection.Acceleration",
@@ -694,6 +702,9 @@
       "AOCM.Kinematics.History",
       "AOCM.Kinematics.TimeInterval"
     ],
+    "AOCM.Kinematics.ScalarIntegral": [
+      "AOCM.Kinematics.ScalarDerivative"
+    ],
     "AOCM.Kinematics.ScalarMonotonicity": [
       "AOCM.Kinematics.ScalarDerivative"
     ],
@@ -930,6 +941,11 @@
       "AOCM.Models.RodForest.Interactions",
       "AOCM.Particles.AppliedForces"
     ],
+    "AOCM.Models.RodForest.Work": [
+      "AOCM.Energy.Work",
+      "AOCM.Models.RodForest.Dynamics",
+      "AOCM.Models.RodForest.Energy"
+    ],
     "AOCM.Models.SphereEmbedding": [
       "AOCM.Geometry.LevelSet",
       "AOCM.Models.Euclidean"
@@ -1025,6 +1041,7 @@
     "AOCMTest.Hamiltonian",
     "AOCMTest.HamiltonianEvolution",
     "AOCMTest.LowRegularity",
+    "AOCMTest.MechanicalWork",
     "AOCMTest.ModelConstruction",
     "AOCMTest.MotionSpecification",
     "AOCMTest.ParticleEvolution",
@@ -1033,7 +1050,9 @@
     "AOCMTest.RealizationTransport",
     "AOCMTest.RodForest",
     "AOCMTest.RodForestMechanics",
-    "AOCMTest.Smoke"
+    "AOCMTest.Smoke",
+    "AOCMTest.Work",
+    "AOCMTest.WorkContracts"
   ],
   "defaultTargets": [
     "AOCM",
