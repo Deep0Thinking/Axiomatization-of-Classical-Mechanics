@@ -77,11 +77,7 @@ npm ci --prefix website
 cd website
 bundle config set --local path vendor/bundle
 BUNDLE_FROZEN=true bundle install
-cd ../formalization/docbuild
-lake exe cache get
-cd ../verso
-lake exe cache get
-cd ../..
+cd ..
 python3 scripts/build_publication.py --trusted-local
 ```
 
@@ -91,6 +87,9 @@ Lean audit and Comparator replay, builds the paper, resolves manuscript
 correspondences and coverage, generates native doc-gen4 and Verso Blueprint
 pages, and validates the complete site. Generated outputs are ignored build
 artifacts, not contribution inputs.
+
+The documentation packages reuse identically pinned dependencies from the Lean
+library. Their builds compile any additional documentation dependencies.
 
 For an already-replayed local snapshot, `--reuse-replay` checks the existing
 record instead of repeating Comparator. A changed source or stale record is

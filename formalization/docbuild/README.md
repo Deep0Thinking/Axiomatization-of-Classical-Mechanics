@@ -11,17 +11,14 @@ only resolves those external links and links to generated implementation helpers
 
 ## Regenerate
 
-The committed Lake manifest pins the documentation dependencies. From this
-directory, fetch the matching mathlib cache and build the exporter:
+For initial publication assembly, follow the
+[build guide](../../docs/BUILDING.md#publication-and-website). It reuses matching
+dependencies from the verified Lean library. The committed Lake manifest pins
+the documentation dependencies; do not update the parent library's pins for the
+website.
 
-```sh
-lake exe cache get
-lake build aocm-export
-```
-
-Do not update the parent library's pinned dependencies for the website. Commit
-reviewed source changes before exporting so declaration links identify those
-sources. From the repository root:
+To regenerate the reference afterward, commit reviewed source changes so
+declaration links identify those sources, then run from the repository root:
 
 ```sh
 npm run export:api --prefix website

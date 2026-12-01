@@ -81,8 +81,7 @@ def main(argv=None):
     for step in build_steps(args.reuse_replay):
         run([sys.executable, *step])
     share_dependencies()
-    for package, export in [('docbuild', 'api'), ('verso', 'blueprint')]:
-        run(['lake', 'exe', 'cache', 'get'], ROOT / 'formalization' / package)
+    for export in ('api', 'blueprint'):
         run(['npm', 'run', 'export:' + export, '--prefix', 'website'])
     run(['npm', 'run', 'build', '--prefix', 'website'])
     run([sys.executable, 'scripts/check_public_release.py'])

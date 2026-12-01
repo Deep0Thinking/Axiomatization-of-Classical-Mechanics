@@ -73,7 +73,7 @@ Run Lean commands from `formalization/`; run other commands from the root.
 | Manuscript | `python3 scripts/build_paper.py`; inspect changed PDF pages. |
 | Repository guides | `python3 scripts/check_repository.py`. |
 | Python tools | `python3 -m unittest discover -s scripts -p 'test_*.py'`. |
-| Website | `npm run build --prefix website`. |
+| Website | `npm run build --prefix website`, after [publication assembly](docs/BUILDING.md#publication-and-website). |
 
 The [build guide](docs/BUILDING.md) gives dependencies and full verification.
 Report relevant checks that could not be run. The protected baseline, independent

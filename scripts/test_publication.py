@@ -48,6 +48,9 @@ class PublicationTests(unittest.TestCase):
         self.assertLess(paper, website)
         self.assertEqual(commands[-1][1:], ['scripts/check_public_release.py'])
         self.assertFalse(any(c[0] == 'git' for c in commands))
+        # The fresh Lean audit already compiled AOCM's dependency closure.
+        # An unqualified cache fetch downloads unrelated Mathlib modules.
+        self.assertFalse(any(c[:4] == ['lake', 'exe', 'cache', 'get'] for c in commands))
 
     def test_explicit_reuse_still_requires_fresh_audit_and_matching_record(self):
         commands, error = self.run_build('--trusted-local', '--reuse-replay',

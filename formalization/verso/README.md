@@ -30,11 +30,11 @@ authoritative for admission dependencies.
 
 ## Build and export
 
-After refreshing the paper, audit and correspondence using the
-[build guide](../../docs/BUILDING.md), run from this directory:
+After initial publication assembly using the
+[build guide](../../docs/BUILDING.md#publication-and-website), these commands
+rebuild and inspect the Blueprint from this directory:
 
 ```sh
-lake exe cache get
 LEAN_NUM_THREADS=2 lake exe vbp discover
 LEAN_NUM_THREADS=2 lake exe vbp build
 lake exe vbp query node 'lean:AOCM.EvolutionModel'
