@@ -10,10 +10,12 @@ Remove this section if it does not apply. -->
 
 ## Verification
 
-<!-- List checks actually run, their results, and anything needing help or review.
+<!-- List checks actually run, their results and remaining uncertainties.
+For a focused draft, state the specific help requested. If relying on shared
+expertise, identify the participating collaborators and the parts each covers.
 For substantive AI assistance, name the tool, its role, what you checked and any
-remaining uncertainty. Submit work you can explain; scope drafts to a specific
-request for help. For substantial mathematical changes, identify human review
-and its scope if available, or say that it is pending.
+remaining uncertainty. For substantial mathematical changes, identify human
+review and its scope if available, or say that it is pending; review is required
+before merging, not before opening a PR.
 Submit source inputs only; generated PDFs, reports and documentation are built
 by CI. Use a draft for unfinished submitted work. -->

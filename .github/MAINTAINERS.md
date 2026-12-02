@@ -43,25 +43,39 @@ mappings, website or publication tooling receive a complete publication preview.
 That build runs Comparator, generates fresh reports and documentation, and
 validates the resulting artifact. A record-freshness check is not a replay.
 
-## AI-assisted submissions
+## Review readiness
 
 Triage scope and readiness before detailed review. Assess the actual change and
 the contributor's responses; credentials, writing style and AI detectors are
 not evidence of understanding. When readiness is unclear, ask a few concrete
 questions about the claim, assumptions, proof approach or use of existing APIs.
-Do not turn this into an examination of unrelated expertise.
+Do not require knowledge of tactic internals or unrelated expertise. Apply these
+standards equally to contributor and maintainer work, with or without AI.
 
-Maintainers may close bulk, unreviewed or unexplained submissions without a
-line-by-line audit or repair. Give a brief, specific reason and invite a focused,
-understood contribution. A draft or a series of smaller PRs does not remove
-this requirement. Offer proportionate guidance on bounded questions; a
-knowledgeable collaborator can help supply missing expertise. Repeated disregard
+Distinguish bounded learning drafts from unexplained submissions. A contributor
+may request help on a specific gap; resolve uncertainties affecting correctness
+or intended meaning before merging. Participating collaborators can collectively
+cover the work; identify their respective parts. Offer proportionate guidance
+without undertaking to reconstruct a development.
+
+Judge size by review burden, not a line limit. A large mechanical edit may have
+a narrow purpose and clear validation. Agree on review stages for substantial
+mathematical developments, separating independent concerns and useful intermediate
+results. Seek an initial focused submission and feedback before a series; many
+simultaneous PRs do not reduce the burden of unexplained work.
+
+Maintainers may defer or close submissions whose scope or unexplained content
+prevents meaningful review, without a line-by-line audit or repair.
+Give a brief, specific reason and an actionable next step: narrow the scope,
+explain a key argument, involve a knowledgeable collaborator or agree on a review
+plan. Deferral for scope or capacity is not a finding of mathematical error.
+Draft status does not exempt bulk work from these requirements. Repeated disregard
 after clear guidance and a warning may justify contribution restrictions.
 
 Before merging substantial mathematical changes, record the human reviewer,
 reviewed revision and scope in the PR. Review must cover the changed statements,
 essential assumptions and intended interpretation. This applies equally to
-maintainer-authored AI work. AI review and passing CI do not establish that review.
+maintainer-authored work. AI review and passing CI do not establish that review.
 If expertise is unavailable, defer the change. Update the review record when
 subsequent edits change the reviewed mathematics. Enable automatic merge only
 after the applicable review is complete; checks then remain a final gate.
