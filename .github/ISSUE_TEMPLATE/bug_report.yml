@@ -1,5 +1,5 @@
 name: Correction or bug
-description: Report a suspected error in mathematics, interpretation, Lean, documentation or tooling.
+description: Report a suspected error in mathematics, physics, Lean, documentation or tools.
 labels: [bug]
 body:
   - type: dropdown
@@ -24,12 +24,12 @@ body:
   - type: textarea
     id: problem
     attributes:
-      label: Problem and expected result
-      description: Explain what seems incorrect and what you expected. A proof or proposed fix is not required.
+      label: What seems wrong?
+      description: Explain the concern and the expected result, if known. A proof or proposed fix is not required.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
       label: Supporting evidence
-      description: An argument, reference, counterexample or minimal example, if available. For software failures, include the command, exact error and relevant versions.
+      description: An argument, reference or counterexample, if available. For a software failure, include the command, exact error and relevant versions.

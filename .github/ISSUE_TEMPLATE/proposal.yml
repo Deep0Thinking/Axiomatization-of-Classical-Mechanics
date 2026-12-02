@@ -6,16 +6,16 @@ body:
     id: proposal
     attributes:
       label: Proposed change and motivation
-      description: Describe the result or improvement you propose and why it would be useful to AOCM.
+      description: What should be added or changed, and why would it help AOCM?
     validations:
       required: true
   - type: textarea
     id: basis
     attributes:
       label: Mathematical basis
-      description: For a mathematical proposal, state the intended hypotheses and conclusion, or give a relevant reference. This is optional.
+      description: State the intended assumptions and conclusion, or give a reference, if known.
   - type: textarea
     id: scope
     attributes:
-      label: Scope
-      description: Identify affected paper sections, Lean modules, coverage topics or other files, and any prerequisites you know of. This is optional.
+      label: Scope and first step
+      description: Suggest a useful first result or change. Mention affected modules, paper sections or prerequisites, if known.

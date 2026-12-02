@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Contribution guide
+    url: https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics/blob/main/CONTRIBUTING.md
+    about: Scope, pull requests, checks and AI assistance.
