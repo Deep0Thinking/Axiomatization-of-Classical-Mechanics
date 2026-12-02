@@ -13,4 +13,4 @@ body:
     id: context
     attributes:
       label: Context
-      description: A paper passage, Lean declaration, example or link that helps locate the question, if available.
+      description: A paper passage, Lean declaration, example or link, if available. No Lean experience is required.

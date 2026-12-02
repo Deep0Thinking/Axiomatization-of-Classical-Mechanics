@@ -9,13 +9,29 @@ paper and website from the resulting commit on `main`.
 Accept focused source-only pull requests. Contributors are not responsible for
 refreshing generated PDFs, audit reports, coverage locations or Blueprint
 chapters. Missing generated files alone do not make a contribution a draft.
+Complete incremental results can be merged while a larger programme remains
+open. Discuss scope and design before asking for substantial additional work;
+defer work that cannot yet receive adequate review.
 
 Review changes to public definitions, hypotheses, conclusions, independent
 contracts and verification policy explicitly. The paper map and topic
 descriptions are authored claims: generated reports cannot establish their
-mathematical correctness. Coordinate affected manuscript updates when a PR
-changes a statement represented in the paper. Supporting library results need
-not each appear in the manuscript.
+mathematical correctness. Coordinate necessary manuscript, mapping and coverage
+source corrections before merging changes to represented statements. Contributors
+may flag these effects without knowing the publication tooling. Supporting
+library results need not each appear in the manuscript.
+
+Preserve statements during refactors. For a mathematical correction, review
+the defect, changed hypotheses or conclusion, and downstream consequences;
+adding a missing hypothesis may be necessary. Never alter independent contracts
+merely to conceal a regression. Check substantive AI disclosures and reported
+review limits; automated review and successful CI do not establish physical
+interpretation or manuscript correspondence. Apply the
+[contribution policy](../CONTRIBUTING.md) consistently.
+
+When reviewing paper mappings, check actual declaration types and any required
+specialization proofs, including quantifiers, domains and regularity. Prefer
+independent interface checks and regression examples to tests that repeat proofs.
 
 Fresh Lean CI builds the library and contracts and checks architecture, admissions
 and axiom dependencies. The protected baseline is also read from the exact PR
@@ -29,10 +45,26 @@ mappings, website or publication tooling receive a complete publication preview.
 That build runs Comparator, generates fresh reports and documentation, and
 validates the resulting artifact. A record-freshness check is not a replay.
 
-Retain the existing issue labels. Use `good first issue` for bounded tasks with
-identified files, an expected result and a verification command; use `help wanted`
-for other tasks open to contributors. Questions can use Issues. Discussions,
-the wiki and project boards remain disabled initially.
+## Labels
+
+Maintainers manage labels; contributors need not select them. Retain the existing
+categories and use workflow labels only while their condition holds.
+
+| Purpose | Labels |
+| --- | --- |
+| Kind | `bug`, `enhancement`, `question` |
+| Area | `lean`, `paper`, `documentation`, `website`, `infrastructure`, `accessibility` |
+| Scope or design decision pending | `needs discussion` |
+| Specific reviewer request awaiting a response | `awaiting author` |
+| Already addressed elsewhere | `duplicate` |
+| Contribution opportunities | `good first issue`, `help wanted` |
+
+`bug` includes suspected errors. Use `good first issue` for agreed, bounded tasks
+with starting files, an expected result and a verification method; `help wanted`
+means work is open to contributors. Remove workflow labels when resolved.
+AI provenance belongs in the contribution text. GitHub already records drafts,
+reviews and check results; labels do not certify correctness or merge readiness.
+Questions can use Issues. Discussions, the wiki and project boards remain disabled.
 
 ## Branch protection
 
