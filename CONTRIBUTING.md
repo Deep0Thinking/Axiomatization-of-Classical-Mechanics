@@ -43,15 +43,26 @@ Follow the [writing standard](docs/writing-style.md) for manuscript changes.
 
 ## AI assistance
 
-AI assistance is permitted; contributors remain responsible for submitted work.
-Disclose substantive AI-generated mathematics, code or prose in the PR or issue:
-name the tool, its role, what you checked and any remaining uncertainty. Routine
-spelling or formatting assistance need not be reported.
+AI assistance is permitted when contributors understand and take responsibility
+for submitted work. Disclose substantive generated mathematics, code or prose:
+name the tool, its role, checks performed and remaining uncertainty. Routine
+spelling or formatting assistance needs no disclosure.
 
-Review submitted changes and verify cited sources. Be prepared to explain the
-statements, assumptions and design, and to respond to review. Ask for help where
-needed. Do not claim review that did not occur; compilation or AI review alone
-does not establish agreement with the intended mathematics or physics.
+Review the changes and verify cited sources. Explain the statements, essential
+assumptions, proof approach and design choices relevant to your contribution;
+knowledge of every tactic's internals is unnecessary. Beginners can ask questions,
+report suspected errors or seek help on a focused draft.
+
+Do not submit bulk generated work that you have not reviewed or cannot explain.
+Maintainers may close it without detailed review or repair. Discuss substantial
+additions first and seek feedback on an initial focused contribution before
+opening a series of substantial generated PRs. Splitting unreviewed output into
+smaller PRs does not satisfy the readiness requirement. Drafts should identify
+a bounded request for help.
+
+Substantial mathematical changes require qualified human review before merging,
+including maintainer-authored AI work. Compilation and AI review do not supply
+that review. Report only review that actually occurred.
 
 ## Lean conventions
 

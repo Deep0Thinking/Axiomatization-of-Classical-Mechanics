@@ -24,9 +24,7 @@ library results need not each appear in the manuscript.
 Preserve statements during refactors. For a mathematical correction, review
 the defect, changed hypotheses or conclusion, and downstream consequences;
 adding a missing hypothesis may be necessary. Never alter independent contracts
-merely to conceal a regression. Check substantive AI disclosures and reported
-review limits; automated review and successful CI do not establish physical
-interpretation or manuscript correspondence. Apply the
+merely to conceal a regression. Apply the
 [contribution policy](../CONTRIBUTING.md) consistently.
 
 When reviewing paper mappings, check actual declaration types and any required
@@ -44,6 +42,29 @@ source checks without rebuilding the full publication. Changes to manuscript,
 mappings, website or publication tooling receive a complete publication preview.
 That build runs Comparator, generates fresh reports and documentation, and
 validates the resulting artifact. A record-freshness check is not a replay.
+
+## AI-assisted submissions
+
+Triage scope and readiness before detailed review. Assess the actual change and
+the contributor's responses; credentials, writing style and AI detectors are
+not evidence of understanding. When readiness is unclear, ask a few concrete
+questions about the claim, assumptions, proof approach or use of existing APIs.
+Do not turn this into an examination of unrelated expertise.
+
+Maintainers may close bulk, unreviewed or unexplained submissions without a
+line-by-line audit or repair. Give a brief, specific reason and invite a focused,
+understood contribution. A draft or a series of smaller PRs does not remove
+this requirement. Offer proportionate guidance on bounded questions; a
+knowledgeable collaborator can help supply missing expertise. Repeated disregard
+after clear guidance and a warning may justify contribution restrictions.
+
+Before merging substantial mathematical changes, record the human reviewer,
+reviewed revision and scope in the PR. Review must cover the changed statements,
+essential assumptions and intended interpretation. This applies equally to
+maintainer-authored AI work. AI review and passing CI do not establish that review.
+If expertise is unavailable, defer the change. Update the review record when
+subsequent edits change the reviewed mathematics. Enable automatic merge only
+after the applicable review is complete; checks then remain a final gate.
 
 ## Labels
 
@@ -76,6 +97,8 @@ policy includes administrators. Committing this file does not activate it.
 The independent approval count is zero while the project has one maintainer:
 an author cannot approve their own PR. Contributor PRs still receive maintainer
 review. Set the count to one when a second maintainer can review the owner's work.
+This setting does not enforce the human mathematical review requirement;
+maintainers must record that review in the PR.
 
 ```sh
 gh api --method PUT repos/Deep0Thinking/Axiomatization-of-Classical-Mechanics/branches/main/protection \
