@@ -8257,6 +8257,19 @@
       "locations": []
     },
     {
+      "id": "inference-19",
+      "category": "inference",
+      "title": "Classification of natural mechanical models with identical motions",
+      "aliases": [
+        "natural Lagrangian identifiability",
+        "mass metric and potential reconstruction",
+        "dynamical equivalence of natural models"
+      ],
+      "qualification": "Planned classification of smooth autonomous natural models (positive mass metric, its Levi–Civita connection and potential) with the same time-parametrized local motions on a fixed connected configuration manifold, fixed clock and full domain ℝ × TQ. Begin with constant mass metrics on Euclidean spaces; determine when the freedom is exactly common positive scaling of metric and potential, plus an additive potential constant. Manifold extensions must distinguish local compatibility from global exactness. Existing scaling and fixed-metric identification results do not establish this classification.",
+      "importance": "core",
+      "locations": []
+    },
+    {
       "id": "foundations-27",
       "category": "foundations",
       "title": "Force law versus force along a history",
