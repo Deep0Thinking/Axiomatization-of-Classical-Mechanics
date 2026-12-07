@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Kinematics.StateManifold
@@ -12,6 +17,39 @@ vector field on that domain whose time component is one. `EvolutionModel`
 bundles the state geometry, domain, and field with local existence and uniqueness
 of classical C¹ motions. Ambient continuity is an optional additional property.
 `EvolutionModel.Motion` records a solution at its actual physical time.
+
+## Usage and hypotheses
+
+`EvolutionField` requires the unit clock condition, without ambient continuity.
+`EvolutionModel` adds `HasLocalExistence` and `HasLocalUniqueness` for classical
+C¹ integral curves. `EvolutionField.hasLocalExistence_iff` and
+`EvolutionField.hasLocalUniqueness_iff` identify the germ conditions with
+clock-normalized local motions.
+
+Every model has unique maximal motions. Completeness, continuous dependence
+and a uniform nearby lifetime are separate properties.
+
+| Property | Use |
+| --- | --- |
+| `IsC1` | Sufficient for local determinism and C² state histories. |
+| `IsLocallyLipschitz` | Sufficient for local determinism and uniform nearby existence. |
+| `HasUniformLocalExistence` | Additional common lifetime used in compact continuation. |
+| `IsContinuous` | Optional ambient continuity; not a model requirement. |
+
+The Lean Lipschitz certificate concerns the full field in extended time–state
+charts. It is stronger than continuity in time and locally uniform state
+Lipschitz bounds. General Peano existence and continuous dependence from
+continuity plus uniqueness are not yet formalized.
+
+`Applications.Counterexamples.LowRegularity` and `Applications.Counterexamples.DiscontinuousEvolution` construct
+deterministic models by explicit solutions. `Applications.Norton.Evolution`
+proves nonuniqueness for a raw field. Failure of a sufficient regularity
+condition alone does not prove nonuniqueness.
+
+Use `Evolution.Continuation`, `FirstIntegral` and `Dissipation` for general
+state results. Identification from all local motions requires a fixed state
+space, domain and clock and uses local existence. It does not identify
+mechanical parameters from finite observations.
 -/
 
 @[expose] public section

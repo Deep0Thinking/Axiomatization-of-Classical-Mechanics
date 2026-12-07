@@ -1,7 +1,12 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
-public import AOCM.Examples.CartChain.ForestModel
-public import AOCM.Models.RodForest.Cartesian
+public import AOCM.Applications.CartChain.ForestModel
+public import AOCM.Applications.RodForest.Cartesian
 
 /-!
 # Cartesian and mechanical contracts for the assembled applications

@@ -14,6 +14,28 @@ from check_formalization import (baseline_at_revision, compare_saved_reports,
                                  protected_declarations, validate_admissions)
 
 
+class SourceHashTests(unittest.TestCase):
+    def test_nested_applications_and_interface_contracts_remain_audited_inputs(self):
+        with TemporaryDirectory() as directory:
+            lean = Path(directory)
+            application = 'AOCM/Applications/Gravity/TwoBody.lean'
+            contract = 'AOCMTest/Gravity.lean'
+            names = [application, contract, 'AOCM.lean', 'AOCMTest.lean',
+                     'AOCMChecks.lean', 'architecture.json', 'lakefile.toml',
+                     'lake-manifest.json', 'lean-toolchain']
+            for name in names:
+                path = lean / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text('initial source\n')
+            with patch.object(checker, 'LEAN', lean):
+                initial = checker.source_hashes()
+                self.assertEqual(set(initial), set(names))
+                for name in [application, contract]:
+                    with self.subTest(name=name):
+                        (lean / name).write_text('changed source\n')
+                        self.assertNotEqual(checker.source_hashes()[name], initial[name])
+
+
 class AdmissionVisibilityTests(unittest.TestCase):
     def test_hidden_imported_admission_cannot_be_reported_as_a_clean_library(self):
         audit = {"directAdmissions": [], "admissionDependent": ["AOCM.result"],

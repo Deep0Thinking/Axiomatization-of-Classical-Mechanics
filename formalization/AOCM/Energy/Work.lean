@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Energy.PotentialDomain
@@ -9,6 +14,27 @@ public import AOCM.Kinematics.ScalarIntegral
 Force work is the integral of the force covector evaluated on the actual velocity.
 Explicit potential time dependence supplies additional parameter work. The output
 force is counted with the opposite sign in the supplied residual-force split.
+
+## Usage and hypotheses
+
+`Evolution.Work` integrates power along an actual motion on any state manifold.
+For continuous powers and C¹ stored energy, `EvolutionModel.work_balance`
+integrates `ΓH = Pin − Pout − δ`. `work_le_input_add_energy_drop` retains
+the available stored energy; `work_le_input_of_energy_eq` gives `Wout ≤ Win`
+when endpoint energies agree and `δ ≥ 0`. Endpoints belong to the motion's
+admitted interval; global existence is not required.
+
+`Energy.Work` derives the mechanical identity from a potential decomposition
+and a metric-compatible reference connection. The residual-force split is
+`Fin − Fout + Fd`: the actual load is `−Fout`, and passivity requires
+`Fd.power ≤ 0`. `parameterWork` includes the explicit time derivative of the
+potential. Omitting this input or replacing energy return with position return
+would change the theorem's hypotheses.
+
+`Applications.RodForest.Work` applies the identity to the supplied ambient drive and
+actual viscous loss. Its `work_balance` and `work_le_input_of_energy_eq`
+include parameter work; `reaction_work_zero` verifies that fixed ideal supports
+contribute no work along admitted velocities.
 -/
 
 @[expose] public section

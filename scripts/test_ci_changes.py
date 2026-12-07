@@ -18,6 +18,7 @@ class ChangeClassificationTests(unittest.TestCase):
         self.assert_route([
             'formalization/AOCM/Energy/Work.lean',
             'formalization/AOCM/NewSubject/Result.lean',
+            'formalization/AOCM/Applications/Gravity/TwoBody.lean',
             'formalization/AOCMTest/MechanicalWork.lean',
             'formalization/AOCM.lean', 'formalization/AOCMTest.lean',
         ], False, False)
@@ -25,8 +26,9 @@ class ChangeClassificationTests(unittest.TestCase):
     def test_ordinary_guides_do_not_require_a_publication_build(self):
         self.assert_route([
             'README.md', 'CONTRIBUTING.md', '.github/MAINTAINERS.md',
-            'docs/BUILDING.md', 'formalization/README.md',
-            'formalization/docs/USAGE.md', 'formalization/verso/README.md',
+            'LICENSES.md', '.github/pull_request_template.md',
+            'coverage/README.md', 'website/README.md',
+            'formalization/docbuild/README.md', 'formalization/verso/README.md',
         ], False, False)
 
     def test_paper_sources_and_bibliography_require_a_pdf(self):
@@ -35,7 +37,19 @@ class ChangeClassificationTests(unittest.TestCase):
                 self.assert_route([path], True, True)
 
     def test_website_markdown_is_a_site_input_not_an_ordinary_guide(self):
-        self.assert_route(['website/index.md'], True, False)
+        for path in ['website/index.md', 'website/paper.md',
+                     'formalization/verso/assets/vendor/marked-LICENSE.md',
+                     'formalization/verso/assets/vendor/verso-THIRD-PARTY.md']:
+            with self.subTest(path=path):
+                self.assert_route([path], True, False)
+
+    def test_unknown_guides_do_not_bypass_publication_checks(self):
+        for path in ['docs/new-guide.md', 'formalization/docs/new-guide.md',
+                     '.github/ISSUE_TEMPLATE/new-guide.md']:
+            with self.subTest(path=path):
+                result = classify([path], 'pull_request')
+                self.assertTrue(result['publication'])
+                self.assertEqual(result['route'], 'publication')
 
     def test_mapping_coverage_and_publication_dependencies_require_a_preview(self):
         for path in [
@@ -61,7 +75,7 @@ class ChangeClassificationTests(unittest.TestCase):
 
     def test_mixed_changes_keep_the_strongest_requirement(self):
         self.assert_route(['formalization/AOCM/Energy/Work.lean', 'paper/content.tex'], True, True)
-        self.assert_route(['docs/BUILDING.md', 'coverage/topics.json'], True, False)
+        self.assert_route(['.github/MAINTAINERS.md', 'coverage/topics.json'], True, False)
 
     def test_empty_pr_does_not_require_publication(self):
         self.assert_route([], False, False)

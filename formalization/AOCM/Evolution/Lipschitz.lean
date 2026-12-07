@@ -1,3 +1,10 @@
+/-
+Copyright (c) 2021 Yury Kudryashov. All rights reserved.
+Copyright (c) 2023 Winston Yin. All rights reserved.
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Yury Kudryashov, Winston Yin, Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Evolution.UniformLocalEvolution

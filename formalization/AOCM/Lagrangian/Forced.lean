@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Force.Basic
@@ -10,6 +15,36 @@ An external force is an independently supplied C¹ covector law. Its evaluation
 on coordinate tangent vectors enters the momentum equation with a plus sign.
 No regular velocity Hessian, conservative potential, or motion is assumed in
 this definition. The zero-force specialization is the existing equation.
+
+## Usage and hypotheses
+
+For smooth `L : Lagrangian D` and C¹ `F : GeneralizedForceLaw D`,
+`L.SatisfiesForcedEulerLagrange F γ` states
+`d/dt (∂L/∂vⁱ) = ∂L/∂qⁱ + Fᵢ`.
+`L.SatisfiesLagrangeDAlembert F γ` states
+`δ∫ L dt + ∫ F(δq) dt = 0` for admitted fixed-endpoint variations.
+`lagrangeDAlembert_iff_forcedEulerLagrange` proves their equivalence
+without a velocity-Hessian assumption. Zero force recovers stationarity.
+
+For natural systems, `F` is the residual force: the total is `−d_q U + F`.
+`MassMetric.naturalOn_forced_iff_Newton` uses the Levi–Civita connection.
+Holonomic `ideal_iff_forcedEulerLagrange` and `ideal_iff_lagrangeDAlembert`
+retain the admitted domain and ideal-reaction hypothesis.
+
+On a Legendre branch `B`, `B.phaseForce F` transports the force.
+The phase equation is `ι_X ω = dH − β_F`, giving
+`q̇ = ∂p H`, `ṗ = −∂q H + F_H`.
+`Branch.forcedEulerLagrange_iff_hamiltonian` gives both directions;
+`forced_reconstruct_unique` and `forced_history_bijection` reconstruct
+admitted C² configuration histories from C¹ phase motions.
+`PhaseForce` alone assumes no regularity; `phaseForce_regular` proves C¹
+regularity for transported forces. Motion criteria alone do not supply the
+hypotheses of an evolution constructor. Forcing need not preserve energy,
+the symplectic form or phase volume.
+
+`MassMetric.naturalOn_motion_iff_forcedHamiltonian` uses all velocity and
+momentum fibers above an open base domain. Smaller velocity domains require
+an admitted Legendre branch.
 -/
 
 @[expose] public section

@@ -23,10 +23,12 @@ PUBLIC_ROOT_FILES = {
     'LICENSE', 'LICENSE-PAPER', 'LICENSES.md',
     'README.md', 'requirements.txt',
 }
-PUBLIC_DIRECTORIES = {'.github', 'coverage', 'docs', 'formalization',
+PUBLIC_DIRECTORIES = {'.github', 'coverage', 'formalization',
                       'output', 'paper', 'scripts', 'website'}
-PUBLIC_GUIDES = {
-    'docs/BUILDING.md', 'docs/SCOPE.md', 'docs/writing-style.md',
+# The removed docs/ directory remains readable at its reviewed historical paths.
+# Historical bytes still receive the same privacy and content checks.
+HISTORICAL_GUIDES = {
+    'docs/BUILDING.md', 'docs/writing-style.md',
 }
 DOCUMENTATION_ARTIFACTS = {
     'api.tar.gz': 'manifest.json',
@@ -61,7 +63,7 @@ def check_path(name):
         raise ValueError(f'Non-public file in release: {name}')
 
 
-def check_source_path(name, *, allow_generated=False):
+def check_source_path(name, *, allow_generated=False, historical=False):
     """Limit source roots independently of Git ignore rules."""
     check_path(name)
     if name in GENERATED_PATHS:
@@ -75,10 +77,8 @@ def check_source_path(name, *, allow_generated=False):
     if len(p.parts) == 1:
         if name not in PUBLIC_ROOT_FILES:
             raise ValueError(f'Unreviewed root file in release: {name}')
-    elif p.parts[0] not in PUBLIC_DIRECTORIES:
+    elif p.parts[0] not in PUBLIC_DIRECTORIES and not (historical and name in HISTORICAL_GUIDES):
         raise ValueError(f'Unreviewed source directory in release: {name}')
-    if p.parts[0] == 'docs' and name not in PUBLIC_GUIDES:
-        raise ValueError(f'Unreviewed guide in release: {name}')
     if p.parts[0] == 'output' and name != 'output/pdf/aocm.pdf':
         raise ValueError(f'Unreviewed output in release: {name}')
 
@@ -226,7 +226,7 @@ def check_history(root, link_pattern):
             name = path.decode()
             # Earlier releases tracked publication products. They still receive
             # the same privacy/content checks, but cannot re-enter current Git.
-            check_source_path(name, allow_generated=True)
+            check_source_path(name, allow_generated=True, historical=True)
             if kind != 'blob' or mode not in {'100644', '100755'}:
                 raise ValueError(f'Non-regular source in history: {name}')
             # The same blob under a different extension can require a different decoder.

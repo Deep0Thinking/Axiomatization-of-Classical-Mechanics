@@ -6,79 +6,25 @@ paper and website from the resulting commit on `main`.
 
 ## Contribution review
 
-Accept focused source-only pull requests. Contributors are not responsible for
-refreshing generated PDFs, audit reports, coverage locations or Blueprint
-chapters. Missing generated files alone do not make a contribution a draft.
-Complete incremental results can be merged while a larger programme remains
-open. Discuss scope and design before asking for substantial additional work;
-defer work that cannot yet receive adequate review.
+Apply the [contribution policy](../CONTRIBUTING.md) to contributor and maintainer
+work alike. Triage scope and review capacity before detailed review. Ask concrete
+questions about unclear claims, assumptions or design choices; credentials,
+writing style and AI detectors are not evidence of understanding. When deferring
+work, give a specific reason and a useful next step. Repeated disregard after
+clear guidance and a warning may justify contribution restrictions.
 
 Review changes to public definitions, hypotheses, conclusions, independent
-contracts and verification policy explicitly. The paper map and topic
-descriptions are authored claims: generated reports cannot establish their
-mathematical correctness. Coordinate necessary manuscript, mapping and coverage
-source corrections before merging changes to represented statements. Contributors
-may flag these effects without knowing the publication tooling. Supporting
-library results need not each appear in the manuscript.
+contracts and verification policy explicitly. Check paper mappings against actual
+declaration types and specialization proofs, including domains, quantifiers and
+regularity. Coordinate manuscript corrections with the author and update affected
+mapping or coverage inputs before merging. Generated reports cannot establish
+these authored claims' mathematical correctness.
 
-Preserve statements during refactors. For a mathematical correction, review
-the defect, changed hypotheses or conclusion, and downstream consequences;
-adding a missing hypothesis may be necessary. Never alter independent contracts
-merely to conceal a regression. Apply the
-[contribution policy](../CONTRIBUTING.md) consistently.
-
-When reviewing paper mappings, check actual declaration types and any required
-specialization proofs, including quantifiers, domains and regularity. Prefer
-independent interface checks and regression examples to tests that repeat proofs.
-
-Fresh Lean CI builds the library and contracts and checks architecture, admissions
-and axiom dependencies. The protected baseline is also read from the exact PR
-base commit; changing the PR's baseline cannot conceal a removed protected
-public declaration. Private and recognized compiler-generated auxiliaries are
-excluded. Declaration-presence checks do not establish unchanged statement types.
-
-All required check names report on every PR. Ordinary Lean-only changes use the
-source checks without rebuilding the full publication. Changes to manuscript,
-mappings, website or publication tooling receive a complete publication preview.
-That build runs Comparator, generates fresh reports and documentation, and
-validates the resulting artifact. A record-freshness check is not a replay.
-
-## Review readiness
-
-Triage scope and readiness before detailed review. Assess the actual change and
-the contributor's responses; credentials, writing style and AI detectors are
-not evidence of understanding. When readiness is unclear, ask a few concrete
-questions about the claim, assumptions, proof approach or use of existing APIs.
-Do not require knowledge of tactic internals or unrelated expertise. Apply these
-standards equally to contributor and maintainer work, with or without AI.
-
-Distinguish bounded learning drafts from unexplained submissions. A contributor
-may request help on a specific gap; resolve uncertainties affecting correctness
-or intended meaning before merging. Participating collaborators can collectively
-cover the work; identify their respective parts. Offer proportionate guidance
-without undertaking to reconstruct a development.
-
-Judge size by review burden, not a line limit. A large mechanical edit may have
-a narrow purpose and clear validation. Agree on review stages for substantial
-mathematical developments, separating independent concerns and useful intermediate
-results. Seek an initial focused submission and feedback before a series; many
-simultaneous PRs do not reduce the burden of unexplained work.
-
-Maintainers may defer or close submissions whose scope or unexplained content
-prevents meaningful review, without a line-by-line audit or repair.
-Give a brief, specific reason and an actionable next step: narrow the scope,
-explain a key argument, involve a knowledgeable collaborator or agree on a review
-plan. Deferral for scope or capacity is not a finding of mathematical error.
-Draft status does not exempt bulk work from these requirements. Repeated disregard
-after clear guidance and a warning may justify contribution restrictions.
-
-Before merging substantial mathematical changes, record the human reviewer,
-reviewed revision and scope in the PR. Review must cover the changed statements,
-essential assumptions and intended interpretation. This applies equally to
-maintainer-authored work. AI review and passing CI do not establish that review.
-If expertise is unavailable, defer the change. Update the review record when
-subsequent edits change the reviewed mathematics. Enable automatic merge only
-after the applicable review is complete; checks then remain a final gate.
+For substantial mathematical changes, record the actual human reviewer, reviewed
+revision and scope in the PR. Review covers changed statements, essential
+assumptions and intended interpretation; update it when later edits change that
+mathematics. Defer a change if the necessary expertise is unavailable. Enable
+automatic merge only after applicable review is complete.
 
 ## Labels
 
@@ -151,8 +97,136 @@ must leave the previous published version in place. For durable releases,
 attach the checked paper and verification artifacts to the corresponding tag.
 Never represent an old replay record as verification of changed sources.
 
-The [build guide](../docs/BUILDING.md#publication-and-website) documents local
-assembly. Generated files remain ignored and do not require follow-up commits.
+See [local publication](#local-publication) for assembly commands. Generated
+files remain ignored and do not require follow-up commits.
+
+## Local publication
+
+Run commands from the repository root unless indicated otherwise. Lean setup is
+in [Contributing](../CONTRIBUTING.md#build-and-check). Paper builds need Python
+3.11+ and a TeX distribution with pdfLaTeX, BibTeX and latexmk:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 scripts/build_paper.py
+```
+
+The author maintains the manuscript sources. Inspect changed pages in
+`output/pdf/aocm.pdf`; the build records source and output hashes in
+`paper/validation.json`. Successful compilation and matching hashes do not
+establish mathematical correctness.
+
+For full publication, also install Node 24, Ruby 4.0 and Bundler:
+
+```sh
+npm ci --prefix website
+cd website
+bundle config set --local path vendor/bundle
+BUNDLE_FROZEN=true bundle install
+cd ..
+python3 scripts/build_publication.py --trusted-local
+npm run preview --prefix website
+```
+
+Commit reviewed source changes before assembly: API and Blueprint source links
+identify the exact source commit. Assembly performs the Lean audit and fresh
+Comparator replay, builds the paper, resolves its correspondence and coverage,
+generates native documentation, and validates `website/dist/`. Documentation
+packages reuse identically pinned library dependencies and build their additional
+dependencies separately. Preview at
+<http://127.0.0.1:4321/Axiomatization-of-Classical-Mechanics/>.
+
+The command runs sources without process isolation; `--trusted-local` is for
+reviewed local sources. Publication CI uses fresh replay. For an already-replayed
+local snapshot, `--reuse-replay` verifies the existing record and rejects changed
+sources or a stale record.
+
+### Verification operations
+
+A fresh local Lean audit needs no previous reports:
+
+```sh
+python3 scripts/check_formalization.py --timeout 3600
+```
+
+It builds the library, interface tests and axiom audit, then records source hashes,
+axiom dependencies and architecture under `formalization/validation/`. In PRs,
+CI supplies `--baseline-ref BASE_COMMIT` using the exact trusted base commit.
+Public declarations protected by either baseline must remain present; recognized
+private and compiler-generated auxiliaries may change. Presence checks do not
+establish unchanged statement types or hypotheses. Optional `--check` rebuilds
+and compares an existing local report.
+
+Comparator exports the library, checks axiom dependencies and replays declarations
+in a fresh Lean kernel. Same-module replay does not independently compare the
+formalization with the manuscript or preserve statements across revisions.
+
+```sh
+python3 scripts/check_comparator.py --trusted-local --batch-size 1000
+python3 scripts/check_comparator.py --check-record
+python3 scripts/check_public_release.py --source-only
+```
+
+`--check-record` checks freshness without replay. `--source-only` checks the public
+source boundary without generated documentation; full publication validation also
+checks the resulting artifact and its provenance.
+
+## Palomar preparation
+
+[Challenge](../formalization/Palomar/Challenge.lean) independently states a
+Euclidean positive-scalar-mass specialization of the three-way correspondence;
+[Solution](../formalization/Palomar/Solution.lean) connects it to the library.
+These are separate from the default build targets. Deliberate statement holes
+occur only in the Challenge. The [metadata](../formalization/formalization.yaml)
+records scope and review status. The existing
+[submission snapshot](https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics/tree/palomar-correspondence-v0.1)
+and its [official preflight](https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics/actions/runs/46546248372)
+identify the submitted sources; ordinary contributions do not modify that snapshot.
+
+For a future submission, freeze the mathematical sources and dependencies, then
+prepare a Lean-only snapshot. Palomar requires Lean's module system; the project's
+documentation dependencies still include legacy modules.
+
+```sh
+python3 scripts/prepare_palomar_snapshot.py
+python3 scripts/prepare_palomar_snapshot.py --output tmp/palomar-snapshot
+cd tmp/palomar-snapshot/formalization
+lake exe cache get
+lake build Palomar.Challenge Palomar.Solution
+cd ../../..
+python3 tmp/palomar-snapshot/scripts/check_formalization.py
+python3 tmp/palomar-snapshot/scripts/check_comparator.py --trusted-local
+```
+
+The first command lists the allowlist; the second copies into an absent or empty
+destination without reusing old verification reports. Check the snapshot against
+the pinned submission policy:
+
+```sh
+git clone https://github.com/PalomarRegistry/PalomarSubmission.git tmp/PalomarSubmission
+git -C tmp/PalomarSubmission checkout --detach 351a8fde2398f75215fc3e4ada37061d0ef4f151
+python3 scripts/check_palomar.py --source-root tmp/palomar-snapshot --policy-dir tmp/PalomarSubmission
+python3 scripts/check_palomar.py --source-root tmp/palomar-snapshot --policy-dir tmp/PalomarSubmission --run
+```
+
+On a machine without Linux's bubblewrap, add `--trusted-local` only for reviewed
+local sources. Optional `--con-ron` replay also requires `--trusted-local`; its
+report distinguishes acceptance, rejection and recognized support or capacity
+declines. These checks do not replace Palomar's isolated dependency audit or
+editorial review.
+
+Before creating a submission tag, compare its selected commit with the reviewed
+snapshot:
+
+```sh
+python3 scripts/prepare_palomar_snapshot.py --verify-snapshot tmp/palomar-snapshot --commit FULL_COMMIT_ID
+```
+
+This reads the existing commit without changing Git refs. Identify the immutable
+commit, project `formalization`, metadata `formalization/formalization.yaml` and
+configuration `formalization/Palomar/comparator.json` in a submission.
 
 ## Repository setup
 

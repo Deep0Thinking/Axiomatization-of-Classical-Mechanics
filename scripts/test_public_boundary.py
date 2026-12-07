@@ -11,8 +11,10 @@ from tempfile import TemporaryDirectory
 import unittest
 
 import yaml
+import prepare_palomar_snapshot as snapshot
 
 from check_public_release import (
+    HISTORICAL_GUIDES,
     check_deployment_workflow, check_documentation, check_history, check_snapshot_source_links, check_source_path, check_text,
     check_verification_records,
 )
@@ -210,6 +212,24 @@ class DeploymentPolicyTests(unittest.TestCase):
 
 
 class SnapshotSourceTests(unittest.TestCase):
+    def test_snapshot_includes_applications_and_interface_tests_without_build_products(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            application = 'formalization/AOCM/Applications/Gravity/TwoBody.lean'
+            contract = 'formalization/AOCMTest/Gravity.lean'
+            excluded = {'formalization/validation/axioms.json',
+                        'formalization/.lake/build/lib/lean/AOCM.olean',
+                        '.github/MAINTAINERS.md'}
+            for name in set(snapshot.FILES) | {application, contract} | excluded:
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text('fixture\n')
+            selected = set(snapshot.selected_files(root))
+            self.assertIn(application, selected)
+            self.assertIn(contract, selected)
+            self.assertIn('formalization/AOCMTest.lean', selected)
+            self.assertTrue(selected.isdisjoint(excluded))
+
     def check_links(self, link):
         with TemporaryDirectory() as directory:
             root = Path(directory)
@@ -491,6 +511,26 @@ class HistoryBoundaryTests(unittest.TestCase):
                      'website/reference/blueprint.tar.gz', 'website/reference/blueprint-manifest.json']:
             with self.subTest(path=path), self.assertRaises(ValueError):
                 check_source_path(path)
+
+    def test_retired_guides_are_allowed_only_in_immutable_history(self):
+        for name in HISTORICAL_GUIDES:
+            with self.subTest(name=name):
+                check_source_path(name, historical=True)
+                with self.assertRaises(ValueError):
+                    check_source_path(name)
+        for name in ['docs/private-notes.md', 'docs/new-guide.md']:
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                check_source_path(name, historical=True)
+
+    def test_retired_guide_history_still_receives_content_checks(self):
+        self.commit('docs/BUILDING.md', 'Historical public guide\n')
+        check_history(self.root, self.pattern)
+        token = 'ghp_' + 'x' * 30
+        self.commit('docs/BUILDING.md', token)
+        self.git('rm', '-q', 'docs/BUILDING.md')
+        self.commit('README.md', 'Current guide\n')
+        with self.assertRaisesRegex(ValueError, 'credential-shaped'):
+            check_history(self.root, self.pattern)
 
     def test_removed_publication_file_in_history_is_rejected(self):
         self.commit('PUBLICATION.json', '{}\n')

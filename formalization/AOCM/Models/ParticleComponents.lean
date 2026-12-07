@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Energy.PotentialDomain
@@ -12,6 +17,35 @@ Particle labels and spatial dimension are arbitrary. A rail fixes one Cartesian
 coordinate; a physical line in three dimensions needs two such equations.
 Rod equations use relative displacement. Their combined rank must still be
 proved before constructing a constrained configuration manifold.
+
+## Usage and hypotheses
+
+A construction from supplied data typically proceeds as follows:
+
+1. Choose `Particles.Configuration N d` and positive masses for
+   `Particles.massMetric`. Gravitational couplings are independent inputs.
+2. Supply an open domain and an admitted witness. `Particles.pairDomain`
+   excludes selected coincidences while admitting all velocities over its base.
+3. Assemble `SmoothPotentialOn` values with `scalarSpringPotential`,
+   `centralSpringPotential`, `inverseDistancePotential`, and finite sums.
+   The latter two potentials require nonzero displacement.
+4. Add residual forces using `dragLaw`, `driveLaw`, `covectorLaw`,
+   `GeneralizedForceLaw.add` and `.sum`.
+5. Use `U.newtonianModel hD R g conn`, where `hD` proves potential-domain
+   coverage. `decompositionWithResidual` records the force split.
+   `newtonianModel_energy_balance` requires metric compatibility.
+
+`Applications.Particles.ThreeParticle` assembles three
+particles with attraction, springs, drag and driving.
+`AOCM.Applications.Gravity.TwoBody` uses the same
+potential interface for its correspondence results.
+
+`Particles.CenterOfMass` proves affine center-of-mass motion for fixed
+positive masses, reciprocal internal forces and zero external resultant.
+`centerOfMass_affine_of_resultant_zero_on` needs this condition only along
+the motion; `centerOfMass_constant_of_initial_momentum_zero` additionally
+uses zero initial total momentum. Centrality and energy conservation are
+not required. Supports and exchanged matter must be included in the accounting.
 -/
 
 @[expose] public section

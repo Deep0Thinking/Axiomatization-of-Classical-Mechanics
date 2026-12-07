@@ -16,17 +16,30 @@ lake exe cache get
 lake build
 ```
 
-This checks the library, tests, and axiom audit. See the
-[library guide](formalization/README.md) and the
-[build guide](docs/BUILDING.md) for the paper and documentation.
+This builds the library, interface tests and axiom audit.
 
 ## Contributing
 
-Corrections and contributions are welcome. See the [contribution guide](CONTRIBUTING.md).
+All contributions are welcome. See [Contributing](CONTRIBUTING.md).
 
-## Citation and licensing
+## Cite this work
 
-Citation information is provided in [CITATION.cff](CITATION.cff).
+Cite the manuscript revision you used. Metadata is available in
+[CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{liu2026aocm,
+  author = {Liu, Louis (Yiyang)},
+  title = {Hilbert's Sixth Problem: Axiomatization of Classical Mechanics},
+  year = {2026},
+  version = {2026-11-30},
+  note = {Preprint, revision 30 November 2026.},
+  url = {https://deep0thinking.github.io/Axiomatization-of-Classical-Mechanics/paper.html}
+}
+```
+
+## Licensing
+
 Code is licensed under [Apache-2.0](LICENSE); the paper is licensed under
 [CC BY 4.0](LICENSE-PAPER). See [licensing details](LICENSES.md) for scope
 and third-party notices.

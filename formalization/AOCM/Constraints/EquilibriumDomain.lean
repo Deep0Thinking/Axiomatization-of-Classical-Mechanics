@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Constraints.Equilibrium
@@ -10,6 +15,28 @@ public import AOCM.Kinematics.RestHistory
 Rest on an interval is distinct from equilibrium for all real times. Admission
 is explicit. A single-time force test requires constancy of the rest force;
 it does not require velocity-dependent damping to be absent away from rest.
+
+## Usage and hypotheses
+
+Rest must be admitted by the domain. `D.restStateAt` and `D.restHistory`
+record this admission. `C.IsEquilibriumOn I q` is an admitted constant ideal
+motion on `I`; `C.IsEquilibrium q` requires all real times.
+
+`equilibriumOn_iff_virtualWork` and `equilibriumOn_iff_force` check every
+admitted time. Their single-time criteria require constancy of the relevant
+rest force. `equilibriumOn_iff_potentialCritical` additionally requires the
+residual covector to vanish at rest. Zero residual power at rest is insufficient.
+
+`B.configurationSlice t` may be empty; a witness supplies
+`B.sliceConfiguration` and `U.slice t hne`.
+At a critical point, `slice_minimum_test` gives the usual second-variation
+criteria. Under `dU = ∑ λₐ dfₐ`, `i.second_variationOn` uses the Hessian of
+the augmented potential `U − ∑ λₐ fₐ`, restricted to tangent displacements.
+The Hessian of `U` alone would omit the constraint term.
+
+These results establish equilibrium and potential-variation criteria, without
+asserting stability or attraction. See
+`AOCM.Applications.CartChain.Reduction`.
 -/
 
 @[expose] public section

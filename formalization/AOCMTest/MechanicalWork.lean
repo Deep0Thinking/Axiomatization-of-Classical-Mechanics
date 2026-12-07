@@ -1,7 +1,12 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
+public import AOCM.Applications.RodForest.Work
 public import AOCM.Force.NewtonianModel
-public import AOCM.Models.RodForest.Work
 
 /-!
 # Manuscript contracts for mechanical work

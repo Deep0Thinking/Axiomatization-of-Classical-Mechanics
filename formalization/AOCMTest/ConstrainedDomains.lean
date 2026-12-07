@@ -1,7 +1,12 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
+public import AOCM.Applications.CartChain.Reduction
 public import AOCM.Constraints.SecondVariationDomain
-public import AOCM.Examples.CartChain.Reduction
 
 /-!
 # Contracts for open-domain holonomic mechanics
@@ -19,40 +24,6 @@ set_option backward.isDefEq.respectTransparency false
 
 namespace AOCMTest.ConstrainedDomains
 open AOCM
-
-def window : TimeInterval where
-  openSet := ⟨Set.Ioo (-1 : ℝ) 1, isOpen_Ioo⟩
-  nonempty := ⟨0, by constructor <;> norm_num⟩
-  ordConnected := Set.ordConnected_Ioo
-
-def windowDomain (Q : ConfigurationManifold) : EvolutionDomain Q where
-  openSet := ⟨{z | z.1 ∈ window.openSet}, window.openSet.isOpen.preimage continuous_fst⟩
-  nonempty := ⟨Q.state 0 (Classical.choice Q.nonempty) 0, by constructor <;> norm_num⟩
-
-def freeWindow (Q : ConfigurationManifold) (g : MassMetric Q) : HolonomicNewtonianModel where
-  ambient := Q
-  ambientMetric := g
-  configuration := Q
-  constraint := ⟨id, Manifold.IsSmoothEmbedding.id⟩
-  domain := windowDomain Q
-  applied _ := 0
-  regular := (Bundle.contMDiff_zeroSection ℝ (F := Q.CotangentModelSpace) Q.Covector).comp
-    (windowDomain Q).configuration_smooth
-
-/-- An actual model on a bounded open time domain admits rest on that interval. -/
-example (Q : ConfigurationManifold) (g : MassMetric Q) (q : Q.Carrier) :
-    (freeWindow Q g).IsEquilibriumOn window q := by
-  apply ((freeWindow Q g).equilibriumOn_iff_force window q (fun t => t.property)).mpr
-  intro t
-  exact ContinuousLinearMap.zero_comp _
-
-/-- The same model has no all-real-time equilibrium: time 2 is excluded. -/
-example (Q : ConfigurationManifold) (g : MassMetric Q) (q : Q.Carrier) :
-    ¬ (freeWindow Q g).IsEquilibrium q := by
-  rintro ⟨γ, _, _⟩
-  have h := γ.admissible ⟨2, Set.mem_univ _⟩
-  change (-1 : ℝ) < 2 ∧ (2 : ℝ) < 1 at h
-  linarith [h.2]
 
 /-- Pullback differentiates a time-dependent potential on its open domain; it does not
 silently impose autonomy or a global ambient extension. -/

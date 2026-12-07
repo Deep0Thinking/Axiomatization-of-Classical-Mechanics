@@ -2373,7 +2373,7 @@
       "leanDeclarations": [
         {
           "name": "AOCM.RodForest.MechanicalData.energy_balance_on_motion",
-          "module": "AOCM.Models.RodForest.Energy"
+          "module": "AOCM.Applications.RodForest.Energy"
         }
       ]
     },
@@ -2963,15 +2963,15 @@
       "leanDeclarations": [
         {
           "name": "AOCM.RodForest.MechanicalData.reaction_formula",
-          "module": "AOCM.Models.RodForest.Dynamics"
+          "module": "AOCM.Applications.RodForest.Dynamics"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.gram_positive",
-          "module": "AOCM.Models.RodForest.Dynamics"
+          "module": "AOCM.Applications.RodForest.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.reaction_formula",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         }
       ]
     },
@@ -3176,15 +3176,15 @@
       "leanDeclarations": [
         {
           "name": "AOCM.CartChainBenchmark.Parameters.exists_initialState",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.unique_maximal_ideal_motion",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.motion_iff_reconstructed_newton",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         }
       ]
     },
@@ -3455,11 +3455,11 @@
       "leanDeclarations": [
         {
           "name": "AOCM.VariationalExamples.singularModel",
-          "module": "AOCM.Examples.RealizationObstruction"
+          "module": "AOCM.Applications.Counterexamples.DeterministicRealization"
         },
         {
           "name": "AOCM.VariationalExamples.singularModel_not_realizes",
-          "module": "AOCM.Examples.RealizationObstruction"
+          "module": "AOCM.Applications.Counterexamples.DeterministicRealization"
         }
       ]
     },
@@ -3647,11 +3647,11 @@
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.residual_rayleigh_drive",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.energy_balance_rayleigh",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         }
       ]
     },
@@ -3746,7 +3746,7 @@
       "leanDeclarations": [
         {
           "name": "AOCM.NoetherOscillator.linearMomentum_conserved",
-          "module": "AOCM.Examples.Noether"
+          "module": "AOCM.Applications.Oscillator.Noether"
         }
       ]
     },
@@ -5067,15 +5067,15 @@
       "leanDeclarations": [
         {
           "name": "AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical",
-          "module": "AOCM.Models.RodForest.Correspondence"
+          "module": "AOCM.Applications.RodForest.Correspondence"
         },
         {
           "name": "AOCM.Pendulum.Parameters.vertical_rest_motion",
-          "module": "AOCM.Examples.Holonomic"
+          "module": "AOCM.Applications.Pendulum.Equilibria"
         },
         {
           "name": "AOCM.Pendulum.Parameters.potential_strict_extrema",
-          "module": "AOCM.Examples.Holonomic"
+          "module": "AOCM.Applications.Pendulum.Equilibria"
         }
       ]
     },
@@ -5543,11 +5543,11 @@
       "leanDeclarations": [
         {
           "name": "AOCM.Norton.evolutionField_nonunique",
-          "module": "AOCM.Examples.NortonEvolution"
+          "module": "AOCM.Applications.Norton.Evolution"
         },
         {
           "name": "AOCM.Norton.evolutionField_not_hasLocalUniqueness",
-          "module": "AOCM.Examples.NortonEvolution"
+          "module": "AOCM.Applications.Norton.Evolution"
         }
       ]
     },
@@ -6387,23 +6387,23 @@
         },
         {
           "name": "AOCM.RodForest.MechanicalData.ideal_iff_lagrangeDAlembert",
-          "module": "AOCM.Models.RodForest.Correspondence"
+          "module": "AOCM.Applications.RodForest.Correspondence"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian",
-          "module": "AOCM.Models.RodForest.Correspondence"
+          "module": "AOCM.Applications.RodForest.Correspondence"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_forcedEulerLagrange",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_lagrangeDAlembert",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_forcedHamiltonian",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         }
       ]
     },
@@ -6761,15 +6761,15 @@
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_forcedEulerLagrange",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_lagrangeDAlembert",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_forcedHamiltonian",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         }
       ]
     },
@@ -7040,15 +7040,15 @@
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.equilibrium_iff_critical",
-          "module": "AOCM.Examples.CartChain.Reduction"
+          "module": "AOCM.Applications.CartChain.Reduction"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.second_variation",
-          "module": "AOCM.Examples.CartChain.Reduction"
+          "module": "AOCM.Applications.CartChain.Reduction"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.equilibriumOn_iff_critical",
-          "module": "AOCM.Models.RodForest.Correspondence"
+          "module": "AOCM.Applications.RodForest.Correspondence"
         }
       ]
     },
@@ -7164,7 +7164,7 @@
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.natural_reduction",
-          "module": "AOCM.Examples.CartChain.Reduction"
+          "module": "AOCM.Applications.CartChain.Reduction"
         }
       ]
     },
@@ -7239,27 +7239,27 @@
         },
         {
           "name": "AOCM.QuadraticDragPendulum.mechanicalModel",
-          "module": "AOCM.Examples.QuadraticDragPendulum"
+          "module": "AOCM.Applications.Pendulum.QuadraticDrag"
         },
         {
           "name": "AOCM.QuadraticDragPendulum.energy_balance_on_motion",
-          "module": "AOCM.Examples.QuadraticDragPendulum"
+          "module": "AOCM.Applications.Pendulum.QuadraticDrag"
         },
         {
           "name": "AOCM.QuadraticDragPendulum.reaction_power_zero",
-          "module": "AOCM.Examples.QuadraticDragPendulum"
+          "module": "AOCM.Applications.Pendulum.QuadraticDrag"
         },
         {
           "name": "AOCM.QuadraticDragPendulum.ideal_iff_lagrangeDAlembert",
-          "module": "AOCM.Examples.QuadraticDragVariational"
+          "module": "AOCM.Applications.Pendulum.QuadraticDragVariational"
         },
         {
           "name": "AOCM.QuadraticDragPendulum.ideal_iff_forcedHamiltonian",
-          "module": "AOCM.Examples.QuadraticDragVariational"
+          "module": "AOCM.Applications.Pendulum.QuadraticDragVariational"
         },
         {
           "name": "AOCM.QuadraticDragPendulum.variational_energy_balance",
-          "module": "AOCM.Examples.QuadraticDragVariational"
+          "module": "AOCM.Applications.Pendulum.QuadraticDragVariational"
         }
       ]
     },
@@ -7878,55 +7878,55 @@
       "leanDeclarations": [
         {
           "name": "AOCM.CartChainBenchmark.Parameters.mechanicalModel",
-          "module": "AOCM.Examples.CartChain.Force"
+          "module": "AOCM.Applications.CartChain.Force"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.exists_initialState",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.unique_maximal_ideal_motion",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.motion_iff_reconstructed_newton",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.rodForce_eq_tension",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.energy_balance_on_motion",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.energy_constant_on_motion",
-          "module": "AOCM.Examples.CartChain.Dynamics"
+          "module": "AOCM.Applications.CartChain.Dynamics"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_lagrangeDAlembert",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.ideal_iff_forcedHamiltonian",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.CartChainBenchmark.Parameters.forced_hamiltonian_energy_balance",
-          "module": "AOCM.Examples.CartChain.Forced"
+          "module": "AOCM.Applications.CartChain.Forced"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.existsUnique_initialState",
-          "module": "AOCM.Models.RodForest.Dynamics"
+          "module": "AOCM.Applications.RodForest.Dynamics"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.energy_balance_on_motion",
-          "module": "AOCM.Models.RodForest.Energy"
+          "module": "AOCM.Applications.RodForest.Energy"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.ideal_iff_forcedHamiltonian",
-          "module": "AOCM.Models.RodForest.Correspondence"
+          "module": "AOCM.Applications.RodForest.Correspondence"
         }
       ]
     },
@@ -8075,23 +8075,23 @@
         },
         {
           "name": "AOCM.RodForest.Geometry.equations_regular",
-          "module": "AOCM.Models.RodForest.Geometry"
+          "module": "AOCM.Applications.RodForest.Geometry"
         },
         {
           "name": "AOCM.RodForest.Interactions.potential",
-          "module": "AOCM.Models.RodForest.Interactions"
+          "module": "AOCM.Applications.RodForest.Interactions"
         },
         {
           "name": "AOCM.RodForest.MechanicalData",
-          "module": "AOCM.Models.RodForest.Model"
+          "module": "AOCM.Applications.RodForest.Model"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.mechanicalModel",
-          "module": "AOCM.Models.RodForest.Model"
+          "module": "AOCM.Applications.RodForest.Model"
         },
         {
           "name": "AOCM.RodForest.MechanicalData.toEvolutionModel",
-          "module": "AOCM.Models.RodForest.Model"
+          "module": "AOCM.Applications.RodForest.Model"
         }
       ]
     },
@@ -9052,11 +9052,11 @@
       "leanDeclarations": [
         {
           "name": "AOCM.RodForest.Geometry.equations_regular",
-          "module": "AOCM.Models.RodForest.Geometry"
+          "module": "AOCM.Applications.RodForest.Geometry"
         },
         {
           "name": "AOCM.RodForest.Geometry.configuration_dim",
-          "module": "AOCM.Models.RodForest.Geometry"
+          "module": "AOCM.Applications.RodForest.Geometry"
         }
       ]
     },
@@ -9278,11 +9278,11 @@
       "leanDeclarations": [
         {
           "name": "AOCM.LowRegularity.continuous_wellPosed_not_isC1",
-          "module": "AOCM.Examples.LowRegularity"
+          "module": "AOCM.Applications.Counterexamples.LowRegularity"
         },
         {
           "name": "AOCM.LowRegularity.velocity_not_locally_lipschitz",
-          "module": "AOCM.Examples.LowRegularity"
+          "module": "AOCM.Applications.Counterexamples.LowRegularity"
         }
       ]
     },
@@ -9371,23 +9371,23 @@
       "leanDeclarations": [
         {
           "name": "AOCM.DiscontinuousEvolution.model",
-          "module": "AOCM.Examples.DiscontinuousEvolution"
+          "module": "AOCM.Applications.Counterexamples.DiscontinuousEvolution"
         },
         {
           "name": "AOCM.DiscontinuousEvolution.globalMotion_unique",
-          "module": "AOCM.Examples.DiscontinuousEvolution"
+          "module": "AOCM.Applications.Counterexamples.DiscontinuousEvolution"
         },
         {
           "name": "AOCM.DiscontinuousEvolution.field_not_isContinuous",
-          "module": "AOCM.Examples.DiscontinuousEvolution"
+          "module": "AOCM.Applications.Counterexamples.DiscontinuousEvolution"
         },
         {
           "name": "AOCM.DiscontinuousEvolution.timeOne_not_continuous",
-          "module": "AOCM.Examples.DiscontinuousEvolution"
+          "module": "AOCM.Applications.Counterexamples.DiscontinuousEvolution"
         },
         {
           "name": "AOCM.DiscontinuousEvolution.deterministic_not_continuous",
-          "module": "AOCM.Examples.DiscontinuousEvolution"
+          "module": "AOCM.Applications.Counterexamples.DiscontinuousEvolution"
         }
       ]
     }

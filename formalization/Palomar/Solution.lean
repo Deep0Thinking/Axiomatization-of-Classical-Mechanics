@@ -1,8 +1,13 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Hamiltonian.Natural
+public import AOCM.Models.CartesianPhase
 public import AOCM.Models.EuclideanMetric
-public import AOCM.Examples.CartesianPhase
 
 /-!
 # Proofs of the independent Euclidean natural-mechanics statements

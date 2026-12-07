@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Constraints.RegularLevel
@@ -11,6 +16,30 @@ The constructors use the existing configuration, equation and model
 structures. Rank is required for the combined equation map, and an admitted
 initial state requires both the position and velocity constraints. No claim
 that individually regular constraints remain independent is made.
+
+## Usage and hypotheses
+
+Supply a fixed smooth embedding `i : HolonomicConstraint Q M`.
+Alternatively, prove surjectivity of the combined derivative on a nonempty
+zero level and use `exists_regular_constraint` to construct the manifold,
+embedding and constraint equations. Duplicate equations need not be independent.
+
+For a potential `U : SmoothPotentialOn B`, supply a witness that the constraint
+meets `B`. Then:
+
+- `i.pullbackBaseDomain B hne` admits exactly the pairs whose embedded values
+  lie in `B`.
+- `i.pullPotentialOn U hne` restricts the potential and proves its configuration
+  and time derivative formulas. The time formula uses the fixed embedding.
+- `modelOfAmbient` constructs the holonomic model.
+- `exists_admittedState` lifts initial data satisfying the constraint,
+  its tangent equation and domain membership.
+
+For a holonomic model `C`, `natural_reductionOn` identifies ideal motion
+with stationarity of the reduced natural action when the applied force is
+the potential force. `natural_reductionOn_energy` identifies the energy.
+A proved residual split `potentialDecompositionOn` gives
+`potentialDecompositionOn_balance`: `dE/dt = ∂t U + R(v)`.
 -/
 
 @[expose] public section

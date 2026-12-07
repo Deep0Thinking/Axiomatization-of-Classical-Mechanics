@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Constraints.EvolutionModel
@@ -20,6 +25,47 @@ regularity is needed only to realize it by a field. Natural Newtonian and
 Lagrangian systems share a field under their stated metric/potential hypotheses.
 The Legendre correspondence instead uses a supplied inverse branch between
 different state domains. Forced laws are not silently substituted for these laws.
+
+## Usage and hypotheses
+
+| Type | Native motion | Evolution requirement |
+| --- | --- | --- |
+| `NewtonianModel` | Admitted C² history satisfying the covariant Newton equation. | Bundled metric, connection and C¹ force. |
+| `LagrangianModel` | Admitted C² history stationary under fixed-endpoint variations. | `h : P.IsRegular`. |
+| `CotangentHamiltonianModel` | Admitted C¹ phase history satisfying the symplectic equation. | Bundled smooth Hamiltonian. |
+| `HolonomicNewtonianModel n` | Admitted C² history satisfying ambient Newton balance with an ideal reaction. | `Fact (1 ≤ n)`. |
+| `Particles.Model N d` | Admitted C² history satisfying the component Newton equations. | Bundled positive masses and C¹ forces. |
+
+Use `P.IsMotion` for the law condition and `P.Motion I` for its derived
+motion family. `P.toEvolutionModel` constructs the common evolution model.
+Particle and holonomic models also expose `toNewtonianModel`.
+Their data remain available for energy, force and reaction calculations.
+
+Import `AOCM.Models.Realization` and use `open scoped AOCM` for `E ⤇ P`.
+Realization means exact correspondence through the prescribed lift.
+`toEvolutionModel_motion_iff` gives the motion criterion;
+`motionEquiv` supplies the bijection, and `motionEquiv_curve` identifies
+the lifted curve. Configuration histories use `.evolutionHistory`;
+Hamiltonian models use `P.liftHistory`.
+
+| History interface | Values |
+| --- | --- |
+| `ConfigurationHistory.timeStateHistory` | Time, configuration and velocity. |
+| `AdmissibleHistory.timeStateHistory` | Those values restricted to the admitted domain. |
+| `AdmissibleHistory.evolutionHistory` | The admitted lift bundled as a C¹ map. |
+| `EvolutionModel.Motion.timeStateHistory` | The admitted trajectory, equal to `.curve`. |
+| `EvolutionModel.Motion.stateHistory` | The state curve with the clock omitted. |
+
+The natural Newtonian–Lagrangian correspondence uses the mass metric's
+Levi–Civita connection and a potential force. Legendre correspondence uses
+an admitted inverse branch; hyperregularity gives a global state-space map,
+not global-in-time existence. Equal motions do not identify all mechanical
+data or observables.
+
+A singular Lagrangian may be supplied as model data, but regular realization
+does not apply. `VariationalExamples.singularModel_not_realizedBy` gives
+a model without a full-domain evolution realization. A smaller constraint
+space may permit a different description.
 -/
 
 @[expose] public section

@@ -1,21 +1,14 @@
 ## Summary
 
-<!-- What changes, and why is it useful? Link a related issue, if any. -->
+<!-- What changes, and why is it useful? Link a related issue if relevant. -->
 
-## Mathematical changes
+## Mathematical or review context (if relevant)
 
-<!-- State the intended result or changes to definitions, hypotheses, conclusions
-or public interfaces. Flag affected manuscript claims and cite relevant sources.
-Remove this section if it does not apply. -->
+<!-- Explain changed assumptions, conclusions or public interfaces; cite sources
+and flag affected manuscript claims. Include specific uncertainties, help sought
+or human review that actually occurred. Mention validation only when it adds
+reviewer-needed context beyond CI, including known failures or important untested
+behavior. Remove this section if unnecessary. -->
 
-## Verification
-
-<!-- List checks actually run, their results and remaining uncertainties.
-For a focused draft, state the specific help requested. If relying on shared
-expertise, identify the participating collaborators and the parts each covers.
-For substantive AI assistance, name the tool, its role, what you checked and any
-remaining uncertainty. For substantial mathematical changes, identify human
-review and its scope if available, or say that it is pending; review is required
-before merging, not before opening a PR.
-Submit source inputs only; generated PDFs, reports and documentation are built
-by CI. Use a draft for unfinished submitted work. -->
+<!-- For substantive AI assistance, name the tool, its role, what you reviewed
+and any relevant remaining uncertainty. See CONTRIBUTING.md. -->

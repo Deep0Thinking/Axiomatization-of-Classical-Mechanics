@@ -7,6 +7,14 @@ from paper_validation import EDITIONS
 
 ROOT = Path(__file__).resolve().parents[1]
 PAPER = ROOT / 'paper'
+PUBLIC_MARKDOWN = frozenset({
+    'README.md', 'CONTRIBUTING.md', 'LICENSES.md',
+    '.github/MAINTAINERS.md', '.github/pull_request_template.md',
+    'coverage/README.md', 'website/README.md', 'website/index.md', 'website/paper.md',
+    'formalization/docbuild/README.md', 'formalization/verso/README.md',
+    'formalization/verso/assets/vendor/marked-LICENSE.md',
+    'formalization/verso/assets/vendor/verso-THIRD-PARTY.md',
+})
 
 
 def check_block_references(tex_sources):
@@ -65,14 +73,8 @@ def main():
     assert set((PAPER / 'sections').iterdir()) <= active, 'An unused fragment is mixed into active sections/'
     references = check_block_references({p: p.read_text() for p in active if p.suffix == '.tex'})
 
-    guides = ['README.md', 'CONTRIBUTING.md', 'docs/BUILDING.md',
-              'docs/writing-style.md', 'formalization/README.md',
-              'formalization/ARCHITECTURE.md', 'formalization/docs/USAGE.md',
-              'formalization/verso/README.md', 'formalization/docbuild/README.md',
-              'website/README.md', 'coverage/README.md', 'LICENSES.md',
-              '.github/MAINTAINERS.md', '.github/pull_request_template.md']
     links = 0
-    for name in guides:
+    for name in sorted(PUBLIC_MARKDOWN):
         path = ROOT / name
         for target in re.findall(r'\[[^\]]*\]\(([^)\s]+)\)', path.read_text()):
             url = urlsplit(target)

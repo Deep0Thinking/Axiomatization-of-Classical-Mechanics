@@ -94,8 +94,8 @@
       "Force",
       "Kinematics"
     ],
-    "Examples": [
-      "Examples",
+    "Applications": [
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -113,7 +113,7 @@
   },
   "isolatedModules": {
     "AOCM.Dynamics.MaximalMotion": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -125,7 +125,7 @@
       "Geometry"
     ],
     "AOCM.Energy.FirstIntegral": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -136,7 +136,7 @@
       "Geometry"
     ],
     "AOCM.Lagrangian.Basic": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -146,7 +146,7 @@
       "Reference"
     ],
     "AOCM.Hamiltonian.Basic": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -156,7 +156,7 @@
       "Reference"
     ],
     "AOCM.Force.AccelerationComparison": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -166,7 +166,7 @@
       "Reference"
     ],
     "AOCM.Reference.AccelerationComparison": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -176,7 +176,7 @@
       "Force"
     ],
     "AOCM.Hamiltonian.Cotangent": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -186,7 +186,7 @@
       "Reference"
     ],
     "AOCM.Hamiltonian.Canonical": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -196,7 +196,7 @@
       "Reference"
     ],
     "AOCM.Hamiltonian.Field": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -206,7 +206,7 @@
       "Reference"
     ],
     "AOCM.Hamiltonian.Motion": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -227,7 +227,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.LocalMotion": [
       "Dynamics",
@@ -241,10 +241,10 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Hamiltonian.EvolutionModel": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -254,7 +254,7 @@
       "Reference"
     ],
     "AOCM.Dynamics.EvolutionResults": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -277,7 +277,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.UniformLocalEvolution": [
       "Dynamics",
@@ -291,7 +291,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.Continuation": [
       "Dynamics",
@@ -305,7 +305,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.FirstIntegral": [
       "Dynamics",
@@ -319,7 +319,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.Identification": [
       "Dynamics",
@@ -333,10 +333,10 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Dynamics.EvolutionProperties": [
-      "Examples",
+      "Applications",
       "Models",
       "Particles",
       "Constraints",
@@ -359,7 +359,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.MotionSpecification": [
       "Dynamics",
@@ -373,7 +373,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.Lipschitz": [
       "Dynamics",
@@ -387,7 +387,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ],
     "AOCM.Evolution.RealizationTransport": [
       "Dynamics",
@@ -401,7 +401,7 @@
       "Constraints",
       "Models",
       "Particles",
-      "Examples"
+      "Applications"
     ]
   }
 }

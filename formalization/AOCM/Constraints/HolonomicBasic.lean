@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Lagrangian.NaturalBasic
@@ -9,6 +14,31 @@ public import Mathlib.Geometry.Manifold.SmoothEmbedding
 A genuine smooth embedding induces an injective tangent map and a smooth positive
 mass metric. Applied virtual work retains the supplied force regularity. These
 constructions precede the acceleration projection and ideal-motion theorems.
+
+## Usage and hypotheses
+
+`HolonomicNewtonianModel n` separates force regularity from smooth constraint
+geometry. The order `n : ℕ∞` defaults to `⊤`; `n = 1` permits C¹ forces.
+Evolution construction requires `Fact (1 ≤ n)`. Continuous force data alone
+do not provide this constructor's local uniqueness.
+
+`C.ofLE h` forgets surplus regularity without changing the force, metric,
+embedding or domain. `C.ofLE_model_eq h` identifies the resulting
+second-order models when both orders are at least one.
+
+| Interface | Requirement |
+| --- | --- |
+| `inducedForce_regular` | Cⁿ applied force and smooth embedding; also valid for n = 0. |
+| `inducedForce`, `newtonianModel`, `ideal_iff_intrinsic` | At least C¹ force. |
+| `reaction_unique` | Force values and ambient balance along the history. |
+| `multipliers_regular`, `reactionState_regular` | Cⁿ force, independent smooth constraints and invertible Gram matrix. |
+| `constraint_acceleration`, `reactionState_ideal` | Differentiated constraints; no force derivative. |
+
+These are sufficient hypotheses, not optimality claims.
+`AOCM.Applications.Pendulum.QuadraticDrag` uses
+`f_c(ω) = −cω|ω|`, which is C¹ but not C² for nonzero `c`.
+Its circle model needs no global angle coordinate and has
+`dE/dt = −c|ω|³`. A quadratic Rayleigh potential instead gives linear drag.
 -/
 
 @[expose] public section

@@ -27,15 +27,15 @@ class DependencyGuardTests(unittest.TestCase):
         self.graph = {
             "AOCM.Kinematics.Basic": [],
             "AOCM.Dynamics.Basic": ["AOCM.Kinematics.Basic"],
-            "AOCM.Examples.Basic": ["AOCM.Dynamics.Basic"],
+            "AOCM.Applications.Oscillator.Basic": ["AOCM.Dynamics.Basic"],
         }
         self.policy = {
             "groups": {
                 "Kinematics": ["Kinematics"],
                 "Dynamics": ["Dynamics", "Kinematics"],
-                "Examples": ["Examples", "Dynamics", "Kinematics"],
+                "Applications": ["Applications", "Dynamics", "Kinematics"],
             },
-            "isolatedModules": {"AOCM.Dynamics.Basic": ["Examples"]},
+            "isolatedModules": {"AOCM.Dynamics.Basic": ["Applications"]},
         }
 
     def check(self):
@@ -44,8 +44,8 @@ class DependencyGuardTests(unittest.TestCase):
     def test_valid_graph(self):
         self.assertEqual(self.check()["AOCM.Dynamics.Basic"], {"AOCM.Kinematics.Basic"})
 
-    def test_theory_must_not_import_examples(self):
-        self.graph["AOCM.Dynamics.Basic"].append("AOCM.Examples.Basic")
+    def test_theory_must_not_import_applications(self):
+        self.graph["AOCM.Dynamics.Basic"].append("AOCM.Applications.Oscillator.Basic")
         with self.assertRaisesRegex(ValueError, "Forbidden subject dependency"):
             self.check()
 
@@ -65,9 +65,9 @@ class DependencyGuardTests(unittest.TestCase):
             validate_graph(self.graph, self.policy, list(self.graph)[:-1])
 
     def test_indirect_isolation_regression(self):
-        self.policy["groups"]["Kinematics"].append("Examples")
-        self.graph["AOCM.Examples.Basic"] = []
-        self.graph["AOCM.Kinematics.Basic"].append("AOCM.Examples.Basic")
+        self.policy["groups"]["Kinematics"].append("Applications")
+        self.graph["AOCM.Applications.Oscillator.Basic"] = []
+        self.graph["AOCM.Kinematics.Basic"].append("AOCM.Applications.Oscillator.Basic")
         with self.assertRaisesRegex(ValueError, "Isolation regression"):
             self.check()
 

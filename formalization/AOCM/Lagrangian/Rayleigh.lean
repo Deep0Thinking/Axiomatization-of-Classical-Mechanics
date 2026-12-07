@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
 public import AOCM.Energy.ForceComposition
@@ -10,6 +15,15 @@ A C² scalar potential on the admitted position–velocity states produces the
 C¹ force minus its actual velocity-fiber differential. Nonnegativity alone
 is not a dissipation theorem; power requires a separate derivative condition.
 The quadratic specialization is developed separately.
+
+## Usage and hypotheses
+
+A C² `RayleighPotential` gives `F_R = −d_v R` and power `−d_v R(v)`.
+Nonnegative `R` alone does not imply nonpositive power.
+`RayleighQuadratic` proves `R(v) = ½B(v,v)`, `F_R = −B(v,·)` and
+power `−2R(v)`. Positive semidefiniteness of `B` suffices for dissipation.
+`Particles.rayleighPotential_force` identifies linear drag;
+`HolonomicConstraint.pullRayleigh` preserves force and power under pullback.
 -/
 
 @[expose] public section

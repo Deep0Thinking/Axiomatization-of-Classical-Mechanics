@@ -1,8 +1,13 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
+public import AOCM.Applications.Counterexamples.LowRegularity
+public import AOCM.Applications.Norton.Evolution
 public import AOCM.Evolution.Lipschitz
-public import AOCM.Examples.LowRegularity
-public import AOCM.Examples.NortonEvolution
 
 /-!
 # Direct deterministic evolution accepts a non-Lipschitz example

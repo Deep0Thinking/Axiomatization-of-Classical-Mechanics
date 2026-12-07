@@ -1,8 +1,13 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
-public import AOCM.Examples.CartChain.Forced
-public import AOCM.Examples.QuadraticDragVariational
-public import AOCMTest.CartChain
+public import AOCM.Applications.CartChain.Forced
+public import AOCM.Applications.CartChain.ForcedBenchmark
+public import AOCM.Applications.Pendulum.QuadraticDragVariational
 
 /-!
 # Independent contracts for forced variational mechanics
@@ -68,20 +73,6 @@ example {N d : ℕ} (D : EvolutionDomain (Particles.Configuration N d))
     (η : Fin N → ℝ) :
     (Particles.rayleighPotential D η).force = Particles.dragLaw D η :=
   Particles.rayleighPotential_force D η
-
--- The concrete driven benchmark supplies existence; the correspondence applies to that motion.
-example : ∃ (I : TimeInterval) (γ : AdmissibleHistory CartChain.sample.domain I),
-    CartChain.sample.lagrangian.SatisfiesLagrangeDAlembert CartChain.sample.residual γ ∧
-      ∃ t, γ.stateHistory t = CartChain.sample.restingState 0 := by
-  obtain ⟨⟨I, γ⟩, ⟨hγ, hinit, _⟩, _⟩ :=
-    CartChain.sample.unique_maximal_ideal_motion (CartChain.sample.restingState 0)
-  exact ⟨I, γ, (CartChain.sample.ideal_iff_lagrangeDAlembert γ).mp hγ, hinit⟩
-
-example : CartChain.sample.driveAmplitude ≠ 0 ∧ ∀ i, 0 < CartChain.sample.drag i := by
-  constructor
-  · norm_num [CartChain.sample]
-  · intro i
-    fin_cases i <;> norm_num [CartChain.sample]
 
 example (P : CartChainBenchmark.Parameters) (z : P.domain.Point) :
     P.model.law.observableRate P.energy z =

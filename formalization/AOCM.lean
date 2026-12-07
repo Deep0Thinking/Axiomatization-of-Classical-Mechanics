@@ -1,5 +1,68 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
+public import AOCM.Applications.CaldirolaKanai.Evolution
+public import AOCM.Applications.CaldirolaKanai.Hamiltonian
+public import AOCM.Applications.CaldirolaKanai.Lagrangian
+public import AOCM.Applications.CaldirolaKanai.Results
+public import AOCM.Applications.CartChain.Benchmark
+public import AOCM.Applications.CartChain.Domain
+public import AOCM.Applications.CartChain.Dynamics
+public import AOCM.Applications.CartChain.Energy
+public import AOCM.Applications.CartChain.Force
+public import AOCM.Applications.CartChain.Forced
+public import AOCM.Applications.CartChain.ForcedBenchmark
+public import AOCM.Applications.CartChain.Forest
+public import AOCM.Applications.CartChain.ForestModel
+public import AOCM.Applications.CartChain.Geometry
+public import AOCM.Applications.CartChain.Potential
+public import AOCM.Applications.CartChain.Reduction
+public import AOCM.Applications.Counterexamples.BoundedTimeEquilibrium
+public import AOCM.Applications.Counterexamples.DeterministicRealization
+public import AOCM.Applications.Counterexamples.DiscontinuousEvolution
+public import AOCM.Applications.Counterexamples.FiniteTimeBlowup
+public import AOCM.Applications.Counterexamples.LowRegularity
+public import AOCM.Applications.Counterexamples.NoninjectiveLegendre
+public import AOCM.Applications.Counterexamples.SingularLagrangian
+public import AOCM.Applications.Counterexamples.WorkAccounting
+public import AOCM.Applications.DampedOscillator.HamiltonianObstruction
+public import AOCM.Applications.Gravity.Prescribed
+public import AOCM.Applications.Gravity.TwoBody
+public import AOCM.Applications.Hamiltonian.Clock
+public import AOCM.Applications.Hamiltonian.Position
+public import AOCM.Applications.Norton.Evolution
+public import AOCM.Applications.Norton.Scalar
+public import AOCM.Applications.Oscillator.ConservativeMotion
+public import AOCM.Applications.Oscillator.Coordinates
+public import AOCM.Applications.Oscillator.Noether
+public import AOCM.Applications.Oscillator.Symmetry
+public import AOCM.Applications.Particles.DissipatingPair
+public import AOCM.Applications.Particles.Identification
+public import AOCM.Applications.Particles.ThreeParticle
+public import AOCM.Applications.Pendulum.Constraint
+public import AOCM.Applications.Pendulum.Equilibria
+public import AOCM.Applications.Pendulum.Model
+public import AOCM.Applications.Pendulum.QuadraticDrag
+public import AOCM.Applications.Pendulum.QuadraticDragDissipation
+public import AOCM.Applications.Pendulum.QuadraticDragVariational
+public import AOCM.Applications.ReferenceFrames.Comparison
+public import AOCM.Applications.RodForest.BranchedGeometry
+public import AOCM.Applications.RodForest.BranchedMechanics
+public import AOCM.Applications.RodForest.Cartesian
+public import AOCM.Applications.RodForest.Correspondence
+public import AOCM.Applications.RodForest.Dynamics
+public import AOCM.Applications.RodForest.Energy
+public import AOCM.Applications.RodForest.Geometry
+public import AOCM.Applications.RodForest.Interactions
+public import AOCM.Applications.RodForest.Model
+public import AOCM.Applications.RodForest.Work
+public import AOCM.Applications.ScalarTranslation
+public import AOCM.Applications.SphericalConstraint.Model
+public import AOCM.Applications.SphericalConstraint.Reactions
 public import AOCM.Constraints.Construction
 public import AOCM.Constraints.EmbeddingLift
 public import AOCM.Constraints.EmbeddingTangent
@@ -22,6 +85,7 @@ public import AOCM.Constraints.Rayleigh
 public import AOCM.Constraints.RegularLevel
 public import AOCM.Constraints.SecondVariation
 public import AOCM.Constraints.SecondVariationDomain
+public import AOCM.Constraints.StandardModels
 public import AOCM.Constraints.Tangent
 public import AOCM.Coordinates.Basic
 public import AOCM.Coordinates.Construction
@@ -71,41 +135,6 @@ public import AOCM.Evolution.MotionSpecification
 public import AOCM.Evolution.RealizationTransport
 public import AOCM.Evolution.UniformLocalEvolution
 public import AOCM.Evolution.Work
-public import AOCM.Examples.AlongHistory
-public import AOCM.Examples.Basic
-public import AOCM.Examples.Blowup
-public import AOCM.Examples.CaldirolaKanaiHamiltonian
-public import AOCM.Examples.CaldirolaKanaiLagrangian
-public import AOCM.Examples.CartChain.Domain
-public import AOCM.Examples.CartChain.Dynamics
-public import AOCM.Examples.CartChain.Energy
-public import AOCM.Examples.CartChain.Force
-public import AOCM.Examples.CartChain.Forced
-public import AOCM.Examples.CartChain.Forest
-public import AOCM.Examples.CartChain.ForestModel
-public import AOCM.Examples.CartChain.Geometry
-public import AOCM.Examples.CartChain.Potential
-public import AOCM.Examples.CartChain.Reduction
-public import AOCM.Examples.CartesianPhase
-public import AOCM.Examples.DiscontinuousEvolution
-public import AOCM.Examples.Hamiltonian
-public import AOCM.Examples.Holonomic
-public import AOCM.Examples.LowRegularity
-public import AOCM.Examples.Noether
-public import AOCM.Examples.Norton
-public import AOCM.Examples.NortonEvolution
-public import AOCM.Examples.Particles
-public import AOCM.Examples.PositionHamiltonian
-public import AOCM.Examples.QuadraticDragObstruction
-public import AOCM.Examples.QuadraticDragPendulum
-public import AOCM.Examples.QuadraticDragVariational
-public import AOCM.Examples.RealizationObstruction
-public import AOCM.Examples.Reference
-public import AOCM.Examples.TwoBodyGravity
-public import AOCM.Examples.Variational
-public import AOCM.Examples.VariationalBasic
-public import AOCM.Examples.VariationalRegular
-public import AOCM.Examples.VariationalSingular
 public import AOCM.Force.Acceleration
 public import AOCM.Force.AccelerationComparison
 public import AOCM.Force.Associated
@@ -140,6 +169,7 @@ public import AOCM.Geometry.Connection.Local
 public import AOCM.Geometry.Connection.Metric
 public import AOCM.Geometry.Connection.MetricDerivative
 public import AOCM.Geometry.Connection.Restriction
+public import AOCM.Geometry.Connection.StationaryField
 public import AOCM.Geometry.DifferentialForms
 public import AOCM.Geometry.InteractionCalculus
 public import AOCM.Geometry.LevelSet
@@ -167,6 +197,7 @@ public import AOCM.Hamiltonian.Legendre
 public import AOCM.Hamiltonian.LegendreCalculus
 public import AOCM.Hamiltonian.LegendreCoordinates
 public import AOCM.Hamiltonian.LegendreCorrespondence
+public import AOCM.Hamiltonian.MomentumShift
 public import AOCM.Hamiltonian.Motion
 public import AOCM.Hamiltonian.Natural
 public import AOCM.Hamiltonian.NaturalDomain
@@ -218,30 +249,20 @@ public import AOCM.Lagrangian.TestVariation
 public import AOCM.Models.Cartesian
 public import AOCM.Models.CartesianConnection
 public import AOCM.Models.CartesianLagrangian
+public import AOCM.Models.CartesianPhase
 public import AOCM.Models.CartesianReference
+public import AOCM.Models.CartesianVariational
 public import AOCM.Models.Circle
 public import AOCM.Models.CircleKinematics
-public import AOCM.Models.ConstrainedPendulum
 public import AOCM.Models.Euclidean
 public import AOCM.Models.EuclideanMetric
-public import AOCM.Models.Gravity
 public import AOCM.Models.InteractionPotential
 public import AOCM.Models.ParticleComponents
 public import AOCM.Models.ParticleDissipation
-public import AOCM.Models.Pendulum
 public import AOCM.Models.QuadraticDrag
 public import AOCM.Models.Realization
 public import AOCM.Models.RealizationTransport
-public import AOCM.Models.RodForest.Cartesian
-public import AOCM.Models.RodForest.Correspondence
-public import AOCM.Models.RodForest.Dynamics
-public import AOCM.Models.RodForest.Energy
-public import AOCM.Models.RodForest.Geometry
-public import AOCM.Models.RodForest.Interactions
-public import AOCM.Models.RodForest.Model
-public import AOCM.Models.RodForest.Work
 public import AOCM.Models.SphereEmbedding
-public import AOCM.Models.SphericalConstraint
 public import AOCM.Particles.AppliedForces
 public import AOCM.Particles.Balance
 public import AOCM.Particles.Basic
@@ -258,6 +279,5 @@ public import AOCM.Reference.MetricScaling
 /-!
 # AOCM
 
-Public entry point importing every library module. Import an individual module
-when only its dependencies are needed.
+Public entry point importing every library module.
 -/

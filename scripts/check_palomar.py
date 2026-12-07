@@ -381,7 +381,9 @@ def main():
         require(not args.run, "Choose --run or --check-record")
         check_record()
         return
-    require(args.policy_dir is not None, "Supply --policy-dir; see docs/BUILDING.md")
+    require(args.policy_dir is not None,
+            "Supply --policy-dir; see .github/MAINTAINERS.md in the main checkout "
+            "or README.md in a source snapshot")
     summary, config = check_preparation(args.policy_dir)
     print(f"PASS: local packaging checks ({summary['leanSources']} Lean files; {summary['challengeLines']} Challenge lines).")
     print("Repository visibility, commit identity, transitive dependency isolation and editorial acceptance remain separate checks.")

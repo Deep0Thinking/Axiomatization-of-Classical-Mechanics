@@ -30,9 +30,8 @@ authoritative for admission dependencies.
 
 ## Build and export
 
-After initial publication assembly using the
-[build guide](../../docs/BUILDING.md#publication-and-website), these commands
-rebuild and inspect the Blueprint from this directory:
+Use the [maintainer publication procedure](../../.github/MAINTAINERS.md#local-publication)
+for initial setup. Rebuild and inspect the Blueprint from this directory:
 
 ```sh
 LEAN_NUM_THREADS=2 lake exe vbp discover
@@ -42,23 +41,17 @@ lake exe vbp check
 ```
 
 The output is `_out/site/html-multi/`. Two workers limit memory use.
-The package pins Lean 4.35.0 and the matching Verso Blueprint revision
-`d3f20dc2ffd44fc3e9c2f043091869d7a17aa2b8`. Upstream linter and missing-field-docstring warnings are distinct from
-the mathematical library's validation.
-
-Commit reviewed mathematical sources before exporting: declaration links
-must identify the exact source revision. From the repository root:
+The toolchain and manifest pin matching Lean and Blueprint versions.
+Upstream documentation warnings are distinct from the library's validation.
+Export committed, reviewed sources from the repository root:
 
 ```sh
 npm run export:blueprint --prefix website
 ```
 
-The exporter writes `website/reference/blueprint.tar.gz` and a manifest of
-input and output hashes as ignored build artifacts. CI regenerates them from
-the checked-out source revision. Website builds validate and unpack the output.
-Generate the API reference and build the complete website as described in the
-[build guide](../../docs/BUILDING.md#publication-and-website). The preview is at
-<http://127.0.0.1:4321/Axiomatization-of-Classical-Mechanics/blueprint/>.
+The exporter writes the ignored `website/reference/blueprint.tar.gz` and a
+manifest of source and output hashes. Website builds validate and unpack it at
+`blueprint/`; declaration links identify the exported source revision.
 
 ## Rendering
 

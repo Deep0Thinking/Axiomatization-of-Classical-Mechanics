@@ -1,6 +1,11 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
-public import AOCM.Examples.CartChain.Dynamics
+public import AOCM.Applications.CartChain.Benchmark
 
 /-!
 # Independent contracts for the constrained multibody application
@@ -20,30 +25,6 @@ set_option backward.isDefEq.respectTransparency false
 namespace AOCMTest.CartChain
 open AOCM AOCM.CartChainBenchmark
 
-def sample : Parameters where
-  railSeparation := 2
-  railSeparation_pos := by norm_num
-  length := ![1, 6 / 5, 4 / 5]
-  length_pos j := by fin_cases j <;> norm_num
-  mass := ![3, 2, 1, 3 / 2, 4 / 5]
-  mass_pos i := by fin_cases i <;> norm_num
-  uniformGravity := 1
-  uniformGravity_nonneg := by norm_num
-  gravitationalConstant := 1 / 50
-  gravitationalConstant_pos := by norm_num
-  groundStiffness := ![2, 3]
-  groundStiffness_pos i := by fin_cases i <;> norm_num
-  groundCenter := ![-1 / 2, 3 / 4]
-  springStiffness := 4
-  springStiffness_pos := by norm_num
-  springLength := 1
-  springLength_pos := by norm_num
-  drag := ![1 / 5, 3 / 10, 1 / 10, 3 / 20, 3 / 25]
-  drag_nonneg i := by fin_cases i <;> norm_num
-  driveAmplitude := 6 / 5
-  driveFrequency := 13 / 10
-  driveFrequency_pos := by norm_num
-
 example : pairs.card = 10 := by decide
 
 example (P : Parameters) : P.configuration.dim = 8 :=
@@ -62,10 +43,8 @@ example (P : Parameters) (t : ℝ) (x u : E)
 /-- There is an actual maximal motion for the fully specified parameter instance. -/
 example : ∃ (I : TimeInterval) (γ : AdmissibleHistory sample.domain I),
     sample.mechanicalModel.IsIdealMotion γ ∧
-      ∃ t, γ.stateHistory t = sample.restingState 0 := by
-  obtain ⟨⟨I, γ⟩, ⟨hγ, hinit, _⟩, _⟩ :=
-    sample.unique_maximal_ideal_motion (sample.restingState 0)
-  exact ⟨I, γ, hγ, hinit⟩
+      ∃ t, γ.stateHistory t = sample.restingState 0 :=
+  sample_ideal_motion_exists
 
 /-- The model's energy rate includes the prescribed drive and every particle's drag loss. -/
 example (P : Parameters) (z : P.domain.Point) :

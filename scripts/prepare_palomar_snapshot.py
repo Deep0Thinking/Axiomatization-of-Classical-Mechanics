@@ -37,8 +37,8 @@ REPORTS = tuple(f"formalization/validation/{name}.json" for name in
 README = """# AOCM
 
 This source snapshot prepares a Euclidean natural-mechanics correspondence for
-[Palomar](https://palomar-registry.org/). It contains the Lean library, interface
-tests, independent statements and proofs, and verification tools.
+[Palomar](https://palomar-registry.org/). It contains the Lean library and its
+applications, interface tests, independent statements and proofs, and verification tools.
 
 The [manuscript](https://hexagonmath.org/2611.01453v1) contains the general
 framework. The selected statements specialize Theorem 10.30 to finite-dimensional

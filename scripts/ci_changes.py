@@ -13,9 +13,8 @@ LEAN_UMBRELLAS = {'formalization/AOCM.lean', 'formalization/AOCMTest.lean'}
 DOCUMENTATION = {
     'README.md', 'CONTRIBUTING.md', 'LICENSES.md',
     '.github/MAINTAINERS.md', '.github/pull_request_template.md',
-    'formalization/README.md', 'formalization/ARCHITECTURE.md',
     'formalization/docbuild/README.md', 'formalization/verso/README.md',
-    'coverage/README.md',
+    'coverage/README.md', 'website/README.md',
 }
 
 
@@ -27,8 +26,7 @@ def path_requirements(name):
     if name in LEAN_UMBRELLAS or (name.endswith('.lean') and name.startswith(
             ('formalization/AOCM/', 'formalization/AOCMTest/'))):
         return False, False
-    if name in DOCUMENTATION or (name.endswith('.md') and name.startswith(
-            ('docs/', 'formalization/docs/', '.github/ISSUE_TEMPLATE/'))):
+    if name in DOCUMENTATION:
         return False, False
     if name.startswith('paper/'):
         return True, True

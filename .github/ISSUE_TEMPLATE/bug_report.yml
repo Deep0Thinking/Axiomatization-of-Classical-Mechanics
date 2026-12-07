@@ -18,9 +18,7 @@ body:
     id: location
     attributes:
       label: Affected location
-      description: Paper block or page, Lean declaration, file or URL. Include a commit or version if known.
-    validations:
-      required: true
+      description: Paper block or page, Lean declaration, file or URL, if known. Include a commit or version if available.
   - type: textarea
     id: problem
     attributes:

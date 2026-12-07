@@ -1,6 +1,11 @@
+/-
+Copyright (c) 2026 Louis (Yiyang) Liu. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Louis (Yiyang) Liu
+-/
 module
 
-public import AOCM.Examples.RealizationObstruction
+public import AOCM.Applications.Counterexamples.DeterministicRealization
 public import AOCM.Models.Realization
 
 /-!
