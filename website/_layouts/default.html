@@ -16,7 +16,10 @@
     <header class="page-header{% unless page.home %} page-header-compact{% endunless %}" role="banner">
       <h1 class="project-name">{{ page.title | default: site.title | escape }}</h1>
       {% if page.home %}
-      <h2 class="project-tagline"><a href="{{ site.author_url }}" rel="author">{{ site.author | escape }}</a></h2>
+      <p class="project-tagline">
+        <a href="{{ site.author_url }}" rel="author">{{ site.author | escape }}</a>
+        <span class="affiliation">{{ site.affiliation | escape }}</span>
+      </p>
       {% endif %}
       <nav aria-label="Project navigation">
         {% for item in site.data.navigation %}

@@ -6,6 +6,8 @@ license: Apache-2.0
 authors:
   - family-names: Liu
     given-names: "Louis (Yiyang)"
+    affiliation: "Department of Mathematical Sciences, Carnegie Mellon University"
+    orcid: "https://orcid.org/0000-0001-5448-5937"
 repository-code: "https://github.com/Deep0Thinking/Axiomatization-of-Classical-Mechanics"
 url: "https://deep0thinking.github.io/Axiomatization-of-Classical-Mechanics/"
 preferred-citation:
@@ -15,7 +17,9 @@ preferred-citation:
   authors:
     - family-names: Liu
       given-names: "Louis (Yiyang)"
+      affiliation: "Department of Mathematical Sciences, Carnegie Mellon University"
+      orcid: "https://orcid.org/0000-0001-5448-5937"
   year: 2026
-  version: "2026-11-30"
-  notes: "Preprint, revision 30 November 2026."
+  version: "2026-12-25"
+  notes: "Preprint, revision 25 December 2026."
   url: "https://deep0thinking.github.io/Axiomatization-of-Classical-Mechanics/paper.html"

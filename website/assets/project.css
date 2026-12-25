@@ -3,6 +3,7 @@
 .page-header { background-color: var(--aocm-ink); background-image: linear-gradient(120deg, #1c3045, #39576c); }
 .page-header .btn { color: #fff; }
 .page-header .project-tagline { opacity: 1; }
+.project-tagline .affiliation { display: block; margin-top: .18rem; font-size: 1rem; color: #dce6ef; }
 .page-header-compact { padding: clamp(2.5rem, 5vw, 4rem) 1rem clamp(2rem, 4vw, 3rem); }
 .page-header-compact .project-name { font-size: 2rem; margin-bottom: 1.5rem; }
 .main-content { color: #485360; }
