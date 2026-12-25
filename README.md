@@ -32,8 +32,8 @@ Cite the manuscript revision you used. Metadata is available in
   author = {Liu, Louis (Yiyang)},
   title = {Hilbert's Sixth Problem: Axiomatization of Classical Mechanics},
   year = {2026},
-  version = {2026-11-30},
-  note = {Preprint, revision 30 November 2026.},
+  version = {2026-12-25},
+  note = {Preprint, revision 25 December 2026.},
   url = {https://deep0thinking.github.io/Axiomatization-of-Classical-Mechanics/paper.html}
 }
 ```
